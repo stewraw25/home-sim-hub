@@ -1,531 +1,62 @@
-document.addEventListener("click", function (e) {
-  var b = e.target.closest("[data-filter]");
-  if (b) {
-    var g = b.closest("[data-filter-group]");
-    if (!g) return;
-    var target = b.getAttribute("data-filter");
-    var attr = g.getAttribute("data-attr") || "data-cat";
-    g.querySelectorAll("[data-filter]").forEach(function (btn) {
-      btn.classList.toggle("is-active", btn === b);
-      btn.setAttribute("aria-pressed", btn === b ? "true" : "false");
-    });
-    applyFilterGroups(g);
-  }
-  var p = e.target.closest("[data-room-preset]");
-  if (p) {
-    var vals = p.getAttribute("data-room-preset").split(",");
-    var h = document.getElementById("rm-h"),
-      w = document.getElementById("rm-w"),
-      d = document.getElementById("rm-d");
-    if (h && w && d) {
-      h.value = vals[0];
-      w.value = vals[1];
-      d.value = vals[2];
-      updateRoomFit();
-    }
-  }
-});
-
-function roomVal(id) {
-  return parseFloat((document.getElementById(id) || {}).value) || 0;
-}
-function roomChoice(name, fallback) {
-  var el = document.querySelector('input[name="' + name + '"]:checked');
-  return el ? el.value : fallback;
-}
-
-function updateRoomFit() {
-  var box = document.getElementById("room-fit-results");
-  if (!box) return;
-  var h = roomVal("rm-h");
-  var w = roomVal("rm-w");
-  var d = roomVal("rm-d");
-  var swing = roomChoice("rm-swing", "driver");
-  var mon = roomChoice("rm-monitor", "either");
-  var hands = roomChoice("rm-hands", "one");
-
-  // Official figures already cited on the room size guide (metres):
-  // SkyTrak 9 ft / 10 ft ceiling (2.74 / 3.05 m); Rapsodo 9 ft may suit ~5 ft 8 in, taller may need 10–11 ft.
-  // Garmin R10: 1.8–2.4 m behind + at least 2.4 m ball flight.
-  // Rapsodo MLM2PRO: a little more than 14 ft (~4.27 m) total indoors.
-  // SkyTrak: 10 x 10 ft (3.05 x 3.05 m) minimum unobstructed; 12 ft (3.66 m) width more spacious;
-  //   add 1–2 ft (0.30–0.61 m) if left- and right-handed golfers share the bay;
-  //   16–17 ft (4.88–5.18 m) depth for a comfortable / Studio 10 enclosure.
-  var extraW = hands === "both" ? 0.3 : 0;
-
-  var ceilCls, ceilNote;
-  if (h >= 3.05) {
-    ceilCls = "fit-ok";
-    ceilNote = "Meets SkyTrak's 10 ft (3.05 m) ample clearance figure, measured from the top of the hitting mat.";
-  } else if (h >= 2.74) {
-    ceilCls = "fit-warn";
-    ceilNote = "Meets the 9 ft (2.74 m) figure discussed by SkyTrak and Rapsodo. Rapsodo says 9 ft may suit golfers around 5 ft 8 in and under, while taller players may need 3.05 m or more. Do a slow swing test from the mat.";
-  } else {
-    ceilCls = "fit-no";
-    ceilNote = "Under 2.74 m (9 ft): a full driver swing may hit the ceiling, a beam or a garage door track.";
-  }
-  if (swing === "irons") {
-    ceilNote += " Official published heights are given for a driver. We do not have a separate iron-only figure, so do a slow iron or wedge swing from the planned tee as well.";
-  } else {
-    ceilNote += " Confirm with a slow driver swing from the planned tee.";
-  }
-
-  var widthOk = w >= 3.05 + extraW;
-  var widthComfy = w >= 3.66 + extraW;
-  var widthNote;
-  var widthCls;
-  if (widthComfy) {
-    widthCls = "fit-ok";
-    widthNote = "Meets SkyTrak's 12 ft (3.66 m) more spacious width figure";
-  } else if (widthOk) {
-    widthCls = "fit-warn";
-    widthNote = "Meets SkyTrak's 10 ft (3.05 m) minimum unobstructed width, but is under the 12 ft (3.66 m) more spacious figure";
-  } else {
-    widthCls = "fit-no";
-    widthNote = "Under SkyTrak's 10 ft (3.05 m) minimum unobstructed width";
-  }
-  if (hands === "both") {
-    widthNote += ". SkyTrak suggests adding 1 to 2 ft (0.30 to 0.61 m) if left- and right-handed golfers share the bay; this check adds 0.30 m.";
-  } else {
-    widthNote += ".";
-  }
-
-  var radarCls, radarNote;
-  if (d >= 4.8 && widthOk) {
-    radarCls = "fit-ok";
-    radarNote = "Depth meets the Garmin R10 layout (1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight) and Rapsodo's 'little more than 14 ft' (~4.3 m+) indoor total.";
-  } else if (d >= 4.3) {
-    radarCls = "fit-warn";
-    radarNote = "Close to Rapsodo's ~4.3 m indoor total. Check the exact net or screen clearance and the 1.8 to 2.4 m Garmin R10 needs behind the tee.";
-  } else {
-    radarCls = "fit-no";
-    radarNote = "Under ~4.3 m depth: tight for a behind-the-ball radar unit indoors. A beside-the-ball camera unit does not need that space behind the golfer.";
-  }
-
-  var camCls, camNote;
-  if (d >= 3.66 && widthOk) {
-    camCls = "fit-ok";
-    camNote = "Clears SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. You still need ball-to-screen space and the screen maker's gap behind the fabric.";
-  } else if (d >= 3.05 && w >= 2.8) {
-    camCls = "fit-warn";
-    camNote = "Near SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. Measure the swing carefully, especially if the bay will be shared.";
-  } else {
-    camCls = "fit-no";
-    camNote = "Under SkyTrak's 10 ft (3.05 m) unobstructed length or width. Check whether a full swing clears the walls before you install a net or enclosure.";
-  }
-
-  var bayCls, bayNote;
-  if (d >= 4.88 && widthOk && h >= 2.74) {
-    bayCls = "fit-ok";
-    bayNote = "Meets SkyTrak's 16 ft (4.88 m) Studio 10 minimum depth and is in the 16 to 17 ft range it describes as a comfortable projected set-up, subject to width and ceiling.";
-  } else {
-    bayCls = "fit-warn";
-    bayNote = "Smaller than SkyTrak's 16 to 17 ft (4.88 to 5.18 m) comfortable enclosure guidance. A compact net plus a beside-the-ball camera unit may fit more easily.";
-  }
-
-  var cards = [
-    '<div class="fit-card ' + ceilCls + '"><strong>Ceiling (' + h.toFixed(2) + " m)</strong>" + ceilNote + "</div>",
-    '<div class="fit-card ' + widthCls + '"><strong>Width (' + w.toFixed(2) + " m)</strong>" + widthNote + "</div>",
-  ];
-  if (mon === "radar" || mon === "either") {
-    cards.push('<div class="fit-card ' + radarCls + '"><strong>Behind-the-ball radar (depth ' + d.toFixed(2) + " m)</strong>" + radarNote + "</div>");
-  }
-  if (mon === "camera" || mon === "either") {
-    cards.push('<div class="fit-card ' + camCls + '"><strong>Beside-the-ball camera (depth ' + d.toFixed(2) + " m)</strong>" + camNote + "</div>");
-  }
-  if (mon === "camera" || mon === "either") {
-    cards.push('<div class="fit-card ' + bayCls + '"><strong>Full projected enclosure</strong>' + bayNote + "</div>");
-  }
-  box.innerHTML = cards.join("");
-}
-
-document.addEventListener("input", function (e) {
-  if (!e.target) return;
-  if (e.target.id === "rm-h" || e.target.id === "rm-w" || e.target.id === "rm-d") updateRoomFit();
-  if (e.target.name === "rm-swing" || e.target.name === "rm-monitor" || e.target.name === "rm-hands") updateRoomFit();
-  if (e.target.closest && e.target.closest("#budget-calculator")) updateBudget();
-});
-document.addEventListener("change", function (e) {
-  if (!e.target) return;
-  if (e.target.name === "rm-swing" || e.target.name === "rm-monitor" || e.target.name === "rm-hands") updateRoomFit();
-  if (e.target.closest && e.target.closest("#budget-calculator")) updateBudget();
-});
-if (document.getElementById("room-fit-results")) updateRoomFit();
-
-function money(n) {
-  return "£" + n.toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-}
-
-function renderBudget() {
-  var mount = document.getElementById("budget-groups");
-  var dataEl = document.getElementById("budget-data");
-  if (!mount || !dataEl) return;
-  var items;
-  try {
-    items = JSON.parse(dataEl.textContent || "[]");
-  } catch (err) {
-    mount.innerHTML = "<p>The price list could not be read. Refresh the page or use the example baskets above.</p>";
-    return;
-  }
-  var root = document.getElementById("budget-calculator");
-  var allow = ((root && root.getAttribute("data-budget-cats")) || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
-  if (allow.length) {
-    items = items.filter(function (item) { return allow.indexOf(item.cat) !== -1; });
-  }
-  var groups = [];
-  var order = [];
-  items.forEach(function (item) {
-    var key = item.cat;
-    if (!groups[key]) {
-      groups[key] = { label: item.cat_label || item.cat, items: [] };
-      order.push(key);
-    }
-    groups[key].items.push(item);
-  });
-  var html = [];
-  order.forEach(function (key) {
-    var g = groups[key];
-    html.push('<fieldset class="budget-group"><legend>' + g.label + "</legend>");
-    g.items.forEach(function (item) {
-      var id = "bud-" + item.slug;
-      var price = parseFloat(item.price);
-      html.push(
-        '<label class="budget-item" for="' +
-          id +
-          '"><input type="checkbox" id="' +
-          id +
-          '" data-budget-price="' +
-          item.price +
-          '" data-budget-name="' +
-          item.name.replace(/"/g, "&quot;") +
-          '"> <span>' +
-          item.name +
-          "</span> <span class=\"budget-price\">" +
-          money(price) +
-          "</span></label>"
-      );
-    });
-    html.push("</fieldset>");
-  });
-  mount.innerHTML = html.join("");
-  updateBudget();
-}
-
-function updateBudget() {
-  var out = document.getElementById("budget-total");
-  if (!out) return;
-  var chosen = [];
-  var total = 0;
-  document.querySelectorAll("#budget-calculator input[type=checkbox]:checked").forEach(function (cb) {
-    var price = parseFloat(cb.getAttribute("data-budget-price")) || 0;
-    total += price;
-    chosen.push((cb.getAttribute("data-budget-name") || "Item") + " (" + money(price) + ")");
-  });
-  if (!chosen.length) {
-    out.innerHTML = "<strong>Total:</strong> £0.00 — select items to add them up. This is a dated snapshot, not a live quote.";
-    return;
-  }
-  out.innerHTML =
-    "<strong>Total: " +
-    money(total) +
-    "</strong> for " +
-    chosen.length +
-    " item" +
-    (chosen.length === 1 ? "" : "s") +
-    ". Prices checked on the date shown on this page; they can change, and software, delivery and a computer or tablet are not included.<br><span class=\"small\">" +
-    chosen.join("; ") +
-    "</span>";
-}
-
-if (document.getElementById("budget-groups")) renderBudget();
-
-function applyFilterGroups(group) {
-  var targetSel = group.getAttribute("data-target") || "main";
-  var scope = document.querySelector(targetSel);
-  if (!scope) return;
-  var groups = document.querySelectorAll('[data-filter-group][data-target="' + targetSel + '"]');
-  if (!groups.length) groups = [group];
-  var filters = [];
-  groups.forEach(function (g) {
-    var active = g.querySelector("[data-filter].is-active");
-    filters.push({
-      attr: g.getAttribute("data-attr") || "data-cat",
-      val: active ? active.getAttribute("data-filter") : "all",
-    });
-  });
-  var selector = [];
-  filters.forEach(function (f) {
-    selector.push("[" + f.attr + "]");
-  });
-  scope.querySelectorAll(selector.join(",")).forEach(function (el) {
-    var show = filters.every(function (f) {
-      if (f.val === "all") return true;
-      var vals = (el.getAttribute(f.attr) || "").split(/\s+/);
-      return vals.indexOf(f.val) !== -1;
-    });
-    el.classList.toggle("is-hidden", !show);
-  });
-}
-
-document.addEventListener("click", function (e) {
-  var sortBtn = e.target.closest(".sort-btn");
-  if (!sortBtn) return;
-  var table = sortBtn.closest("table");
-  var th = sortBtn.closest("th");
-  if (!table || !th) return;
-  var key = sortBtn.getAttribute("data-sort");
-  var type = sortBtn.getAttribute("data-type") || "text";
-  var tbody = table.tBodies[0];
-  if (!tbody || !key) return;
-  var current = th.getAttribute("aria-sort");
-  var dir = current === "ascending" ? "desc" : "asc";
-  table.querySelectorAll("th[aria-sort]").forEach(function (h) {
-    h.removeAttribute("aria-sort");
-  });
-  th.setAttribute("aria-sort", dir === "asc" ? "ascending" : "descending");
-  var rows = Array.prototype.slice.call(tbody.rows);
-  rows.sort(function (a, b) {
-    var av = a.getAttribute("data-" + key) || "";
-    var bv = b.getAttribute("data-" + key) || "";
-    var cmp;
-    if (type === "number") {
-      cmp = (parseFloat(av) || 0) - (parseFloat(bv) || 0);
-    } else {
-      cmp = av.toString().toLowerCase().localeCompare(bv.toString().toLowerCase(), "en-GB");
-    }
-    return dir === "asc" ? cmp : -cmp;
-  });
-  rows.forEach(function (row) {
-    tbody.appendChild(row);
-  });
-});
-
-function searchBase() {
-  var scripts = document.getElementsByTagName("script");
-  for (var i = 0; i < scripts.length; i++) {
-    var src = scripts[i].getAttribute("src") || "";
-    if (src.indexOf("app.js") !== -1) {
-      return src.replace(/\/app\.js(\?.*)?$/, "");
-    }
-  }
-  return "";
-}
-
-function normaliseQuery(q) {
-  return (q || "").replace(/\s+/g, " ").trim().toLowerCase();
-}
-
-function pageMatches(page, q) {
-  if (!q) return false;
-  var hay = [page.title, page.short, page.description, page.excerpt]
-    .join(" ")
-    .toLowerCase();
-  return hay.indexOf(q) !== -1;
-}
-
-function runSiteSearch() {
-  var status = document.getElementById("search-status");
-  var list = document.getElementById("search-results");
-  if (!status || !list) return;
-  var input = document.getElementById("search-q") || document.getElementById("site-q");
-  var params = new URLSearchParams(window.location.search);
-  var q = normaliseQuery(input && input.value ? input.value : params.get("q") || "");
-  if (input && params.get("q") && !input.value) input.value = params.get("q");
-  var header = document.getElementById("site-q");
-  if (header && q && !header.value) header.value = input ? input.value : params.get("q");
-  if (!q) {
-    status.textContent = "Enter a search to see matching pages.";
-    list.innerHTML = "";
-    return;
-  }
-  var base = searchBase();
-  fetch(base + "/search-index.json")
-    .then(function (res) {
-      if (!res.ok) throw new Error("index missing");
-      return res.json();
-    })
-    .then(function (data) {
-      var pages = (data && data.pages) || [];
-      var hits = pages.filter(function (p) {
-        return pageMatches(p, q);
-      });
-      status.textContent =
-        hits.length === 1
-          ? "1 matching page."
-          : hits.length + " matching pages.";
-      list.innerHTML = hits
-        .map(function (p) {
-          var href = (data.base || base) + p.url;
-          var desc = p.description || p.excerpt || "";
-          return (
-            "<li><a href=\"" +
-            href +
-            "\">" +
-            p.title.replace(/</g, "&lt;") +
-            "</a><p>" +
-            desc.replace(/</g, "&lt;") +
-            "</p></li>"
-          );
-        })
-        .join("");
-    })
-    .catch(function () {
-      status.textContent = "The search index could not be loaded. Use the sitemap to browse.";
-      list.innerHTML = "";
-    });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  if (document.getElementById("search-results")) runSiteSearch();
-});
-
-function siteHref(path) {
-  return searchBase() + path;
-}
-
-function throwDistances() {
-  var out = document.getElementById("throw-out");
-  var input = document.getElementById("throw-width");
-  if (!out || !input) return;
-  var w = parseFloat(input.value);
-  if (!w || w < 1 || w > 5) {
-    out.innerHTML = "<p>Enter an image width between 1 and 5 metres.</p>";
-    return;
-  }
-  function metres(n) {
-    return n.toFixed(2) + " m";
-  }
-  // Official ratios already cited on the projector pages:
-  // BenQ TH671ST / AH700ST 0.69–0.83; Optoma GT1080HDR 0.49:1.
-  out.innerHTML =
-    "<div class=\"fit-card\"><strong>BenQ TH671ST and AH700ST (0.69 to 0.83)</strong>" +
-    metres(w * 0.69) + " to " + metres(w * 0.83) +
-    " from the screen.</div>" +
-    "<div class=\"fit-card\"><strong>Optoma GT1080HDR (0.49:1)</strong>" +
-    metres(w * 0.49) +
-    " from the screen.</div>" +
-    "<p class=\"small\">These are lens-to-image distances from official throw ratios, not a room-depth total. Confirm the current official manual before you drill.</p>";
-}
-
-function quizVal(name) {
-  var el = document.querySelector('input[name="' + name + '"]:checked');
-  return el ? el.value : "";
-}
-
-function quizItem(path, title, note) {
-  return (
-    "<a class=\"card tile\" href=\"" +
-    siteHref(path) +
-    "\"><div><h3>" +
-    title +
-    "</h3><p>" +
-    note +
-    "</p></div><span class=\"tile-cta\">Open guide &rarr;</span></a>"
-  );
-}
-
-function runGuideQuiz() {
-  var box = document.getElementById("qz-results");
-  if (!box) return;
-  var sport = quizVal("qz-sport");
-  if (!sport) {
-    box.innerHTML = "<p>Choose golf or sim racing first.</p>";
-    return;
-  }
-  var items = [];
-  if (sport === "golf") {
-    var room = quizVal("qz-room");
-    var catcher = quizVal("qz-catch");
-    var budget = quizVal("qz-budget");
-    items.push(quizItem("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room first, then the monitor type, then a net or enclosure."));
-    items.push(quizItem("/golf/room-size-guide/", "Room size guide", "Official ceiling, width and depth figures, plus the room-size checker."));
-    if (room === "garage") {
-      items.push(quizItem("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, opening the door, and garage-bay baskets."));
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "How the same official figures apply in each setting."));
-    } else if (room === "spare") {
-      items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near the official 9 to 10 ft and 10 x 10 ft figures."));
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "A side-by-side of the three room types."));
-    } else if (room === "loft") {
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "What to measure in a loft, without invented hatch or loading figures."));
-      items.push(quizItem("/golf/golf-simulator-ceiling-height/", "Ceiling height", "Measure from the mat to the lowest point on the slope."));
-    } else if (room === "garden") {
-      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room or shed", "A separate setting from a garage or a spare room."));
-    } else {
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "Compare the three indoor settings before you measure."));
-    }
-    if (catcher === "net") {
-      items.push(quizItem("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "A practice net is enough for shot numbers without a projector."));
-      items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Dated net-and-monitor baskets with no projector."));
-    } else if (catcher === "screen") {
-      items.push(quizItem("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "What an impact screen adds, and the projector it needs."));
-      items.push(quizItem("/golf/projector-throw-ratio-and-room-depth/", "Throw ratio and room depth", "Official short-throw distances for listed screen widths."));
-    } else {
-      items.push(quizItem("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "A framed enclosure compared with a net or cage."));
-    }
-    if (budget === "1000") {
-      items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Four dated net-and-monitor baskets. Projected bays sat above this band."));
-    } else if (budget === "2500") {
-      items.push(quizItem("/golf/golf-simulators-under-2500/", "Simulators under £2,500", "The next band, including some projected set-ups."));
-    } else if (budget === "more") {
-      items.push(quizItem("/golf/budget-golf-simulator-builds/", "Budget builds", "Including enclosure bays that added up above £2,500."));
-    }
-    items.push(quizItem("/golf/golf-simulator-for-beginners/", "Golf simulator for beginners", "A first-bay order of work."));
-  } else {
-    var rig = quizVal("qz-rig");
-    var display = quizVal("qz-display");
-    items.push(quizItem("/racing/sim-racing-for-beginners/", "Sim racing for beginners", "A first-rig order of work."));
-    items.push(quizItem("/racing/sim-racing-room-size/", "Sim racing room size", "Official footprints, doorway checks and monitor-stand height."));
-    if (rig === "stand") {
-      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "A stand uses your own chair and a smaller floor footprint."));
-    } else if (rig === "fold") {
-      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Folding seats and foldable cockpits, with official footprints."));
-      items.push(quizItem("/racing/next-level-racing-vs-playseat/", "Next Level Racing vs Playseat", "The Challenge seat and F-GT compared from official pages."));
-    } else if (rig === "cockpit") {
-      items.push(quizItem("/racing/cockpits-and-rigs/", "Cockpits and rigs", "Listed frames, seats and monitor stands."));
-      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "When a full frame is the larger option."));
-    } else {
-      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Start here if you have not chosen a format."));
-    }
-    if (display === "triple") {
-      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "The Elite stand is officially for three screens from 21 to 43 inches."));
-    } else if (display === "vr") {
-      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Official PlayStation VR2 requirements, including a PS5."));
-    } else {
-      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Single monitors, triples and VR, from official and listed facts."));
-    }
-    items.push(quizItem("/racing/sim-racing-budget-tiers/", "Budget tiers", "Dated rig-and-wheel baskets, with later display add-ons labelled separately."));
-  }
-  // De-duplicate by href
-  var seen = {};
-  var html = [];
-  items.forEach(function (item) {
-    if (!seen[item]) {
-      seen[item] = true;
-      html.push(item);
-    }
-  });
-  box.innerHTML = "<div class=\"cards three\">" + html.join("") + "</div>";
-}
-
-document.addEventListener("change", function (e) {
-  if (!e.target || e.target.name !== "qz-sport") return;
-  document.querySelectorAll("[data-quiz-pane]").forEach(function (pane) {
-    pane.hidden = pane.getAttribute("data-quiz-pane") !== e.target.value;
-  });
-});
-
-document.addEventListener("click", function (e) {
-  if (e.target && e.target.id === "throw-go") throwDistances();
-  if (e.target && e.target.id === "qz-go") runGuideQuiz();
-});
-
-document.addEventListener("DOMContentLoaded", function () {
-  if (document.getElementById("throw-width")) {
-    document.getElementById("throw-width").addEventListener("keydown", function (e) {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        throwDistances();
-      }
-    });
-  }
-});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-filter]");if(b){var g=b.closest("[data-filter-group]");if(!g)return;var target=b.getAttribute("data-filter");var attr=g.getAttribute("data-attr")||"data-cat";g.querySelectorAll("[data-filter]").forEach(function(btn){btn.classList.toggle("is-active",btn===b);btn.setAttribute("aria-pressed",btn===b?"true":"false");});applyFilterGroups(g);}
+var p=e.target.closest("[data-room-preset]");if(p){var vals=p.getAttribute("data-room-preset").split(",");var h=document.getElementById("rm-h"),w=document.getElementById("rm-w"),d=document.getElementById("rm-d");if(h&&w&&d){h.value=vals[0];w.value=vals[1];d.value=vals[2];updateRoomFit();}}});function roomVal(id){return parseFloat((document.getElementById(id)||{}).value)||0;}
+function roomChoice(name,fallback){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:fallback;}
+function updateRoomFit(){var box=document.getElementById("room-fit-results");if(!box)return;var h=roomVal("rm-h");var w=roomVal("rm-w");var d=roomVal("rm-d");var swing=roomChoice("rm-swing","driver");var mon=roomChoice("rm-monitor","either");var hands=roomChoice("rm-hands","one");var extraW=hands==="both"?0.3:0;var ceilCls,ceilNote;if(h>=3.05){ceilCls="fit-ok";ceilNote="Meets SkyTrak's 10 ft (3.05 m) ample clearance figure, measured from the top of the hitting mat.";}else if(h>=2.74){ceilCls="fit-warn";ceilNote="Meets the 9 ft (2.74 m) figure discussed by SkyTrak and Rapsodo. Rapsodo says 9 ft may suit golfers around 5 ft 8 in and under, while taller players may need 3.05 m or more. Do a slow swing test from the mat.";}else{ceilCls="fit-no";ceilNote="Under 2.74 m (9 ft): a full driver swing may hit the ceiling, a beam or a garage door track.";}
+if(swing==="irons"){ceilNote+=" Official published heights are given for a driver. We do not have a separate iron-only figure, so do a slow iron or wedge swing from the planned tee as well.";}else{ceilNote+=" Confirm with a slow driver swing from the planned tee.";}
+var widthOk=w>=3.05+extraW;var widthComfy=w>=3.66+extraW;var widthNote;var widthCls;if(widthComfy){widthCls="fit-ok";widthNote="Meets SkyTrak's 12 ft (3.66 m) more spacious width figure";}else if(widthOk){widthCls="fit-warn";widthNote="Meets SkyTrak's 10 ft (3.05 m) minimum unobstructed width, but is under the 12 ft (3.66 m) more spacious figure";}else{widthCls="fit-no";widthNote="Under SkyTrak's 10 ft (3.05 m) minimum unobstructed width";}
+if(hands==="both"){widthNote+=". SkyTrak suggests adding 1 to 2 ft (0.30 to 0.61 m) if left- and right-handed golfers share the bay; this check adds 0.30 m.";}else{widthNote+=".";}
+var radarCls,radarNote;if(d>=4.8&&widthOk){radarCls="fit-ok";radarNote="Depth meets the Garmin R10 layout (1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight) and Rapsodo's 'little more than 14 ft' (~4.3 m+) indoor total.";}else if(d>=4.3){radarCls="fit-warn";radarNote="Close to Rapsodo's ~4.3 m indoor total. Check the exact net or screen clearance and the 1.8 to 2.4 m Garmin R10 needs behind the tee.";}else{radarCls="fit-no";radarNote="Under ~4.3 m depth: tight for a behind-the-ball radar unit indoors. A beside-the-ball camera unit does not need that space behind the golfer.";}
+var camCls,camNote;if(d>=3.66&&widthOk){camCls="fit-ok";camNote="Clears SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. You still need ball-to-screen space and the screen maker's gap behind the fabric.";}else if(d>=3.05&&w>=2.8){camCls="fit-warn";camNote="Near SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. Measure the swing carefully, especially if the bay will be shared.";}else{camCls="fit-no";camNote="Under SkyTrak's 10 ft (3.05 m) unobstructed length or width. Check whether a full swing clears the walls before you install a net or enclosure.";}
+var bayCls,bayNote;if(d>=4.88&&widthOk&&h>=2.74){bayCls="fit-ok";bayNote="Meets SkyTrak's 16 ft (4.88 m) Studio 10 minimum depth and is in the 16 to 17 ft range it describes as a comfortable projected set-up, subject to width and ceiling.";}else{bayCls="fit-warn";bayNote="Smaller than SkyTrak's 16 to 17 ft (4.88 to 5.18 m) comfortable enclosure guidance. A compact net plus a beside-the-ball camera unit may fit more easily.";}
+var cards=['<div class="fit-card '+ceilCls+'"><strong>Ceiling ('+h.toFixed(2)+" m)</strong>"+ceilNote+"</div>",'<div class="fit-card '+widthCls+'"><strong>Width ('+w.toFixed(2)+" m)</strong>"+widthNote+"</div>",];if(mon==="radar"||mon==="either"){cards.push('<div class="fit-card '+radarCls+'"><strong>Behind-the-ball radar (depth '+d.toFixed(2)+" m)</strong>"+radarNote+"</div>");}
+if(mon==="camera"||mon==="either"){cards.push('<div class="fit-card '+camCls+'"><strong>Beside-the-ball camera (depth '+d.toFixed(2)+" m)</strong>"+camNote+"</div>");}
+if(mon==="camera"||mon==="either"){cards.push('<div class="fit-card '+bayCls+'"><strong>Full projected enclosure</strong>'+bayNote+"</div>");}
+box.innerHTML=cards.join("");}
+document.addEventListener("input",function(e){if(!e.target)return;if(e.target.id==="rm-h"||e.target.id==="rm-w"||e.target.id==="rm-d")updateRoomFit();if(e.target.name==="rm-swing"||e.target.name==="rm-monitor"||e.target.name==="rm-hands")updateRoomFit();if(e.target.closest&&e.target.closest("#budget-calculator"))updateBudget();});document.addEventListener("change",function(e){if(!e.target)return;if(e.target.name==="rm-swing"||e.target.name==="rm-monitor"||e.target.name==="rm-hands")updateRoomFit();if(e.target.closest&&e.target.closest("#budget-calculator"))updateBudget();});if(document.getElementById("room-fit-results"))updateRoomFit();function money(n){return"£"+n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function renderBudget(){var mount=document.getElementById("budget-groups");var dataEl=document.getElementById("budget-data");if(!mount||!dataEl)return;var items;try{items=JSON.parse(dataEl.textContent||"[]");}catch(err){mount.innerHTML="<p>The price list could not be read. Refresh the page or use the example baskets above.</p>";return;}
+var root=document.getElementById("budget-calculator");var allow=((root&&root.getAttribute("data-budget-cats"))||"").split(",").map(function(s){return s.trim();}).filter(Boolean);if(allow.length){items=items.filter(function(item){return allow.indexOf(item.cat)!==-1;});}
+var groups=[];var order=[];items.forEach(function(item){var key=item.cat;if(!groups[key]){groups[key]={label:item.cat_label||item.cat,items:[]};order.push(key);}
+groups[key].items.push(item);});var html=[];order.forEach(function(key){var g=groups[key];html.push('<fieldset class="budget-group"><legend>'+g.label+"</legend>");g.items.forEach(function(item){var id="bud-"+item.slug;var price=parseFloat(item.price);html.push('<label class="budget-item" for="'+
+id+'"><input type="checkbox" id="'+
+id+'" data-budget-price="'+
+item.price+'" data-budget-name="'+
+item.name.replace(/"/g,"&quot;")+'"> <span>'+
+item.name+"</span> <span class=\"budget-price\">"+
+money(price)+"</span></label>");});html.push("</fieldset>");});mount.innerHTML=html.join("");updateBudget();}
+function updateBudget(){var out=document.getElementById("budget-total");if(!out)return;var chosen=[];var total=0;document.querySelectorAll("#budget-calculator input[type=checkbox]:checked").forEach(function(cb){var price=parseFloat(cb.getAttribute("data-budget-price"))||0;total+=price;chosen.push((cb.getAttribute("data-budget-name")||"Item")+" ("+money(price)+")");});if(!chosen.length){out.innerHTML="<strong>Total:</strong> £0.00 — select items to add them up. This is a dated snapshot, not a live quote.";return;}
+out.innerHTML="<strong>Total: "+
+money(total)+"</strong> for "+
+chosen.length+" item"+
+(chosen.length===1?"":"s")+". Prices checked on the date shown on this page; they can change, and software, delivery and a computer or tablet are not included.<br><span class=\"small\">"+
+chosen.join("; ")+"</span>";}
+if(document.getElementById("budget-groups"))renderBudget();function applyFilterGroups(group){var targetSel=group.getAttribute("data-target")||"main";var scope=document.querySelector(targetSel);if(!scope)return;var groups=document.querySelectorAll('[data-filter-group][data-target="'+targetSel+'"]');if(!groups.length)groups=[group];var filters=[];groups.forEach(function(g){var active=g.querySelector("[data-filter].is-active");filters.push({attr:g.getAttribute("data-attr")||"data-cat",val:active?active.getAttribute("data-filter"):"all",});});var selector=[];filters.forEach(function(f){selector.push("["+f.attr+"]");});scope.querySelectorAll(selector.join(",")).forEach(function(el){var show=filters.every(function(f){if(f.val==="all")return true;var vals=(el.getAttribute(f.attr)||"").split(/\s+/);return vals.indexOf(f.val)!==-1;});el.classList.toggle("is-hidden",!show);});}
+document.addEventListener("click",function(e){var sortBtn=e.target.closest(".sort-btn");if(!sortBtn)return;var table=sortBtn.closest("table");var th=sortBtn.closest("th");if(!table||!th)return;var key=sortBtn.getAttribute("data-sort");var type=sortBtn.getAttribute("data-type")||"text";var tbody=table.tBodies[0];if(!tbody||!key)return;var current=th.getAttribute("aria-sort");var dir=current==="ascending"?"desc":"asc";table.querySelectorAll("th[aria-sort]").forEach(function(h){h.removeAttribute("aria-sort");});th.setAttribute("aria-sort",dir==="asc"?"ascending":"descending");var rows=Array.prototype.slice.call(tbody.rows);rows.sort(function(a,b){var av=a.getAttribute("data-"+key)||"";var bv=b.getAttribute("data-"+key)||"";var cmp;if(type==="number"){cmp=(parseFloat(av)||0)-(parseFloat(bv)||0);}else{cmp=av.toString().toLowerCase().localeCompare(bv.toString().toLowerCase(),"en-GB");}
+return dir==="asc"?cmp:-cmp;});rows.forEach(function(row){tbody.appendChild(row);});});function searchBase(){var scripts=document.getElementsByTagName("script");for(var i=0;i<scripts.length;i++){var src=scripts[i].getAttribute("src")||"";if(src.indexOf("app.js")!==-1){return src.replace(/\/app\.js(\?.*)?$/,"");}}
+return"";}
+function normaliseQuery(q){return(q||"").replace(/\s+/g," ").trim().toLowerCase();}
+function pageMatches(page,q){if(!q)return false;var hay=[page.title,page.short,page.description,page.excerpt].join(" ").toLowerCase();return hay.indexOf(q)!==-1;}
+function runSiteSearch(){var status=document.getElementById("search-status");var list=document.getElementById("search-results");if(!status||!list)return;var input=document.getElementById("search-q")||document.getElementById("site-q");var params=new URLSearchParams(window.location.search);var q=normaliseQuery(input&&input.value?input.value:params.get("q")||"");if(input&&params.get("q")&&!input.value)input.value=params.get("q");var header=document.getElementById("site-q");if(header&&q&&!header.value)header.value=input?input.value:params.get("q");if(!q){status.textContent="Enter a search to see matching pages.";list.innerHTML="";return;}
+var base=searchBase();fetch(base+"/search-index.json").then(function(res){if(!res.ok)throw new Error("index missing");return res.json();}).then(function(data){var pages=(data&&data.pages)||[];var hits=pages.filter(function(p){return pageMatches(p,q);});status.textContent=hits.length===1?"1 matching page.":hits.length+" matching pages.";list.innerHTML=hits.map(function(p){var href=(data.base||base)+p.url;var desc=p.description||p.excerpt||"";return("<li><a href=\""+
+href+"\">"+
+p.title.replace(/</g,"&lt;")+"</a><p>"+
+desc.replace(/</g,"&lt;")+"</p></li>");}).join("");}).catch(function(){status.textContent="The search index could not be loaded. Use the sitemap to browse.";list.innerHTML="";});}
+document.addEventListener("DOMContentLoaded",function(){if(document.getElementById("search-results"))runSiteSearch();});function siteHref(path){return searchBase()+path;}
+function throwDistances(){var out=document.getElementById("throw-out");var input=document.getElementById("throw-width");if(!out||!input)return;var w=parseFloat(input.value);if(!w||w<1||w>5){out.innerHTML="<p>Enter an image width between 1 and 5 metres.</p>";return;}
+function metres(n){return n.toFixed(2)+" m";}
+out.innerHTML="<div class=\"fit-card\"><strong>BenQ TH671ST and AH700ST (0.69 to 0.83)</strong>"+
+metres(w*0.69)+" to "+metres(w*0.83)+" from the screen.</div>"+"<div class=\"fit-card\"><strong>Optoma GT1080HDR (0.49:1)</strong>"+
+metres(w*0.49)+" from the screen.</div>"+"<p class=\"small\">These are lens-to-image distances from official throw ratios, not a room-depth total. Confirm the current official manual before you drill.</p>";}
+function quizVal(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:"";}
+function quizItem(path,title,note){return("<a class=\"card tile\" href=\""+
+siteHref(path)+"\"><div><h3>"+
+title+"</h3><p>"+
+note+"</p></div><span class=\"tile-cta\">Open guide &rarr;</span></a>");}
+function runGuideQuiz(){var box=document.getElementById("qz-results");if(!box)return;var sport=quizVal("qz-sport");if(!sport){box.innerHTML="<p>Choose golf or sim racing first.</p>";return;}
+var items=[];if(sport==="golf"){var room=quizVal("qz-room");var catcher=quizVal("qz-catch");var budget=quizVal("qz-budget");items.push(quizItem("/golf/planning-a-home-golf-simulator/","Planning order","Measure the room first, then the monitor type, then a net or enclosure."));items.push(quizItem("/golf/room-size-guide/","Room size guide","Official ceiling, width and depth figures, plus the room-size checker."));if(room==="garage"){items.push(quizItem("/golf/garage-golf-simulator/","Garage golf simulator","Door tracks, opening the door, and garage-bay baskets."));items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/","Garage, spare room or loft","How the same official figures apply in each setting."));}else if(room==="spare"){items.push(quizItem("/golf/golf-simulator-small-rooms/","Small rooms and spare rooms","Working near the official 9 to 10 ft and 10 x 10 ft figures."));items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/","Garage, spare room or loft","A side-by-side of the three room types."));}else if(room==="loft"){items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/","Garage, spare room or loft","What to measure in a loft, without invented hatch or loading figures."));items.push(quizItem("/golf/golf-simulator-ceiling-height/","Ceiling height","Measure from the mat to the lowest point on the slope."));}else if(room==="garden"){items.push(quizItem("/golf/golf-simulator-garden-room/","Garden room or shed","A separate setting from a garage or a spare room."));}else{items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/","Garage, spare room or loft","Compare the three indoor settings before you measure."));}
+if(catcher==="net"){items.push(quizItem("/golf/golf-net-vs-impact-screen/","Net vs impact screen","A practice net is enough for shot numbers without a projector."));items.push(quizItem("/golf/golf-simulators-under-1000/","Simulators under £1,000","Dated net-and-monitor baskets with no projector."));}else if(catcher==="screen"){items.push(quizItem("/golf/golf-net-vs-impact-screen/","Net vs impact screen","What an impact screen adds, and the projector it needs."));items.push(quizItem("/golf/projector-throw-ratio-and-room-depth/","Throw ratio and room depth","Official short-throw distances for listed screen widths."));}else{items.push(quizItem("/golf/enclosure-vs-open-bay/","Enclosure vs open bay","A framed enclosure compared with a net or cage."));}
+if(budget==="1000"){items.push(quizItem("/golf/golf-simulators-under-1000/","Simulators under £1,000","Four dated net-and-monitor baskets. Projected bays sat above this band."));}else if(budget==="2500"){items.push(quizItem("/golf/golf-simulators-under-2500/","Simulators under £2,500","The next band, including some projected set-ups."));}else if(budget==="more"){items.push(quizItem("/golf/budget-golf-simulator-builds/","Budget builds","Including enclosure bays that added up above £2,500."));}
+items.push(quizItem("/golf/golf-simulator-for-beginners/","Golf simulator for beginners","A first-bay order of work."));}else{var rig=quizVal("qz-rig");var display=quizVal("qz-display");items.push(quizItem("/racing/sim-racing-for-beginners/","Sim racing for beginners","A first-rig order of work."));items.push(quizItem("/racing/sim-racing-room-size/","Sim racing room size","Official footprints, doorway checks and monitor-stand height."));if(rig==="stand"){items.push(quizItem("/racing/wheel-stands-vs-cockpits/","Wheel stands vs cockpits","A stand uses your own chair and a smaller floor footprint."));}else if(rig==="fold"){items.push(quizItem("/racing/wheel-stands-vs-cockpits/","Wheel stands vs cockpits","Folding seats and foldable cockpits, with official footprints."));items.push(quizItem("/racing/next-level-racing-vs-playseat/","Next Level Racing vs Playseat","The Challenge seat and F-GT compared from official pages."));}else if(rig==="cockpit"){items.push(quizItem("/racing/cockpits-and-rigs/","Cockpits and rigs","Listed frames, seats and monitor stands."));items.push(quizItem("/racing/wheel-stands-vs-cockpits/","Wheel stands vs cockpits","When a full frame is the larger option."));}else{items.push(quizItem("/racing/wheel-stands-vs-cockpits/","Wheel stands vs cockpits","Start here if you have not chosen a format."));}
+if(display==="triple"){items.push(quizItem("/racing/monitors-triple-screens-vr/","Monitors, triples and VR","The Elite stand is officially for three screens from 21 to 43 inches."));}else if(display==="vr"){items.push(quizItem("/racing/monitors-triple-screens-vr/","Monitors, triples and VR","Official PlayStation VR2 requirements, including a PS5."));}else{items.push(quizItem("/racing/monitors-triple-screens-vr/","Monitors, triples and VR","Single monitors, triples and VR, from official and listed facts."));}
+items.push(quizItem("/racing/sim-racing-budget-tiers/","Budget tiers","Dated rig-and-wheel baskets, with later display add-ons labelled separately."));}
+var seen={};var html=[];items.forEach(function(item){if(!seen[item]){seen[item]=true;html.push(item);}});box.innerHTML="<div class=\"cards three\">"+html.join("")+"</div>";}
+document.addEventListener("change",function(e){if(!e.target||e.target.name!=="qz-sport")return;document.querySelectorAll("[data-quiz-pane]").forEach(function(pane){pane.hidden=pane.getAttribute("data-quiz-pane")!==e.target.value;});});document.addEventListener("click",function(e){if(e.target&&e.target.id==="throw-go")throwDistances();if(e.target&&e.target.id==="qz-go")runGuideQuiz();});document.addEventListener("DOMContentLoaded",function(){if(document.getElementById("throw-width")){document.getElementById("throw-width").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();throwDistances();}});}});

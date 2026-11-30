@@ -248,6 +248,7 @@ h3{font-size:1.12rem;margin:24px 0 8px;font-weight:700}
 }
 table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
 th,td{border-bottom:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+th[scope="row"]{font-weight:700;color:var(--fg);background:transparent}
 th{background:#0b3b2a;color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em;white-space:nowrap}
 tbody tr:nth-child(even){background:#f9fbf9}
 tbody tr:hover{background:#f0fdf4}

@@ -3,8 +3,11 @@
 To swap brand name, wordmark or go-live domain: edit config.json then run:
   python3 build_assets.py && python3 build.py && python3 check_links.py
 """
-import html, importlib.util, json, os, re, shutil
+import html, importlib.util, json, os, re, shutil, sys
 from urllib.parse import urlparse
+_minify_site = "/tmp/py-minify/lib/python3.13/site-packages"
+if os.path.isdir(_minify_site) and _minify_site not in sys.path:
+    sys.path.insert(0, _minify_site)
 from xml.sax.saxutils import escape as xesc
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -447,7 +450,56 @@ def ensure_contextual_links(pg, body):
     return body.rstrip() + f"\n<p>{sentence}</p>\n"
 
 
+
+def fix_table_headers(html_text):
+    """Give matrix tables a header on the first column, and row headers."""
+    def one(table):
+        thead = re.search(r"<thead>.*?</thead>", table, flags=re.S)
+        if not thead:
+            return table
+        head = thead.group(0)
+        if not re.search(r"<tr[^>]*>\s*<th(?:\s[^>]*)?></th>", head):
+            def add_col(m):
+                tag = m.group(0)
+                return tag if "scope=" in tag else tag[:-1] + ' scope="col">'
+            head2 = re.sub(r"<th\b[^>]*>", add_col, head)
+            return table[: thead.start()] + head2 + table[thead.end() :]
+        head2 = re.sub(r"<th(?:\s[^>]*)?></th>", '<th scope="col">Topic</th>', head, count=1)
+        def add_col(m):
+            tag = m.group(0)
+            return tag if "scope=" in tag else tag[:-1] + ' scope="col">'
+        head2 = re.sub(r"<th\b[^>]*>", add_col, head2)
+        table = table[: thead.start()] + head2 + table[thead.end() :]
+
+        def tbody_fn(m):
+            body = m.group(0)
+            def row_fn(r):
+                row = r.group(0)
+                row = re.sub(r"(<tr[^>]*>)\s*<td>", r'\1<th scope="row">', row, count=1)
+                # first close of the cell we just opened as a header
+                row = re.sub(r"</td>", "</th>", row, count=1)
+                return row
+            return re.sub(r"<tr\b.*?</tr>", row_fn, body, flags=re.S)
+        return re.sub(r"<tbody>.*?</tbody>", tbody_fn, table, flags=re.S)
+
+    return re.sub(r"<table\b.*?</table>", lambda m: one(m.group(0)), html_text, flags=re.S)
+
+
+def minify_asset(name, text):
+    try:
+        if name.endswith(".css"):
+            import csscompressor
+            return csscompressor.compress(text)
+        if name.endswith(".js"):
+            import rjsmin
+            return rjsmin.jsmin(text)
+    except Exception:
+        return text
+    return text
+
+
 def render(body):
+
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = body.replace("[[BUDGET_JSON]]", budget_json())
     body = body.replace("[[LM_COMPARE_ROWS]]", compare_rows("lm"))
@@ -474,7 +526,7 @@ def render(body):
         body,
     )
     body = body.replace("<th>", '<th scope="col">')
-    return body
+    return fix_table_headers(body)
 
 LOGO_ICON = '''<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07261a"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#hdrBg)"/><path d="M10 34V16.5C10 14.6 11.4 13 13.3 13H34.7C36.6 13 38 14.6 38 16.5V34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 34.5H40.5" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/><path d="M16 31.5C18.5 23.5 23.5 19.5 30.5 18.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/><circle cx="31.5" cy="18.3" r="4.6" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="31.5" cy="18.3" r="2.6" fill="#fff"/></svg>'''
 
@@ -722,7 +774,12 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     for f in os.listdir(os.path.join(ROOT, "static")):
-        shutil.copy(os.path.join(ROOT, "static", f), OUT)
+        src = os.path.join(ROOT, "static", f)
+        dest = os.path.join(OUT, f)
+        if f.endswith((".css", ".js")):
+            open(dest, "w").write(minify_asset(f, open(src).read()))
+        else:
+            shutil.copy(src, dest)
     for src_dir in (os.path.join(ROOT, "static"), ROOT):
         for name in os.listdir(src_dir) if os.path.isdir(src_dir) else []:
             if name.startswith("google") and name.endswith(".html"):
