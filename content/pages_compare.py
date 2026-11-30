@@ -397,6 +397,7 @@ RADAR_VS_CAMERA_PAGE = dict(
         ("/compare/", "Compare all 8 brands", "Full matrix with UK prices, software notes and Amazon UK links."),
         ("/golf/room-size-guide/", "Interactive room size checker", "Enter your room height, width and depth to see what fits."),
         ("/compare/launch-monitor-subscriptions/", "Launch monitor subscriptions", "Compare ongoing software fees by brand."),
+        ("/golf/how-launch-monitors-work/", "How launch monitors work", "Radar and photometric methods, from makers' documents."),
     ],
     body='''<p class="lede">Choosing a launch monitor brand starts with where the hardware sits. Behind-the-ball radar and beside-the-ball camera units place different demands on room depth, lighting and dual-handed setups.</p>
 [[svg:radar-vs-camera]]

@@ -38,6 +38,7 @@ SRC_PUTT = '''<h2>Sources</h2><ul class="sources">
 
 SRC_GLOSS = '''<h2>Sources</h2><ul class="sources">
 <li>SkyTrak ST MAX official product page (listed ball and club data, including smash factor): https://www.skytrakgolf.com/products/stmax</li>
+<li>SkyTrak official ST PRO technology page (spin axis, smash factor and carry wording): https://www.skytrakgolf.com/pages/st-pro-technology</li>
 <li>Shot Scope LM1 UK product page: https://shotscope.com/uk/shop/products/golf-launch-monitors/lm1-launch-monitor/</li>
 <li>Garmin Approach R10 owner's manual: https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/GUID-88F65277-47D4-403D-8F79-719CAA256D6B.html</li>
 <li>Square Golf UK, Home Launch Monitor (listed ball and club data): https://squaregolf.co.uk/products/square-golf-home-launch-monitor</li>
@@ -266,6 +267,7 @@ SAFETY_PAGE = dict(
         ("/golf/golf-simulator-enclosures/", "Enclosures", "Frame size, padding and the gap behind the screen."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height", "Clearing the club at the top of the swing."),
         ("/golf/garage-electrics-for-a-golf-simulator/", "Garage electrics", "Sockets, leads and a registered electrician."),
+        ("/golf/golf-simulator-noise-and-neighbours/", "Noise and neighbours", "Shared walls and late practice, without invented decibel figures."),
     ],
     body='''<p class="lede">A home bay has to stop the ball safely and leave enough room for a full swing. The checks below come from makers' published manuals and from ordinary neighbourly use. We have not tested rebound, noise or lighting ourselves, and we do not publish sound levels.</p>
 <h2>Ball rebound, nets and frames</h2>
@@ -298,6 +300,7 @@ ELECTRICS_PAGE = dict(
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Room layout, door tracks and bay parts."),
         ("/golf/golf-simulator-garden-room/", "Garden rooms and sheds", "Outdoor-rated leads and indoor-only monitors."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Where electrics sit in the planning sequence."),
+        ("/golf/golf-simulator-power-and-ventilation/", "Power and ventilation", "Sockets, leads and fresh air, with a qualified electrician."),
     ],
     body='''<p class="lede">If you only plug into an existing, sound socket, you may not need new wiring. Extra sockets, a new circuit, or a supply to a garage or garden room should be installed by a registered electrician. This page restates official UK guidance; it is not a wiring guide.</p>
 <div class="callout">For any new circuit, consumer unit, or outdoor supply, use a registered electrician who works to BS 7671. Electrical Safety First explains why, and hosts a postcode search for registered electricians. We do not recommend a named firm here.</div>
@@ -373,15 +376,18 @@ GLOSSARY_PAGE = dict(
     short="Launch monitor glossary",
     crumbs=GOLF,
     type="article",
-    description="Plain-English definitions of golf launch monitor terms such as ball speed, club speed, smash factor, carry, launch angle and spin, based on makers' published data lists.",
+    description="Plain-English launch monitor terms such as smash factor, carry and spin axis, taken from official SkyTrak, Shot Scope and Square Golf data lists.",
     faq=[
         ("What is smash factor?", "Smash factor is ball speed divided by club-head speed. It is a measure of how efficiently club speed is transferred to the ball. SkyTrak's official ST MAX data list includes smash factor alongside club path and face-to-path."),
         ("What is the difference between carry and total distance?", "Carry is the air distance to the first landing. Total distance adds the run or roll after landing. Both appear on official data lists from Square Golf and SkyTrak."),
+        ("What is spin axis?", "On SkyTrak's official ST PRO technology page, spin axis is the tilt of the ball's rotation. That tilt determines how much and in which direction the ball curves. An axis closer to neutral is described there as producing a straighter flight."),
     ],
     related=[
         ("/golf/launch-monitors/", "Launch monitors on Amazon UK", "The units these numbers come from."),
         ("/golf/golf-simulator-software/", "Software and subscriptions", "Where the numbers are displayed."),
         ("/compare/", "Compare brands", "Which brands measure ball data, club data, or both."),
+        ("/golf/how-launch-monitors-work/", "How launch monitors work", "Radar and photometric systems, from makers' own descriptions."),
+        ("/glossary/", "Glossary hub", "Golf and sim racing terms together."),
     ],
     body='''<p class="lede">Launch monitors report a short list of numbers after each shot. The wording below is the ordinary meaning of those terms as used on official data lists. We have not tested devices and we do not quote "typical" values, because those would be invented statistics.</p>
 <div class="tbl"><table>
@@ -393,6 +399,7 @@ GLOSSARY_PAGE = dict(
 <tr><td>Launch angle</td><td>The upward angle of the ball's initial flight.</td><td>SkyTrak ST MAX; Square Golf Home</td></tr>
 <tr><td>Side angle / direction</td><td>The left or right starting direction of the ball relative to the target line.</td><td>SkyTrak ST MAX (side angle); Square Golf Home (direction)</td></tr>
 <tr><td>Backspin and sidespin</td><td>Backspin is spin about a horizontal axis that helps the ball stay in the air; sidespin is spin that curves the flight. Some indoor camera units need marked or RCT-type balls to read spin. Square Golf's official FAQ says the HOME Edition needs specially marked balls for spin.</td><td>SkyTrak ST MAX; Square Golf Home (spin rates); Rapsodo indoor spin notes on our radar-vs-camera page</td></tr>
+<tr><td>Spin axis</td><td>SkyTrak's official ST PRO technology page describes spin axis as the tilt of the ball's rotation, which determines the direction and amount the ball curves in flight. A tilt causes the ball to curve left or right; an axis closer to neutral produces a straighter flight. The same official page groups this with side spin.</td><td>SkyTrak official ST PRO technology page (Side Spin / Spin Axis)</td></tr>
 <tr><td>Carry</td><td>Air distance to the first landing, before roll.</td><td>SkyTrak ST MAX; Square Golf Home; Shot Scope LM1 (carry and total)</td></tr>
 <tr><td>Run (roll) and total distance</td><td>Run is the roll after landing. Total distance is carry plus run.</td><td>Square Golf Home (run and total); SkyTrak ST MAX (total distance)</td></tr>
 <tr><td>Apex / max height</td><td>The highest point of the ball's flight.</td><td>Square Golf Home (apex); SkyTrak ST MAX (max height)</td></tr>
@@ -616,6 +623,7 @@ RACE_GLOSS_PAGE = dict(
         ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording in one place."),
         ("/racing/pedals/", "Pedals guide", "Load-cell and bundled pedal sets."),
         ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Where VESA patterns are used."),
+        ("/glossary/", "Glossary hub", "Golf launch monitor terms and these racing terms together."),
     ],
     body='''<p class="lede">Sim racing listings use a short set of technical words. The definitions below follow official maker pages and the Amazon UK listings we recorded on [[checked]]. They are not test results, and they are not a buying rank.</p>
 <div class="tbl"><table>
@@ -730,6 +738,12 @@ FAQ_INDEX_PAGE = dict(
         ("/golf/faq/", "Golf FAQ", "Planning, rooms, monitors, putting, safety and electrics."),
         ("/racing/faq/", "Sim racing FAQ", "Drive types, platforms, prices, space and displays."),
         ("/sitemap/", "HTML sitemap", "Every page on the site, grouped by section."),
+        ("/glossary/", "Glossary hub", "Smash factor, carry, spin axis and sim racing terms."),
+    ],
+    faq=[
+        ("Where are the golf questions?", "On the [[link:/golf/faq/|golf FAQ]], covering planning order, ceiling height, launch monitors, putting, safety and garage electrics."),
+        ("Where are the sim racing questions?", "On the [[link:/racing/faq/|sim racing FAQ]], covering drive types, console compatibility, floor space and displays."),
+        ("Where are technical terms defined?", "On the [[link:/glossary/|glossary hub]], which links to the golf launch monitor glossary and the sim racing glossary."),
     ],
     body='''<p class="lede">Short answers to the questions people ask when planning a UK home golf bay or a sim racing rig. Each FAQ page expands the answers and points to the full guide, with official sources named there.</p>
 <div class="cards two">
@@ -750,6 +764,12 @@ SITEMAP_PAGE = dict(
         ("/faq/", "Frequently asked questions", "Short answers with links to the full guides."),
         ("/golf/", "Home golf", "Launch monitors, rooms, nets and bays."),
         ("/racing/", "Sim racing", "Wheels, rigs, platforms and displays."),
+        ("/glossary/", "Glossary hub", "Launch monitor and sim racing terms."),
+    ],
+    faq=[
+        ("What is this sitemap?", "An HTML list of every page on the site, grouped by section, generated when the site is built."),
+        ("Is there a search box?", "Yes. Use the header search, or the [[link:/search/|search page]]. Results are filtered in your browser from a small built-in index."),
+        ("Where are short answers collected?", "On the [[link:/faq/|FAQ hub]], with separate golf and sim racing FAQ pages."),
     ],
     body='''[[HTML_SITEMAP]]
 '''

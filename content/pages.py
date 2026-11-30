@@ -53,6 +53,11 @@ _mod_r6 = importlib.util.module_from_spec(_spec_r6)
 _spec_r6.loader.exec_module(_mod_r6)
 ROUND6_PAGES = _mod_r6.ROUND6_PAGES
 
+_spec_r7 = importlib.util.spec_from_file_location("pages_round7", os.path.join(_dir, "pages_round7.py"))
+_mod_r7 = importlib.util.module_from_spec(_spec_r7)
+_spec_r7.loader.exec_module(_mod_r7)
+ROUND7_PAGES = _mod_r7.ROUND7_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -93,6 +98,11 @@ dict(
         ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Example hardware baskets by UK price band, using dated Amazon prices."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "How to measure from the hitting mat to the lowest obstruction."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure first, then monitor type, then net or enclosure, then software."),
+    ],
+    faq=[
+        ("What does this site cover?", "UK home golf bays and sim racing rigs. The golf side compares launch monitor brands, room sizes from official manuals, nets, mats and projectors. The racing side covers wheels, pedals, cockpits and stands. Prices are Amazon UK figures checked on a stated date."),
+        ("Have you tested the products?", "No. Figures come from makers' manuals and official pages, and from Amazon UK listings. We do not give star ratings or scores."),
+        ("Where should you start?", "Measure the room first, then choose a launch monitor type, then a net or enclosure. Use the printable [[link:/golf/room-measuring-checklist/|room measuring checklist]] and the [[link:/golf/room-size-guide/|room size guide]]. For winter practice, see [[link:/golf/winter-golf-practice-at-home/|winter golf practice at home]]."),
     ],
     body='''<h2>Compare brands before you buy</h2>
 <div class="callout"><strong>New:</strong> Use our [[link:/compare/|Compare brands hub]] to compare radar vs camera launch monitors, subscription policies, room depth needs, and UK price bands across Garmin, Rapsodo, SkyTrak, Square Golf, Shot Scope, Bushnell/Foresight, Uneekor and FlightScope, plus nets, mats and projectors.</div>
@@ -208,6 +218,11 @@ dict(
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Step-by-step check for UK garages."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room, then choose a monitor type, then a net or enclosure."),
     ],
+    faq=[
+        ("What do you need for a UK home golf set-up?", "A hitting mat and a net or screen, plus a launch monitor if you want shot numbers. A projected bay also needs an impact screen and a short-throw projector. Start with the official room figures, not with the kit."),
+        ("How should you measure the room?", "Measure ceiling height from the hitting mat to the lowest obstruction, then width and depth. Official SkyTrak, Garmin and Rapsodo figures are on the [[link:/golf/room-size-guide/|room size guide]] and the [[link:/golf/room-measuring-checklist/|printable measuring checklist]]."),
+        ("Radar or camera launch monitor?", "Radar units sit behind the tee and need that official behind-the-ball distance. Camera units sit beside the tee. See [[link:/golf/how-launch-monitors-work/|how launch monitors work]] and [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]]."),
+    ],
     body='''<p class="lede">A home golf set-up can be as simple as a net and a mat in the garden, or a full indoor bay with a launch monitor, impact screen and projector. This section covers each part.</p>
 <h2>Explore home golf</h2>
 <div class="cards two">
@@ -255,7 +270,13 @@ dict(
 <a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garage-electrics-for-a-golf-simulator/"><div><h3>UK garage electrics</h3><p>Registered electricians, extension leads, and when a new circuit may be notifiable.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
-<a class="card tile" href="[[BP]]/golf/launch-monitor-glossary/"><div><h3>Launch monitor glossary</h3><p>Smash factor, carry, spin and other numbers, defined from makers' data lists.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/launch-monitor-glossary/"><div><h3>Launch monitor glossary</h3><p>Smash factor, carry, spin axis and other numbers, defined from makers' data lists.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/how-launch-monitors-work/"><div><h3>How launch monitors work</h3><p>Radar and photometric systems, described from makers' own documents.</p></div><span class="tile-cta">Read the explainer &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/room-measuring-checklist/"><div><h3>Room measuring checklist</h3><p>A printable pre-purchase list against official SkyTrak, Garmin and Rapsodo figures.</p></div><span class="tile-cta">Open the checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-power-and-ventilation/"><div><h3>Power and ventilation</h3><p>Sockets, leads and fresh air, with a qualified electrician for any new circuit.</p></div><span class="tile-cta">Read the checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-noise-and-neighbours/"><div><h3>Noise and neighbours</h3><p>Shared walls and late practice, without invented decibel figures or legal limits.</p></div><span class="tile-cta">Read the guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/winter-golf-practice-at-home/"><div><h3>Winter practice at home</h3><p>Indoor nets, putting mats and a January planning path for UK winter evenings.</p></div><span class="tile-cta">Read the guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/glossary/"><div><h3>Glossary hub</h3><p>Golf launch monitor terms and sim racing terms in one place.</p></div><span class="tile-cta">Open the hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-for-beginners/"><div><h3>Golf simulator for beginners</h3><p>Measure first, then start with a monitor, mat and net. Add a projected bay later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
@@ -486,6 +507,7 @@ dict(
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Practical UK garage measurements and layout."),
         ("/golf/launch-monitors/", "Launch monitors on Amazon UK", "Compare behind-the-ball vs beside-the-ball units."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "How to measure from the mat to the lowest obstruction."),
+        ("/golf/room-measuring-checklist/", "Room measuring checklist", "A printable pre-purchase list against the same official figures."),
     ],
     body='''<p class="lede">A UK home golf bay is decided by three measurements: ceiling height from the top of the hitting mat, room width, and room depth. Enter yours in the checker, then compare them with the Garmin, Rapsodo and SkyTrak figures in the table.</p>
 <div class="callout">The quickest check, which SkyTrak suggests: stand where you'd hit, take a slow practice swing with your driver, and see whether you clear the ceiling, walls and lights.</div>
@@ -800,6 +822,11 @@ dict(
         ("/golf/", "Home golf bays", "Explore launch monitors, nets and simulator bays."),
         ("/racing/wheels-by-budget/", "Wheels by budget", "Dated Amazon UK price bands for kits and direct drive bases."),
     ],
+    faq=[
+        ("What do you need for a home sim racing rig?", "A wheel base and pedals, a way to hold them (a clamp, a wheel stand or a cockpit), and a screen. Folding seats and full cockpits have different footprints, which are listed from official and dated product pages on the room and set-up guide."),
+        ("Where are sim racing terms defined?", "On the [[link:/racing/sim-racing-glossary/|sim racing glossary]], and on the [[link:/glossary/|glossary hub]] that also links to golf launch monitor terms."),
+        ("How do you choose a budget band?", "Use the dated Amazon UK baskets on [[link:/racing/sim-racing-budget-tiers/|budget tiers]] and [[link:/racing/wheels-by-budget/|wheels by budget]]. Prices were checked on the date shown on those pages."),
+    ],
     body='''<p class="lede">A sim racing set-up needs a wheel and pedals, something solid to mount them on, and a screen in front of you. This section covers each part and how much room it takes.</p>
 <h2>Explore sim racing</h2>
 <div class="cards two">
@@ -991,6 +1018,7 @@ dict(
 *ROUND5_PAGES,
 *ROUND5_MORE_PAGES,
 *ROUND6_PAGES,
+*ROUND7_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -998,6 +1026,11 @@ dict(
     title="About [[SITE_NAME]]",
     short="About",
     description="Who runs [[SITE_NAME]], how we research products, and how the site makes money.",
+    faq=[
+        ("Have you tested the products?", "No. We use makers' manuals and official pages, and Amazon UK listings. Every figure names its source. We do not give star ratings or scores."),
+        ("How are prices shown?", "As checked on a stated date, because they change often. The price on Amazon at the time of purchase applies."),
+        ("How are Amazon links marked?", "Links to Amazon on this site are written as affiliate links and marked as sponsored in the page code. The wording we use is on the [[link:/affiliate-disclosure/|affiliate disclosure]]."),
+    ],
     body='''<p>[[SITE_NAME]] is a UK website about setting up home simulators, starting with golf and sim racing.</p>
 <h2>How we research</h2>
 <ul>
@@ -1016,6 +1049,11 @@ dict(
     title="Affiliate disclosure",
     short="Affiliate disclosure",
     description="[[SITE_NAME]] is a participant in the Amazon Associates Programme for Amazon.co.uk. Here's how our affiliate links work.",
+    faq=[
+        ("Are Amazon links on this site affiliate links?", "Yes. They are written as Amazon Associates links for Amazon.co.uk and marked as sponsored in the page code. The price you pay is the same."),
+        ("Do the dates on prices still matter?", "Yes. Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies."),
+        ("Does a commission change which products are listed?", "The disclosure on this page says commissions don't change what we include. We list products that are relevant to the guide and available on Amazon UK when checked."),
+    ],
     body='''<p>[[SITE_NAME]] is a participant in the Amazon Associates Programme for Amazon.co.uk, an affiliate advertising programme that lets sites earn advertising fees by linking to Amazon.co.uk.</p>
 <p>As an Amazon Associate, [[SITE_NAME]] earns from qualifying purchases.</p>
 <ul>
@@ -1031,6 +1069,11 @@ dict(
     title="Privacy",
     short="Privacy",
     description="How [[SITE_NAME]] handles privacy: no accounts, no analytics, no forms, and what happens when you click through to Amazon.",
+    faq=[
+        ("Does this site use its own analytics or advertising cookies?", "No. This site has no accounts, no comments and no forms, and it does not use analytics or advertising cookies of its own."),
+        ("What happens when I click an Amazon link?", "Amazon may set cookies to track the visit. That is covered by Amazon's own privacy notice, which is linked on this page."),
+        ("Who hosts the site?", "The site is hosted on GitHub Pages. GitHub may log technical information such as your IP address, as described in GitHub's privacy statement linked on this page."),
+    ],
     body='''<p>Last updated [[checked]].</p>
 <h2>What this site collects</h2>
 <p>This site has no accounts, no comments and no forms, and it doesn't use analytics or advertising cookies of its own.</p>
@@ -1047,6 +1090,11 @@ dict(
     title="Contact",
     short="Contact",
     description="How to contact [[SITE_NAME]] to report an out-of-date UK price, broken link or product update.",
+    faq=[
+        ("Is there a contact form yet?", "Not yet. This page says a contact form is coming soon. When it is ready, you will be able to use it to report an out-of-date price, a broken link or a listing that has changed."),
+        ("How are prices checked today?", "Prices on product pages are shown as checked on a stated date. If a listing looks wrong, check the date on that page and the live Amazon price before you buy."),
+        ("Where is the list of every page?", "On the [[link:/sitemap/|HTML sitemap]]. Common questions are on the [[link:/faq/|FAQ hub]]."),
+    ],
     body='''<p>A contact form is coming soon.</p>
 <p>When it's ready, you'll be able to use it to tell us about an out-of-date price, a broken link or a product listing that has changed.</p>'''),
 

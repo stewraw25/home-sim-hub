@@ -91,6 +91,7 @@ JANUARY_PAGE = dict(
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure, then monitor type, then net or enclosure, then software."),
         ("/golf/room-size-guide/", "Room size checker", "Compare your measurements with official maker figures."),
         ("/golf/budget-golf-simulator-builds/", "Budget calculator", "Add up dated Amazon UK hardware prices."),
+        ("/golf/winter-golf-practice-at-home/", "Winter practice at home", "Indoor nets, putting mats and this January planning path."),
     ],
     body='''<p class="lede">Treat January as a planning month, not a rush to buy on New Year's Day. Measure the room first, choose a monitor type that fits, add up hardware at known prices, then order and install with the safety and electrical checks already on this site.</p>
 <h2>Week 1 — measure</h2>

@@ -353,6 +353,12 @@ SEARCH_PAGE = dict(
         ("/sitemap/", "HTML sitemap", "A full list of pages if you prefer to browse."),
         ("/faq/", "FAQ hub", "Short answers across golf and racing."),
         ("/compare/launch-monitors-and-wheels/", "Sortable tables", "Filter launch monitors and wheels."),
+        ("/glossary/", "Glossary hub", "Smash factor, carry, spin axis and sim racing terms."),
+    ],
+    faq=[
+        ("How does search work on this site?", "The form filters a small JSON index of page titles and short descriptions in your browser. Nothing you type is sent to a third-party search engine by this page."),
+        ("What if JavaScript is off?", "You can still browse the [[link:/sitemap/|HTML sitemap]], which lists every page."),
+        ("Where should you start if you are not sure of the words?", "The [[link:/glossary/|glossary hub]] defines launch monitor and sim racing terms from official lists."),
     ],
     body='''<p class="lede">Type a word or phrase such as ceiling height, putting mat or direct drive. Matches come from page titles and short descriptions in a JSON index written at build time.</p>
 <form class="search-page-form" role="search" action="[[BP]]/search/" method="get">
