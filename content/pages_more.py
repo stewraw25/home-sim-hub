@@ -124,7 +124,7 @@ SQUARE_VS_STMAX_PAGE = dict(
         ("/compare/radar-vs-camera-launch-monitors/", "Radar vs camera", "Why beside-the-ball units save room depth."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "The Square Golf indoor unit sat in this price band when we checked."),
     ],
-    body='''<p class="lede">The Square Golf indoor launch monitor and the SkyTrak ST MAX are both beside-the-ball units aimed at indoor rooms. This comparison uses official product and FAQ pages, plus the Amazon UK prices we recorded on [[checked]]. We have not tested either unit. The Square Golf Omni is a different model and is not the unit compared here.</p>
+    body='''<p class="lede">The Square Golf indoor (Home) unit and the SkyTrak ST MAX both sit beside the ball and are listed for indoor use. This comparison uses official product and FAQ pages, plus Amazon UK prices recorded on [[checked]]. We have not tested either unit, and the Square Golf Omni is a different model.</p>
 <h2>Side by side (official figures and checked prices)</h2>
 <div class="tbl"><table>
 <thead><tr><th>Factor</th><th>Square Golf Home / indoor listing</th><th>SkyTrak ST MAX</th></tr></thead>
@@ -297,7 +297,7 @@ ELECTRICS_PAGE = dict(
         ("/golf/golf-simulator-garden-room/", "Garden rooms and sheds", "Outdoor-rated leads and indoor-only monitors."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Where electrics sit in the planning sequence."),
     ],
-    body='''<p class="lede">A home golf bay may only need an existing wall socket for a launch monitor and a laptop. It may also need extra sockets, a projector feed or a supply out to a garage or garden room. This page restates official UK safety guidance. It is not a wiring guide, and it is not a substitute for a registered electrician.</p>
+    body='''<p class="lede">If you only plug into an existing, sound socket, you may not need new wiring. Extra sockets, a new circuit, or a supply to a garage or garden room should be installed by a registered electrician. This page restates official UK guidance; it is not a wiring guide.</p>
 <div class="callout">For any new circuit, consumer unit, or outdoor supply, use a registered electrician who works to BS 7671. Electrical Safety First explains why, and hosts a postcode search for registered electricians. We do not recommend a named firm here.</div>
 <h2>When an existing socket may be enough</h2>
 <p>A portable launch monitor and a tablet often draw a modest load from a single, undamaged 13 A socket. Check each appliance's rating plate rather than guessing, and unplug the circuit if you see scorch marks, smell hot plastic, or hear arcing. Electrical Safety First lists those as danger signs.</p>

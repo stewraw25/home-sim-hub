@@ -444,7 +444,7 @@ dict(
 <tr><td>Rapsodo MLM2PRO</td><td>6.5 to 8.5 ft behind the ball</td><td>At least 8 ft</td><td>Rapsodo says a little more than 14 ft in total indoors, and taller players may need the unit further back</td></tr>
 <tr><td>Garmin Approach R50</td><td>About 1.5 ft (0.5 m) to the side of the tee, facing it</td><td>Not stated in the manual</td><td>A Garmin staff reply says the room needs space for a full swing with each club plus 2 x 2 ft clear in front of the R50</td></tr>
 <tr><td>SkyTrak ST MAX</td><td>Beside the ball</td><td>Not stated in the user guide</td><td>Minimum unobstructed area 10 ft long by 10 ft wide; ceiling height varies with your height and club length</td></tr>
-<tr><td>Square Golf Omni</td><td>Beside the golfer, about 14 to 20 in from the tee</td><td>Not stated</td><td>Retailer Shop Indoor Golf recommends a room 9 ft high, 10 ft wide and 12 ft deep</td></tr>
+<tr><td>Square Golf Omni</td><td>Beside the golfer, about 14 to 20 in from the tee (retailer figure, not a Square official measurement)</td><td>Not stated on Square's official Home or FAQ pages cited here</td><td>Not a Square official room-size figure. Retailer Shop Indoor Golf recommends 9 ft high, 10 ft wide and 12 ft deep</td></tr>
 </tbody></table></div>
 <p class="small">Feet are the makers' units. Metric conversions are ours: 8 ft is about 2.4 m, 9 ft about 2.7 m, 10 ft about 3.05 m and 12 ft about 3.7 m.</p>
 <h2>Ceiling height</h2>
