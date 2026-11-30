@@ -42,6 +42,8 @@ RESEARCH = _page(
         ("/updated/", "Updates", "The dated record of what changed."),
     ],
     """<p class="lede">This page is the full account of how [[SITE_NAME]] researches a figure before it goes on a guide. It is not a lab, and it is not a review site. We have not tested the products we list.</p>
+<p class="last-reviewed">This page was last reviewed on 30 Nov 2026 (Europe/London). It will be reviewed again if an official source or the Associates position changes.</p>
+
 <h2>What counts as a source</h2>
 <p>We use three kinds of source, and we keep them separate:</p>
 <ul>
@@ -87,6 +89,8 @@ POLICY = _page(
         ("/updated/", "Updates", "The dated record of corrections and additions."),
     ],
     """<p class="lede">This policy sets out what [[SITE_NAME]] will publish, and what it will not claim. It applies to every public page on this preview site.</p>
+<p class="last-reviewed">This page was last reviewed on 30 Nov 2026 (Europe/London). It will be reviewed again if an official source or the Associates position changes.</p>
+
 <h2>Purpose</h2>
 <p>The site helps someone in the UK measure a room and compare official product figures before they buy home golf, sim racing or flight-sim equipment. It is a research guide, not a shop of our own, and not a test lab.</p>
 <h2>No testing claims</h2>

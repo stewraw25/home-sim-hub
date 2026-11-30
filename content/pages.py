@@ -108,6 +108,10 @@ _mod_r13q = importlib.util.module_from_spec(_spec_r13q)
 _spec_r13q.loader.exec_module(_mod_r13q)
 ROUND13_QUALITY_PAGES = _mod_r13q.ROUND13_QUALITY_PAGES
 
+_spec_r14 = importlib.util.spec_from_file_location("pages_round14", os.path.join(_dir, "pages_round14.py"))
+_mod_r14 = importlib.util.module_from_spec(_spec_r14)
+_spec_r14.loader.exec_module(_mod_r14)
+
 
 
 
@@ -1278,3 +1282,4 @@ _mod_r12.apply_round12_links(PAGES)
 _mod_r12d.apply_round12_depth(PAGES)
 _mod_r13.apply_round13_links(PAGES)
 _mod_r13q.apply_round13_quality(PAGES)
+_mod_r14.apply_round14_depth(PAGES)
