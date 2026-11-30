@@ -478,6 +478,55 @@
       "short": "Search"
     },
     {
+      "title": "Golf simulator projector throw ratio and room depth (UK)",
+      "url": "/golf/projector-throw-ratio-and-room-depth/",
+      "description": "Official short-throw ratios for listed golf projectors, with worked distances for 2.0 m, 2.4 m and 2.9 m image widths. No invented lens figures.",
+      "excerpt": "These distances use only the official throw ratios already cited on the . They are arithmetic, not a test of any bay, and they are not a ranking of the three models. Official throw\u2026",
+      "short": "Throw ratio and room depth"
+    },
+    {
+      "title": "Garage vs spare room vs loft golf simulator (UK)",
+      "url": "/golf/garage-vs-spare-room-vs-loft/",
+      "description": "How a UK garage, spare room and loft compare for a home golf bay, using official SkyTrak and Rapsodo space figures. No invented loft loadings.",
+      "excerpt": "The room type changes the obstacles you have to measure, not the official numbers themselves. The figures below are the SkyTrak and Rapsodo notes already used on the and the page\u2026",
+      "short": "Garage, spare room or loft"
+    },
+    {
+      "title": "Golf simulator enclosure vs open bay (UK)",
+      "url": "/golf/enclosure-vs-open-bay/",
+      "description": "Enclosure versus an open net bay for a UK home golf simulator, using dated Amazon prices and official screen-care and space notes.",
+      "excerpt": "The choice is less about a ranking and more about how you stop the ball, whether you want a projected picture, and how much side protection you need. Figures below are official\u2026",
+      "short": "Enclosure vs open bay"
+    },
+    {
+      "title": "Home putting green and putting mat sizes (UK)",
+      "url": "/golf/putting-green-sizes/",
+      "description": "Listed and official putting mat sizes for UK home practice: SKLZ 9 ft, Me and My Golf 11 ft and Wellputt 4 m, with prices dated 30 Nov 2026.",
+      "excerpt": "These are floor-mat sizes, not a built outdoor green, and not a software putting mode. Lengths come from the official SKLZ page or from the Amazon UK listings we recorded on 30 Nov\u2026",
+      "short": "Putting green sizes"
+    },
+    {
+      "title": "Golf hitting mats compared (UK dated prices)",
+      "url": "/golf/golf-mats-compared/",
+      "description": "UK golf hitting mats compared by listed size, thickness and Amazon prices checked 24 Nov 2026, from a strike strip to a 1.5 x 1.2 m stance mat.",
+      "excerpt": "This is a dated comparison of the three hitting mats already listed on this site, not a test of turf feel or durability. Prices and sizes were recorded on 24 Nov 2026. A putting\u2026",
+      "short": "Hitting mats compared"
+    },
+    {
+      "title": "Golf net vs impact screen for beginners (UK)",
+      "url": "/golf/golf-net-vs-impact-screen/",
+      "description": "Practice net versus impact screen for a first UK home golf bay, with dated 24 Nov 2026 prices and the space each set-up still needs.",
+      "excerpt": "For a first bay, a net and a launch monitor are enough to see shot numbers. An impact screen is the next step if you want a projected picture. The prices below were checked on 24\u2026",
+      "short": "Net vs impact screen"
+    },
+    {
+      "title": "Sim racing budget tiers (UK dated baskets)",
+      "url": "/racing/sim-racing-budget-tiers/",
+      "description": "UK sim racing hardware in dated price bands, from a \u00a3249.98 stand-and-wheel basket on 24 Nov 2026 up to listed cockpits, monitors and VR.",
+      "excerpt": "These tiers group dated baskets already published on the and pages, then show display add-ons fetched later. They are planning snapshots, not kits we have built. Rig and wheel\u2026",
+      "short": "Sim racing budget tiers"
+    },
+    {
       "title": "About Home Sim Hub",
       "url": "/about/",
       "description": "Who runs Home Sim Hub, how we research products, and how the site makes money.",

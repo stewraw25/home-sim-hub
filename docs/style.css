@@ -447,3 +447,16 @@ th[aria-sort="descending"] .sort-btn::after{content:" \2193";opacity:1}
   .site-search{width:100%;margin-left:0}
   .site-search input[type="search"]{flex:1;width:auto}
 }
+
+/* Guide quiz and throw-distance tool */
+.guide-quiz fieldset{
+  border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0;
+  background:#fff;
+}
+.guide-quiz legend{font-weight:700;padding:0 6px}
+.guide-quiz label{display:flex;gap:8px;align-items:flex-start;margin:8px 0;cursor:pointer}
+.guide-quiz input[type="radio"]{margin-top:4px;flex-shrink:0}
+.guide-quiz .btn,.throw-tool .btn{margin-top:8px}
+.throw-tool .room-field{max-width:16rem;margin:12px 0}
+#qz-results{margin-top:16px}
+#throw-out{margin-top:16px}

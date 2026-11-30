@@ -48,6 +48,11 @@ _mod_r5b = importlib.util.module_from_spec(_spec_r5b)
 _spec_r5b.loader.exec_module(_mod_r5b)
 ROUND5_MORE_PAGES = _mod_r5b.ROUND5_MORE_PAGES
 
+_spec_r6 = importlib.util.spec_from_file_location("pages_round6", os.path.join(_dir, "pages_round6.py"))
+_mod_r6 = importlib.util.module_from_spec(_spec_r6)
+_spec_r6.loader.exec_module(_mod_r6)
+ROUND6_PAGES = _mod_r6.ROUND6_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -80,6 +85,7 @@ dict(
         stats=[("8", "launch monitor brands"), ("37", "Amazon UK items checked"), ("0", "invented scores or ratings")],
         svg="bay-hero",
     ),
+    js=True,
     related=[
         ("/compare/", "Compare brands hub", "Side-by-side matrix of Garmin, Rapsodo, SkyTrak, Bushnell/Foresight, Uneekor, FlightScope, Square Golf and Shot Scope."),
         ("/golf/room-size-guide/", "Golf room size guide", "Ceiling height, width and depth from Garmin, Rapsodo and SkyTrak manuals."),
@@ -124,6 +130,56 @@ dict(
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Sim racing room and set-up guide</h3><p>Exact footprints from Playseat, Next Level Racing and wheel stand listings.</p></div><span class="tile-cta">Check rig footprints &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-ceiling-height/"><div><h3>Golf simulator ceiling height</h3><p>Measure from the hitting mat to the lowest garage door track or beam, using SkyTrak and Rapsodo figures.</p></div><span class="tile-cta">Check ceiling height &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-golf-simulator-builds/"><div><h3>Budget golf simulator builds</h3><p>Example UK hardware baskets from a garden net to a garage bay, summed from dated Amazon prices.</p></div><span class="tile-cta">See price-band baskets &rarr;</span></a>
+</div>
+
+<h2>Find a guide that fits your room</h2>
+<div class="room-tool guide-quiz" id="guide-quiz">
+<p>Answer a few questions. Matching guides appear in this page, in your browser only. Nothing is sent to us, and this is not a product ranking.</p>
+<fieldset>
+<legend>What are you setting up?</legend>
+<label><input type="radio" name="qz-sport" value="golf"> A home golf bay</label>
+<label><input type="radio" name="qz-sport" value="racing"> A sim racing rig</label>
+</fieldset>
+<div class="quiz-pane" data-quiz-pane="golf" hidden>
+<fieldset>
+<legend>Where will it go?</legend>
+<label><input type="radio" name="qz-room" value="garage"> Garage</label>
+<label><input type="radio" name="qz-room" value="spare"> Spare room or small room</label>
+<label><input type="radio" name="qz-room" value="loft"> Loft</label>
+<label><input type="radio" name="qz-room" value="garden"> Garden room or shed</label>
+<label><input type="radio" name="qz-room" value="unsure"> Not sure yet</label>
+</fieldset>
+<fieldset>
+<legend>What catch are you starting with?</legend>
+<label><input type="radio" name="qz-catch" value="net"> A practice net, without a projector</label>
+<label><input type="radio" name="qz-catch" value="screen"> An impact screen and a projected picture</label>
+<label><input type="radio" name="qz-catch" value="unsure"> Not sure yet</label>
+</fieldset>
+<fieldset>
+<legend>Hardware budget you have in mind (hardware only, dated snapshots)</legend>
+<label><input type="radio" name="qz-budget" value="1000"> Under £1,000</label>
+<label><input type="radio" name="qz-budget" value="2500"> Under £2,500</label>
+<label><input type="radio" name="qz-budget" value="more"> Above £2,500, or not sure</label>
+</fieldset>
+</div>
+<div class="quiz-pane" data-quiz-pane="racing" hidden>
+<fieldset>
+<legend>How do you want to sit?</legend>
+<label><input type="radio" name="qz-rig" value="stand"> A wheel stand, with my own chair</label>
+<label><input type="radio" name="qz-rig" value="fold"> A folding seat or foldable cockpit</label>
+<label><input type="radio" name="qz-rig" value="cockpit"> A full cockpit frame</label>
+<label><input type="radio" name="qz-rig" value="unsure"> Not sure yet</label>
+</fieldset>
+<fieldset>
+<legend>What will you look at?</legend>
+<label><input type="radio" name="qz-display" value="single"> A single monitor or TV</label>
+<label><input type="radio" name="qz-display" value="triple"> Triple screens</label>
+<label><input type="radio" name="qz-display" value="vr"> VR</label>
+<label><input type="radio" name="qz-display" value="unsure"> Not sure yet</label>
+</fieldset>
+</div>
+<button type="button" class="btn" id="qz-go">Show matching guides</button>
+<div id="qz-results" class="room-results" role="status" aria-live="polite"></div>
 </div>
 <h2>How we research every page</h2>
 <p>We work from makers' published user manuals, official UK product pages and Amazon UK listings checked on [[checked]]. We do not test products ourselves, do not publish star ratings, and name the exact source for every dimension and price.</p>'''),
@@ -189,6 +245,12 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulators-under-2500/"><div><h3>Simulators under £2,500</h3><p>The next band, including some projected set-ups from dated Amazon UK prices.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-running-costs/"><div><h3>Running and upkeep costs</h3><p>Official software and credit prices only. Electricity is not estimated.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/impact-screen-care/"><div><h3>Impact screen care</h3><p>Unpacking, wall gap, cleaning and replacement from SimSpace's official guide.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/projector-throw-ratio-and-room-depth/"><div><h3>Throw ratio and room depth</h3><p>Official short-throw distances for 2.0 m, 2.4 m and 2.9 m image widths.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/garage-vs-spare-room-vs-loft/"><div><h3>Garage, spare room or loft</h3><p>The same official space figures, and what else to measure in each room type.</p></div><span class="tile-cta">Compare rooms &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/enclosure-vs-open-bay/"><div><h3>Enclosure vs open bay</h3><p>A framed enclosure compared with a net or cage, using dated prices.</p></div><span class="tile-cta">Compare layouts &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-net-vs-impact-screen/"><div><h3>Net vs impact screen</h3><p>Where a beginner might start, and what a projected picture adds.</p></div><span class="tile-cta">Compare surfaces &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-mats-compared/"><div><h3>Hitting mats compared</h3><p>Strike strip versus stance mats, at prices checked 24 Nov 2026.</p></div><span class="tile-cta">Compare mats &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/putting-green-sizes/"><div><h3>Putting green sizes</h3><p>Official and listed mat lengths of 9 ft, 11 ft and 4 m, dated 30 Nov 2026.</p></div><span class="tile-cta">See sizes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-garden-room/"><div><h3>Garden rooms and sheds</h3><p>Garden nets versus a dry enclosed bay, and indoor-only launch monitors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -759,6 +821,7 @@ dict(
 <a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-cable-management-and-power/"><div><h3>Cables and power</h3><p>General planning for cable routing and sockets around a rig.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-seating-position/"><div><h3>Seating position</h3><p>A checklist for pedals, wheel and screen positions.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-budget-tiers/"><div><h3>Budget tiers</h3><p>Dated rig-and-wheel baskets, plus later monitor and VR add-ons.</p></div><span class="tile-cta">See tiers &rarr;</span></a>
 
 </div>
 <h2>The parts of a sim racing set-up</h2>
@@ -927,6 +990,7 @@ dict(
 *ROUND4_PAGES,
 *ROUND5_PAGES,
 *ROUND5_MORE_PAGES,
+*ROUND6_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

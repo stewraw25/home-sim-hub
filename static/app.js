@@ -378,3 +378,154 @@ function runSiteSearch() {
 document.addEventListener("DOMContentLoaded", function () {
   if (document.getElementById("search-results")) runSiteSearch();
 });
+
+function siteHref(path) {
+  return searchBase() + path;
+}
+
+function throwDistances() {
+  var out = document.getElementById("throw-out");
+  var input = document.getElementById("throw-width");
+  if (!out || !input) return;
+  var w = parseFloat(input.value);
+  if (!w || w < 1 || w > 5) {
+    out.innerHTML = "<p>Enter an image width between 1 and 5 metres.</p>";
+    return;
+  }
+  function metres(n) {
+    return n.toFixed(2) + " m";
+  }
+  // Official ratios already cited on the projector pages:
+  // BenQ TH671ST / AH700ST 0.69–0.83; Optoma GT1080HDR 0.49:1.
+  out.innerHTML =
+    "<div class=\"fit-card\"><strong>BenQ TH671ST and AH700ST (0.69 to 0.83)</strong>" +
+    metres(w * 0.69) + " to " + metres(w * 0.83) +
+    " from the screen.</div>" +
+    "<div class=\"fit-card\"><strong>Optoma GT1080HDR (0.49:1)</strong>" +
+    metres(w * 0.49) +
+    " from the screen.</div>" +
+    "<p class=\"small\">These are lens-to-image distances from official throw ratios, not a room-depth total. Confirm the current official manual before you drill.</p>";
+}
+
+function quizVal(name) {
+  var el = document.querySelector('input[name="' + name + '"]:checked');
+  return el ? el.value : "";
+}
+
+function quizItem(path, title, note) {
+  return (
+    "<a class=\"card tile\" href=\"" +
+    siteHref(path) +
+    "\"><div><h3>" +
+    title +
+    "</h3><p>" +
+    note +
+    "</p></div><span class=\"tile-cta\">Open guide &rarr;</span></a>"
+  );
+}
+
+function runGuideQuiz() {
+  var box = document.getElementById("qz-results");
+  if (!box) return;
+  var sport = quizVal("qz-sport");
+  if (!sport) {
+    box.innerHTML = "<p>Choose golf or sim racing first.</p>";
+    return;
+  }
+  var items = [];
+  if (sport === "golf") {
+    var room = quizVal("qz-room");
+    var catcher = quizVal("qz-catch");
+    var budget = quizVal("qz-budget");
+    items.push(quizItem("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room first, then the monitor type, then a net or enclosure."));
+    items.push(quizItem("/golf/room-size-guide/", "Room size guide", "Official ceiling, width and depth figures, plus the room-size checker."));
+    if (room === "garage") {
+      items.push(quizItem("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, opening the door, and garage-bay baskets."));
+      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "How the same official figures apply in each setting."));
+    } else if (room === "spare") {
+      items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near the official 9 to 10 ft and 10 x 10 ft figures."));
+      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "A side-by-side of the three room types."));
+    } else if (room === "loft") {
+      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "What to measure in a loft, without invented hatch or loading figures."));
+      items.push(quizItem("/golf/golf-simulator-ceiling-height/", "Ceiling height", "Measure from the mat to the lowest point on the slope."));
+    } else if (room === "garden") {
+      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room or shed", "A separate setting from a garage or a spare room."));
+    } else {
+      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "Compare the three indoor settings before you measure."));
+    }
+    if (catcher === "net") {
+      items.push(quizItem("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "A practice net is enough for shot numbers without a projector."));
+      items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Dated net-and-monitor baskets with no projector."));
+    } else if (catcher === "screen") {
+      items.push(quizItem("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "What an impact screen adds, and the projector it needs."));
+      items.push(quizItem("/golf/projector-throw-ratio-and-room-depth/", "Throw ratio and room depth", "Official short-throw distances for listed screen widths."));
+    } else {
+      items.push(quizItem("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "A framed enclosure compared with a net or cage."));
+    }
+    if (budget === "1000") {
+      items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Four dated net-and-monitor baskets. Projected bays sat above this band."));
+    } else if (budget === "2500") {
+      items.push(quizItem("/golf/golf-simulators-under-2500/", "Simulators under £2,500", "The next band, including some projected set-ups."));
+    } else if (budget === "more") {
+      items.push(quizItem("/golf/budget-golf-simulator-builds/", "Budget builds", "Including enclosure bays that added up above £2,500."));
+    }
+    items.push(quizItem("/golf/golf-simulator-for-beginners/", "Golf simulator for beginners", "A first-bay order of work."));
+  } else {
+    var rig = quizVal("qz-rig");
+    var display = quizVal("qz-display");
+    items.push(quizItem("/racing/sim-racing-for-beginners/", "Sim racing for beginners", "A first-rig order of work."));
+    items.push(quizItem("/racing/sim-racing-room-size/", "Sim racing room size", "Official footprints, doorway checks and monitor-stand height."));
+    if (rig === "stand") {
+      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "A stand uses your own chair and a smaller floor footprint."));
+    } else if (rig === "fold") {
+      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Folding seats and foldable cockpits, with official footprints."));
+      items.push(quizItem("/racing/next-level-racing-vs-playseat/", "Next Level Racing vs Playseat", "The Challenge seat and F-GT compared from official pages."));
+    } else if (rig === "cockpit") {
+      items.push(quizItem("/racing/cockpits-and-rigs/", "Cockpits and rigs", "Listed frames, seats and monitor stands."));
+      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "When a full frame is the larger option."));
+    } else {
+      items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Start here if you have not chosen a format."));
+    }
+    if (display === "triple") {
+      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "The Elite stand is officially for three screens from 21 to 43 inches."));
+    } else if (display === "vr") {
+      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Official PlayStation VR2 requirements, including a PS5."));
+    } else {
+      items.push(quizItem("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Single monitors, triples and VR, from official and listed facts."));
+    }
+    items.push(quizItem("/racing/sim-racing-budget-tiers/", "Budget tiers", "Dated rig-and-wheel baskets, with later display add-ons labelled separately."));
+  }
+  // De-duplicate by href
+  var seen = {};
+  var html = [];
+  items.forEach(function (item) {
+    if (!seen[item]) {
+      seen[item] = true;
+      html.push(item);
+    }
+  });
+  box.innerHTML = "<div class=\"cards three\">" + html.join("") + "</div>";
+}
+
+document.addEventListener("change", function (e) {
+  if (!e.target || e.target.name !== "qz-sport") return;
+  document.querySelectorAll("[data-quiz-pane]").forEach(function (pane) {
+    pane.hidden = pane.getAttribute("data-quiz-pane") !== e.target.value;
+  });
+});
+
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "throw-go") throwDistances();
+  if (e.target && e.target.id === "qz-go") runGuideQuiz();
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  if (document.getElementById("throw-width")) {
+    document.getElementById("throw-width").addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        throwDistances();
+      }
+    });
+  }
+});
