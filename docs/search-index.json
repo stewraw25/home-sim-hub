@@ -723,6 +723,69 @@
       "short": "MOZA R5 vs G923"
     },
     {
+      "title": "Launch monitor setup and alignment (UK)",
+      "url": "/golf/launch-monitor-setup-and-alignment/",
+      "description": "Official setup and alignment notes for Garmin R10 and R50, Rapsodo MLM2PRO, Square Golf Home, SkyTrak ST MAX and Shot Scope LM1. No tests.",
+      "excerpt": "Alignment is model-specific. The notes below come from official manuals and product pages. We have not tested these units, and this is not a ranking. If a figure is not published\u2026",
+      "short": "Launch monitor alignment"
+    },
+    {
+      "title": "Golf simulator flooring and floor protection (UK)",
+      "url": "/golf/golf-simulator-flooring/",
+      "description": "Official hitting-mat and level-surface notes for a UK golf simulator, plus dated mat sizes. No invented thickness, shock or noise figures.",
+      "excerpt": "A home golf bay needs a level place to stand and a surface that can take a swing. Official pages talk about hitting mats and monitor height, not about a floor specification we can\u2026",
+      "short": "Golf simulator flooring"
+    },
+    {
+      "title": "Short game and chipping into a golf net (UK)",
+      "url": "/golf/short-game-and-chipping-into-a-net/",
+      "description": "Official short-game and high-loft notes for chipping into a net. No invented shorter room sizes, tests or chip distances.",
+      "excerpt": "Short-game practice at home is real, but it does not come with a smaller official room unless a maker publishes one. We have not found an official shorter ball-to-net distance for\u2026",
+      "short": "Short game into a net"
+    },
+    {
+      "title": "Buying used sim racing kit (UK)",
+      "url": "/racing/used-sim-racing-kit/",
+      "description": "A UK checklist for used wheels, pedals and cockpits: exact model, platform, quick release, firmware and accessories. No used prices.",
+      "excerpt": "Used sim racing kit can be a way to get a wheel or cockpit that already fits your room, but the checks are about identity, platform and official compatibility, not about a price we\u2026",
+      "short": "Used sim racing kit"
+    },
+    {
+      "title": "Sim racing in a UK flat or apartment",
+      "url": "/racing/sim-racing-in-a-uk-flat/",
+      "description": "Official rig footprints, doorway checks and neighbour courtesy for sim racing in a UK flat. No invented decibel figures or legal limits.",
+      "excerpt": "A sim racing rig can live in a UK flat, but the limits are the official footprint, the doorway, your lease or building rules, and courtesy to neighbours. We have not measured sound\u2026",
+      "short": "Sim racing in a UK flat"
+    },
+    {
+      "title": "Sim racing shifters and handbrakes (UK)",
+      "url": "/racing/shifters-and-handbrakes/",
+      "description": "Official Fanatec, Logitech, MOZA and Thrustmaster shifter and handbrake notes. No accessory prices, tests or ratings.",
+      "excerpt": "A shifter or handbrake is an add-on, and official compatibility is usually about the port, the platform and the exact wheel or base, not about a generic \"it will just work\" claim\u2026",
+      "short": "Shifters and handbrakes"
+    },
+    {
+      "title": "Sim racing wheel quick release (UK)",
+      "url": "/racing/wheel-quick-release/",
+      "description": "Official Fanatec QR2 and Logitech RS QR Adapter notes for swapping steering wheels. No QR prices, tests or ratings.",
+      "excerpt": "A quick release is the coupling between a steering wheel and a wheel base. Official pages are specific about which sides have to match. We have not tested these systems, we list no\u2026",
+      "short": "Wheel quick release"
+    },
+    {
+      "title": "Sim racing games and platform requirements (UK)",
+      "url": "/racing/sim-racing-games-and-platforms/",
+      "description": "Official iRacing, F1 25, Gran Turismo 7, Forza Motorsport and ACC platform notes, plus wheel compatibility already cited. No game prices or reviews.",
+      "excerpt": "The game you want to play and the wheel you can connect are separate official questions. The figures below come from publisher or platform pages we fetched, and from hardware notes\u2026",
+      "short": "Games and platforms"
+    },
+    {
+      "title": "Sim racing in a UK garage or utility room",
+      "url": "/racing/sim-racing-in-a-garage/",
+      "description": "Official Logitech wheelbase temperature notes and cockpit weight figures for a UK garage rig. No invented humidity or noise limits.",
+      "excerpt": "A UK garage can house a sim racing rig, but the checks are official size and weight, a safe power route, and any published operating notes for the wheel base. We have not found a\u2026",
+      "short": "Sim racing in a garage"
+    },
+    {
       "title": "About Home Sim Hub",
       "url": "/about/",
       "description": "Who runs Home Sim Hub, how we research products, and how the site makes money.",

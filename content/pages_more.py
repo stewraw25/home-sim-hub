@@ -676,10 +676,13 @@ GOLF_FAQ_PAGE = dict(
         ("How do you work out projector distance from an impact screen?", "Multiply the image width by the official throw ratio. For a 2.4 m wide 16:9 image, BenQ TH671ST and AH700ST (0.69 to 0.83) sit about 1.66 to 1.99 m from the screen, and the Optoma GT1080HDR (0.49:1 fixed) sits around 1.18 m away."),
         ("Which golf balls do you need indoors?", "It depends on the monitor. Official Rapsodo MLM2PRO wording is that any golf ball works for speed, launch and carry, but a Titleist or Callaway RPT ball is required to show spin numbers. Garmin and Titleist describe Titleist RCT balls for the Approach R10 indoors. Official SkyTrak ST MAX guidance is a clean, white ball with a logo or marking facing the lens. See the golf balls guide."),
         ("Can you put a golf simulator in a UK flat?", "Only if the official space figures fit and your lease or building rules allow it. We have not measured noise. See the UK flat guide, the measuring checklist, and the noise and neighbours page."),
+        ("How do you align a launch monitor?", "Follow that model's official placement. Garmin, Rapsodo, Square Golf Home, SkyTrak ST MAX and Shot Scope LM1 official notes are collected on the setup and alignment guide. We do not invent a SkyTrak side-distance."),
+        ("Do official pages give a shorter room size for chipping into a net?", "We have not found one, so we do not invent one. Official indoor ball-to-net figures still apply, and official Garmin manuals also ask for a net high enough for high-lofted shots. See the short-game guide."),
     ],
     related=[
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "The full measure-then-buy sequence."),
         ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Smash factor, carry, spin and other terms."),
+        ("/golf/launch-monitor-setup-and-alignment/", "Setup and alignment", "Official placement notes, with no invented SkyTrak side-distance."),
         ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
     ],
     body='''<p class="lede">These answers are short versions of the golf guides on this site. Each one names the same official sources as the full page. We have not tested the products.</p>
@@ -690,6 +693,7 @@ GOLF_FAQ_PAGE = dict(
 <li>[[link:/golf/putting-at-home/|Putting at home]], [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]], and [[link:/golf/garage-electrics-for-a-golf-simulator/|UK garage electrics]].</li>
 <li>[[link:/golf/golf-simulator-projector-placement/|Projector placement]] and [[link:/golf/golf-simulator-software/|software terms]].</li>
 <li>[[link:/golf/golf-balls-for-a-simulator/|Golf balls]], [[link:/golf/how-to-measure-a-golf-simulator-room/|how to measure a room]], and [[link:/golf/golf-simulator-in-a-uk-flat/|a UK flat]].</li>
+<li>[[link:/golf/launch-monitor-setup-and-alignment/|Setup and alignment]], [[link:/golf/golf-simulator-flooring/|flooring]], and [[link:/golf/short-game-and-chipping-into-a-net/|short game into a net]].</li>
 </ul>
 <p>A list of every golf page is on the [[link:/sitemap/|HTML sitemap]].</p>
 '''
@@ -713,10 +717,15 @@ RACING_FAQ_PAGE = dict(
         ("Do you list VR headsets?", "Yes. On 30 Nov 2026 we fetched a PlayStation VR2 Horizon Call of the Mountain bundle at £543.99. Official PlayStation pages require a PS5, and the headset is not for children under 12. See the monitors, triples and VR page."),
         ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. Official Fanatec wording for the CSL Elite Pedals V2 is up to 90 kg measured foot force on the pedal plate. Official Logitech wording for the G PRO Racing Pedals is force recognition up to 100 kg, with a G HUB default of 30 kg to reach full input. See the load-cell pedals guide."),
         ("In what order should you plan a sim racing set-up?", "Confirm the platform first, then a wheel that officially supports it, then pedals, then a mount, then a display, then measure the floor and plan power. See the planning guide."),
+        ("What should you check on used sim racing kit?", "The exact model and platform SKU, the quick-release standard on both the wheel and the base, firmware, and that required accessories are included. We list no used prices. See the used-kit checklist."),
+        ("Can a Fanatec QR2 wheel go on a QR1 base?", "Not without converting the matching side. Official Fanatec wording is that QR2 is not compatible with QR1, and both sides must be QR2 to use QR2. See the wheel quick-release guide."),
+        ("Where are official shifter and game-platform notes?", "Shifters and handbrakes, and official iRacing, F1 25, Gran Turismo 7, Forza and ACC notes, are on the new sim racing guides. We list no accessory or game prices."),
     ],
     related=[
         ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording."),
         ("/racing/sim-racing-wheels-ps5-xbox-pc/", "Wheel platforms", "PS5, Xbox and PC notes for the listed wheels."),
+        ("/racing/sim-racing-games-and-platforms/", "Games and platforms", "Official publisher notes, plus wheel-platform checks."),
+        ("/racing/wheel-quick-release/", "Wheel quick release", "Official Fanatec QR2 and Logitech RS QR notes."),
         ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
     ],
     body='''<p class="lede">These answers are short versions of the sim racing guides on this site. Prices are the Amazon UK snapshots checked on 24 Nov 2026, not live quotes. We have not tested the products.</p>
@@ -727,6 +736,8 @@ RACING_FAQ_PAGE = dict(
 <li>[[link:/racing/monitors-triple-screens-vr/|Monitors, triples and VR]] and the [[link:/racing/sim-racing-glossary/|racing glossary]].</li>
 <li>[[link:/racing/pedals/|Pedals]], [[link:/racing/load-cell-vs-potentiometer-pedals/|load-cell pedals explained]] and [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]].</li>
 <li>[[link:/racing/planning-a-sim-racing-setup/|Planning order]], [[link:/racing/desk-setup-vs-cockpit/|desk vs cockpit]] and [[link:/racing/folding-sim-racing-rigs/|folding rigs]].</li>
+<li>[[link:/racing/shifters-and-handbrakes/|Shifters and handbrakes]], [[link:/racing/wheel-quick-release/|wheel quick release]] and [[link:/racing/sim-racing-games-and-platforms/|games and platforms]].</li>
+<li>[[link:/racing/used-sim-racing-kit/|Used sim racing kit]], [[link:/racing/sim-racing-in-a-uk-flat/|sim racing in a UK flat]] and [[link:/racing/sim-racing-in-a-garage/|sim racing in a garage]].</li>
 </ul>
 <p>A list of every racing page is on the [[link:/sitemap/|HTML sitemap]].</p>
 '''

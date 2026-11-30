@@ -68,6 +68,11 @@ _mod_r8 = importlib.util.module_from_spec(_spec_r8)
 _spec_r8.loader.exec_module(_mod_r8)
 ROUND8_PAGES = _mod_r8.ROUND8_PAGES
 
+_spec_r8b = importlib.util.spec_from_file_location("pages_round8_more", os.path.join(_dir, "pages_round8_more.py"))
+_mod_r8b = importlib.util.module_from_spec(_spec_r8b)
+_spec_r8b.loader.exec_module(_mod_r8b)
+ROUND8_MORE_PAGES = _mod_r8b.ROUND8_MORE_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -293,6 +298,9 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulator-in-a-uk-flat/"><div><h3>Golf simulator in a UK flat</h3><p>The same official space figures, plus lease, neighbours and safety notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/damp-garage-golf-simulator/"><div><h3>Damp UK garages</h3><p>Official keep-dry and screen-care notes, with no invented humidity figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/used-golf-launch-monitors/"><div><h3>Used launch monitors</h3><p>A checklist for model, accounts, firmware and accessories. No used prices.</p></div><span class="tile-cta">Read checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/launch-monitor-setup-and-alignment/"><div><h3>Setup and alignment</h3><p>Official placement and alignment notes for the monitors we cover. No invented SkyTrak side-distance.</p></div><span class="tile-cta">Read alignment notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-flooring/"><div><h3>Flooring and mats</h3><p>Official hitting-mat and level-surface notes, with no invented thickness or noise figure.</p></div><span class="tile-cta">Read flooring notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/short-game-and-chipping-into-a-net/"><div><h3>Short game into a net</h3><p>Official high-loft and software notes. No invented shorter chip distance.</p></div><span class="tile-cta">Read short-game notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-approach-r10/"><div><h3>Garmin Approach R10</h3><p>Official behind-the-tee placement and the Amazon UK price checked 24 Nov 2026.</p></div><span class="tile-cta">Open the R10 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-approach-r50/"><div><h3>Garmin Approach R50</h3><p>Official side-of-tee placement, built-in screen, and the dated Amazon UK price.</p></div><span class="tile-cta">Open the R50 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/skytrak-st-max/"><div><h3>SkyTrak ST MAX</h3><p>Official space figures and the dated Amazon UK price. This is ST MAX, not SkyTrak+.</p></div><span class="tile-cta">Open the ST MAX hub &rarr;</span></a>
@@ -897,6 +905,12 @@ dict(
 <a class="card tile" href="[[BP]]/racing/desk-setup-vs-cockpit/"><div><h3>Desk setup vs cockpit</h3><p>Official footprints and a Logitech note on floor-mounted load-cell pedals.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/folding-sim-racing-rigs/"><div><h3>Folding sim racing rigs</h3><p>Official Playseat Challenge size, plus the listed GTLite Pro, with no invented packed figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/load-cell-vs-potentiometer-pedals/"><div><h3>Load-cell pedals explained</h3><p>Official Fanatec and Logitech force figures for the two standalone sets we list.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/shifters-and-handbrakes/"><div><h3>Shifters and handbrakes</h3><p>Official Fanatec, Logitech, MOZA and Thrustmaster notes. No accessory prices.</p></div><span class="tile-cta">Read official notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/wheel-quick-release/"><div><h3>Wheel quick release</h3><p>Official Fanatec QR2 and Logitech RS QR notes. Both sides have to match.</p></div><span class="tile-cta">Read QR notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-games-and-platforms/"><div><h3>Games and platforms</h3><p>Official iRacing, F1 25, GT7, Forza and ACC notes, plus wheel-platform checks.</p></div><span class="tile-cta">Read game notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/used-sim-racing-kit/"><div><h3>Used sim racing kit</h3><p>A checklist for model, platform, quick release and accessories. No used prices.</p></div><span class="tile-cta">Read checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-in-a-uk-flat/"><div><h3>Sim racing in a UK flat</h3><p>Official footprints and neighbour courtesy, with no invented decibel figure.</p></div><span class="tile-cta">Read the flat guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-in-a-garage/"><div><h3>Sim racing in a garage</h3><p>Official Logitech temperature notes and cockpit weights. No invented humidity figure.</p></div><span class="tile-cta">Read the garage guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/fanatec/"><div><h3>Fanatec</h3><p>CSL DD, GT DD Pro and CSL Elite Pedals V2, official figures and dated prices.</p></div><span class="tile-cta">Open the Fanatec hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/moza-r5/"><div><h3>MOZA R5</h3><p>Official 5.5 Nm and the dated Amazon UK bundle price.</p></div><span class="tile-cta">Open the R5 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/logitech-g/"><div><h3>Logitech G</h3><p>G923, RS50 and G PRO, official torque notes and dated Amazon UK prices.</p></div><span class="tile-cta">Open the Logitech hub &rarr;</span></a>
@@ -913,7 +927,7 @@ dict(
 <li><strong>Screen</strong>: a TV, one monitor or three, often on a monitor stand.</li>
 <li><strong>Extras</strong> such as a shifter or handbrake.</li>
 </ol>
-<p>Check that each part works with your console or PC. Platform details are in each Amazon listing title.</p>'''),
+<p>Check that each part works with your console or PC. Official game and publisher notes are on [[link:/racing/sim-racing-games-and-platforms/|games and platforms]]; shifter, handbrake and quick-release notes are on the new official-source guides; hardware platform details are on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|wheels for PS5, Xbox and PC]] and in each Amazon listing title.</p>'''),
 
 # ---------------- RACING ROOM GUIDE ----------------
 dict(
@@ -1080,6 +1094,7 @@ dict(
 *ROUND7_PAGES,
 *ROUND7_MORE_PAGES,
 *ROUND8_PAGES,
+*ROUND8_MORE_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
