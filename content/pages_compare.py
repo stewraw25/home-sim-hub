@@ -470,6 +470,8 @@ SIM_RACING_COMPARE_PAGE = dict(
     faq=[
         ("Which sim racing wheel brands work on PS5 as well as PC?", "Among our checked Amazon UK listings, the Logitech G923 (PS5/PC), Thrustmaster T300 RS GT (PS5/PS4/PC), Logitech G RS50 (PS5/PC) and Fanatec Gran Turismo DD Pro (PC/PS5/PS4) list PlayStation compatibility. The Fanatec CSL DD listing is PC."),
         ("Which cockpit brands offer foldable storage for smaller UK rooms?", "Playseat offers the Challenge ActiFit (136 x 54 x 96 cm, 9 kg) and Next Level Racing offers the GTLite Pro, both built to fold away between sessions."),
+        ("What official torque figures do you cite for direct drive?", "Fanatec lists 5 Nm peak on the CSL DD, or 8 Nm with the optional Boost Kit 180. MOZA lists 5.5 Nm on the R5. Logitech lists up to 8 Nm peak on the RS50 and 11 Nm on the PRO Racing Wheel. These are maker figures, not our measurements."),
+        ("Did you list a higher-torque Logitech wheel?", "Yes. On 30 Nov 2026 we fetched the Logitech G PRO Racing Wheel PS5/PC kit at £728.97. Official pages say 11 Nm and that pedals are sold separately. The listing said it is usually dispatched within 3 to 7 months."),
     ],
     related=[
         ("/compare/", "Main brand comparison hub", "Compare golf launch monitors, enclosures, mats, projectors and racing gear."),
@@ -478,13 +480,15 @@ SIM_RACING_COMPARE_PAGE = dict(
         ("/racing/pedals/", "Pedals guide", "Standalone sets and bundles that already include pedals."),
         ("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Footprints for a stand, a folding seat and a fixed cockpit."),
         ("/racing/budget-sim-racing-rigs/", "Budget sim racing baskets", "Example dated hardware totals by price band."),
+        ("/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/", "CSL DD vs R5 vs G PRO", "Official peak torque and platforms for three direct drive options."),
+        ("/racing/next-level-racing-vs-playseat/", "Next Level Racing vs Playseat", "Official footprints for folding and fixed cockpits."),
     ],
     body='''<p class="lede">Sim racing hardware splits into wheel bases &amp; pedals (Logitech G, Thrustmaster, Fanatec, MOZA) and mounting frames or cockpits (Grefinity, Playseat, Next Level Racing, GT Omega). Every price and platform note below comes from Amazon UK listings checked on [[checked]] and the makers' support pages.</p>
 <h2>Wheel base &amp; pedal brands</h2>
 <div class="tbl"><table>
 <thead><tr><th>Brand</th><th>Checked models</th><th>Drive type (listing)</th><th>Platforms (listing title)</th><th>Price band ([[checked]])</th></tr></thead>
 <tbody>
-<tr><td><strong>Logitech G</strong></td><td>G923 / G RS50 / PRO Racing Pedals</td><td>Geared (G923) &amp; 8Nm direct drive (RS50)</td><td>PS5, PC</td><td>[[price:logitech-g923]] – [[price:logitech-rs50]]</td></tr>
+<tr><td><strong>Logitech G</strong></td><td>G923 / G RS50 / G PRO Racing Wheel / PRO Racing Pedals</td><td>Geared (G923) and direct drive (RS50 official 8 Nm peak; G PRO official 11 Nm)</td><td>G923 and RS50 listings: PS5, PC. G PRO kit fetched 30 Nov 2026: PS5/PC (listing also mentions PS4)</td><td>[[price:logitech-g923]] – [[price:logitech-g-pro-wheel]] (G PRO on 30 Nov 2026)</td></tr>
 <tr><td><strong>Thrustmaster</strong></td><td>T300 RS GT</td><td>Wheel &amp; 3-pedal set (belt)</td><td>PS5, PS4, PC</td><td>[[price:thrustmaster-t300-rs-gt]]</td></tr>
 <tr><td><strong>Fanatec</strong></td><td>CSL DD / GT DD Pro / CSL Elite Pedals V2</td><td>Direct drive bases &amp; load-cell pedals</td><td>CSL DD: PC; GT DD Pro: PC, PS5, PS4</td><td>[[price:fanatec-csl-elite-pedals-v2]] – [[price:fanatec-gt-dd-pro]]</td></tr>
 <tr><td><strong>MOZA Racing</strong></td><td>MOZA R5 bundle</td><td>Direct drive base with pedals</td><td>See Amazon UK listing</td><td>[[price:moza-r5-bundle]]</td></tr>
@@ -500,10 +504,24 @@ SIM_RACING_COMPARE_PAGE = dict(
 <tr><td><strong>GT Omega</strong></td><td>PRIME Lite frame / INERTIA bucket seat</td><td>Aluminium profile frame (no seat) + seat</td><td>Frame and seat sold separately</td><td>[[price:gt-omega-inertia-seat]] – [[price:gt-omega-prime-lite]]</td></tr>
 </tbody>
 </table></div>
+<h2>Direct drive torque, as the makers publish it</h2>
+<p>These are official peak figures, not tests from us, and they are not always quoted on the same basis. See [[link:/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/|Fanatec CSL DD vs MOZA R5 vs Logitech G PRO]] for package contents and platforms.</p>
+<div class="tbl"><table>
+<thead><tr><th>Checked product</th><th>Official peak torque</th><th>Package on the listing we recorded</th></tr></thead>
+<tbody>
+<tr><td>[[buy:fanatec-csl-dd|Fanatec CSL DD]]</td><td>5 Nm, or 8 Nm with the optional Boost Kit 180 (Fanatec EU page)</td><td>Wheel base only, [[price:fanatec-csl-dd]] on 24 Nov 2026</td></tr>
+<tr><td>[[buy:moza-r5-bundle|MOZA R5 bundle]]</td><td>5.5 Nm (official R5 specifications)</td><td>Bundle with wheel and pedals, [[price:moza-r5-bundle]] on 24 Nov 2026, official platform PC</td></tr>
+<tr><td>[[buy:logitech-rs50|Logitech G RS50]]</td><td>Up to 8 Nm peak (official RS50 System page)</td><td>Base and wheel, [[price:logitech-rs50]] on 24 Nov 2026, listing titled PS5/PC</td></tr>
+<tr><td>[[buy:logitech-g-pro-wheel|Logitech G PRO Racing Wheel]]</td><td>11 Nm (official PRO Racing Wheel page)</td><td>Base and wheel kit, pedals sold separately, [[price:logitech-g-pro-wheel]] on 30 Nov 2026, usually 3 to 7 months dispatch</td></tr>
+</tbody>
+</table></div>
+<h2>Cockpit footprints in brief</h2>
+<p>Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg. Next Level Racing's official F-GT support page lists 140 x 60 x 125 cm in GT mode or 170 x 60 x 100 cm in Formula mode, with a 130 kg maximum. A fuller side-by-side is on [[link:/racing/next-level-racing-vs-playseat/|Next Level Racing vs Playseat]].</p>
 <h2>Before you mix brands</h2>
 <ul>
-<li>Confirm console compatibility before buying: PlayStation licensing sits inside the wheel base, while PC setups can mix USB pedal sets across brands.</li>
+<li>Confirm console compatibility before buying: PlayStation licensing sits inside the wheel base, while PC setups can mix USB pedal sets across brands. The Fanatec CSL DD official page rules PlayStation out.</li>
 <li>If choosing a direct drive wheel base, check the cockpit maker's mounting template and torque guidance first.</li>
+<li>A display is separate. On 30 Nov 2026 we fetched three 27 inch monitors and a PlayStation VR2 bundle; see [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</li>
 </ul>
 <h2>Sources</h2><ul class="sources">
 <li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
@@ -524,11 +542,14 @@ NETS_MATS_COMPARE_PAGE = dict(
     faq=[
         ("What is the difference between a practice net and a simulator enclosure?", "A practice net such as FORZA or Amazon Basics catches the ball for driving-range style sessions. A simulator enclosure such as the SimSpace golf simulator enclosure includes side netting, frame padding and an impact screen built to take a projected image."),
         ("Which hitting mat size gives room to stand on the same surface?", "The GIRAFFYCO mat listed on Amazon UK measures 1.5 x 1.2 m so you can stand and hit on one mat, whereas compact strips like the Spurk Winter Strike Mat only sit under the ball."),
+        ("Do you list putting mats as well as hitting mats?", "Yes. On 30 Nov 2026 we fetched SKLZ, Me and My Golf and Wellputt putting mats. They are for a rolling putt, not a full swing. Lengths and prices are on this page and on the putting-at-home guide."),
+        ("Can a pop-up net replace an enclosure?", "Not if you want a projected impact screen. A pop-up net catches balls for practice. An enclosure holds a screen and usually adds side netting for mishits. Choose from the intended use, then check the listed dimensions against your room."),
     ],
     related=[
         ("/compare/", "Main brand comparison hub", "Compare all golf launch monitors, enclosures, mats, projectors and racing gear."),
         ("/golf/nets-and-mats/", "Nets & mats buying guide", "Full Amazon UK product cards and sizes for every net and mat."),
         ("/golf/simulators/", "Home simulator bays", "Enclosures, impact screens and short-throw projectors."),
+        ("/golf/putting-at-home/", "Putting at home", "Software putting modes and the three putting mats we fetched."),
     ],
     body='''<p class="lede">Whether you are setting up a pop-up garden net or a full garage bay with a projected screen, sizing and durability vary widely across brands. Every dimension and price below was checked on Amazon UK on [[checked]].</p>
 <h2>Practice net, cage &amp; enclosure brands</h2>
@@ -551,10 +572,25 @@ NETS_MATS_COMPARE_PAGE = dict(
 <tr><td><strong>Spurk</strong></td><td>Winter Strike Mat</td><td>Compact strike strip</td><td>Portable fairway/winter strike mat</td><td>[[price:spurk-winter-strike-mat]]</td></tr>
 </tbody>
 </table></div>
+<h2>Putting mats are a different product</h2>
+<p>The hitting mats above are for full swings. On 30 Nov 2026 we also fetched three Amazon UK putting mats, which need a long, clear floor and should stay out of the full-swing area. Official or listing lengths: SKLZ Accelerator Pro 9 feet by 16.25 inches (official SKLZ page); Me and My Golf Breaking Ball 11 ft by 2.2 ft (listing); Wellputt 4 m by 50 cm (listing). Prices on that day were [[price:sklz-accelerator-pro]], [[price:me-and-my-golf-breaking-ball]] and [[price:wellputt-4m]]. See [[link:/golf/putting-at-home/|putting at home]] for the cards and software putting modes.</p>
+<div class="tbl"><table>
+<thead><tr><th>Brand</th><th>Model we fetched</th><th>Length</th><th>Price on 30 Nov 2026</th></tr></thead>
+<tbody>
+<tr><td><strong>SKLZ</strong></td><td>Accelerator Pro</td><td>Official: 9 ft x 16.25 in, guides at 3, 5 and 7 ft, ball return</td><td>[[price:sklz-accelerator-pro]]</td></tr>
+<tr><td><strong>Me and My Golf</strong></td><td>Breaking Ball putting mat (11 ft)</td><td>Listing: 11 ft x 2.2 ft, with three breaking balls</td><td>[[price:me-and-my-golf-breaking-ball]]</td></tr>
+<tr><td><strong>Wellputt</strong></td><td>4 m / 13 ft putting mat</td><td>Listing: 400 cm x 50 cm</td><td>[[price:wellputt-4m]]</td></tr>
+</tbody>
+</table></div>
+<h2>How to tell a practice net from an enclosure</h2>
+<p>A pop-up net such as FORZA or Amazon Basics is for stopping the ball on the range-style shots you already hit. It does not, on the listings we recorded, include a projection screen. An enclosure such as the SimSpace simulator enclosure is a framed bay with side netting and an impact screen meant to take a projected image. If you only want to hit balls, a net and a hitting mat can be enough. If you want to project courses, plan the enclosure, screen and a short-throw projector together, and still leave the maker's stated space behind the screen.</p>
+<p>Measure width and depth before you choose a 3 m cage. The Hillman PGM listing is 3 x 3 m, which is a large share of a single UK garage. The FORZA 7 ft net and the Amazon Basics 2.44 m net pack down smaller, but they still need clearance behind and to the sides so a mishit does not hit a wall, a window or a person.</p>
 <h2>Safety &amp; clearance checks</h2>
 <ul>
 <li>Leave the maker's stated free space behind any net or impact screen so balls cannot rebound off or strike a wall behind the fabric.</li>
 <li>Garmin's launch monitor manuals note that enclosure frames should be padded to reduce ricochet, and that radar units placed behind a mat should sit level with or above the hitting surface.</li>
+<li>A putting mat is not a hitting mat. Do not treat the SKLZ, Wellputt or Me and My Golf surfaces as places to take a full swing.</li>
+<li>If the net stands on a patio or lawn, check the ground is even so the frame does not lean, and bring it in when the wind or rain is too much for the listing's intended use.</li>
 </ul>
 <h2>Sources</h2><ul class="sources">
 <li>Garmin Approach R10 owner's manual: https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/GUID-88F65277-47D4-403D-8F79-719CAA256D6B.html</li>

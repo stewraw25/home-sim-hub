@@ -39,7 +39,7 @@ GIFTS_PAGE = dict(
 <div class="tbl"><table>
 <thead><tr><th>Item</th><th>What it is</th><th>Price checked</th></tr></thead>
 <tbody>
-<tr><td>[[buy:spurk-winter-strike-mat|Spurk strike mat]]</td><td>A compact hitting surface to protect a floor or lawn. A putting mat is a different product and is not listed on this site.</td><td>[[price:spurk-winter-strike-mat]]</td></tr>
+<tr><td>[[buy:spurk-winter-strike-mat|Spurk strike mat]]</td><td>A compact hitting surface to protect a floor or lawn. A putting mat is a different product; three putting mats fetched on 30 Nov 2026 are listed on the putting-at-home page.</td><td>[[price:spurk-winter-strike-mat]]</td></tr>
 <tr><td>[[buy:amazon-basics-golf-net|Amazon Basics golf net]]</td><td>A pop-up practice net. Leave the maker's stated space behind it.</td><td>[[price:amazon-basics-golf-net]]</td></tr>
 <tr><td>[[buy:forza-7ft-net|FORZA 7 ft net]]</td><td>A slightly larger portable net from the same checked list.</td><td>[[price:forza-7ft-net]]</td></tr>
 <tr><td>[[buy:costway-hitting-mat|COSTWAY hitting mat]]</td><td>A stance-size hitting mat.</td><td>[[price:costway-hitting-mat]]</td></tr>
@@ -84,6 +84,8 @@ JANUARY_PAGE = dict(
     faq=[
         ("Should you buy the launch monitor on 1 January?", "Not before you measure. Ceiling height and room depth decide which type of monitor will fit. Follow the planning order, then check the current listing price, which may differ from the 24 Nov 2026 snapshots on this site."),
         ("Is January a good time to build a garage bay?", "A garage is often slightly emptier after Christmas, which makes measuring easier. It is still a cold, sometimes damp space. Keep electronics dry, and plan sockets with a registered electrician if you need new ones."),
+        ("Should you add a putting mat in the same order?", "Only if you have a clear, level floor of the right length, separate from the full-swing area. Official SKLZ Accelerator Pro length is 9 feet; the Wellputt listing is 4 m. Putting mats fetched on 30 Nov 2026 are listed on the putting-at-home page."),
+        ("Do the November price snapshots still apply in January?", "They are a planning baseline only. Re-check the live Amazon UK price, delivery estimate and any software membership before you pay."),
     ],
     related=[
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure, then monitor type, then net or enclosure, then software."),
@@ -104,6 +106,10 @@ JANUARY_PAGE = dict(
 <li>Camera units such as Square Golf Home are indoor only and should be kept out of direct sun.</li>
 </ul>
 <p>If this is a first bay, start with [[link:/golf/golf-simulator-for-beginners/|golf simulator for beginners]].</p>
+<h2>Delivery, software trials and a putting mat</h2>
+<p>January can be a quiet month for installers and a busy month for returns traffic. Before you order, read the current Amazon delivery estimate, not only the snapshot price. Some software memberships offer a short trial; check the maker's current terms rather than assuming a January discount, which we have not recorded.</p>
+<p>If you already have a hitting mat and want a separate practice surface, three putting mats were fetched on 30 Nov 2026. The official SKLZ Accelerator Pro is 9 feet long; the Wellputt listing is 4 m. Measure a clear indoor path before you treat either as a January add-on. See [[link:/golf/putting-at-home/|putting at home]].</p>
+<p>Write down, in one note: ceiling height from the mat, width, depth, monitor type, net or enclosure choice, software fee if any, and the live delivery date. That list is enough to order at the end of the month without rushing on New Year's Day.</p>
 ''' + SRC_CHECKED)
 
 BEGINNER_GOLF_PAGE = dict(
@@ -117,6 +123,7 @@ BEGINNER_GOLF_PAGE = dict(
     faq=[
         ("What is the difference between a launch monitor and a simulator?", "A launch monitor measures the shot. A simulator adds a screen, enclosure, projector and course software around one. You can start with the monitor, a mat and a net."),
         ("How much did a simple first set-up add up to on 24 Nov 2026?", "A garden net, strike mat and Shot Scope LM1 came to £252.54 on Amazon UK that day. That is a dated hardware snapshot, not a live quote, and it excludes software and delivery."),
+        ("Do you need a putting mat on day one?", "No. A hitting mat and a net cover full swings. Add a putting mat only if you have a clear floor of the right length. Official SKLZ Accelerator Pro length is 9 feet; the Wellputt listing is 4 m."),
     ],
     related=[
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "The sequence to follow before you buy."),
@@ -134,6 +141,15 @@ BEGINNER_GOLF_PAGE = dict(
 <p>An [[link:/golf/golf-simulator-enclosures/|enclosure]], [[link:/golf/golf-simulator-impact-screens/|impact screen]] and [[link:/golf/golf-simulator-projectors/|short-throw projector]] turn the same monitor into a course-play bay. Check software terms: some apps are free for practice, while virtual courses may need a membership or credits. See [[link:/golf/golf-simulator-software/|software]].</p>
 <h2>5. Safety, neighbours and power</h2>
 <p>Leave the maker's gap behind the net or screen, pad frames, and think about neighbours if you use a garage late. New sockets or a garage circuit should be installed by a registered electrician. See [[link:/golf/golf-simulator-safety-and-neighbours/|safety]] and [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics]].</p>
+<h2>6. Common first-buy mistakes</h2>
+<ul>
+<li>Ordering a behind-the-ball radar unit before measuring depth. Garmin's R10 manual wants 1.8 to 2.4 m behind the tee, plus ball flight to the net.</li>
+<li>Buying a hitting mat and expecting it to double as a putting green. They are different surfaces. Putting mats we fetched on 30 Nov 2026 are on [[link:/golf/putting-at-home/|putting at home]].</li>
+<li>Choosing a projector before the enclosure and screen size are known. Throw distance depends on the image size; see [[link:/golf/golf-simulator-projectors/|projectors]].</li>
+<li>Ignoring software fees. A unit can look affordable on Amazon and still need a membership for course play.</li>
+</ul>
+<h2>7. What you can leave until later</h2>
+<p>A putting mat, a second hitting surface, a better projector, or a shift from a garden net to a framed enclosure can wait until you know you will use the first set-up. The order still starts with the room, then the monitor type, then something to stand on and something to stop the ball.</p>
 ''' + SRC_CHECKED)
 
 BEGINNER_RACE_PAGE = dict(
@@ -147,6 +163,7 @@ BEGINNER_RACE_PAGE = dict(
     faq=[
         ("Should a beginner buy a direct drive wheel first?", "Not necessarily. A wheel-and-pedal kit is often sold as one package and is simpler to start with. Direct drive bases can cost less than a complete kit if you only buy the base, but you still need a compatible wheel and pedals, and a mount the maker lists as supported."),
         ("Will a PC wheel work on a PS5?", "Only if that exact SKU is licensed or listed for PlayStation. Fanatec's official EU page says the CSL DD cannot be upgraded for PlayStation. Check the [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|platform page]] and the listing you are about to buy."),
+        ("Do you list a starter monitor?", "Yes. On 30 Nov 2026 we fetched a Philips 27M2N3200NF 27 inch 144 Hz monitor at £79.00, among others. A TV you already own is still enough to start."),
     ],
     related=[
         ("/racing/sim-racing-wheels-ps5-xbox-pc/", "PC vs console wheels", "Official notes and checked listing titles."),
@@ -163,7 +180,10 @@ BEGINNER_RACE_PAGE = dict(
 <h2>4. Measure the floor space</h2>
 <p>A wheel stand takes roughly 57 x 48 cm on its listing; a folding Playseat Challenge ActiFit unfolds to 136 x 54 cm. See the [[link:/racing/room-and-setup-guide/|room and set-up guide]] and [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]]. If you later add a direct drive base, check that the mount maker lists it as supported.</p>
 <h2>5. A screen can wait if you already have a TV</h2>
-<p>One television or monitor is enough to start. A triple-screen stand and VR are optional later. We have not listed monitors or headsets. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]] when you are ready.</p>
+<p>One television or monitor is enough to start. A TV you already own is enough for the first sessions. On 30 Nov 2026 we also fetched three 27 inch monitors, from [[price:philips-27m2n3200nf]] (Philips 27M2N3200NF, 1920 x 1080, 144 Hz) to [[price:asus-vg27aqml5a]] (ASUS TUF VG27AQML5A, 2560 x 1440, 300 Hz), and a PlayStation VR2 Horizon bundle at [[price:psvr2-horizon-bundle]]. Official PlayStation pages say PS VR2 needs a PS5 and is not for children under 12. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</p>
+<h2>6. When to step up the wheel or the cockpit</h2>
+<p>Stay on the first kit until the mount is solid and the platform is right. If you later want a direct drive base, compare official torque and what is in the box on [[link:/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/|CSL DD vs R5 vs G PRO]]. The Logitech G PRO kit we fetched on 30 Nov 2026 was £728.97 and usually dispatched within 3 to 7 months, with pedals sold separately, so it is a poor surprise add-on if you need the wheel soon.</p>
+<p>If the stand starts to move, look at a folding seat such as the Playseat Challenge ActiFit (official 136 x 54 x 96 cm) or a fixed cockpit such as the Next Level Racing F-GT. See [[link:/racing/next-level-racing-vs-playseat/|Next Level Racing vs Playseat]].</p>
 ''' + SRC_RACE)
 
 ROUND3_PAGES = [

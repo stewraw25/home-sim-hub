@@ -47,8 +47,20 @@ def esc(s):
 def sub_brand(s):
     return s.replace("[[SITE_NAME]]", NAME)
 
+def checked_on(p):
+    return p.get("checked") or CFG["price_checked"]
+
 def price_text(p):
-    return f"£{p['price']} when we checked on {CFG['price_checked']}. Prices change often, so check Amazon for the current price."
+    return f"£{p['price']} when we checked on {checked_on(p)}. Prices change often, so check Amazon for the current price."
+
+def og_path(path):
+    if path.startswith("/golf/"):
+        return "/og-golf.png"
+    if path.startswith("/racing/"):
+        return "/og-racing.png"
+    if path.startswith("/compare/"):
+        return "/og-compare.png"
+    return "/og.png"
 
 def product_card(slug):
     p = PRODUCTS[slug]
@@ -230,6 +242,9 @@ def budget_json():
         "enclosure": "Enclosures",
         "screen": "Impact screens",
         "projector": "Projectors",
+        "putting-mat": "Putting mats",
+        "monitor": "Monitors",
+        "vr": "VR headsets",
         "wheel": "Wheel bases and kits",
         "pedals": "Pedals",
         "cockpit": "Cockpits",
@@ -365,7 +380,7 @@ def layout(pg, body):
                 "author": {"@type": "Organization", "name": NAME, "url": full("/")},
                 "publisher": {"@type": "Organization", "name": NAME, "logo": {"@type": "ImageObject", "url": full("/logo.png")}},
                 "mainEntityOfPage": full(path),
-                "image": full("/og.png"),
+                "image": full(og_path(path)),
             }
         )
     if pg.get("faq"):
@@ -427,7 +442,7 @@ def layout(pg, body):
         updated_display = CFG["updated"]
     dated = (
         f'<p class="meta">Last updated <time datetime="{CFG["updated"]}">{updated_display}</time>. '
-        f'Amazon UK prices were checked on {CFG["price_checked"]} and can change. '
+        f'Amazon UK prices were checked on the date shown on each product card (site-wide check {CFG["price_checked"]}) and can change. '
         f"Researched from makers' published documents and Amazon UK listings. We have not tested these products.</p>"
         if path != "/404.html"
         else ""
@@ -491,7 +506,7 @@ def layout(pg, body):
 <meta property="og:type" content="{"article" if pg.get("type")=="article" else "website"}"><meta property="og:site_name" content="{esc(NAME)}">
 <meta property="og:title" content="{esc(raw_title)}"><meta property="og:description" content="{esc(desc)}">
 <meta name="theme-color" content="#07261a">
-<meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full("/og.png")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full(og_path(path))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}"><link rel="stylesheet" href="{u("/style.css")}">
 {ldjson}</head><body>
@@ -500,7 +515,7 @@ def layout(pg, body):
 {disc}{hero_html}
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
-<p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. Prices and availability were checked on {CFG["price_checked"]} and can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and Amazon UK listings and have not tested them ourselves.</p>
+<p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. The original site-wide Amazon UK price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and Amazon UK listings and have not tested them ourselves.</p>
 <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p></div></footer>
 {js_tag}</body></html>'''
 
@@ -569,7 +584,7 @@ def main():
         f"> {sub_brand(CFG['tagline'])}. Last updated {CFG['updated']}.",
         "",
         f"{NAME} publishes factual UK buying and room-sizing guides for home golf simulator bays and sim racing rigs. "
-        f"Every measurement and specification is cited from manufacturers' manuals, official UK product pages, and Amazon UK listings checked on {CFG['price_checked']}. "
+        f"Every measurement and specification is cited from manufacturers' manuals, official UK product pages, and Amazon UK listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
         "We do not test products hands-on and do not publish star ratings or review scores.",
         "",
         "## Key Pages",

@@ -32,6 +32,8 @@ SRC_PUTT = '''<h2>Sources</h2><ul class="sources">
 <li>Square Golf UK, Home Launch Monitor (full swing and putting): https://squaregolf.co.uk/products/square-golf-home-launch-monitor</li>
 <li>SkyTrak ST MAX user guide (putting modes and gimme distances): https://resources.skytrakgolf.com/hubfs/ST%20MAX%20USER%20GUIDE-100125.pdf</li>
 <li>SkyTrak knowledge base, 6.x Set Up Match Guide (putting settings): https://resources.skytrakgolf.com/6.x-set-up-match-guide</li>
+<li>SKLZ Accelerator Pro official product page (9 ft by 16.25 in, guides at 3, 5 and 7 ft): https://sklz.com/products/accelerator-pro-2687</li>
+<li>Amazon UK listings fetched 30 Nov 2026: SKLZ Accelerator Pro (B013BYCKDQ), Wellputt 4 m / 13 ft (B0789LW4WW), Me and My Golf Breaking Ball 11 ft (B0B75FDK6V).</li>
 </ul>'''
 
 SRC_GLOSS = '''<h2>Sources</h2><ul class="sources">
@@ -319,22 +321,23 @@ ELECTRICS_PAGE = dict(
 
 PUTTING_PAGE = dict(
     path="/golf/putting-at-home/",
-    direct_answer=("Can a home golf simulator also read putts?", "Some can, some finish the hole in software instead. Square Golf's official UK Home page lists full swing and putting on one platform. SkyTrak's official ST MAX user guide and match-setup guide include Auto Putt, Putt It Out, Manual Input, Auto Fixed and Auto Two Putt, with gimme distances of 0, 3, 5 or 10 ft in Putt It Out. We have not listed putting mats on this site, and we have not tested putting accuracy."),
+    direct_answer=("Can a home golf simulator also read putts?", "Some can, some finish the hole in software instead. Square Golf's official UK Home page lists full swing and putting on one platform. SkyTrak's official ST MAX user guide and match-setup guide include Auto Putt, Putt It Out, Manual Input, Auto Fixed and Auto Two Putt, with gimme distances of 0, 3, 5 or 10 ft in Putt It Out. On 30 Nov 2026 we fetched three Amazon UK putting mats (SKLZ Accelerator Pro at £44.99, Me and My Golf Breaking Ball 11 ft at £49.99, Wellputt 4 m at £104.30). We have not tested putting accuracy on any launch monitor or mat."),
     title="Putting at home and on a golf simulator (UK)",
     short="Putting at home",
     crumbs=GOLF,
     type="article",
-    description="How official golf simulator software handles putting, and how a home putting mat differs from a hitting mat, cited from Square Golf and SkyTrak documentation.",
+    description="How official golf simulator software handles putting, and three Amazon UK putting mats fetched on 30 Nov 2026, with sizes from official or listing figures.",
     faq=[
         ("Does every launch monitor read putts?", "No. Some units and some software modes add putts automatically or let you type in a score, instead of measuring a rolled ball. Check the maker's current documentation for the exact model you have."),
-        ("Do you sell or list putting mats?", "Not yet. The mats on this site are hitting mats and a strike strip, checked on Amazon UK on [[checked]]. A putting mat is a different product, and we have not recorded prices or sizes for one."),
+        ("Do you sell or list putting mats?", "Yes. On 30 Nov 2026 we fetched three Amazon UK putting mats, which are listed on this page. Hitting mats on this site remain a different product, checked on 24 Nov 2026. We have not tested roll speed or accuracy."),
+        ("How much floor length do the listed putting mats need?", "Official SKLZ Accelerator Pro dimensions are 9 feet by 16.25 inches, with guides at 3, 5 and 7 feet. The Wellputt listing is 4 m (13 ft) by 50 cm. The Me and My Golf Breaking Ball listing is 11 ft by 2.2 ft (3.4 m by 66 cm). Allow that length on a clear floor, and keep the mat out of the full-swing area."),
     ],
     related=[
         ("/golf/golf-hitting-mats/", "Hitting mats", "Stance mats and strike strips for full swings."),
         ("/golf/golf-simulator-software/", "Simulator software", "How course play and memberships are gated."),
         ("/golf/square-golf-vs-skytrak-st-max/", "Square Golf vs SkyTrak ST MAX", "Two indoor units whose official pages mention putting or putting modes."),
     ],
-    body='''<p class="lede">Putting at home is either a mat on the floor that you hole out on, or a software step at the end of a virtual hole. The two are easy to mix up. This page only quotes official software and product notes. We have not tested putting on any launch monitor, and we have not listed putting mats or roll-out greens on Amazon UK.</p>
+    body='''<p class="lede">Putting at home is either a mat on the floor that you hole out on, or a software step at the end of a virtual hole. The two are easy to mix up. This page only quotes official software and product notes. We have not tested putting on any launch monitor or mat. The three putting mats below were fetched from Amazon UK on 30 Nov 2026.</p>
 <h2>What official simulator software says</h2>
 <p>SkyTrak's ST MAX user guide and its 6.x match-setup guide list these putting options for course play:</p>
 <ul>
@@ -346,7 +349,21 @@ PUTTING_PAGE = dict(
 <p>Square Golf's official UK Home Launch Monitor page says you can practise with the driver through to the putter on one platform, under a "Full Swing &amp; Putting" heading. It does not, on that page, list gimme distances. Check the Square Golf app or manual for the current putting modes.</p>
 <p>For other brands, including Garmin, we have not quoted putting rules here because we did not have a stable official page to cite in this build. Use the maker's current support documentation.</p>
 <h2>Putting mats versus hitting mats</h2>
-<p>A [[link:/golf/golf-hitting-mats/|hitting mat]] is built for iron and wood strikes and to protect a floor or lawn. A putting mat is a different surface, usually longer and smoother, meant for a rolling ball. We have not checked putting-mat listings, so we do not quote sizes or prices. If you add one beside a simulator, allow floor length for the putt and keep it out of the full-swing area.</p>
+<p>A [[link:/golf/golf-hitting-mats/|hitting mat]] is built for iron and wood strikes and to protect a floor or lawn. A putting mat is a different surface, usually longer and smoother, meant for a rolling ball. If you add one beside a simulator, allow floor length for the putt and keep it out of the full-swing area.</p>
+<h2>Putting mats we fetched on 30 Nov 2026</h2>
+<p>Only the three Amazon UK listings below were fetched. Sizes come from the official SKLZ page or from the listing details we recorded. Prices change, and availability on the day included a Wellputt mat in stock, an SKLZ mat in stock (sold from abroad), and only two Me and My Golf mats left.</p>
+<div class="tbl"><table>
+<thead><tr><th>Mat</th><th>Listed or official length</th><th>What the source says</th><th>Price on 30 Nov 2026</th></tr></thead>
+<tbody>
+<tr><td>[[buy:sklz-accelerator-pro|SKLZ Accelerator Pro]]</td><td>Official SKLZ page: 9 feet by 16.25 inches</td><td>Alignment guides at 3, 5 and 7 feet, and a ball return. Amazon size fields on the same listing conflicted, so we cite the official page. The listing also says this is an international product sold from abroad.</td><td>[[price:sklz-accelerator-pro]]</td></tr>
+<tr><td>[[buy:me-and-my-golf-breaking-ball|Me and My Golf Breaking Ball (11 ft)]]</td><td>Listing: 11 ft x 2.2 ft (3.4 m x 66 cm)</td><td>Includes three weight-biased breaking balls (slight, medium, heavy) and a carry bag. The listing describes the roll as around 11 on a stimpmeter, depending on the surface below; that is the maker's wording, not a figure we measured.</td><td>[[price:me-and-my-golf-breaking-ball]]</td></tr>
+<tr><td>[[buy:wellputt-4m|Wellputt 4 m / 13 ft]]</td><td>Listing: 400 cm x 50 cm</td><td>The listing describes two roll directions for accuracy and distance work, a training book and app exercises, and a lifetime warranty. It also says the mat is made in France.</td><td>[[price:wellputt-4m]]</td></tr>
+</tbody>
+</table></div>
+[[p:sklz-accelerator-pro]][[p:me-and-my-golf-breaking-ball]][[p:wellputt-4m]]
+<h2>Planning the floor</h2>
+<p>The Wellputt listing is 4 m long, which is more than many UK hallways can spare in a straight line. The SKLZ official length is 9 feet, and the Me and My Golf listing is 11 feet. Measure a clear, level path first, including space to stand at one end. A putting mat is not a substitute for a hitting mat, and it should stay out of the area where a full swing or a rebounding ball could hit someone.</p>
+<p>Software putting on a simulator (Auto Putt, Putt It Out, or manual input) is a different activity from holing out on a floor mat. You can use both; one does not replace the other unless you choose a software mode that finishes the hole for you.</p>
 ''' + SRC_PUTT)
 
 GLOSSARY_PAGE = dict(
@@ -415,6 +432,10 @@ SRC_SCREENS = '''<h2>Sources</h2><ul class="sources">
 <li>Next Level Racing, Elite Freestanding Triple Monitor Stand (NLR-E036) support page: https://support.nextlevelracing.com/hc/en-us/articles/13069802702351-Elite-Free-Standing-Triple-Monitor-Stand-Black-Edition-NLR-E036</li>
 <li>Next Level Racing F-GT support page (cockpit compatibility notes): https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
 <li>Amazon UK listings checked on [[checked]] (Next Level Racing F-GT monitor stand and Elite triple monitor stand).</li>
+
+<li>PlayStation VR2 official UK tech specs: https://www.playstation.com/en-gb/ps-vr2/ps-vr2-tech-specs/</li>
+<li>PlayStation VR2 official UK product page (PS5 required, not PS4, age 12+): https://www.playstation.com/en-gb/ps-vr2/</li>
+<li>Amazon UK listings fetched 30 Nov 2026: Philips 27M2N3200NF (B0F9YNCCH8), ASUS TUF VG279QE5A (B0F8NQZ4B4), ASUS TUF VG27AQML5A (B0F9Z1D5S3), PlayStation VR2 Horizon Call of the Mountain bundle (B0C2Q2V5ZR).</li>
 </ul>'''
 
 WHEELS_BUDGET_PAGE = dict(
@@ -521,6 +542,7 @@ COMPAT_PAGE = dict(
 <tr><td>[[buy:fanatec-csl-dd|Fanatec CSL DD]]</td><td>PC</td><td>Official EU CSL DD QR2 page: compatible with PC when used with a Fanatec steering wheel; compatible with Xbox One and Xbox Series X|S when used with a Fanatec Xbox-licensed steering wheel (we have not listed one); not compatible with any PlayStation console and cannot be upgraded for PlayStation</td></tr>
 <tr><td>[[buy:moza-r5-bundle|MOZA R5 bundle]]</td><td>Platform not clear on the title we recorded</td><td>Official wheel-base FAQ: most MOZA bases and wheels are officially supported only on Windows PCs and cannot be used directly on PS4, PS5, or Xbox. PlayStation is not supported. A separate Xbox-licensed R3 bundle and ESX wheel are described; those are not the R5 bundle listed here</td></tr>
 <tr><td>[[buy:logitech-rs50|Logitech G RS50]]</td><td>PS5/PC</td><td>Official RS50 System page describes a direct drive system and discusses multi-platform use. The Amazon UK kit we checked is titled PS5/PC; confirm the SKU if you need Xbox support</td></tr>
+<tr><td>[[buy:logitech-g-pro-wheel|Logitech G PRO Racing Wheel]]</td><td>PS5/PC (listing bullets also mention PS4)</td><td>Fetched 30 Nov 2026, model 941-000178, [[price:logitech-g-pro-wheel]], usually dispatched within 3 to 7 months. Official Logitech G pages describe the PRO family as 11 Nm direct drive with TRUEFORCE and mention PC, PlayStation or Xbox as a family; do not assume this Amazon SKU covers Xbox. Official pages say pedals are sold separately</td></tr>
 <tr><td>[[buy:fanatec-gt-dd-pro|Fanatec Gran Turismo DD Pro]]</td><td>PC, PS5, PS4; "Officially Licensed PlayStation"</td><td>We are citing the checked listing title for platforms. Check Fanatec's current official bundle page for the exact SKU before you buy</td></tr>
 </tbody>
 </table></div>
@@ -529,35 +551,49 @@ COMPAT_PAGE = dict(
 
 SCREENS_PAGE = dict(
     path="/racing/monitors-triple-screens-vr/",
-    direct_answer=("Should a sim racing rig use one monitor, three screens or VR?", "A single TV or monitor is the usual starting point and needs only a stand or a desk. A triple-screen stand holds three displays for a wider view; the Next Level Racing Elite freestanding stand we checked is listed, and on Next Level Racing's official support page, for three screens from 21 to 43 inches with VESA patterns from 75 x 75 mm up to 200 x 200 mm. VR is a headset instead of, or as well as, a monitor. We have not listed headsets or checked headset prices, so check the game and headset makers' current support lists."),
+    direct_answer=("Should a sim racing rig use one monitor, three screens or VR?", "A single TV or monitor is the usual starting point and needs only a stand or a desk. A triple-screen stand holds three displays for a wider view; the Next Level Racing Elite freestanding stand we checked is listed, and on Next Level Racing's official support page, for three screens from 21 to 43 inches with VESA patterns from 75 x 75 mm up to 200 x 200 mm. VR is a headset instead of, or as well as, a monitor. On 30 Nov 2026 we fetched three 27 inch Amazon UK monitors (Philips 27M2N3200NF at £79.00, ASUS TUF VG279QE5A at £98.99, ASUS TUF VG27AQML5A at £229.00) and a PlayStation VR2 Horizon Call of the Mountain bundle at £543.99. Check the game and headset makers' current support lists, and note that official PlayStation pages say PS VR2 needs a PS5 and is not for children under 12."),
     title="Sim racing monitors, triple screens and VR (UK)",
     short="Monitors, triples and VR",
     crumbs=RACE,
     type="article",
-    description="Single monitors, official Next Level Racing triple-stand sizes, and VR as a display option for a UK sim racing rig, with no invented headset products.",
+    description="27 inch Amazon UK monitors and a PlayStation VR2 bundle fetched 30 Nov 2026, plus official Next Level Racing triple-stand sizes.",
     faq=[
         ("What size screens does the Next Level Racing Elite triple stand take?", "Next Level Racing's official support page for the Elite Freestanding Triple Monitor Stand (NLR-E036) states three monitors from 21 to 43 inches, with VESA mounts covering 75 x 75, 100 x 100, 150 x 150, 200 x 100, 100 x 200 and 200 x 200 mm. The Amazon UK listing we checked on [[checked]] was £349.99."),
-        ("Do you list VR headsets?", "No. This site has not recorded headset models or prices. If you want to race in VR, check the current support lists from the game and from the headset maker, and still plan a wheel mount as you would for a monitor."),
-        ("Does a triple stand include the screens?", "No. The Next Level Racing Elite stand we listed is a stand only. You still buy compatible monitors separately. We have not listed monitors on this site."),
+        ("Do you list VR headsets?", "Yes. On 30 Nov 2026 we fetched the PlayStation VR2 Horizon Call of the Mountain bundle at £543.99 (only one left in stock that day). Official PlayStation pages: OLED display, 2000 x 2040 per eye, 90 or 120 Hz, about 110 degree field of view, PS5 required, not compatible with PS4, not for children under 12. We also opened a Meta Quest 3 128GB Amazon UK page, but it had no reliable featured price, so we have not listed it."),
+        ("Does a triple stand include the screens?", "No. The Next Level Racing Elite stand we listed is a stand only. On 30 Nov 2026 we fetched three 27 inch monitors, which sit in the official 21 to 43 inch size range for that stand. Confirm VESA holes and that your PC can run the resolution you want."),
+        ("What refresh rates did the listed 27 inch monitors have?", "The Philips 27M2N3200NF listing is 144 Hz at 1920 x 1080. The ASUS TUF VG279QE5A listing title states overclock to 146 Hz at 1920 x 1080. The ASUS TUF VG27AQML5A listing is 300 Hz at 2560 x 1440, with HDMI 2.1. These are listing figures, not measurements from us."),
     ],
     related=[
         ("/racing/cockpits-and-rigs/", "Cockpits and stands", "Frames, seats and the two checked monitor stands."),
         ("/racing/room-and-setup-guide/", "Room and set-up guide", "Floor space for the cockpit before you add screens."),
         ("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Whether your mount can also take a monitor stand."),
     ],
-    body='''<p class="lede">The wheel and pedals still need a picture in front of them. That can be one screen, three screens on a dedicated stand, or a VR headset. We list two Next Level Racing stands on Amazon UK. We have not listed monitors or VR headsets, and we have not tested field of view or performance.</p>
+    body='''<p class="lede">The wheel and pedals still need a picture in front of them. That can be one screen, three screens on a dedicated stand, or a VR headset. We list two Next Level Racing stands (prices checked 24 Nov 2026) and, as of 30 Nov 2026, three 27 inch monitors and one PlayStation VR2 bundle. We have not tested field of view, brightness or frame rates.</p>
 <h2>One TV or monitor</h2>
 <p>A single screen on a desk, a wall, or a cockpit-mounted stand is the simplest layout. The [[buy:nlr-f-gt-monitor-stand|Next Level Racing F-GT monitor stand]] is listed as compatible with the Next Level Racing F-GT cockpit (Amazon UK price [[price:nlr-f-gt-monitor-stand]] on [[checked]]). We have not recorded a maximum screen size for that stand on an official page, so check Next Level Racing's current support notes for the screen you want to fit.</p>
+<h2>27 inch monitors fetched on 30 Nov 2026</h2>
+<p>These three listings are 27 inch, 16:9 displays that fall inside the 21 to 43 inch range Next Level Racing publishes for the Elite triple stand. A single screen on a desk or the F-GT monitor stand does not have to be 27 inches; we listed these because we fetched their public Amazon UK pages.</p>
+<div class="tbl"><table>
+<thead><tr><th>Monitor</th><th>Listing resolution and refresh</th><th>Other listing notes</th><th>Price on 30 Nov 2026</th></tr></thead>
+<tbody>
+<tr><td>[[buy:philips-27m2n3200nf|Philips 27M2N3200NF]]</td><td>1920 x 1080, 144 Hz, IPS, 1 ms MPRT</td><td>HDMI and DisplayPort; listing also states Adaptive Sync (FreeSync and G-Sync compatible) and a 3 year manufacturer warranty. In stock when checked.</td><td>[[price:philips-27m2n3200nf]]</td></tr>
+<tr><td>[[buy:asus-vg279qe5a|ASUS TUF VG279QE5A]]</td><td>1920 x 1080, overclock to 146 Hz (listing title), IPS, 1 ms MPRT</td><td>HDMI and DisplayPort; listing states ELMB Sync and FreeSync. In stock when checked.</td><td>[[price:asus-vg279qe5a]]</td></tr>
+<tr><td>[[buy:asus-vg27aqml5a|ASUS TUF VG27AQML5A]]</td><td>2560 x 1440, 300 Hz, 0.3 ms (min, listing)</td><td>Listing states HDMI 2.1, DisplayHDR 400, 95% DCI-P3, AMD FreeSync (higher listed tier) and G-SYNC compatible. In stock when checked. Higher resolution and refresh usually need a stronger graphics card; we do not publish suggested specifications.</td><td>[[price:asus-vg27aqml5a]]</td></tr>
+</tbody>
+</table></div>
+[[p:philips-27m2n3200nf]][[p:asus-vg279qe5a]][[p:asus-vg27aqml5a]]
 <h2>Triple screens</h2>
 <p>A triple stand holds three monitors side by side. The [[buy:nlr-elite-triple-stand|Next Level Racing Elite triple monitor stand]] (Amazon UK [[price:nlr-elite-triple-stand]] on [[checked]], model NLR-E036) is described on Next Level Racing's official support page as a freestanding stand for three monitors from 21 to 43 inches. Official VESA patterns listed there are 75 x 75, 100 x 100, 150 x 150, 200 x 100, 100 x 200 and 200 x 200 mm. The stand does not include the screens. Confirm desk or floor space, and that your PC can run the resolution you want; we do not publish suggested graphics-card specifications.</p>
 [[p:nlr-f-gt-monitor-stand]][[p:nlr-elite-triple-stand]]
 <h2>VR</h2>
-<p>Some racing games can display the cockpit in a VR headset instead of on a monitor. We have not listed headsets, compared models, or checked prices, so this is only a planning note:</p>
+<p>Some racing games can display the cockpit in a VR headset instead of on a monitor. On 30 Nov 2026 we fetched one Amazon UK headset bundle, the [[buy:psvr2-horizon-bundle|PlayStation VR2 Horizon Call of the Mountain bundle]], at [[price:psvr2-horizon-bundle]], with only one left in stock. Official PlayStation UK tech specs list an OLED display, 2000 x 2040 per eye, 90 Hz or 120 Hz, and a field of view of approximately 110 degrees. Official product pages also say a PlayStation 5 is required and sold separately, PlayStation VR2 is not compatible with PlayStation 4, original PS VR games are not compatible, and the headset is not for use by children under age 12.</p>
+<p>We also opened the Amazon UK page for Meta Quest 3 128GB (ASIN B0C7VRQ29K) on the same day. It did not show a reliable featured price or availability, so we have not listed that headset.</p>
 <ul>
-<li>Support varies by game and by headset. Use the official lists from those makers.</li>
+<li>Support varies by game and by headset. Use the official lists from those makers. A PlayStation VR2 headset follows PlayStation game lists; a PC headset follows each game's PC VR list, including any official PC adapter notes.</li>
 <li>A headset does not replace a wheel, pedals or a solid mount.</li>
 <li>You may still want a monitor for menus, pit apps or non-VR games.</li>
 </ul>
+[[p:psvr2-horizon-bundle]]
 <p>Platform notes for the wheels themselves are on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC vs console wheels]].</p>
 ''' + SRC_SCREENS)
 
@@ -595,7 +631,7 @@ RACE_GLOSS_PAGE = dict(
 <tr><td>Boost kit</td><td>On Fanatec's official CSL DD page, the optional Boost Kit 180 is a higher-capacity power supply that unlocks 8 Nm peak torque, up from 5 Nm.</td></tr>
 <tr><td>VESA</td><td>The mounting-hole pattern on the back of a monitor, in millimetres. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]] for the patterns Next Level Racing lists on the Elite triple stand.</td></tr>
 <tr><td>Triple screen</td><td>Three monitors side by side on a stand, used to widen the view. The stand we list does not include the monitors.</td></tr>
-<tr><td>VR</td><td>A headset display used by some racing games. We have not listed headsets on this site.</td></tr>
+<tr><td>VR</td><td>A headset display used by some racing games. The PlayStation VR2 Horizon bundle we fetched on 30 Nov 2026 is listed on the monitors and VR page, with official PlayStation tech specs.</td></tr>
 </tbody>
 </table></div>
 ''' + SRC_WHEELS + SRC_SCREENS)
@@ -623,7 +659,7 @@ GOLF_FAQ_PAGE = dict(
         ("Where do the Square Golf indoor unit and SkyTrak ST MAX sit?", "Both sit beside the ball and are listed for indoor use. Square Golf's official UK Home page places the 15 x 15 cm hitting-area centre 42 cm in front and 23 cm to the right of the monitor. SkyTrak's ST MAX page says it sits beside the ball, with a 4 x 4 in hitting zone, but does not publish a side-distance figure on that page."),
         ("Do all launch monitors need a subscription?", "No. Shot Scope LM1 uses the free Shot Scope app with no subscription. Square Golf's official FAQ says there is no monthly or annual subscription for basic practice, including the driving range, with course simulation on a credit system. Other units, such as the Garmin R10 and R50, require an active subscription for virtual course play. Always check the maker's current terms."),
         ("What is smash factor?", "Smash factor is ball speed divided by club-head speed. SkyTrak's official ST MAX data list includes smash factor. It is a measure of how efficiently club speed is transferred to the ball, not a score we have tested."),
-        ("Can a home golf simulator also read putts?", "Some can, some finish the hole in software instead. Square Golf's official UK Home page lists full swing and putting on one platform. SkyTrak's official ST MAX guides include Auto Putt, Putt It Out, Manual Input, Auto Fixed and Auto Two Putt, with gimme distances of 0, 3, 5 or 10 ft in Putt It Out. We have not listed putting mats or tested putting accuracy."),
+        ("Can a home golf simulator also read putts?", "Some can, some finish the hole in software instead. Square Golf's official UK Home page lists full swing and putting on one platform. SkyTrak's official ST MAX guides include Auto Putt, Putt It Out, Manual Input, Auto Fixed and Auto Two Putt, with gimme distances of 0, 3, 5 or 10 ft in Putt It Out. On 30 Nov 2026 we fetched three Amazon UK putting mats, listed on the putting-at-home page. We have not tested putting accuracy."),
         ("Do you need a registered electrician for a garage golf simulator?", "If you only plug into an existing, sound socket, you may not need new wiring. If you need more sockets, a new circuit, or a supply to a garage or garden room, Electrical Safety First recommends a registered electrician who works to BS 7671 and can issue a safety certificate. Do not daisy-chain extension leads."),
         ("What safety checks does a home bay need?", "Leave the maker's stated gap behind the net or impact screen (we also flag at least 30 cm), pad enclosure frames as Garmin's manuals ask, and keep cars, windows and anything fragile out of the hitting area. Camera units often need little or no direct sunlight. We have not measured noise."),
         ("How do you work out projector distance from an impact screen?", "Multiply the image width by the official throw ratio. For a 2.4 m wide 16:9 image, BenQ TH671ST and AH700ST (0.69 to 0.83) sit about 1.66 to 1.99 m from the screen, and the Optoma GT1080HDR (0.49:1 fixed) sits around 1.18 m away."),
@@ -660,7 +696,7 @@ RACING_FAQ_PAGE = dict(
         ("What did example UK sim racing set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked that day: a Grefinity stand and Logitech G923 came to £249.98; a Playseat Challenge ActiFit and G923 came to £341.54; a Next Level Racing GTLite Pro and MOZA R5 bundle came to £637.98; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 came to £1,069.78. Totals exclude a PC or console, games, a screen and delivery."),
         ("How much floor space does a home sim racing set-up need?", "A wheel stand takes roughly 57 x 48 cm, a folding Playseat Challenge ActiFit unfolds to 136 x 54 cm (9 kg), and a Next Level Racing F-GT cockpit measures 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode, from makers' and listing dimensions."),
         ("What size screens does the Next Level Racing Elite triple stand take?", "Next Level Racing's official support page for the Elite Freestanding Triple Monitor Stand (NLR-E036) states three monitors from 21 to 43 inches, with VESA mounts from 75 x 75 mm to 200 x 200 mm. The Amazon UK listing we checked on 24 Nov 2026 was £349.99. The stand does not include the screens."),
-        ("Do you list VR headsets?", "No. This site has not recorded headset models or prices. If you want to race in VR, check the current support lists from the game and the headset maker, and still plan a wheel mount."),
+        ("Do you list VR headsets?", "Yes. On 30 Nov 2026 we fetched a PlayStation VR2 Horizon Call of the Mountain bundle at £543.99. Official PlayStation pages require a PS5, and the headset is not for children under 12. See the monitors, triples and VR page."),
         ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. The Fanatec CSL Elite Pedals V2 listing we recorded on 24 Nov 2026 describes a load cell brake with up to 90 kg measured foot force on the pedal plate."),
     ],
     related=[

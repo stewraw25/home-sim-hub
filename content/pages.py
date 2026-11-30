@@ -33,6 +33,11 @@ _mod_r3 = importlib.util.module_from_spec(_spec_r3)
 _spec_r3.loader.exec_module(_mod_r3)
 ROUND3_PAGES = _mod_r3.ROUND3_PAGES
 
+_spec_r4 = importlib.util.spec_from_file_location("pages_round4", os.path.join(_dir, "pages_round4.py"))
+_mod_r4 = importlib.util.module_from_spec(_spec_r4)
+_spec_r4.loader.exec_module(_mod_r4)
+ROUND4_PAGES = _mod_r4.ROUND4_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -52,7 +57,7 @@ PAGES = [
 # ---------------- HOME ----------------
 dict(
     path="/",
-    direct_answer=("What does [[SITE_NAME]] cover?", "[[SITE_NAME]] compares 8 home golf launch monitor brands, UK room size requirements (2.74 m to 3.05 m+ ceilings), golf nets, mats, projectors and sim racing rigs using makers' manuals and 37 Amazon UK listings checked on [[checked]]."),
+    direct_answer=("What does [[SITE_NAME]] cover?", "[[SITE_NAME]] compares 8 home golf launch monitor brands, UK room size requirements (2.74 m to 3.05 m+ ceilings), golf nets, mats, projectors and sim racing rigs using makers' manuals and 46 Amazon UK listings (37 checked on [[checked]], plus 9 added on 30 Nov 2026)."),
     title="[[SITE_NAME]]: UK Home Golf Bays, Brand Hub & Sim Racing",
     short="Home",
     description="UK guides to home golf simulators and sim racing rigs: compare 8 launch monitor brands, check room sizes from makers' manuals, and compare Amazon UK gear.",
@@ -105,6 +110,7 @@ dict(
 <a class="card tile" href="[[BP]]/golf/room-size-guide/"><div><h3>How much room do you need for a golf simulator?</h3><p>Metre and foot clearances for ceilings, swing width, radar depth behind the ball and camera units beside the tee.</p></div><span class="tile-cta">Check room sizes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garage-golf-simulator/"><div><h3>Setting up a golf simulator in a UK garage</h3><p>Step-by-step check for garage door tracks, launch monitor placement, padded enclosures and short-throw projectors.</p></div><span class="tile-cta">Read garage guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-r50-vs-skytrak-st-max/"><div><h3>Garmin Approach R50 vs SkyTrak ST MAX</h3><p>Camera launch monitors beside the ball compared on price, screen, software terms and footprint.</p></div><span class="tile-cta">Compare both models &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/bushnell-lpi-vs-garmin-r50/"><div><h3>Bushnell LPi vs Garmin Approach R50</h3><p>Two indoor camera units compared from official pages, with prices dated 24 and 30 Nov 2026.</p></div><span class="tile-cta">Compare both models &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Sim racing room and set-up guide</h3><p>Exact footprints from Playseat, Next Level Racing and wheel stand listings.</p></div><span class="tile-cta">Check rig footprints &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-ceiling-height/"><div><h3>Golf simulator ceiling height</h3><p>Measure from the hitting mat to the lowest garage door track or beam, using SkyTrak and Rapsodo figures.</p></div><span class="tile-cta">Check ceiling height &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-golf-simulator-builds/"><div><h3>Budget golf simulator builds</h3><p>Example UK hardware baskets from a garden net to a garage bay, summed from dated Amazon prices.</p></div><span class="tile-cta">See price-band baskets &rarr;</span></a>
@@ -127,7 +133,7 @@ dict(
         lede="Whether you want a garden net and mat or a full indoor bay with an impact screen and projector, start with the room dimensions and choose hardware that fits.",
         cta_primary=("Compare golf brands", "/compare/"),
         cta_secondary=("Room size guide", "/golf/room-size-guide/"),
-        stats=[("20", "Amazon UK golf items checked"), ("7", "launch monitors"), ("6", "nets & enclosures")],
+        stats=[("24", "Amazon UK golf items checked"), ("8", "launch monitors"), ("6", "nets & enclosures")],
         svg="bay-hero",
     ),
     related=[
@@ -183,7 +189,7 @@ dict(
 # ---------------- LAUNCH MONITORS HUB ----------------
 dict(
     path="/golf/launch-monitors/",
-    direct_answer=("What launch monitors are listed on Amazon UK?", "Checked Amazon UK models run from £179.00 (Shot Scope LM1) and £377.39–£399.00 (Garmin Approach R10, Rapsodo MLM2PRO) up to £649.00–£1,699.00 (Square Golf, SkyTrak ST MAX) and £4,299.00 (Garmin Approach R50 with built-in 10 inch touchscreen)."),
+    direct_answer=("What launch monitors are listed on Amazon UK?", "Checked Amazon UK models run from £179.00 (Shot Scope LM1) and £377.39–£399.00 (Garmin Approach R10, Rapsodo MLM2PRO) up to £649.00–£1,699.00 (Square Golf, SkyTrak ST MAX) and £4,299.00 (Garmin Approach R50 with built-in 10 inch touchscreen). A later check on 30 Nov 2026 added the Bushnell Golf LPi Circle B Edition at £1,285.90."),
     title="Golf launch monitors on Amazon UK",
     short="Launch monitors",
     crumbs=GOLF,
@@ -197,6 +203,7 @@ dict(
         ("Square Golf Omni", "/golf/launch-monitors/#square-golf-omni"),
         ("SkyTrak ST MAX", "/golf/launch-monitors/#skytrak-st-max"),
         ("Garmin Approach R50", "/golf/launch-monitors/#garmin-approach-r50"),
+        ("Bushnell Golf LPi Circle B Edition", "/golf/launch-monitors/#bushnell-lpi"),
     ],
     faq=[
         ("Where does a radar launch monitor sit compared with a camera unit?", "Radar units such as the Garmin R10, Rapsodo MLM2PRO and Shot Scope LM1 sit 1.4 to 2.6 m behind the ball. Camera units such as the Garmin R50, SkyTrak ST MAX and Square Golf Omni sit beside the ball."),
@@ -208,6 +215,7 @@ dict(
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Focused look at entry-level units."),
         ("/golf/garmin-r10-vs-rapsodo-mlm2pro/", "Garmin R10 vs Rapsodo MLM2PRO", "Two behind-the-ball units compared on placement and software."),
         ("/golf/square-golf-vs-skytrak-st-max/", "Square Golf vs SkyTrak ST MAX", "Two beside-the-ball indoor units, from official placement figures."),
+        ("/golf/bushnell-lpi-vs-garmin-r50/", "Bushnell LPi vs Garmin R50", "Indoor camera units compared from official pages and dated prices."),
         ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Smash factor, carry, spin and other official data terms."),
     ],
     body='''<p class="lede">A launch monitor measures what happens when you hit the ball, such as ball speed and launch angle. Many also link to simulator software so you can play virtual courses.</p>
@@ -216,7 +224,7 @@ dict(
 <p>Where a launch monitor sits decides how much room it needs.</p>
 <ul>
 <li>Radar units such as the Garmin Approach R10, Rapsodo MLM2PRO and Shot Scope LM1 sit on the floor behind the golfer. Garmin's R10 manual says to place it 1.8 to 2.4 m (6 to 8 ft) behind the tee. Rapsodo says 6.5 to 8.5 ft behind the ball for the MLM2PRO. Shot Scope's UK spec puts the LM1 around 1.4 to 1.5 m (55 in) behind the ball.</li>
-<li>Camera units such as the Garmin Approach R50, SkyTrak ST MAX and Square Golf Omni sit beside the ball. Garmin's R50 manual says about 0.5 m (1.5 ft) to the side of the tee, facing it.</li>
+<li>Camera units such as the Garmin Approach R50, SkyTrak ST MAX, Square Golf Omni and the Bushnell LPi sit in an indoor bay. Garmin's R50 manual says about 0.5 m (1.5 ft) to the side of the tee, facing it. Official Bushnell LPi pages list a 7 x 10 inch hitting zone.</li>
 </ul>
 <p>See the [[link:/golf/room-size-guide/|room size guide]] for each maker's figures, or open the [[link:/compare/|brand comparison hub]] to include Uneekor, FlightScope and Bushnell/Foresight.</p>
 <h2>Launch monitors listed on Amazon UK</h2>
@@ -227,10 +235,11 @@ dict(
 <tr><td>[[buy:square-golf-indoor|Square Golf indoor launch monitor]]</td><td>[[price:square-golf-indoor]]</td><td>Beside the ball (check maker guide)</td></tr>
 <tr><td>[[buy:square-golf-omni|Square Golf Omni]]</td><td>[[price:square-golf-omni]]</td><td>Beside the golfer, about 14 to 20 in from the tee (retailer figure)</td></tr>
 <tr><td>[[buy:skytrak-st-max|SkyTrak ST MAX]]</td><td>[[price:skytrak-st-max]]</td><td>Beside the ball</td></tr>
-<tr><td>[[buy:garmin-approach-r50|Garmin Approach R50]]</td><td>[[price:garmin-approach-r50]]</td><td>About 0.5 m to the side of the tee</td></tr>
+<tr><td>[[buy:garmin-approach-r50|Garmin Approach R50]]</td><td>[[price:garmin-approach-r50]] (24 Nov 2026)</td><td>About 0.5 m to the side of the tee</td></tr>
+<tr><td>[[buy:bushnell-lpi|Bushnell Golf LPi Circle B Edition]]</td><td>[[price:bushnell-lpi]] (30 Nov 2026)</td><td>Official page lists a 7 x 10 inch hitting zone; no side-distance figure on that page</td></tr>
 </tbody></table></div>
-<p class="small">Prices are as checked on [[checked]] and change often. Check Amazon for the current price.</p>
-[[p:garmin-approach-r10]][[p:rapsodo-mlm2pro]][[p:shot-scope-lm1]][[p:square-golf-indoor]][[p:square-golf-omni]][[p:skytrak-st-max]][[p:garmin-approach-r50]]
+<p class="small">Most prices were checked on [[checked]]. The Bushnell LPi was fetched on 30 Nov 2026. Prices change often. Check Amazon for the current price.</p>
+[[p:garmin-approach-r10]][[p:rapsodo-mlm2pro]][[p:shot-scope-lm1]][[p:square-golf-indoor]][[p:square-golf-omni]][[p:skytrak-st-max]][[p:garmin-approach-r50]][[p:bushnell-lpi]]
 <h2>Subscriptions</h2>
 <p>Some features need a paid subscription. For example, the Amazon listings for the Garmin R10 and R50 say virtual rounds need an active Garmin Golf membership or subscription. By contrast, Shot Scope states its LM1 mobile app is free with no subscription. Check each maker's current terms before you buy, or see the [[link:/golf/golf-simulator-software/|software and subscriptions guide]] and the [[link:/golf/garmin-r10-vs-rapsodo-mlm2pro/|Garmin R10 vs Rapsodo MLM2PRO]] comparison.</p>
 ''' + SRC_GOLF),
@@ -480,6 +489,8 @@ dict(
     faq=[
         ("Can I start with a launch monitor and net, then add a screen later?", "Yes. Many golfers start with a launch monitor, hitting mat and practice net using a phone or tablet, then add an impact screen, enclosure and short-throw projector later."),
         ("Do launch monitors include simulator courses?", "Some include trial or bundled driving range features, while full virtual course play often requires an active brand subscription or third-party simulator software."),
+        ("Does a built-in screen make the R50 a full simulator bay?", "No. The Garmin R50 listing describes a built-in 10 inch touchscreen, which can show data and, with a subscription, virtual rounds on that screen. A projected garage bay still needs an enclosure, an impact screen and a projector or a separate large display."),
+        ("Where does the Bushnell LPi sit on this split?", "Official Bushnell LPi pages describe an indoor camera unit with no on-unit display, built for simulation with Foresight Premier software. A gaming PC and a software membership are not included in the hardware. We fetched the Amazon UK listing on 30 Nov 2026; see the LPi vs R50 page."),
     ],
     related=[
         ("/compare/", "Compare launch monitor brands", "See subscription policies and bundled software by brand."),
@@ -499,6 +510,16 @@ dict(
 </tbody></table></div>
 <h2>Which to start with</h2>
 <p>You can start with a launch monitor, a net and a mat, and add a screen and projector later. If you plan to build a bay, check the [[link:/golf/room-size-guide/|room size guide]] first, then the [[link:/golf/simulators/|simulator bay parts]].</p>
+<h2>What "simulator" on a product page often means</h2>
+<p>Makers sometimes use the word simulator for an app that shows a driving range or a short course on a phone or on the unit's own screen. That is not the same as a garage bay with an impact screen and a projector. The Rapsodo MLM2PRO listing calls the unit a mobile launch monitor and golf simulator; you still need space, a net or screen, and you should read the current software terms. The Garmin Approach R50 listing includes a 10 inch touchscreen and says virtual rounds need a subscription. The Bushnell LPi official pages describe indoor simulation with Foresight Premier software, a required membership for data, and a gaming PC that is not included.</p>
+<h2>Room and software checks that sit between the two</h2>
+<ul>
+<li>Radar units need depth behind the golfer; camera units sit beside the ball. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</li>
+<li>Course play is often a paid plan on top of the hardware. See [[link:/golf/golf-simulator-software/|software and subscriptions]].</li>
+<li>A putting mode in software (for example SkyTrak Auto Putt or Putt It Out) is not the same as a floor putting mat. Mats we fetched on 30 Nov 2026 are on [[link:/golf/putting-at-home/|putting at home]].</li>
+<li>A projector is only needed if you want a large projected image. We did not add new projector listings in the 30 Nov 2026 fetch; the three short-throw models already on this site remain the ones we have checked.</li>
+</ul>
+<p>If you are starting out, [[link:/golf/golf-simulator-for-beginners/|golf simulator for beginners]] sets out a first mat-and-net path, then a later projected bay.</p>
 ''' + SRC_GOLF),
 
 # ---------------- GUIDE: UNDER 1000 ----------------
@@ -693,7 +714,7 @@ dict(
         lede="From a folding seat that tucks into a corner to an aluminium profile rig with direct drive force feedback, compare footprints and Amazon UK hardware.",
         cta_primary=("Room & set-up guide", "/racing/room-and-setup-guide/"),
         cta_secondary=("Direct drive wheels", "/racing/direct-drive-wheels/"),
-        stats=[("17", "Amazon UK racing items checked"), ("~136x54 cm", "folding seat footprint"), ("7", "racing brands")],
+        stats=[("22", "Amazon UK racing items checked"), ("~136x54 cm", "folding seat footprint"), ("7", "racing brands")],
         svg="racing-hero",
     ),
     related=[
@@ -713,7 +734,9 @@ dict(
 <a class="card tile" href="[[BP]]/racing/sim-racing-wheels-ps5-xbox-pc/"><div><h3>Wheels by platform</h3><p>Official maker notes and checked listing titles for PS5, Xbox and PC.</p></div><span class="tile-cta">Check platforms &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/wheels-by-budget/"><div><h3>Wheels by budget</h3><p>Kits and direct drive bases grouped by Amazon UK prices checked on a stated date.</p></div><span class="tile-cta">See price bands &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/direct-drive-vs-belt/"><div><h3>Direct drive vs belt</h3><p>Official wording from Fanatec, Logitech and Thrustmaster on how the motor drives the rim.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
-<a class="card tile" href="[[BP]]/racing/monitors-triple-screens-vr/"><div><h3>Monitors, triples and VR</h3><p>Official Next Level Racing triple-stand sizes, plus VR as a display option we have not listed.</p></div><span class="tile-cta">Read display options &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/monitors-triple-screens-vr/"><div><h3>Monitors, triples and VR</h3><p>Official Next Level Racing triple-stand sizes, plus 27 inch monitors and a PlayStation VR2 bundle fetched on 30 Nov 2026.</p></div><span class="tile-cta">Read display options &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/"><div><h3>CSL DD vs R5 vs G PRO</h3><p>Official peak torque and platforms for three direct drive options, including a 30 Nov 2026 Logitech kit.</p></div><span class="tile-cta">Compare three wheels &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/next-level-racing-vs-playseat/"><div><h3>Next Level Racing vs Playseat</h3><p>Official footprints for folding seats and the F-GT, with dated Amazon UK prices.</p></div><span class="tile-cta">Compare cockpits &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Short answers on drive types, platforms, prices, floor space and screens.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
@@ -801,6 +824,7 @@ dict(
         ("MOZA R5 bundle", "/racing/direct-drive-wheels/#moza-r5-bundle"),
         ("Logitech G RS50", "/racing/direct-drive-wheels/#logitech-rs50"),
         ("Fanatec Gran Turismo DD Pro", "/racing/direct-drive-wheels/#fanatec-gt-dd-pro"),
+        ("Logitech G PRO Racing Wheel", "/racing/direct-drive-wheels/#logitech-g-pro-wheel"),
     ],
     related=[
         ("/racing/cockpits-and-rigs/", "Cockpits and rigs", "Pair your wheel base with a suitable stand or rig."),
@@ -813,14 +837,15 @@ dict(
 <tr><td>Thrustmaster T300 RS GT</td><td>Wheel and 3-pedal set</td><td>PS5, PS4, PC</td><td>[[price:thrustmaster-t300-rs-gt]]</td></tr>
 <tr><td>Fanatec CSL DD</td><td>Direct drive wheel base</td><td>PC</td><td>[[price:fanatec-csl-dd]]</td></tr>
 <tr><td>MOZA R5 bundle</td><td>Direct drive base with pedals</td><td>See listing</td><td>[[price:moza-r5-bundle]]</td></tr>
-<tr><td>Logitech G RS50</td><td>Direct drive 8Nm base and wheel</td><td>PS5, PC</td><td>[[price:logitech-rs50]]</td></tr>
+<tr><td>Logitech G RS50</td><td>Direct drive 8Nm base and wheel</td><td>PS5, PC</td><td>[[price:logitech-rs50]] (24 Nov 2026)</td></tr>
+<tr><td>Logitech G PRO Racing Wheel</td><td>Direct drive 11 Nm base and wheel kit (pedals sold separately)</td><td>PS5, PC (listing also mentions PS4)</td><td>[[price:logitech-g-pro-wheel]] (30 Nov 2026; usually 3 to 7 months dispatch)</td></tr>
 <tr><td>Fanatec Gran Turismo DD Pro</td><td>Direct drive bundle</td><td>PC, PS5, PS4</td><td>[[price:fanatec-gt-dd-pro]]</td></tr>
 </tbody></table></div>
 <h2>Wheel and pedal kits</h2>
 [[p:logitech-g923]][[p:thrustmaster-t300-rs-gt]]
 <h2>Direct drive</h2>
 <p>Before buying a direct drive base, check that your cockpit, stand or desk maker lists it as supported.</p>
-[[p:fanatec-csl-dd]][[p:moza-r5-bundle]][[p:logitech-rs50]][[p:fanatec-gt-dd-pro]]
+[[p:fanatec-csl-dd]][[p:moza-r5-bundle]][[p:logitech-rs50]][[p:fanatec-gt-dd-pro]][[p:logitech-g-pro-wheel]]
 <h2>Pedals</h2>
 [[p:fanatec-csl-elite-pedals-v2]][[p:logitech-g-pro-pedals]]
 <h2>Things to check</h2>
@@ -879,6 +904,7 @@ dict(
 *MORE_RACING_PAGES,
 *MORE_HUB_PAGES,
 *ROUND3_PAGES,
+*ROUND4_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

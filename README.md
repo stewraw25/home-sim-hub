@@ -15,3 +15,33 @@ All brand identity, wordmark, domain and preview-noindex settings live in `confi
    ```
 
 When `noindex` is `false` and `custom_domain` is set, `build.py` removes `noindex` tags, switches `docs/robots.txt` to allow crawling with the sitemap URL, and writes `docs/CNAME`.
+
+## Price snapshots
+
+Amazon UK prices in `data/products.json` are dated snapshots, not live quotes. The original site-wide check was 24 Nov 2026 (`price_checked` in `config.json`). Products added or re-checked later have their own `checked` field (for example 30 Nov 2026). Product cards use that per-item date when it is present.
+
+To take a new snapshot later, run the script by hand. It is not scheduled:
+
+```bash
+# Dry run (default): fetch public Amazon UK pages and write
+# data/price-snapshots/YYYY-MM-DD.json without changing products.json
+python3 scripts/recheck_prices.py
+
+# After reviewing the snapshot, apply successful fetches to products.json
+python3 scripts/recheck_prices.py --apply
+
+# Optional: only some slugs, or a fixed snapshot date
+python3 scripts/recheck_prices.py --slugs garmin-approach-r10 wellputt-4m --date 2026-12-15
+```
+
+Rebuild the site after applying prices (`python3 build.py && python3 check_links.py`). Failed fetches (captcha, missing featured price) are recorded in the snapshot and left unchanged.
+
+## Open Graph images
+
+`python3 build_assets.py` writes typographic PNGs locally (no stock photos of people):
+
+- `static/og.png` — default / home
+- `static/og-golf.png` — pages under `/golf/`
+- `static/og-racing.png` — pages under `/racing/`
+- `static/og-compare.png` — pages under `/compare/`
+

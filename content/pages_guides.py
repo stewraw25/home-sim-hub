@@ -418,12 +418,15 @@ BUDGET_RACE_PAGE = dict(
     description="Example UK sim racing baskets by price band, summed from Amazon UK prices checked 24 Nov 2026, from a wheel stand to a profile cockpit.",
     faq=[
         ("Are the basket totals live prices?", "No. They use Amazon UK prices recorded on [[checked]]. Check the current listing, delivery, and whether you already own a PC, console or TV."),
-        ("Do these baskets include a screen or a computer?", "No. Hardware for the wheel, pedals and mount only. You still need a PC or a supported console and a TV or monitor."),
+        ("Do these baskets include a screen or a computer?", "No. Hardware for the wheel, pedals and mount only. You still need a PC or a supported console and a TV or monitor. On 30 Nov 2026 we fetched 27 inch monitors from £79.00, which would sit on top of these totals if you need to buy a screen."),
+        ("Why is there no Logitech G PRO basket?", "The Amazon UK G PRO kit we fetched on 30 Nov 2026 was usually dispatched within 3 to 7 months, and official pages say pedals are sold separately. Until the lead time is usable, it is a poor example for a first-rig total."),
     ],
     related=[
         ("/racing/room-and-setup-guide/", "Room and set-up guide", "Footprints for stands and cockpits."),
         ("/racing/pedals/", "Pedals guide", "Bundled versus standalone pedal sets."),
         ("/compare/sim-racing-brands/", "Sim racing brands compared", "Platform notes for PS5 and PC."),
+        ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Display prices fetched 30 Nov 2026."),
+        ("/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/", "CSL DD vs R5 vs G PRO", "Official torque and what is in each box."),
     ],
     body='''<p class="lede">These example baskets use Amazon UK items already listed on this site, added up at the prices checked on [[checked]]. They are planning snapshots, not kits we have built or tested. Confirm platform support (PS5, PS4 or PC) on the current listing.</p>
 <div class="callout">Totals are wheel, pedal and mount hardware only. They do not include a computer, console, game, TV or monitor, or delivery.</div>
@@ -444,6 +447,15 @@ BUDGET_RACE_PAGE = dict(
 <li>Platform: PlayStation licensing usually sits in the wheel base. The CSL DD path above is PC.</li>
 <li>Footprint: see the [[link:/racing/room-and-setup-guide/|room and set-up guide]] and the [[link:/racing/wheel-stands-vs-cockpits/|wheel stand vs cockpit]] page.</li>
 <li>Direct drive torque: check the cockpit or seat maker's mounting guidance before you pair a folding seat with a direct drive base.</li>
+</ul>
+<h2>What a screen or headset adds to these totals</h2>
+<p>The baskets above still exclude a display. On 30 Nov 2026 we fetched three 27 inch monitors that can sit on a desk or, where the stand allows, on a cockpit monitor stand: a Philips 27M2N3200NF at [[price:philips-27m2n3200nf]], an ASUS TUF VG279QE5A at [[price:asus-vg279qe5a]], and an ASUS TUF VG27AQML5A at [[price:asus-vg27aqml5a]]. Adding the Philips snapshot to the Grefinity and G923 basket would have taken that hardware total from £249.98 to £328.98, still excluding a PC or console. A PlayStation VR2 Horizon bundle was [[price:psvr2-horizon-bundle]] on the same day, with only one left in stock, and official PlayStation pages require a PS5.</p>
+<p>We did not add a Logitech G PRO basket, because the Amazon UK kit we fetched on 30 Nov 2026 was usually dispatched within 3 to 7 months, and official pages say pedals are sold separately. If that lead time later shortens, the official 11 Nm wheel is compared with the CSL DD and MOZA R5 on [[link:/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/|this three-way page]].</p>
+<h2>How to reuse a basket without copying it blindly</h2>
+<ul>
+<li>Swap the wheel only after you have checked the platform of the new SKU. A PC-only base cannot stand in for a PlayStation kit.</li>
+<li>If you already own a TV, you can leave the monitor off the total.</li>
+<li>Folding seats and fixed cockpits are compared by official footprints on [[link:/racing/next-level-racing-vs-playseat/|Next Level Racing vs Playseat]].</li>
 </ul>
 ''' + SRC_RACE)
 
