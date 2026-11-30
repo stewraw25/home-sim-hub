@@ -73,6 +73,12 @@ _mod_r8b = importlib.util.module_from_spec(_spec_r8b)
 _spec_r8b.loader.exec_module(_mod_r8b)
 ROUND8_MORE_PAGES = _mod_r8b.ROUND8_MORE_PAGES
 
+_spec_r9 = importlib.util.spec_from_file_location("pages_round9", os.path.join(_dir, "pages_round9.py"))
+_mod_r9 = importlib.util.module_from_spec(_spec_r9)
+_spec_r9.loader.exec_module(_mod_r9)
+ROUND9_PAGES = _mod_r9.ROUND9_PAGES
+
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -113,11 +119,13 @@ dict(
         ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Example hardware baskets by UK price band, using dated Amazon prices."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "How to measure from the hitting mat to the lowest obstruction."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure first, then monitor type, then net or enclosure, then software."),
+        ("/golf/start-here/", "Home golf: start here", "Every golf guide in a logical reading order."),
+        ("/racing/start-here/", "Sim racing: start here", "Every racing guide in a logical reading order."),
     ],
     faq=[
         ("What does this site cover?", "UK home golf bays and sim racing rigs. The golf side compares launch monitor brands, room sizes from official manuals, nets, mats and projectors. The racing side covers wheels, pedals, cockpits and stands. Prices are Amazon UK figures checked on a stated date."),
         ("Have you tested the products?", "No. Figures come from makers' manuals and official pages, and from Amazon UK listings. We do not give star ratings or scores."),
-        ("Where should you start?", "Measure the room first, then choose a launch monitor type, then a net or enclosure. Use the printable [[link:/golf/room-measuring-checklist/|room measuring checklist]] and the [[link:/golf/room-size-guide/|room size guide]]. For winter practice, see [[link:/golf/winter-golf-practice-at-home/|winter golf practice at home]]."),
+        ("Where should you start?", "Start with [[link:/golf/start-here/|home golf: start here]] or [[link:/racing/start-here/|sim racing: start here]]. Measure the room first, then choose a launch monitor type, then a net or enclosure. Use the printable [[link:/golf/room-measuring-checklist/|room measuring checklist]] and the [[link:/golf/room-size-guide/|room size guide]]. For winter practice, see [[link:/golf/winter-golf-practice-at-home/|winter golf practice at home]]."),
     ],
     body='''<h2>Compare brands before you buy</h2>
 <div class="callout"><strong>New:</strong> Use our [[link:/compare/|Compare brands hub]] to compare radar vs camera launch monitors, subscription policies, room depth needs, and UK price bands across Garmin, Rapsodo, SkyTrak, Square Golf, Shot Scope, Bushnell/Foresight, Uneekor and FlightScope, plus nets, mats and projectors.</div>
@@ -140,14 +148,16 @@ dict(
 <div class="tbl"><table>
 <thead><tr><th>Setup type</th><th>Key space check</th><th>Example gear (checked [[checked]])</th><th>Start here</th></tr></thead>
 <tbody>
-<tr><td><strong>Garden net &amp; entry monitor</strong></td><td>Outdoor swing room + clearance behind net</td><td>FORZA / Amazon Basics net + Shot Scope LM1 or Garmin R10</td><td>[[link:/golf/golf-nets-for-the-garden/|Garden nets]] &middot; [[link:/golf/launch-monitors-under-1000/|Under £1,000]]</td></tr>
+<tr><td><strong>Garden net &amp; entry monitor</strong></td><td>Outdoor swing room + clearance behind net</td><td>FORZA / Amazon Basics net + Shot Scope LM1 or Garmin R10</td><td>[[link:/golf/start-here/|Golf: start here]] &middot; [[link:/golf/golf-nets-for-the-garden/|Garden nets]]</td></tr>
 <tr><td><strong>Compact indoor camera bay</strong></td><td>Saves ~2 m behind golfer; ~0.4–0.5 m beside tee</td><td>Square Golf, SkyTrak ST MAX, Uneekor or Garmin R50</td><td>[[link:/compare/radar-vs-camera-launch-monitors/|Radar vs camera]]</td></tr>
 <tr><td><strong>Full garage simulator bay</strong></td><td>2.74–3.05 m+ ceiling clearance; 30 cm+ screen buffer</td><td>SimSpace enclosure + impact screen + BenQ / Optoma projector</td><td>[[link:/golf/garage-golf-simulator/|Garage guide]] &middot; [[link:/golf/golf-simulator-projectors/|Projectors]]</td></tr>
-<tr><td><strong>Home sim racing rig</strong></td><td>~136 x 54 cm (folding) to 170 x 60 cm (cockpit)</td><td>Logitech, Thrustmaster, Fanatec or MOZA + Playseat / NLR</td><td>[[link:/compare/sim-racing-brands/|Compare racing brands]]</td></tr>
+<tr><td><strong>Home sim racing rig</strong></td><td>~136 x 54 cm (folding) to 170 x 60 cm (cockpit)</td><td>Logitech, Thrustmaster, Fanatec or MOZA + Playseat / NLR</td><td>[[link:/racing/start-here/|Racing: start here]] &middot; [[link:/compare/sim-racing-brands/|Compare racing brands]]</td></tr>
 </tbody>
 </table></div>
 <h2>Popular UK planning guides</h2>
 <div class="cards two">
+<a class="card tile" href="[[BP]]/golf/start-here/"><div><h3>Home golf: start here</h3><p>A reading order from measuring the room to software, including official compatibility lists.</p></div><span class="tile-cta">Start with golf &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/start-here/"><div><h3>Sim racing: start here</h3><p>A reading order from platform and room size to wheels, pedals and dated budgets.</p></div><span class="tile-cta">Start with racing &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/room-size-guide/"><div><h3>How much room do you need for a golf simulator?</h3><p>Metre and foot clearances for ceilings, swing width, radar depth behind the ball and camera units beside the tee.</p></div><span class="tile-cta">Check room sizes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garage-golf-simulator/"><div><h3>Setting up a golf simulator in a UK garage</h3><p>Step-by-step check for garage door tracks, launch monitor placement, padded enclosures and short-throw projectors.</p></div><span class="tile-cta">Read garage guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-r50-vs-skytrak-st-max/"><div><h3>Garmin Approach R50 vs SkyTrak ST MAX</h3><p>Camera launch monitors beside the ball compared on price, screen, software terms and footprint.</p></div><span class="tile-cta">Compare both models &rarr;</span></a>
@@ -232,6 +242,8 @@ dict(
         ("/golf/room-size-guide/", "Room size guide", "Ceiling height, width and depth from official manuals."),
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Step-by-step check for UK garages."),
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room, then choose a monitor type, then a net or enclosure."),
+        ("/golf/start-here/", "Start here", "Every golf guide in a logical reading order."),
+        ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists."),
     ],
     faq=[
         ("What do you need for a UK home golf set-up?", "A hitting mat and a net or screen, plus a launch monitor if you want shot numbers. A projected bay also needs an impact screen and a short-throw projector. Start with the official room figures, not with the kit."),
@@ -241,11 +253,17 @@ dict(
     body='''<p class="lede">A home golf set-up can be as simple as a net and a mat in the garden, or a full indoor bay with a launch monitor, impact screen and projector. This section covers each part.</p>
 <h2>Explore home golf</h2>
 <div class="cards two">
+<a class="card tile" href="[[BP]]/golf/start-here/"><div><h3>Start here</h3><p>Every golf guide in a logical reading order, from measuring the room to software.</p></div><span class="tile-cta">Start here &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/launch-monitors/"><div><h3>Launch monitors</h3><p>The device that measures each shot. Radar units sit behind you; camera units sit beside the ball.</p></div><span class="tile-cta">See launch monitors &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/simulators/"><div><h3>Home simulator bays</h3><p>Enclosures, impact screens and projectors that turn a launch monitor into a simulator.</p></div><span class="tile-cta">See simulator bays &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/nets-and-mats/"><div><h3>Nets and mats</h3><p>Practice nets for the garden or garage, and hitting mats.</p></div><span class="tile-cta">See nets and mats &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/room-size-guide/"><div><h3>Room size guide</h3><p>Ceiling height, width and depth, using the makers' published figures.</p></div><span class="tile-cta">Check room sizes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-ceiling-height/"><div><h3>Ceiling height</h3><p>How to measure from the hitting mat to garage door tracks, beams and lights.</p></div><span class="tile-cta">Check ceiling height &rarr;</span></a>
+<a class="card tile" href="[[BP]]/compare/golf-simulator-software-compatibility/"><div><h3>Software compatibility</h3><p>Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists, dated where we read them.</p></div><span class="tile-cta">Open the matrix &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/gspro/"><div><h3>GSPro</h3><p>Official support and the $250 a year price, read 30 Nov 2026.</p></div><span class="tile-cta">Open the GSPro hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/e6-connect/"><div><h3>E6 CONNECT</h3><p>What the official E6 CONNECT manual lists, with no invented licence price.</p></div><span class="tile-cta">Open the E6 CONNECT hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/awesome-golf/"><div><h3>Awesome Golf</h3><p>Official Square and other cited notes, with no invented licence price.</p></div><span class="tile-cta">Open the Awesome Golf hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/tgc-2019/"><div><h3>TGC 2019</h3><p>Official ProTee setup guides we can point to, and no invented licence price.</p></div><span class="tile-cta">Open the TGC 2019 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-software/"><div><h3>Software and subscriptions</h3><p>Which brands include a free app and which gate course play behind a membership.</p></div><span class="tile-cta">See software terms &rarr;</span></a>
 </div>
 <h2>Buying guides &amp; comparisons</h2>
@@ -256,6 +274,9 @@ dict(
 <a class="card tile" href="[[BP]]/golf/garage-golf-simulator/"><div><h3>Setting up a golf simulator in a garage</h3><p>Step-by-step plan for garage ceiling clearance, enclosures, mats and projectors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-r50-vs-skytrak-st-max/"><div><h3>Garmin Approach R50 vs SkyTrak ST MAX</h3><p>Two beside-the-ball camera systems compared on price, screen and software.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-nets-for-the-garden/"><div><h3>Golf nets for the garden</h3><p>Pop-up nets and 3m practice cages compared by listing size.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/benq-th671st/"><div><h3>BenQ TH671ST</h3><p>Official 0.69 to 0.83 throw and the dated Amazon UK price.</p></div><span class="tile-cta">Open the TH671ST hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/benq-ah700st/"><div><h3>BenQ AH700ST</h3><p>The laser short-throw model, official 0.69 to 0.83 throw, and the dated price.</p></div><span class="tile-cta">Open the AH700ST hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/optoma-gt1080hdr/"><div><h3>Optoma GT1080HDR</h3><p>Official 0.49:1 throw and the dated Amazon UK price.</p></div><span class="tile-cta">Open the GT1080HDR hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-projectors/"><div><h3>Golf simulator projectors</h3><p>BenQ TH671ST, AH700ST and Optoma GT1080HDR throw ratios and lumens compared.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-enclosures/"><div><h3>Golf simulator enclosures</h3><p>How a framed bay differs from a practice net, plus the SimSpace frame size.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-impact-screens/"><div><h3>Impact screens</h3><p>Checked screen sizes and how width changes projector distance.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -350,7 +371,7 @@ dict(
 <h2>Behind the ball or beside it</h2>
 <p>Where a launch monitor sits decides how much room it needs.</p>
 <ul>
-<li>Radar units such as the Garmin Approach R10, Rapsodo MLM2PRO and Shot Scope LM1 sit on the floor behind the golfer. Garmin's R10 manual says to place it 1.8 to 2.4 m (6 to 8 ft) behind the tee. Rapsodo says 6.5 to 8.5 ft behind the ball for the MLM2PRO. Shot Scope's UK spec puts the LM1 around 1.4 to 1.5 m (55 in) behind the ball.</li>
+<li>Radar units such as the Garmin Approach R10, Rapsodo MLM2PRO and Shot Scope LM1 sit on the floor behind the golfer. Garmin's R10 manual says to place it 1.8 to 2.4 m (6 to 8 ft) behind the tee. The official Rapsodo golf FAQ, fetched 30 Nov 2026, says 7.5 ft behind the ball for the MLM2PRO, with at least 8 ft to the net and a little more than 15 ft in total. Shot Scope's UK spec puts the LM1 around 1.4 to 1.5 m (55 in) behind the ball.</li>
 <li>Camera units such as the Garmin Approach R50, SkyTrak ST MAX, Square Golf Omni and the Bushnell LPi sit in an indoor bay. Garmin's R50 manual says about 0.5 m (1.5 ft) to the side of the tee, facing it. Official Bushnell LPi pages list a 7 x 10 inch hitting zone.</li>
 </ul>
 <p>See the [[link:/golf/room-size-guide/|room size guide]] for each maker's figures, or open the [[link:/compare/|brand comparison hub]] to include Uneekor, FlightScope and Bushnell/Foresight.</p>
@@ -358,7 +379,7 @@ dict(
 <div class="tbl"><table><thead><tr><th>Model</th><th>Price checked [[checked]]</th><th>Where it sits (maker)</th></tr></thead><tbody>
 <tr><td>[[buy:shot-scope-lm1|Shot Scope LM1]]</td><td>[[price:shot-scope-lm1]]</td><td>1.4 to 1.5 m (55 in) behind the ball (Shot Scope UK spec)</td></tr>
 <tr><td>[[buy:garmin-approach-r10|Garmin Approach R10]]</td><td>[[price:garmin-approach-r10]]</td><td>1.8 to 2.4 m behind the tee</td></tr>
-<tr><td>[[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]]</td><td>[[price:rapsodo-mlm2pro]]</td><td>6.5 to 8.5 ft behind the ball</td></tr>
+<tr><td>[[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]]</td><td>[[price:rapsodo-mlm2pro]]</td><td>7.5 ft behind the ball; a little more than 15 ft total (official FAQ, 30 Nov 2026)</td></tr>
 <tr><td>[[buy:square-golf-indoor|Square Golf indoor launch monitor]]</td><td>[[price:square-golf-indoor]]</td><td>Beside the ball (check maker guide)</td></tr>
 <tr><td>[[buy:square-golf-omni|Square Golf Omni]]</td><td>[[price:square-golf-omni]]</td><td>Beside the golfer, about 14 to 20 in from the tee (retailer figure)</td></tr>
 <tr><td>[[buy:skytrak-st-max|SkyTrak ST MAX]]</td><td>[[price:skytrak-st-max]]</td><td>Beside the ball</td></tr>
@@ -480,6 +501,9 @@ dict(
         ("/compare/", "Compare all simulator brands", "Compare launch monitors, bays, mats and projectors side by side."),
         ("/golf/golf-simulator-impact-screens/", "Impact screens", "Screen widths used to work out throw distance."),
         ("/golf/golf-simulator-projector-placement/", "Projector placement and mounting", "Throw-ratio distances and what to check before you drill."),
+        ("/golf/benq-th671st/", "BenQ TH671ST", "Official 0.69 to 0.83 throw and the dated Amazon UK price."),
+        ("/golf/benq-ah700st/", "BenQ AH700ST", "The laser short-throw model with the same official throw range."),
+        ("/golf/optoma-gt1080hdr/", "Optoma GT1080HDR", "Official 0.49:1 throw and the dated Amazon UK price."),
     ],
     body='''<p class="lede">A short-throw projector lets you mount the unit ahead of or just above the hitting area so the golfer does not cast a shadow onto the impact screen. Three 1080p models were listed on Amazon UK when we checked on [[checked]].</p>
 <h2>Throw ratios &amp; screen distances compared</h2>
@@ -509,7 +533,7 @@ dict(
 # ---------------- ROOM SIZE GUIDE ----------------
 dict(
     path="/golf/room-size-guide/",
-    direct_answer=("How much space does a UK home golf simulator need?", "Makers cite 2.74 m to 3.05 m+ (9 to 10 ft+) ceiling height measured from the top of the hitting mat, 3.05 to 3.7 m (10 to 12 ft) width, and either ~3.7 m+ depth for beside-the-ball camera units or 4.3 to 4.9 m+ (14 to 16 ft+) depth for behind-the-ball radar units."),
+    direct_answer=("How much space does a UK home golf simulator need?", "Makers cite 2.74 m to 3.05 m+ (9 to 10 ft+) ceiling height measured from the top of the hitting mat, 3.05 to 3.7 m (10 to 12 ft) width, and either about 3.05 to 3.7 m+ depth for beside-the-ball camera units (SkyTrak's 10 x 10 ft minimum unobstructed area), or official behind-the-ball radar totals such as a little more than 15 ft (about 4.57 m+) on the Rapsodo golf FAQ fetched 30 Nov 2026, or the Garmin R10 layout of 1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight."),
     howto=dict(
         name="How to check if a golf simulator fits your UK room",
         steps=[
@@ -527,7 +551,7 @@ dict(
     description="Ceiling height, width and depth for a home golf simulator, using Garmin, Rapsodo and SkyTrak published figures, converted to metres for UK rooms.",
     faq=[
         ("What ceiling height do you need for an indoor golf simulator?", "SkyTrak says a 10 ft (3.05 m) ceiling typically offers ample clearance and many golfers manage with 9 ft (2.74 m). Rapsodo says 9 ft may suit golfers around 5 ft 8 in and under, while taller players may need 10 or 11 ft. Measure from the top of your hitting mat to the lowest overhead obstruction."),
-        ("How much room depth does a radar unit need vs a camera unit?", "Radar monitors like the Garmin R10 and Rapsodo MLM2PRO sit 6 to 8.5 ft behind the ball plus at least 8 ft of ball flight (14 ft+ total). Camera units sit beside the ball, saving behind-the-golfer depth, though SkyTrak still recommends 16 to 17 ft overall depth for full simulator enclosures."),
+        ("How much room depth does a radar unit need vs a camera unit?", "The Garmin R10 sits 6 to 8 ft (1.8 to 2.4 m) behind the tee with at least 8 ft of ball flight. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft in total. Camera units sit beside the ball, saving behind-the-golfer depth, though SkyTrak still recommends 16 to 17 ft overall depth for full simulator enclosures."),
         ("What extra width is needed for both left- and right-handed golfers?", "SkyTrak suggests adding 1 to 2 ft of extra width when both left- and right-handed golfers use the bay. Beside-the-ball camera units also need moving to the opposite side of the hitting area."),
     ],
     related=[
@@ -603,12 +627,12 @@ dict(
 <h2>Makers' published figures</h2>
 <div class="tbl"><table><thead><tr><th>Launch monitor</th><th>Where it sits</th><th>Ball to net or screen</th><th>Other figures</th></tr></thead><tbody>
 <tr><td>Garmin Approach R10</td><td>On the ground 6 to 8 ft (1.8 to 2.4 m) behind the tee</td><td>At least 8 ft (2.4 m) indoors</td><td>Garmin asks for adequate ceiling height and nothing obstructing the backswing or follow-through</td></tr>
-<tr><td>Rapsodo MLM2PRO</td><td>6.5 to 8.5 ft behind the ball</td><td>At least 8 ft</td><td>Rapsodo says a little more than 14 ft in total indoors, and taller players may need the unit further back</td></tr>
+<tr><td>Rapsodo MLM2PRO</td><td>7.5 ft behind the ball (official FAQ, 30 Nov 2026)</td><td>At least 8 ft</td><td>Official FAQ, fetched 30 Nov 2026: a little more than 15 ft in total indoors. Taller players may need to place the device further back to capture their entire swing video</td></tr>
 <tr><td>Garmin Approach R50</td><td>About 1.5 ft (0.5 m) to the side of the tee, facing it</td><td>Not stated in the manual</td><td>A Garmin staff reply says the room needs space for a full swing with each club plus 2 x 2 ft clear in front of the R50</td></tr>
 <tr><td>SkyTrak ST MAX</td><td>Beside the ball</td><td>Not stated in the user guide</td><td>Minimum unobstructed area 10 ft long by 10 ft wide; ceiling height varies with your height and club length</td></tr>
 <tr><td>Square Golf Omni</td><td>Beside the golfer, about 14 to 20 in from the tee (retailer figure, not a Square official measurement)</td><td>Not stated on Square's official Home or FAQ pages cited here</td><td>Not a Square official room-size figure. Retailer Shop Indoor Golf recommends 9 ft high, 10 ft wide and 12 ft deep</td></tr>
 </tbody></table></div>
-<p class="small">Feet are the makers' units. Metric conversions are ours: 8 ft is about 2.4 m, 9 ft about 2.7 m, 10 ft about 3.05 m and 12 ft about 3.7 m.</p>
+<p class="small">Feet are the makers' units. Metric conversions are ours: 7.5 ft is about 2.29 m, 8 ft about 2.4 m, 9 ft about 2.7 m, 10 ft about 3.05 m, 12 ft about 3.7 m and 15 ft about 4.57 m.</p>
 <h2>Ceiling height</h2>
 <p>None of these makers gives one ceiling height that suits everyone, because it depends on your height, your swing and the club. SkyTrak says a 10 ft ceiling typically offers ample clearance and that many golfers say 9 ft is enough. Rapsodo says a 9 ft ceiling may suit golfers about 5 ft 8 in and under, taller golfers may need 10 or 11 ft, and suggests allowing 6 to 9 in above the highest point of your swing.</p>
 <p>Measure from the top of your hitting mat, not the floor, and to the lowest thing overhead, such as a beam, light or garage door track.</p>
@@ -617,7 +641,7 @@ dict(
 <h2>Depth</h2>
 <p>Depth is where radar and camera units differ most.</p>
 <ul>
-<li>Radar behind the golfer: add the space behind the ball for the unit to the ball-to-net distance. For the Garmin R10, that's 6 to 8 ft plus at least 8 ft. For the Rapsodo MLM2PRO, Rapsodo puts the indoor total at a little more than 14 ft.</li>
+<li>Radar behind the golfer: add the space behind the ball for the unit to the ball-to-net distance. For the Garmin R10, that's 6 to 8 ft plus at least 8 ft. For the Rapsodo MLM2PRO, the official golf FAQ fetched 30 Nov 2026 puts the indoor total at a little more than 15 ft (7.5 ft behind the ball plus at least 8 ft to the net).</li>
 <li>Camera beside the ball: the unit takes no extra depth behind you, but you still need room for your stance and backswing, the ball-to-screen distance, and the screen maker's clearance behind the screen. SkyTrak suggests 17 ft of room depth for a comfortable set-up, and gives a minimum of 16 ft for its Studio 10 enclosure.</li>
 </ul>
 <h2>Before you buy</h2>
@@ -705,7 +729,7 @@ dict(
 <div class="tbl"><table><thead><tr><th>Model</th><th>Price checked</th><th>Placement</th><th>Indoor space (maker)</th></tr></thead><tbody>
 <tr><td>Shot Scope LM1</td><td>[[price:shot-scope-lm1]]</td><td>Behind the ball, ~1.4 to 1.5 m (55 in)</td><td>Check Shot Scope guide + net clearance</td></tr>
 <tr><td>Garmin Approach R10</td><td>[[price:garmin-approach-r10]]</td><td>Behind the ball, 1.8 to 2.4 m</td><td>Ball at least 2.4 m from the net</td></tr>
-<tr><td>Rapsodo MLM2PRO</td><td>[[price:rapsodo-mlm2pro]]</td><td>Behind the ball, 6.5 to 8.5 ft</td><td>A little more than 14 ft in total</td></tr>
+<tr><td>Rapsodo MLM2PRO</td><td>[[price:rapsodo-mlm2pro]]</td><td>Behind the ball, 7.5 ft (official FAQ, 30 Nov 2026)</td><td>At least 8 ft to the net; a little more than 15 ft in total</td></tr>
 <tr><td>Square Golf indoor</td><td>[[price:square-golf-indoor]]</td><td>Beside the ball (check maker guide)</td><td>Check maker set-up guide</td></tr>
 </tbody></table></div>
 <h2>The four models</h2>
@@ -722,7 +746,7 @@ dict(
 # ---------------- GUIDE: GARAGE ----------------
 dict(
     path="/golf/garage-golf-simulator/",
-    direct_answer=("What checks come first for a UK garage golf simulator?", "Measure the lowest overhead obstruction — usually a garage door track, opener or beam — from the top of your hitting mat, leave at least 30 cm+ behind the screen, and pick a beside-the-ball camera monitor if total depth is under 4.3 m."),
+    direct_answer=("What checks come first for a UK garage golf simulator?", "Measure the lowest overhead obstruction — usually a garage door track, opener or beam — from the top of your hitting mat, leave at least 30 cm+ behind the screen, and pick a beside-the-ball camera monitor if total depth is under a little more than 15 ft (about 4.57 m), the official Rapsodo indoor total fetched 30 Nov 2026."),
     howto=dict(
         name="How to set up a golf simulator in a UK garage",
         steps=[
@@ -874,6 +898,7 @@ dict(
         ("/compare/", "Compare all brands", "Includes Logitech, Thrustmaster, Fanatec, MOZA, Playseat, NLR and GT Omega."),
         ("/golf/", "Home golf bays", "Explore launch monitors, nets and simulator bays."),
         ("/racing/wheels-by-budget/", "Wheels by budget", "Dated Amazon UK price bands for kits and direct drive bases."),
+        ("/racing/start-here/", "Start here", "Every sim racing guide in a logical reading order."),
     ],
     faq=[
         ("What do you need for a home sim racing rig?", "A wheel base and pedals, a way to hold them (a clamp, a wheel stand or a cockpit), and a screen. Folding seats and full cockpits have different footprints, which are listed from official and dated product pages on the room and set-up guide."),
@@ -883,6 +908,7 @@ dict(
     body='''<p class="lede">A sim racing set-up needs a wheel and pedals, something solid to mount them on, and a screen in front of you. This section covers each part and how much room it takes.</p>
 <h2>Explore sim racing</h2>
 <div class="cards two">
+<a class="card tile" href="[[BP]]/racing/start-here/"><div><h3>Start here</h3><p>Every sim racing guide in a logical reading order, from platform to dated budgets.</p></div><span class="tile-cta">Start here &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Room and set-up guide</h3><p>Floor space for desk, stand and cockpit set-ups, using makers' dimensions.</p></div><span class="tile-cta">Check footprints &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-room-size/"><div><h3>Sim racing room size</h3><p>Clearance, doorway checks, monitor-stand height and triples, from official footprints.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/direct-drive-wheels/"><div><h3>Wheels and pedals</h3><p>Direct drive and geared wheels on Amazon UK, plus pedal sets.</p></div><span class="tile-cta">See wheels &amp; pedals &rarr;</span></a>
@@ -1095,6 +1121,7 @@ dict(
 *ROUND7_MORE_PAGES,
 *ROUND8_PAGES,
 *ROUND8_MORE_PAGES,
+*ROUND9_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1183,3 +1210,9 @@ dict(
     description="This page could not be found on [[SITE_NAME]]. Browse home golf bays, brand comparisons or sim racing.",
     body='''<p>That page couldn't be found. Try the [[link:/|home page]], [[link:/compare/|compare brands]], [[link:/golf/|home golf]] or [[link:/racing/|sim racing]].</p>'''),
 ]
+
+
+_spec_r9d = importlib.util.spec_from_file_location("round9_deepen", os.path.join(_dir, "round9_deepen.py"))
+_mod_r9d = importlib.util.module_from_spec(_spec_r9d)
+_spec_r9d.loader.exec_module(_mod_r9d)
+_mod_r9d.apply_deepen(PAGES)

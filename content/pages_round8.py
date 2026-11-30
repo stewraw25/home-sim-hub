@@ -126,7 +126,7 @@ MLM = dict(
     path="/golf/rapsodo-mlm2pro/",
     direct_answer=(
         "What is the Rapsodo MLM2PRO, from official notes and our dated Amazon UK price?",
-        "The MLM2PRO sits behind the ball. Rapsodo's official golf FAQ gives a set-up distance of 6.5 to 8.5 ft behind the ball and says a little more than 14 ft in total is needed indoors, with taller players sometimes needing the unit further back. The same official FAQ says the unit works with any type of golf ball for ball speed, launch and carry, that a Titleist or Callaway RPT ball is required to show spin numbers, that foam or plastic balls are not captured, and that spin metrics also need a membership. The Amazon UK listing we checked on [[checked]] was [[price:rapsodo-mlm2pro]], with listed dimensions 14 x 24 x 10 cm and 453.59 g. This is not a test or a rating.",
+        "The MLM2PRO sits behind the ball. The official Rapsodo golf FAQ, fetched 30 Nov 2026, gives a set-up distance of 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft in total. The same official FAQ says taller players may need to place the device further back to capture their entire swing video. The same official FAQ says the unit works with any type of golf ball for ball speed, launch and carry, that a Titleist or Callaway RPT ball is required to show spin numbers, that foam or plastic balls are not captured, and that spin metrics also need a membership. The Amazon UK listing we checked on [[checked]] was [[price:rapsodo-mlm2pro]], with listed dimensions 14 x 24 x 10 cm and 453.59 g. This is not a test or a rating.",
     ),
     title="Rapsodo MLM2PRO (UK): official set-up and dated price",
     short="Rapsodo MLM2PRO",
@@ -134,7 +134,7 @@ MLM = dict(
     type="article",
     description="Rapsodo MLM2PRO official behind-the-ball set-up, RPT spin notes and the Amazon UK price checked 24 Nov 2026. No ratings or tests.",
     faq=[
-        ("Where does the MLM2PRO sit?", "Behind the ball. The official Rapsodo golf FAQ gives 6.5 to 8.5 ft behind the ball and a little more than 14 ft of indoor total depth."),
+        ("Where does the MLM2PRO sit?", "Behind the ball. The official Rapsodo golf FAQ, fetched 30 Nov 2026, gives 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft of indoor total depth. Taller players may need to place the device further back to capture their entire swing video."),
         ("Do you need a special ball for spin?", "Yes, on official FAQ wording: any golf ball for speed, launch and carry, but a Titleist or Callaway RPT ball is required to show spin numbers. RPT is not Titleist RCT. Foam or plastic balls are not captured."),
         ("What did it cost on Amazon UK?", "[[price:rapsodo-mlm2pro]] when we checked on [[checked]]. Membership for spin and simulation tiers is recorded on the subscriptions page, not as a new price check here."),
     ],
@@ -147,7 +147,7 @@ MLM = dict(
     ],
     body='''<p class="lede">The MLM2PRO is a behind-the-ball unit. The set-up distances and ball notes below come from Rapsodo's official golf FAQ. The price is the Amazon UK listing we checked on [[checked]]. We have not tested the unit.</p>
 <h2>Official set-up</h2>
-<p>The official Rapsodo golf FAQ places the MLM2PRO 6.5 to 8.5 ft behind the ball and says a little more than 14 ft in total is needed indoors. Taller players may need the unit further back. That is already used on the [[link:/golf/room-size-guide/|room size guide]]. Rapsodo also publishes a ceiling-height note that 9 ft may suit golfers around 5 ft 8 in, while taller players may need more.</p>
+<p>The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, and says a little more than 15 ft in total is needed indoors. The same official FAQ says taller players may need to place the device further back to capture their entire swing video. That is already used on the [[link:/golf/room-size-guide/|room size guide]]. Rapsodo also publishes a ceiling-height note that 9 ft may suit golfers around 5 ft 8 in, while taller players may need more.</p>
 <p>Rapsodo describes the unit as using cameras and radar. Official placement is still behind the tee, so the room still needs that official behind-the-ball depth. See [[link:/golf/how-launch-monitors-work/|how launch monitors work]].</p>
 <h2>Official ball and membership notes</h2>
 <p>The same official FAQ says the MLM2PRO works with any type of golf ball for ball speed, launch and carry, that a Titleist or Callaway RPT ball is required to show spin numbers, that a range ball will fly shorter and produce less spin and ball speed than a standard golf ball, and that foam or plastic balls are not captured. Spin metrics also need a membership, on that official wording. RPT is not Titleist RCT. See [[link:/golf/golf-balls-for-a-simulator/|golf balls for a simulator]].</p>
@@ -276,7 +276,7 @@ STMAX_VS_MLM = dict(
     path="/golf/skytrak-st-max-vs-rapsodo-mlm2pro/",
     direct_answer=(
         "How do the SkyTrak ST MAX and the Rapsodo MLM2PRO differ on official specs?",
-        "The ST MAX is a beside-the-ball photometric (camera) unit. The MLM2PRO sits behind the ball; Rapsodo's official FAQ gives 6.5 to 8.5 ft behind the ball and a little more than 14 ft of indoor total depth. Official ST MAX space figures include a 10 x 10 ft minimum unobstructed area and 16 to 17 ft of depth for a comfortable enclosure, but the unit itself does not need that official behind-the-tee radar distance. Official ball notes also differ: the ST MAX user guide asks for a clean white ball with a logo facing the lens for spin; the MLM2PRO official FAQ requires a Titleist or Callaway RPT ball to show spin numbers. Amazon UK prices we checked on [[checked]] were [[price:skytrak-st-max]] for the ST MAX (listing included one year of software) and [[price:rapsodo-mlm2pro]] for the MLM2PRO. This is not a test or a ranking.",
+        "The ST MAX is a beside-the-ball photometric (camera) unit. The MLM2PRO sits behind the ball; the official Rapsodo golf FAQ, fetched 30 Nov 2026, gives 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft of indoor total depth. Official ST MAX space figures include a 10 x 10 ft minimum unobstructed area and 16 to 17 ft of depth for a comfortable enclosure, but the unit itself does not need that official behind-the-tee radar distance. Official ball notes also differ: the ST MAX user guide asks for a clean white ball with a logo facing the lens for spin; the MLM2PRO official FAQ requires a Titleist or Callaway RPT ball to show spin numbers. Amazon UK prices we checked on [[checked]] were [[price:skytrak-st-max]] for the ST MAX (listing included one year of software) and [[price:rapsodo-mlm2pro]] for the MLM2PRO. This is not a test or a ranking.",
     ),
     title="SkyTrak ST MAX vs Rapsodo MLM2PRO (UK official specs)",
     short="ST MAX vs MLM2PRO",
@@ -284,7 +284,7 @@ STMAX_VS_MLM = dict(
     type="article",
     description="SkyTrak ST MAX vs Rapsodo MLM2PRO: official placement, ball notes and Amazon UK prices checked 24 Nov 2026, side by side. No ratings.",
     faq=[
-        ("Which one needs more room depth?", "The MLM2PRO, on official FAQ wording, wants 6.5 to 8.5 ft behind the ball and a little more than 14 ft indoors. The ST MAX sits beside the ball, so it does not need that behind-the-tee length. You still need swing space and a safe gap to the net or screen."),
+        ("Which one needs more room depth?", "The MLM2PRO, on the official Rapsodo golf FAQ fetched 30 Nov 2026, wants 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft indoors. The ST MAX sits beside the ball, so it does not need that behind-the-tee length. You still need swing space and a safe gap to the net or screen."),
         ("Are the spin-ball requirements the same?", "No. Official ST MAX guidance is a clean white ball with a logo or marking facing the lens. Official MLM2PRO FAQ wording requires a Titleist or Callaway RPT ball to show spin numbers. RPT is not RCT."),
         ("What prices did you check?", "On [[checked]], the ST MAX was [[price:skytrak-st-max]] and the MLM2PRO was [[price:rapsodo-mlm2pro]], on Amazon UK. Prices change."),
     ],
@@ -301,7 +301,7 @@ STMAX_VS_MLM = dict(
 <tbody>
 <tr><td>Amazon UK price ([[checked]])</td><td>[[price:skytrak-st-max]] (listing included one year of software)</td><td>[[price:rapsodo-mlm2pro]]</td></tr>
 <tr><td>Where it sits</td><td>Beside the ball (photometric / camera)</td><td>Behind the ball (official FAQ set-up; Rapsodo also describes cameras plus radar)</td></tr>
-<tr><td>Placement (maker)</td><td>Beside the tee. Official plan-your-space: 10 x 10 ft minimum unobstructed area; 16 to 17 ft depth for a comfortable enclosure</td><td>6.5 to 8.5 ft behind the ball; a little more than 14 ft total indoors</td></tr>
+<tr><td>Placement (maker)</td><td>Beside the tee. Official plan-your-space: 10 x 10 ft minimum unobstructed area; 16 to 17 ft depth for a comfortable enclosure</td><td>7.5 ft behind the ball; at least 8 ft to the net; a little more than 15 ft total (official FAQ, 30 Nov 2026)</td></tr>
 <tr><td>Ceiling (maker)</td><td>SkyTrak discusses 9 ft (2.74 m) and 10 ft (3.05 m)</td><td>Rapsodo says 9 ft may suit golfers around 5 ft 8 in; taller players may need more</td></tr>
 <tr><td>Indoor spin note (maker)</td><td>Official ST MAX guide: clean white ball on the laser dot; logo or marking facing the lens for spin</td><td>Official FAQ: any golf ball for speed, launch and carry; Titleist or Callaway RPT ball required to show spin numbers; membership also required for spin metrics</td></tr>
 <tr><td>Software notes already recorded</td><td>Listing included one year of software; later membership terms, including USD billing, are on the subscriptions page</td><td>Membership for full simulation and spin tiers, as recorded on the subscriptions page</td></tr>

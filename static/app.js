@@ -116,7 +116,7 @@ function updateRoomFit() {
   // Official figures already cited on the room size guide (metres):
   // SkyTrak 9 ft / 10 ft ceiling (2.74 / 3.05 m); Rapsodo 9 ft may suit ~5 ft 8 in, taller may need 10–11 ft.
   // Garmin R10: 1.8–2.4 m behind + at least 2.4 m ball flight.
-  // Rapsodo MLM2PRO: a little more than 14 ft (~4.27 m) total indoors.
+  // Rapsodo MLM2PRO official FAQ fetched 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft (~4.57 m+) total indoors.
   // SkyTrak: 10 x 10 ft (3.05 x 3.05 m) minimum unobstructed; 12 ft (3.66 m) width more spacious;
   //   add 1–2 ft (0.30–0.61 m) if left- and right-handed golfers share the bay;
   //   16–17 ft (4.88–5.18 m) depth for a comfortable / Studio 10 enclosure.
@@ -162,13 +162,13 @@ function updateRoomFit() {
   var radarCls, radarNote;
   if (d >= 4.8 && widthOk) {
     radarCls = "fit-ok";
-    radarNote = "Depth meets the Garmin R10 layout (1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight) and Rapsodo's 'little more than 14 ft' (~4.3 m+) indoor total.";
-  } else if (d >= 4.3) {
+    radarNote = "Depth meets the Garmin R10 layout (1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight) and Rapsodo's official 'little more than 15 ft' (~4.57 m+) indoor total (FAQ fetched 30 Nov 2026).";
+  } else if (d >= 4.57) {
     radarCls = "fit-warn";
-    radarNote = "Close to Rapsodo's ~4.3 m indoor total. Check the exact net or screen clearance and the 1.8 to 2.4 m Garmin R10 needs behind the tee.";
+    radarNote = "Meets or is close to Rapsodo's official 'little more than 15 ft' (~4.57 m+) indoor total (FAQ fetched 30 Nov 2026). Check the exact net or screen clearance and the 1.8 to 2.4 m Garmin R10 needs behind the tee, plus at least 2.4 m of ball flight.";
   } else {
     radarCls = "fit-no";
-    radarNote = "Under ~4.3 m depth: tight for a behind-the-ball radar unit indoors. A beside-the-ball camera unit does not need that space behind the golfer.";
+    radarNote = "Under a little more than 15 ft (~4.57 m) depth: tight for the official Rapsodo MLM2PRO indoor total (FAQ fetched 30 Nov 2026). A beside-the-ball camera unit does not need that space behind the golfer.";
   }
 
   var camCls, camNote;

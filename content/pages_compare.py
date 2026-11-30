@@ -59,6 +59,8 @@ COMPARE_PAGE = dict(
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Compare Shot Scope LM1, Garmin R10, Rapsodo MLM2PRO and Square Golf indoor."),
         ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Example dated hardware baskets by price band."),
         ("/golf/golf-simulator-software/", "Software and subscriptions", "What is included, gated, or sold as a third-party licence."),
+        ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists."),
+        ("/golf/start-here/", "Home golf: start here", "A reading order from measuring the room to software."),
     ],
     body='''<p class="lede">Start by filtering the category you are pricing up. Launch monitor brands differ mostly on where the unit sits (behind the ball vs beside it), whether simulator play needs an annual subscription, and whether you need a gaming PC.</p>
 <h2>Quick brand comparisons</h2>
@@ -113,7 +115,7 @@ COMPARE_PAGE = dict(
 <tr>
   <td><strong>Rapsodo</strong><br><span class="small">MLM2PRO</span></td>
   <td><span class="badge badge-hybrid">Radar + 2 cameras</span></td>
-  <td>6.5–8.5 ft behind ball (~14 ft+ total indoor depth)</td>
+  <td>7.5 ft behind ball; at least 8 ft to net; a little more than 15 ft total (official FAQ, 30 Nov 2026)</td>
   <td><span class="badge badge-sub">Membership</span> Simulation &amp; impact vision tiers via Rapsodo</td>
   <td>[[price:rapsodo-mlm2pro]] (Amazon UK)</td>
   <td>[[buy:rapsodo-mlm2pro|Amazon UK]]</td>
@@ -215,7 +217,7 @@ COMPARE_PAGE = dict(
       <div class="brand-top"><h3>Rapsodo (MLM2PRO)</h3><span class="badge badge-hybrid">Dual Camera + Radar</span></div>
       <p class="small">Combines Doppler radar behind the golfer with dual optical cameras for shot &amp; impact video.</p>
       <ul class="brand-specs">
-        <li><strong>MLM2PRO ([[price:rapsodo-mlm2pro]]):</strong> Sits 6.5–8.5 ft behind the ball, with at least 8 ft to net (over 14 ft total depth).</li>
+        <li><strong>MLM2PRO ([[price:rapsodo-mlm2pro]]):</strong> Sits 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026).</li>
         <li><strong>Key feature:</strong> Shot Vision and Impact Vision swing replay in the Rapsodo app.</li>
         <li><strong>Ceiling guidance:</strong> Rapsodo notes 9 ft may fit players around 5 ft 8 in and under; taller players may need 10–11 ft.</li>
       </ul>
@@ -383,7 +385,7 @@ COMPARE_PAGE = dict(
 
 RADAR_VS_CAMERA_PAGE = dict(
     path="/compare/radar-vs-camera-launch-monitors/",
-    direct_answer=("Should you pick a radar or camera launch monitor for a UK room?", "Pick a beside-the-ball camera unit if your room is under 4.3 m deep, because it sits ~0.4 to 0.5 m beside the tee. Pick a behind-the-ball radar unit if you have 4.3 to 4.9 m+ of indoor depth or share the bay between left- and right-handed golfers without moving the monitor."),
+    direct_answer=("Should you pick a radar or camera launch monitor for a UK room?", "Pick a beside-the-ball camera unit if your room is under a little more than 15 ft (about 4.57 m) deep, because it sits ~0.4 to 0.5 m beside the tee. That 15 ft figure is the official Rapsodo indoor total, fetched 30 Nov 2026. Pick a behind-the-ball radar unit if you have that official Rapsodo depth, or the Garmin R10 layout of up to about 4.8 m (1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight), or if you share the bay between left- and right-handed golfers without moving the monitor."),
     title="Radar vs camera golf launch monitors compared (UK)",
     short="Radar vs camera",
     crumbs=COMP,
@@ -407,7 +409,7 @@ RADAR_VS_CAMERA_PAGE = dict(
 <tbody>
 <tr><td>Example brands</td><td>Garmin R10, Rapsodo MLM2PRO, Shot Scope LM1, FlightScope Mevo+</td><td>Garmin R50, SkyTrak ST MAX, Square Golf, Uneekor EYE MINI / LITE, Bushnell Launch Pro, Foresight GC3</td></tr>
 <tr><td>Unit placement</td><td>1.4 m to 2.7 m (5 to 9 ft) behind the ball</td><td>~0.4 m to 0.5 m to the side of the tee</td></tr>
-<tr><td>Total indoor depth</td><td>Needs behind-tee space plus 2.4 m+ ball flight (often 4.3 m+ total)</td><td>Saves behind-golfer depth; still needs swing + ball-to-screen room</td></tr>
+<tr><td>Total indoor depth</td><td>Needs behind-tee space plus official ball-to-net distance (Rapsodo official FAQ, 30 Nov 2026: a little more than 15 ft / about 4.57 m+ total; Garmin R10: 1.8 to 2.4 m behind plus at least 2.4 m of flight)</td><td>Saves behind-golfer depth; still needs swing + ball-to-screen room</td></tr>
 <tr><td>Left &amp; right-handed play</td><td>Unit stays put behind the hitting line</td><td>Unit must be moved across the mat unless using an overhead rig</td></tr>
 <tr><td>Indoor spin measurement</td><td>Official Rapsodo MLM2PRO FAQ requires a Titleist or Callaway RPT ball to show spin numbers. FlightScope Mevo+ notes already cited on this site mention metallic dot stickers or Titleist RCT balls for indoor spin. RPT and RCT are different products.</td><td>Camera units such as SkyTrak ST MAX read a clean, white ball from official guidance; some have their own marked-ball or sticker notes, collected on the golf balls guide.</td></tr>
 </tbody>

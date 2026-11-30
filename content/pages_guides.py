@@ -221,7 +221,7 @@ BUDGET_PAGE = dict(
 <h2>What to check before you copy a basket</h2>
 <ul>
 <li>[[link:/golf/golf-simulator-ceiling-height/|Ceiling height]] from the top of the mat to the lowest track or beam.</li>
-<li>Room depth: behind-the-ball radar units typically need about 4.3 m+ total; camera units save the space behind the golfer. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</li>
+<li>Room depth: behind-the-ball radar units typically need official depth such as Rapsodo's little more than 15 ft (about 4.57 m+) total, FAQ fetched 30 Nov 2026; camera units save the space behind the golfer. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</li>
 <li>Software terms on the [[link:/golf/golf-simulator-software/|software and subscriptions]] page.</li>
 <li>The current Amazon price and seller, not only the [[checked]] snapshot.</li>
 </ul>
@@ -229,14 +229,14 @@ BUDGET_PAGE = dict(
 
 R10_VS_MLM_PAGE = dict(
     path="/golf/garmin-r10-vs-rapsodo-mlm2pro/",
-    direct_answer=("How do the Garmin Approach R10 and Rapsodo MLM2PRO compare?", "Both are behind-the-ball radar units listed under £400 on Amazon UK on [[checked]] (R10 £377.39, MLM2PRO £399.00). Garmin places the R10 1.8 to 2.4 m behind the tee, with the ball at least 2.4 m from the net. Rapsodo places the MLM2PRO 6.5 to 8.5 ft behind the ball and cites a little more than 14 ft of total indoor depth. Garmin virtual rounds need a Garmin Golf membership; Rapsodo membership is required for full simulation and replay tiers."),
+    direct_answer=("How do the Garmin Approach R10 and Rapsodo MLM2PRO compare?", "Both are behind-the-ball radar units listed under £400 on Amazon UK on [[checked]] (R10 £377.39, MLM2PRO £399.00). Garmin places the R10 1.8 to 2.4 m behind the tee, with the ball at least 2.4 m from the net. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft of total indoor depth. Garmin virtual rounds need a Garmin Golf membership; Rapsodo membership is required for full simulation and replay tiers."),
     title="Garmin Approach R10 vs Rapsodo MLM2PRO",
     short="R10 vs MLM2PRO",
     crumbs=GOLF,
     type="article",
     description="Garmin Approach R10 and Rapsodo MLM2PRO compared from makers' manuals and Amazon UK prices checked 24 Nov 2026: placement, room depth and software terms.",
     faq=[
-        ("Which of the two needs more room depth?", "Rapsodo cites a little more than 14 ft (about 4.3 m) total indoor depth for the MLM2PRO, including 6.5 to 8.5 ft behind the ball. Garmin places the R10 1.8 to 2.4 m behind the tee and wants at least 2.4 m of ball flight to the net, which also points to a deeper room than a beside-the-ball camera unit."),
+        ("Which of the two needs more room depth?", "The official Rapsodo golf FAQ, fetched 30 Nov 2026, cites a little more than 15 ft (about 4.57 m) total indoor depth for the MLM2PRO, including 7.5 ft behind the ball and at least 8 ft to the net. Garmin places the R10 1.8 to 2.4 m behind the tee and wants at least 2.4 m of ball flight to the net, which also points to a deeper room than a beside-the-ball camera unit."),
         ("Do both need a subscription for course play?", "Yes, for full simulation features as published when we checked. Garmin's listings say virtual rounds need an active Garmin Golf membership. Rapsodo's FAQ says membership is required for full simulation and replay tiers. Neither is a free-app device in the way Shot Scope describes the LM1."),
     ],
     related=[
@@ -252,8 +252,8 @@ R10_VS_MLM_PAGE = dict(
 <tbody>
 <tr><td>Amazon UK price ([[checked]])</td><td>[[price:garmin-approach-r10]]</td><td>[[price:rapsodo-mlm2pro]]</td></tr>
 <tr><td>Where it sits</td><td>Behind the ball (radar)</td><td>Behind the ball (Rapsodo describes dual optical cameras plus radar)</td></tr>
-<tr><td>Placement (maker)</td><td>1.8 to 2.4 m (6 to 8 ft) behind the tee</td><td>6.5 to 8.5 ft behind the ball</td></tr>
-<tr><td>Ball flight / total depth (maker)</td><td>Ball at least 2.4 m from the net</td><td>A little more than 14 ft total indoor depth</td></tr>
+<tr><td>Placement (maker)</td><td>1.8 to 2.4 m (6 to 8 ft) behind the tee</td><td>7.5 ft behind the ball (official FAQ, 30 Nov 2026)</td></tr>
+<tr><td>Ball flight / total depth (maker)</td><td>Ball at least 2.4 m from the net</td><td>At least 8 ft to the net; a little more than 15 ft total (official FAQ, 30 Nov 2026)</td></tr>
 <tr><td>Listed size and weight</td><td>8.9 x 7.1 x 2.5 cm; 340 g; up to 10 hours battery (listing)</td><td>Product dimensions 14 x 24 x 10 cm; 453.59 g (listing)</td></tr>
 <tr><td>Software terms (as recorded)</td><td>Shot metrics and practice range; Garmin Golf membership required for virtual rounds</td><td>Core session data; Rapsodo membership for full simulation and replay tiers</td></tr>
 <tr><td>Indoor spin note</td><td>Garmin and Titleist describe Titleist RCT balls for indoor use with the Approach R10; see the golf balls guide</td><td>Official MLM2PRO FAQ: any golf ball for speed, launch and carry; a Titleist or Callaway RPT ball is required to show spin numbers (RPT is not RCT)</td></tr>
@@ -264,7 +264,7 @@ R10_VS_MLM_PAGE = dict(
 [[p:garmin-approach-r10]][[p:rapsodo-mlm2pro]]
 <h2>How to choose between them on paper</h2>
 <ul>
-<li>Room depth comes first. If you cannot spare a little more than 14 ft, look at a beside-the-ball camera unit instead (see [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]]).</li>
+<li>Room depth comes first. If you cannot spare a little more than 15 ft (official Rapsodo FAQ, 30 Nov 2026), look at a beside-the-ball camera unit instead (see [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]]).</li>
 <li>Software: both use a paid membership for full course simulation on the terms we recorded. If you want a free app and on-unit screen only, see the [[buy:shot-scope-lm1|Shot Scope LM1]] ([[price:shot-scope-lm1]]).</li>
 <li>Seller and returns: read the current Amazon listing, including the R10 international-product note.</li>
 </ul>
@@ -281,20 +281,22 @@ SOFTWARE_PAGE = dict(
     faq=[
         ("Is GSPro included with a launch monitor?", "No. GSPro is a separate third-party licence. FlightScope Mevo+ can connect to it without a FlightScope hardware fee. Uneekor EYE MINI / LITE and Bushnell Launch Pro require an active paid software tier from the hardware maker as well as a GSPro licence."),
         ("Can I run simulator software without a gaming PC?", "Sometimes. Shot Scope LM1 has a 3.5 inch screen and a mobile app. Garmin Approach R50 has a built-in 10 inch touchscreen. Garmin R10, Rapsodo MLM2PRO and some Uneekor models support a phone or tablet app. Uneekor EYE MINI LITE requires a wired Windows PC."),
-        ("Are annual subscription prices listed here?", "No. Makers change those fees. We describe what is included or gated, and we tell you to check the maker's current UK page before you buy the hardware."),
+        ("Are annual subscription prices listed here?", "Dated official figures we have recorded, including GSPro at $250 a year and SkyTrak membership plans, both read on 30 Nov 2026, are on the [[link:/compare/golf-simulator-software-compatibility/|software compatibility]] page, the [[link:/golf/gspro/|GSPro hub]] and [[link:/golf/golf-simulator-running-costs/|running costs]]. Makers change fees, so check the current official page before you buy the hardware."),
     ],
     related=[
+        ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists."),
+        ("/golf/gspro/", "GSPro", "Official support and the $250 a year price, read 30 Nov 2026."),
         ("/compare/launch-monitor-subscriptions/", "Subscriptions by brand", "The full eight-brand terms table."),
-        ("/golf/budget-golf-simulator-builds/", "Budget hardware baskets", "Hardware totals that exclude software fees."),
+        ("/golf/golf-simulator-running-costs/", "Running costs", "Dated official membership and credit prices."),
         ("/golf/launch-monitor-vs-simulator/", "Launch monitor vs simulator", "What a monitor includes versus a full bay."),
     ],
     body='''<p class="lede">A launch monitor records the shot. Simulator software turns those numbers into a range session or a virtual course on a phone, a built-in screen, or a projector. Some of that software is included; some is gated behind a membership; some is a third-party licence you buy separately.</p>
-<div class="callout">We do not list annual membership prices here, because makers change them. Confirm the current fee on the maker's UK page before you order hardware. Hardware prices below were checked on [[checked]].</div>
+<div class="callout">Dated official prices we have recorded, including GSPro at $250 a year and SkyTrak membership figures, both read on 30 Nov 2026, are on the [[link:/compare/golf-simulator-software-compatibility/|software compatibility]] page and the software hubs. Makers change fees, so confirm the current figure on the official page before you order hardware. Hardware prices below were checked on [[checked]].</div>
 <h2>Three kinds of software</h2>
 <ol>
 <li><strong>The maker's practice app or on-unit display</strong> — shot numbers, sometimes a range view, sometimes club-by-club history.</li>
 <li><strong>The maker's course or simulation membership</strong> — virtual rounds, extra replay tools, or the link that opens a third-party simulator.</li>
-<li><strong>Third-party simulators</strong> — programs such as GSPro or E6 Connect, sold separately, and only usable if the launch monitor (and any required membership) actually supports them.</li>
+<li><strong>Third-party simulators</strong> — programs such as [[link:/golf/gspro/|GSPro]], [[link:/golf/e6-connect/|E6 CONNECT]], [[link:/golf/awesome-golf/|Awesome Golf]] or [[link:/golf/tgc-2019/|TGC 2019]], sold separately, and only usable if the launch monitor (and any required membership) actually supports them. Official lists are on [[link:/compare/golf-simulator-software-compatibility/|software compatibility]].</li>
 </ol>
 <h2>What each brand includes or gates</h2>
 <p>This table restates terms already collected for the [[link:/compare/launch-monitor-subscriptions/|subscriptions comparison]], with sources at the foot of that page and this one.</p>

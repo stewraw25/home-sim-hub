@@ -63,7 +63,7 @@ LH = _page(
 <li>SkyTrak official ST MAX guidance places the unit beside the ball. Use the current official quick-start or user guide for the handedness you need.</li>
 </ul>
 <h2>Behind-the-ball radar units</h2>
-<p>Radar units sit on the floor behind the tee, on or near the target line. Official examples already cited on this site: Garmin Approach R10, 1.8 to 2.4 m behind the tee with the ball at least 2.4 m from the net; Rapsodo MLM2PRO, 6.5 to 8.5 ft behind the ball; Shot Scope LM1, about 1.4 to 1.5 m (55 in) behind the ball. Check each official guide for any left-handed offset before you mark the floor.</p>
+<p>Radar units sit on the floor behind the tee, on or near the target line. Official examples already cited on this site: Garmin Approach R10, 1.8 to 2.4 m behind the tee with the ball at least 2.4 m from the net; Rapsodo MLM2PRO, 7.5 ft behind the ball (official FAQ, 30 Nov 2026); Shot Scope LM1, about 1.4 to 1.5 m (55 in) behind the ball. Check each official guide for any left-handed offset before you mark the floor.</p>
 <h2>Shared left- and right-handed bays</h2>
 <p>SkyTrak's official plan-your-space page suggests a 12 ft room width for a more spacious feel, plus an extra 1 to 2 ft if both left- and right-handed golfers will use the bay. If two players share a camera unit, plan how the unit moves between shots and keep the hitting zone clear. See the [[link:/golf/room-size-guide/|room size checker]] and [[link:/golf/planning-a-home-golf-simulator/|planning order]].</p>
 <h2>Software, mats and nets</h2>

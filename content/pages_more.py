@@ -95,7 +95,7 @@ PLANNING_PAGE = dict(
 </ul>
 <p>SkyTrak also suggests a slow driver swing from the planned tee before you order anything. Use the [[link:/golf/room-size-guide/|room size guide]] to compare your numbers with each maker's published figures.</p>
 <h2>2. Choose the launch monitor type</h2>
-<p>If the room is short, a beside-the-ball camera unit (for example [[buy:skytrak-st-max|SkyTrak ST MAX]] or [[buy:square-golf-indoor|Square Golf indoor]]) saves the 1.8 to 2.7 m that a radar unit wants behind the tee. If you have 4.3 m+ of depth, a behind-the-ball radar unit such as the [[buy:shot-scope-lm1|Shot Scope LM1]], [[buy:garmin-approach-r10|Garmin Approach R10]] or [[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]] can fit, subject to each maker's placement. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</p>
+<p>If the room is short, a beside-the-ball camera unit (for example [[buy:skytrak-st-max|SkyTrak ST MAX]] or [[buy:square-golf-indoor|Square Golf indoor]]) saves the 1.8 to 2.7 m that a radar unit wants behind the tee. If you have a little more than 15 ft (about 4.57 m+) of depth, the official Rapsodo indoor total fetched 30 Nov 2026, a behind-the-ball radar unit such as the [[buy:shot-scope-lm1|Shot Scope LM1]], [[buy:garmin-approach-r10|Garmin Approach R10]] or [[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]] can fit, subject to each maker's placement. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</p>
 <h2>3. Choose how the ball will be stopped</h2>
 <p>A [[link:/golf/golf-nets-for-the-garden/|practice net or cage]] is enough for shot numbers on a phone or tablet. A [[link:/golf/golf-simulator-enclosures/|framed enclosure]] and [[link:/golf/golf-simulator-impact-screens/|impact screen]] are what you add for a projected picture. Leave the maker's stated gap behind the fabric (we also flag at least 30 cm) and pad enclosure frames as Garmin's manuals ask.</p>
 <h2>4. Add a mat, and a projector only if you need a picture</h2>
@@ -213,7 +213,7 @@ SMALL_ROOMS_PAGE = dict(
 <p>Makers cite 2.74 m to 3.05 m+ (9 to 10 ft+), measured from the top of the hitting mat. Rapsodo also ties height to the golfer: 9 ft may suit players around 5 ft 8 in and under, while taller players may need 10 or 11 ft. A pendant light, loft hatch or sloped ceiling can cut into that figure. See the [[link:/golf/golf-simulator-ceiling-height/|ceiling height guide]] and do a slow driver swing from the planned tee.</p>
 <p>If the room is too low for a driver, options include using only shorter clubs, practising into a [[link:/golf/golf-nets-for-the-garden/|garden net]] where the sky is the ceiling, or choosing a different room. We have not tested those work-arounds; they are planning choices to hold against the maker's own limits.</p>
 <h2>Then check depth and width</h2>
-<p>A behind-the-ball radar unit (Shot Scope LM1, Garmin R10, Rapsodo MLM2PRO) typically needs about 4.3 m or more of total depth. A beside-the-ball camera unit (Square Golf indoor, SkyTrak ST MAX, Garmin R50) sits 0.4 to 0.5 m to the side in the official figures we have, or 42 cm in front and 23 cm to the side for Square Golf Home, and so can fit a shorter room. Width still has to clear the swing, and SkyTrak suggests adding 1 to 2 ft if both left- and right-handed golfers will play.</p>
+<p>A behind-the-ball radar unit (Shot Scope LM1, Garmin R10, Rapsodo MLM2PRO) needs that model's official depth. The official Rapsodo golf FAQ, fetched 30 Nov 2026, asks for a little more than 15 ft (about 4.57 m) in total. A beside-the-ball camera unit (Square Golf indoor, SkyTrak ST MAX, Garmin R50) sits 0.4 to 0.5 m to the side in the official figures we have, or 42 cm in front and 23 cm to the side for Square Golf Home, and so can fit a shorter room. Width still has to clear the swing, and SkyTrak suggests adding 1 to 2 ft if both left- and right-handed golfers will play.</p>
 <h2>What tends to fit a tight indoor room</h2>
 <ul>
 <li>A camera launch monitor, a stance or strike [[link:/golf/golf-hitting-mats/|mat]], and a compact practice net, with shot data on a phone or tablet.</li>
@@ -678,11 +678,16 @@ GOLF_FAQ_PAGE = dict(
         ("Can you put a golf simulator in a UK flat?", "Only if the official space figures fit and your lease or building rules allow it. We have not measured noise. See the UK flat guide, the measuring checklist, and the noise and neighbours page."),
         ("How do you align a launch monitor?", "Follow that model's official placement. Garmin, Rapsodo, Square Golf Home, SkyTrak ST MAX and Shot Scope LM1 official notes are collected on the setup and alignment guide. We do not invent a SkyTrak side-distance."),
         ("Do official pages give a shorter room size for chipping into a net?", "We have not found one, so we do not invent one. Official indoor ball-to-net figures still apply, and official Garmin manuals also ask for a net high enough for high-lofted shots. See the short-game guide."),
+        ("Where should you start the golf guides?", "Use [[link:/golf/start-here/|home golf: start here]], which puts the measuring, monitor, net or screen, projector and software pages in a reading order."),
+        ("Which official golf software lists do you cite?", "The [[link:/compare/golf-simulator-software-compatibility/|software compatibility]] matrix uses official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 pages only. GSPro official page, read 30 Nov 2026, states $250 a year and is Windows 10 or 11 only. We do not invent a pairing we have not found on an official list."),
+        ("What official throw figures apply to the listed projectors?", "Official BenQ TH671ST and AH700ST throw ratios are 0.69 to 0.83. Official Optoma GT1080HDR throw is 0.49:1 fixed. Worked distances and dated Amazon UK prices are on the three projector hubs and the projectors overview."),
     ],
     related=[
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "The full measure-then-buy sequence."),
         ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Smash factor, carry, spin and other terms."),
         ("/golf/launch-monitor-setup-and-alignment/", "Setup and alignment", "Official placement notes, with no invented SkyTrak side-distance."),
+        ("/golf/start-here/", "Home golf: start here", "Every golf guide in a logical reading order."),
+        ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official third-party software lists, dated where we read them."),
         ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
     ],
     body='''<p class="lede">These answers are short versions of the golf guides on this site. Each one names the same official sources as the full page. We have not tested the products.</p>
@@ -691,7 +696,9 @@ GOLF_FAQ_PAGE = dict(
 <li>[[link:/golf/golf-simulator-ceiling-height/|Ceiling height]] and [[link:/golf/golf-simulator-small-rooms/|small rooms]].</li>
 <li>[[link:/golf/square-golf-vs-skytrak-st-max/|Square Golf vs SkyTrak ST MAX]] and the [[link:/golf/launch-monitor-glossary/|launch monitor glossary]].</li>
 <li>[[link:/golf/putting-at-home/|Putting at home]], [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]], and [[link:/golf/garage-electrics-for-a-golf-simulator/|UK garage electrics]].</li>
-<li>[[link:/golf/golf-simulator-projector-placement/|Projector placement]] and [[link:/golf/golf-simulator-software/|software terms]].</li>
+<li>[[link:/golf/start-here/|Start here]], [[link:/golf/golf-simulator-projector-placement/|projector placement]] and [[link:/golf/golf-simulator-software/|software terms]].</li>
+<li>[[link:/compare/golf-simulator-software-compatibility/|Software compatibility]], [[link:/golf/gspro/|GSPro]], [[link:/golf/e6-connect/|E6 CONNECT]], [[link:/golf/awesome-golf/|Awesome Golf]] and [[link:/golf/tgc-2019/|TGC 2019]].</li>
+<li>[[link:/golf/benq-th671st/|BenQ TH671ST]], [[link:/golf/benq-ah700st/|BenQ AH700ST]] and [[link:/golf/optoma-gt1080hdr/|Optoma GT1080HDR]].</li>
 <li>[[link:/golf/golf-balls-for-a-simulator/|Golf balls]], [[link:/golf/how-to-measure-a-golf-simulator-room/|how to measure a room]], and [[link:/golf/golf-simulator-in-a-uk-flat/|a UK flat]].</li>
 <li>[[link:/golf/launch-monitor-setup-and-alignment/|Setup and alignment]], [[link:/golf/golf-simulator-flooring/|flooring]], and [[link:/golf/short-game-and-chipping-into-a-net/|short game into a net]].</li>
 </ul>
@@ -726,11 +733,12 @@ RACING_FAQ_PAGE = dict(
         ("/racing/sim-racing-wheels-ps5-xbox-pc/", "Wheel platforms", "PS5, Xbox and PC notes for the listed wheels."),
         ("/racing/sim-racing-games-and-platforms/", "Games and platforms", "Official publisher notes, plus wheel-platform checks."),
         ("/racing/wheel-quick-release/", "Wheel quick release", "Official Fanatec QR2 and Logitech RS QR notes."),
+        ("/racing/start-here/", "Sim racing: start here", "Every racing guide in a logical reading order."),
         ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
     ],
     body='''<p class="lede">These answers are short versions of the sim racing guides on this site. Prices are the Amazon UK snapshots checked on 24 Nov 2026, not live quotes. We have not tested the products.</p>
 <ul>
-<li>[[link:/racing/direct-drive-vs-belt/|Direct drive vs belt]] and [[link:/racing/wheels-by-budget/|wheels by budget]].</li>
+<li>[[link:/racing/start-here/|Start here]], [[link:/racing/direct-drive-vs-belt/|direct drive vs belt]] and [[link:/racing/wheels-by-budget/|wheels by budget]].</li>
 <li>[[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC, PS5 and Xbox compatibility]].</li>
 <li>[[link:/racing/budget-sim-racing-rigs/|Budget rig baskets]] and the [[link:/racing/room-and-setup-guide/|room and set-up guide]].</li>
 <li>[[link:/racing/monitors-triple-screens-vr/|Monitors, triples and VR]] and the [[link:/racing/sim-racing-glossary/|racing glossary]].</li>
