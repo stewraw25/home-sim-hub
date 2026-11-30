@@ -60,6 +60,8 @@ CEILING_PAGE = dict(
         ("/golf/room-size-guide/", "Full room size guide", "Width, depth and the interactive room checker."),
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Door tracks, enclosures and layout in a UK garage."),
         ("/compare/radar-vs-camera-launch-monitors/", "Radar vs camera monitors", "Camera units save floor depth; ceiling height still applies."),
+        ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room first, then choose a monitor type."),
+        ("/golf/golf-simulator-small-rooms/", "Small rooms", "When a spare-room ceiling is too low for a driver."),
     ],
     body='''<p class="lede">Ceiling height is the measurement that stops the most UK home bays. A room can be wide and deep enough and still be too low for a driver if a garage door track, beam or loft hatch sits in the swing arc.</p>
 <div class="callout">Measure from the <strong>top of the hitting mat</strong> to the <strong>lowest</strong> thing overhead, then compare that figure with the launch monitor maker's published guidance and a slow driver swing from the planned tee.</div>

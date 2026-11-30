@@ -21,6 +21,11 @@ _spec_g.loader.exec_module(_mod_g)
 GUIDE_PAGES = _mod_g.GUIDE_PAGES
 RACING_GUIDE_PAGES = _mod_g.RACING_GUIDE_PAGES
 
+_spec_m = importlib.util.spec_from_file_location("pages_more", os.path.join(_dir, "pages_more.py"))
+_mod_m = importlib.util.module_from_spec(_spec_m)
+_spec_m.loader.exec_module(_mod_m)
+MORE_GOLF_PAGES = _mod_m.MORE_GOLF_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -59,6 +64,7 @@ dict(
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Budget-friendly radar and indoor units listed on Amazon UK."),
         ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Example hardware baskets by UK price band, using dated Amazon prices."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "How to measure from the hitting mat to the lowest obstruction."),
+        ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure first, then monitor type, then net or enclosure, then software."),
     ],
     body='''<h2>Compare brands before you buy</h2>
 <div class="callout"><strong>New:</strong> Use our [[link:/compare/|Compare brands hub]] to compare radar vs camera launch monitors, subscription policies, room depth needs, and UK price bands across Garmin, Rapsodo, SkyTrak, Square Golf, Shot Scope, Bushnell/Foresight, Uneekor and FlightScope, plus nets, mats and projectors.</div>
@@ -121,6 +127,7 @@ dict(
         ("/compare/", "Compare golf simulator brands", "Side-by-side matrix of Garmin, Rapsodo, SkyTrak, Uneekor, FlightScope and Bushnell."),
         ("/golf/room-size-guide/", "Room size guide", "Ceiling height, width and depth from official manuals."),
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Step-by-step check for UK garages."),
+        ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room, then choose a monitor type, then a net or enclosure."),
     ],
     body='''<p class="lede">A home golf set-up can be as simple as a net and a mat in the garden, or a full indoor bay with a launch monitor, impact screen and projector. This section covers each part.</p>
 <h2>Explore home golf</h2>
@@ -147,6 +154,18 @@ dict(
 <a class="card tile" href="[[BP]]/golf/garmin-r10-vs-rapsodo-mlm2pro/"><div><h3>Garmin R10 vs Rapsodo MLM2PRO</h3><p>Two behind-the-ball units under £400 compared on placement, depth and software.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/shot-scope-lm1-vs-garmin-r10/"><div><h3>Shot Scope LM1 vs Garmin R10</h3><p>The two lowest-priced behind-the-ball units compared on software terms and placement.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-hitting-mats/"><div><h3>Hitting mats</h3><p>Strike strips versus stance mats, listed sizes and thickness.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+</div>
+<h2>Planning, rooms and safety</h2>
+<div class="cards two">
+<a class="card tile" href="[[BP]]/golf/planning-a-home-golf-simulator/"><div><h3>Planning order</h3><p>Measure the room first, then choose a monitor type, then a net or enclosure, then software.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/square-golf-vs-skytrak-st-max/"><div><h3>Square Golf vs SkyTrak ST MAX</h3><p>Two beside-the-ball indoor units compared from official placement and software notes.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-small-rooms/"><div><h3>Small rooms and spare rooms</h3><p>When ceiling height rules out a driver, and which monitor type fits a short room.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-garden-room/"><div><h3>Garden rooms and sheds</h3><p>Garden nets versus a dry enclosed bay, and indoor-only launch monitors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/garage-electrics-for-a-golf-simulator/"><div><h3>UK garage electrics</h3><p>Registered electricians, extension leads, and when a new circuit may be notifiable.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/launch-monitor-glossary/"><div><h3>Launch monitor glossary</h3><p>Smash factor, carry, spin and other numbers, defined from makers' data lists.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 </div>'''),
 
 # ---------------- LAUNCH MONITORS HUB ----------------
@@ -176,6 +195,8 @@ dict(
         ("/golf/room-size-guide/", "Room size guide", "Full ceiling, width and depth checklist."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Focused look at entry-level units."),
         ("/golf/garmin-r10-vs-rapsodo-mlm2pro/", "Garmin R10 vs Rapsodo MLM2PRO", "Two behind-the-ball units compared on placement and software."),
+        ("/golf/square-golf-vs-skytrak-st-max/", "Square Golf vs SkyTrak ST MAX", "Two beside-the-ball indoor units, from official placement figures."),
+        ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Smash factor, carry, spin and other official data terms."),
     ],
     body='''<p class="lede">A launch monitor measures what happens when you hit the ball, such as ball speed and launch angle. Many also link to simulator software so you can play virtual courses.</p>
 [[svg:radar-vs-camera]]
@@ -310,6 +331,7 @@ dict(
         ("/golf/garage-golf-simulator/", "Garage golf simulator guide", "Checking ceiling tracks and screen clearance."),
         ("/compare/", "Compare all simulator brands", "Compare launch monitors, bays, mats and projectors side by side."),
         ("/golf/golf-simulator-impact-screens/", "Impact screens", "Screen widths used to work out throw distance."),
+        ("/golf/golf-simulator-projector-placement/", "Projector placement and mounting", "Throw-ratio distances and what to check before you drill."),
     ],
     body='''<p class="lede">A short-throw projector lets you mount the unit ahead of or just above the hitting area so the golfer does not cast a shadow onto the impact screen. Three 1080p models were listed on Amazon UK when we checked on [[checked]].</p>
 <h2>Throw ratios &amp; screen distances compared</h2>
@@ -432,6 +454,7 @@ dict(
         ("/compare/", "Compare launch monitor brands", "See subscription policies and bundled software by brand."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Entry-level options to start with."),
         ("/golf/simulators/", "Home simulator bays", "Enclosures, impact screens and short-throw projectors."),
+        ("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure, then monitor type, then net or enclosure, then software."),
     ],
     body='''<p class="lede">A launch monitor is the measuring device. A simulator is a full set-up built around one, with a screen and software that show the shot and let you play virtual courses.</p>
 <h2>Launch monitor on its own</h2>
@@ -519,6 +542,8 @@ dict(
         ("/golf/simulators/", "Enclosures & projectors", "Full list of screens, bays and short-throw projectors."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "Measuring door tracks and beams from the hitting mat."),
         ("/golf/budget-golf-simulator-builds/", "Budget garage baskets", "Example dated hardware totals for a projected bay."),
+        ("/golf/garage-electrics-for-a-golf-simulator/", "UK garage electrics", "Registered electricians, leads, and new circuits."),
+        ("/golf/golf-simulator-safety-and-neighbours/", "Safety and neighbours", "Rebound, padding, lighting and courtesy hours."),
     ],
     body='''<p class="lede">A garage can have more depth than a spare room, which helps with launch monitors that sit behind the golfer. Check the ceiling height carefully, including any garage door track or opener.</p>
 [[svg:bay-dimensions]]
@@ -621,6 +646,7 @@ dict(
 </ul>'''),
 
 *GUIDE_PAGES,
+*MORE_GOLF_PAGES,
 
 # ---------------- RACING HUB ----------------
 dict(
