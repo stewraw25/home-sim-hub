@@ -103,6 +103,11 @@ _mod_r13 = importlib.util.module_from_spec(_spec_r13)
 _spec_r13.loader.exec_module(_mod_r13)
 ROUND13_PAGES = _mod_r13.ROUND13_PAGES
 
+_spec_r13q = importlib.util.spec_from_file_location("pages_round13_quality", os.path.join(_dir, "pages_round13_quality.py"))
+_mod_r13q = importlib.util.module_from_spec(_spec_r13q)
+_spec_r13q.loader.exec_module(_mod_r13q)
+ROUND13_QUALITY_PAGES = _mod_r13q.ROUND13_QUALITY_PAGES
+
 
 
 
@@ -572,7 +577,7 @@ dict(
 # ---------------- ROOM SIZE GUIDE ----------------
 dict(
     path="/golf/room-size-guide/",
-    direct_answer=("How much space does a UK home golf simulator need?", "Makers cite 2.74 m to 3.05 m+ (9 to 10 ft+) ceiling height measured from the top of the hitting mat, 3.05 to 3.7 m (10 to 12 ft) width, and either about 3.05 to 3.7 m+ depth for beside-the-ball camera units (SkyTrak's 10 x 10 ft minimum unobstructed area), or official behind-the-ball radar totals such as a little more than 15 ft (about 4.57 m+) on the Rapsodo golf FAQ fetched 30 Nov 2026, or the Garmin R10 layout of 1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight."),
+    direct_answer=("How much space does a UK home golf simulator need?", "Makers cite official ceiling and placement figures. SkyTrak's official plan-your-space page, re-read 30 Nov 2026, says a 10 ft (3.05 m) ceiling typically offers ample clearance and that many golfers say 9 ft (2.74 m) is enough, measured from the top of the hitting mat, generally suggests 12 ft (3.66 m) of width, and, from SkyTrak's experience, a 17 ft (5.18 m) room depth offers a comfortable and spacious setting. Official behind-the-ball radar totals include a little more than 15 ft (about 4.57 m+) on the Rapsodo golf FAQ fetched 30 Nov 2026, or the Garmin R10 layout of 1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight."),
     howto=dict(
         name="How to check if a golf simulator fits your UK room",
         steps=[
@@ -590,7 +595,7 @@ dict(
     description="Ceiling height, width and depth for a home golf simulator, using Garmin, Rapsodo and SkyTrak published figures, converted to metres for UK rooms.",
     faq=[
         ("What ceiling height do you need for an indoor golf simulator?", "SkyTrak says a 10 ft (3.05 m) ceiling typically offers ample clearance and many golfers manage with 9 ft (2.74 m). Rapsodo says 9 ft may suit golfers around 5 ft 8 in and under, while taller players may need 10 or 11 ft. Measure from the top of your hitting mat to the lowest overhead obstruction."),
-        ("How much room depth does a radar unit need vs a camera unit?", "The Garmin R10 sits 6 to 8 ft (1.8 to 2.4 m) behind the tee with at least 8 ft of ball flight. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft in total. Camera units sit beside the ball, saving behind-the-golfer depth, though SkyTrak still recommends 16 to 17 ft overall depth for full simulator enclosures."),
+        ("How much room depth does a radar unit need vs a camera unit?", "The Garmin R10 sits 6 to 8 ft (1.8 to 2.4 m) behind the tee with at least 8 ft of ball flight. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft in total. Camera units sit beside the ball, saving behind-the-golfer depth. SkyTrak's official plan-your-space page, re-read 30 Nov 2026, says that, from SkyTrak's experience, a 17 ft room depth offers a comfortable and spacious setting."),
         ("What extra width is needed for both left- and right-handed golfers?", "SkyTrak suggests adding 1 to 2 ft of extra width when both left- and right-handed golfers use the bay. Beside-the-ball camera units also need moving to the opposite side of the hitting area."),
     ],
     related=[
@@ -1173,17 +1178,18 @@ dict(
 *ROUND12_PAGES,
 *ROUND12_DEPTH_PAGES,
     *ROUND13_PAGES,
+    *ROUND13_QUALITY_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
     path="/about/",
     title="About [[SITE_NAME]]",
     short="About",
-    description="Who runs [[SITE_NAME]], how we research products, and how the site makes money.",
+    description="Who runs [[SITE_NAME]], how we research products, and how Amazon links on the site work now.",
     faq=[
         ("Have you tested the products?", "No. We use makers' manuals and official pages, and Amazon UK listings. Every figure names its source. We do not give star ratings or scores."),
         ("How are prices shown?", "As checked on a stated date, because they change often. The price on Amazon at the time of purchase applies."),
-        ("How are Amazon links marked?", "Links to Amazon on this site are written as affiliate links and marked as sponsored in the page code. The wording we use is on the [[link:/affiliate-disclosure/|affiliate disclosure]]."),
+        ("How are Amazon links marked?", "Amazon UK links still use an Associates tag and are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The wording we use is on the [[link:/affiliate-disclosure/|affiliate disclosure]]."),
     ],
     body='''<p>[[SITE_NAME]] is a UK website about setting up home simulators, starting with golf and sim racing.</p>
 <h2>How we research</h2>
@@ -1194,7 +1200,7 @@ dict(
 <li>Prices are shown as checked on a stated date, because they change often.</li>
 </ul>
 <h2>How the site is paid for</h2>
-<p>We earn a commission from Amazon when you buy through some links, at no extra cost to you. See the [[link:/affiliate-disclosure/|affiliate disclosure]].</p>
+<p>Amazon UK links still use an Associates tag so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same. See the [[link:/affiliate-disclosure/|affiliate disclosure]].</p>
 <p>Spotted something out of date? See the [[link:/contact/|contact page]]. Every page is listed on the [[link:/sitemap/|HTML sitemap]]. Common questions are on the [[link:/faq/|FAQ]].</p>'''),
 
 # ---------------- DISCLOSURE ----------------
@@ -1202,19 +1208,18 @@ dict(
     path="/affiliate-disclosure/",
     title="Affiliate disclosure",
     short="Affiliate disclosure",
-    description="[[SITE_NAME]] is a participant in the Amazon Associates Programme for Amazon.co.uk. Here's how our affiliate links work.",
+    description="Amazon UK links on [[SITE_NAME]] still use an Associates tag. The UK account closed on 30 Nov 2026, so they do not currently earn a commission.",
     faq=[
-        ("Are Amazon links on this site affiliate links?", "Yes. They are written as Amazon Associates links for Amazon.co.uk and marked as sponsored in the page code. The price you pay is the same."),
+        ("Are Amazon links on this site affiliate links?", "They are written as Amazon Associates links for Amazon.co.uk and marked as sponsored in the page code, so the URLs still work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same."),
         ("Do the dates on prices still matter?", "Yes. Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies."),
-        ("Does a commission change which products are listed?", "The disclosure on this page says commissions don't change what we include. We list products that are relevant to the guide and available on Amazon UK when checked."),
+        ("Does a commission change which products are listed?", "No. A commission does not currently apply. We list products that are relevant to the guide and that we can source from an official page or a dated public listing."),
     ],
-    body='''<p>[[SITE_NAME]] is a participant in the Amazon Associates Programme for Amazon.co.uk, an affiliate advertising programme that lets sites earn advertising fees by linking to Amazon.co.uk.</p>
-<p>As an Amazon Associate, [[SITE_NAME]] earns from qualifying purchases.</p>
+    body='''<p>Amazon UK links on [[SITE_NAME]] still use an Associates tag so the URLs work, and they are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same.</p>
 <ul>
-<li>Links to Amazon on this site are affiliate links. If you buy after clicking one, we may earn a commission. The price you pay is the same.</li>
-<li>Affiliate links are marked as sponsored in the page code.</li>
+<li>An Amazon Associates tag is still used on Amazon UK links so they continue to resolve. That is a leftover of the closed UK account, not a claim that a commission is being paid.</li>
 <li>Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies.</li>
-<li>Commissions don't change what we include. We list products that are relevant to the guide and available on Amazon UK when checked.</li>
+<li>A commission does not currently apply, and it does not change what we include. We list products that are relevant to the guide and that we can source from an official page or a dated public listing.</li>
+<li>Official store prices, when we can date them, are kept separate from Amazon snapshots and stay in the currency the official page published. The method is on [[link:/how-we-research/|how we research]].</li>
 </ul>'''),
 
 # ---------------- PRIVACY ----------------
@@ -1272,3 +1277,4 @@ _mod_r11.apply_round11(PAGES)
 _mod_r12.apply_round12_links(PAGES)
 _mod_r12d.apply_round12_depth(PAGES)
 _mod_r13.apply_round13_links(PAGES)
+_mod_r13q.apply_round13_quality(PAGES)

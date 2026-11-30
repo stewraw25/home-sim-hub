@@ -113,13 +113,14 @@ function updateRoomFit() {
   var mon = roomChoice("rm-monitor", "either");
   var hands = roomChoice("rm-hands", "one");
 
-  // Official figures already cited on the room size guide (metres):
-  // SkyTrak 9 ft / 10 ft ceiling (2.74 / 3.05 m); Rapsodo 9 ft may suit ~5 ft 8 in, taller may need 10–11 ft.
+  // Official figures already cited on the room size guide (metres), SkyTrak plan-your-space re-read 30 Nov 2026:
+  // SkyTrak 9 ft / 10 ft ceiling (2.74 / 3.05 m); 10 ft typically ample, many golfers say 9 ft is enough. Rapsodo 9 ft may suit ~5 ft 8 in, taller may need 10–11 ft.
   // Garmin R10: 1.8–2.4 m behind + at least 2.4 m ball flight.
   // Rapsodo MLM2PRO official FAQ fetched 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft (~4.57 m+) total indoors.
-  // SkyTrak: 10 x 10 ft (3.05 x 3.05 m) minimum unobstructed; 12 ft (3.66 m) width more spacious;
+  // SkyTrak generally suggests 12 ft (3.66 m) width for a more spacious feel;
   //   add 1–2 ft (0.30–0.61 m) if left- and right-handed golfers share the bay;
-  //   16–17 ft (4.88–5.18 m) depth for a comfortable / Studio 10 enclosure.
+  //   from SkyTrak's experience, a 17 ft (5.18 m) room depth offers a comfortable and spacious setting.
+  // The official SkyTrak page no longer states a 10 x 10 ft minimum unobstructed area, and Studio product columns are not used as a general bay figure.
   var extraW = hands === "both" ? 0.3 : 0;
 
   var ceilCls, ceilNote;
@@ -139,19 +140,15 @@ function updateRoomFit() {
     ceilNote += " Confirm with a slow driver swing from the planned tee.";
   }
 
-  var widthOk = w >= 3.05 + extraW;
-  var widthComfy = w >= 3.66 + extraW;
+  var widthOk = w >= 3.66 + extraW;
   var widthNote;
   var widthCls;
-  if (widthComfy) {
+  if (widthOk) {
     widthCls = "fit-ok";
-    widthNote = "Meets SkyTrak's 12 ft (3.66 m) more spacious width figure";
-  } else if (widthOk) {
-    widthCls = "fit-warn";
-    widthNote = "Meets SkyTrak's 10 ft (3.05 m) minimum unobstructed width, but is under the 12 ft (3.66 m) more spacious figure";
+    widthNote = "Meets SkyTrak's generally suggested 12 ft (3.66 m) width for a more spacious feel, from the official plan-your-space page re-read 30 Nov 2026";
   } else {
-    widthCls = "fit-no";
-    widthNote = "Under SkyTrak's 10 ft (3.05 m) minimum unobstructed width";
+    widthCls = "fit-warn";
+    widthNote = "Under SkyTrak's generally suggested 12 ft (3.66 m) width for a more spacious feel, from the official plan-your-space page re-read 30 Nov 2026. That official page no longer states a 10 x 10 ft minimum unobstructed area";
   }
   if (hands === "both") {
     widthNote += ". SkyTrak suggests adding 1 to 2 ft (0.30 to 0.61 m) if left- and right-handed golfers share the bay; this check adds 0.30 m.";
@@ -172,24 +169,24 @@ function updateRoomFit() {
   }
 
   var camCls, camNote;
-  if (d >= 3.66 && widthOk) {
+  if (d >= 5.18 && widthOk) {
     camCls = "fit-ok";
-    camNote = "Clears SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. You still need ball-to-screen space and the screen maker's gap behind the fabric.";
-  } else if (d >= 3.05 && w >= 2.8) {
+    camNote = "Meets SkyTrak's official 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience, and the generally suggested 12 ft of width, re-read 30 Nov 2026. You still need ball-to-screen space and the screen maker's gap behind the fabric.";
+  } else if (d >= 3.66) {
     camCls = "fit-warn";
-    camNote = "Near SkyTrak's 10 ft x 10 ft (3.05 x 3.05 m) minimum unobstructed area. Measure the swing carefully, especially if the bay will be shared.";
+    camNote = "Shorter than SkyTrak's official 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience, re-read 30 Nov 2026. A compact net plus a beside-the-ball camera unit may still fit if each official monitor and net or screen figure is met on its own. Measure the swing carefully.";
   } else {
-    camCls = "fit-no";
-    camNote = "Under SkyTrak's 10 ft (3.05 m) unobstructed length or width. Check whether a full swing clears the walls before you install a net or enclosure.";
+    camCls = "fit-warn";
+    camNote = "Well short of SkyTrak's official 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience, re-read 30 Nov 2026. Check whether a full swing clears the walls, and compare each official monitor and net or screen figure on its own, before you install a net or enclosure.";
   }
 
   var bayCls, bayNote;
-  if (d >= 4.88 && widthOk && h >= 2.74) {
+  if (d >= 5.18 && widthOk && h >= 2.74) {
     bayCls = "fit-ok";
-    bayNote = "Meets SkyTrak's 16 ft (4.88 m) Studio 10 minimum depth and is in the 16 to 17 ft range it describes as a comfortable projected set-up, subject to width and ceiling.";
+    bayNote = "Meets SkyTrak's official 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience, and the generally suggested 12 ft of width, subject to the official 9 or 10 ft ceiling wording, re-read 30 Nov 2026.";
   } else {
     bayCls = "fit-warn";
-    bayNote = "Smaller than SkyTrak's 16 to 17 ft (4.88 to 5.18 m) comfortable enclosure guidance. A compact net plus a beside-the-ball camera unit may fit more easily.";
+    bayNote = "Smaller than SkyTrak's official 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience, re-read 30 Nov 2026. A compact net plus a beside-the-ball camera unit may fit more easily if each official figure is met on its own.";
   }
 
   var cards = [
@@ -538,7 +535,7 @@ function runGuideQuiz() {
       items.push(quizItem("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, opening the door, and garage-bay baskets."));
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "How the same official figures apply in each setting."));
     } else if (room === "spare") {
-      items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near the official 9 to 10 ft and 10 x 10 ft figures."));
+      items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near official 9 to 10 ft ceiling figures and the generally suggested 12 ft of width."));
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "A side-by-side of the three room types."));
     } else if (room === "loft") {
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "What to measure in a loft, without invented hatch or loading figures."));

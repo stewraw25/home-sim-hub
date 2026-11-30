@@ -418,7 +418,7 @@ GOLF_START = _page(
     ("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "When a net is enough, and when you need a screen."),
     ("/golf/golf-simulator-impact-screens/", "Impact screens", "Official SimSpace gaps."),
     ("/golf/impact-screen-care/", "Impact screen care", "Official cleaning and replacement notes."),
-    ("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "Official 16 to 17 ft comfortable enclosure depth."),
+    ("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "Official 17 ft comfortable room depth, re-read 30 Nov 2026."),
     ("/golf/golf-simulator-enclosures/", "Enclosures", "Dated enclosure listings."),
     ("/golf/side-netting-and-enclosure-padding/", "Side netting and padding", "Official Garmin padding notes and dated SimSpace listings."),
     ("/golf/alignment-sticks/", "Alignment sticks", "Official SKLZ guides and listed COSTWAY pack sticks."),

@@ -229,17 +229,17 @@ SVGS = {
 <text x="402" y="196" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#fff">Hitting zone</text>
 <text x="408" y="212" font-family="system-ui,sans-serif" font-size="10" fill="#ecfccb">Mat / tee</text>
 <line x1="740" y1="58" x2="740" y2="338" stroke="#d97706" stroke-width="2"/>
-<text x="620" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">10 x 10 ft min</text>
+<text x="620" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">12 ft width suggested</text>
 <text x="608" y="216" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">Official SkyTrak, plus</text>
 <text x="608" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if both hands</text>
 <line x1="36" y1="368" x2="620" y2="368" stroke="#1d4ed8" stroke-width="2"/>
-<text x="180" y="392" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e40af">Official SkyTrak comfortable enclosure: 16 to 17 ft</text>
+<text x="180" y="392" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e40af">Official SkyTrak comfortable room depth: 17 ft</text>
 <rect x="500" y="188" width="22" height="18" rx="3" fill="#15803d"/>
 <text x="528" y="202" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#166534">Camera about 0.5 m beside (official R50)</text>
 <rect x="620" y="188" width="26" height="18" rx="3" fill="#1d4ed8"/>
 <text x="80" y="250" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">If you use a radar unit, leave official depth behind the tee: Garmin R10 1.8 to 2.4 m, or Rapsodo 7.5 ft (FAQ 30 Nov 2026), plus official flight to the net.</text>
 <text x="36" y="32" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Top-down bay (illustrative, not to scale)</text>
-</svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak: 10 x 10 ft minimum, plus 1 to 2 ft of width if you play both hands, and 16 to 17 ft as a comfortable enclosure. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
+</svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands, and a 17 ft comfortable room depth from SkyTrak's experience. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
     "projector-throw": '''<figure class="diagram-box"><svg viewBox="0 0 800 340" role="img" aria-label="Illustrative projector throw diagram for a 2.4 metre wide image, using official BenQ 0.69 to 0.83 and official Optoma 0.49 to 1 throw ratios, not to scale">
 <rect width="800" height="340" rx="10" fill="#f8fafc"/>
 <text x="24" y="28" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Throw geometry for a 2.4 m wide 16:9 image (illustrative)</text>
@@ -339,7 +339,7 @@ def html_sitemap_markup():
         ("Sim racing", lambda path: path.startswith("/racing/")),
         ("Flight sim", lambda path: path.startswith("/flight/")),
         ("About this site", lambda path: path in {
-            "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/", "/sitemap/", "/faq/", "/updated/",
+            "/about/", "/how-we-research/", "/editorial-policy/", "/affiliate-disclosure/", "/privacy/", "/contact/", "/sitemap/", "/faq/", "/updated/",
         }),
     ]
     by_path = {pg["path"]: pg for pg in PAGES if pg["path"] != "/404.html"}
@@ -737,8 +737,9 @@ def render(body):
 LOGO_ICON = '''<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07261a"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#hdrBg)"/><path d="M10 34V16.5C10 14.6 11.4 13 13.3 13H34.7C36.6 13 38 14.6 38 16.5V34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 34.5H40.5" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/><path d="M16 31.5C18.5 23.5 23.5 19.5 30.5 18.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/><circle cx="31.5" cy="18.3" r="4.6" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="31.5" cy="18.3" r="2.6" fill="#fff"/></svg>'''
 
 DISC_SHORT = (
-    'As an Amazon Associate, {name} earns from qualifying purchases. '
-    'Links to Amazon on this page are affiliate links. <a href="{dl}">How this works</a>.'
+    'Amazon UK links on this page still use an Associates tag so the URLs work. '
+    'The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. '
+    '<a href="{dl}">How this works</a>.'
 )
 
 def build_faq_html(faq):
@@ -1015,6 +1016,8 @@ def layout(pg, body):
             ("Updates", "/updated/"),
             ("Feeds", "/updated/#feeds"),
             ("About", "/about/"),
+            ("How we research", "/how-we-research/"),
+            ("Editorial policy", "/editorial-policy/"),
             ("Affiliate disclosure", "/affiliate-disclosure/"),
             ("Privacy", "/privacy/"),
             ("Sitemap", "/sitemap/"),
@@ -1050,7 +1053,7 @@ def layout(pg, body):
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
 {locale_switch_html()}
-<p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves.</p>
+<p>As an Amazon Associate, a programme tag is still used on Amazon UK links so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Official store prices, when dated, are shown separately and stay in the currency the official page published. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves. See also <a href="{u("/how-we-research/")}">how we research</a> and the <a href="{u("/editorial-policy/")}">editorial policy</a>.</p>
 <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p></div></footer>
 {js_tag}</body></html>'''
 

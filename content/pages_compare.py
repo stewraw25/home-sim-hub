@@ -135,7 +135,7 @@ COMPARE_PAGE = dict(
 <tr>
   <td><strong>SkyTrak</strong><br><span class="small">ST MAX</span></td>
   <td><span class="badge badge-camera">Photometric + radar</span></td>
-  <td>Beside ball (10x10 ft min area; 16–17 ft depth recommended)</td>
+  <td>Beside ball (official 12 ft width generally suggested; 17 ft comfortable room depth, re-read 30 Nov 2026)</td>
   <td><span class="badge badge-sub">Annual plan</span> Amazon listing includes 1-year software; renewal after year 1</td>
   <td>[[price:skytrak-st-max]] (Amazon UK)</td>
   <td>[[buy:skytrak-st-max|Amazon UK]]</td>
@@ -238,7 +238,7 @@ COMPARE_PAGE = dict(
       <p class="small">Long-standing indoor simulator brand placing sensors beside the tee to save room depth.</p>
       <ul class="brand-specs">
         <li><strong>ST MAX ([[price:skytrak-st-max]]):</strong> Dual Doppler radar + photometric cameras; Amazon UK listing includes 1-year software and GOLFTEC speed training.</li>
-        <li><strong>Space requirement:</strong> SkyTrak lists a 10 ft x 10 ft minimum unobstructed area and 16–17 ft depth for full enclosures.</li>
+        <li><strong>Space requirement:</strong> SkyTrak's official plan-your-space page, re-read 30 Nov 2026, generally suggests 12 ft of width and, from SkyTrak's experience, a 17 ft comfortable room depth. That official page no longer states a 10 x 10 ft minimum unobstructed area.</li>
         <li><strong>Left/right handers:</strong> Unit moves to the opposite side of the mat for left-handed golfers.</li>
       </ul>
     </div>

@@ -223,7 +223,7 @@ SIDE = _page(
 <p>Official SimSpace care guide wording (6 August 2024) is 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance, with unmarked balls. Those figures apply to its screens. Leave the net maker's own clearance for a garden net.</p>
 <h2>Frame padding</h2>
 <p>Official Garmin launch-monitor manuals already cited on the safety and enclosure pages ask for padding on enclosure frames to reduce ricochet if a mishit strikes the tube rather than the screen or side netting. We do not invent a pad thickness or a dated pad price we have not recorded.</p>
-<p>A pop-up garden net is not a substitute for an enclosure if you want a projected picture. See [[link:/golf/golf-net-vs-impact-screen/|net vs impact screen]] and [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]]. Official comfortable SkyTrak enclosure depth is 16 to 17 ft.</p>
+<p>A pop-up garden net is not a substitute for an enclosure if you want a projected picture. See [[link:/golf/golf-net-vs-impact-screen/|net vs impact screen]] and [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]]. Official SkyTrak comfortable room depth is 17 ft, from SkyTrak's experience, re-read 30 Nov 2026.</p>
 <h2>Sources</h2><ul class="sources">
 <li>SimSpace Deluxe net and enclosure Amazon UK listings already on this site, checked on [[checked]]</li>
 <li>SimSpace official care guide, 6 August 2024, already cited on the impact screen care page</li>

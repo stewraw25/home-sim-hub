@@ -202,7 +202,7 @@ _add("/golf/golf-net-vs-impact-screen/", '''
 <tr><td>Typical starting basket on this site</td><td>[[link:/golf/golf-simulators-under-1000/|Under £1,000]] nets plus a monitor</td><td>Add a screen and a short-throw projector from the [[link:/golf/golf-simulator-projectors/|projectors]] list</td></tr>
 </tbody>
 </table></div>
-<p>If you already have a garden net, you can add a screen later in a garage or spare room. Official enclosure depth for a comfortable SkyTrak bay is 16 to 17 ft, already cited on the room-size guide.</p>
+<p>If you already have a garden net, you can add a screen later in a garage or spare room. Official SkyTrak comfortable room depth is 17 ft, from SkyTrak's experience, re-read 30 Nov 2026, already cited on the room-size guide.</p>
 ''')
 
 _add("/golf/garmin-r50-vs-skytrak-st-max/", '''
@@ -211,7 +211,7 @@ _add("/golf/garmin-r50-vs-skytrak-st-max/", '''
 <thead><tr><th>Topic</th><th>Garmin Approach R50</th><th>SkyTrak ST MAX</th></tr></thead>
 <tbody>
 <tr><td>Where the unit sits</td><td>Official Garmin guidance: about 0.5 m beside the tee, with a 10-inch touchscreen</td><td>Official SkyTrak ST MAX user guide: a clean white ball on the red laser dot, with a logo or marking facing the lens for spin</td></tr>
-<tr><td>Room notes already cited</td><td>Official side placement, plus a tracking sticker for face-to-path</td><td>Official 9 or 10 ft ceiling, 10 x 10 ft minimum, plus 1 to 2 ft of width if you play both hands, and 16 to 17 ft as a comfortable enclosure</td></tr>
+<tr><td>Room notes already cited</td><td>Official side placement, plus a tracking sticker for face-to-path</td><td>Official 9 or 10 ft ceiling wording, 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands, and a 17 ft comfortable room depth, re-read 30 Nov 2026</td></tr>
 <tr><td>Software we can cite</td><td>Amazon UK listings say virtual rounds need an active Garmin Golf membership. We opened Garmin's official UK membership page on 30 Nov 2026 and could not read a sterling price</td><td>Official SkyTrak membership page, read 30 Nov 2026: Essential $99.99, Core Foresight $299.99, Core Trackman $349.99, Elite $599.99 a year in US dollars as published. The ST MAX Amazon listing included one year of software when checked on 24 Nov 2026</td></tr>
 <tr><td>Dated Amazon UK price</td><td>[[price:garmin-approach-r50]]</td><td>[[price:skytrak-st-max]]</td></tr>
 </tbody>
@@ -240,12 +240,12 @@ _add("/golf/putting-green-sizes/", '''
 _add("/golf/garage-golf-simulator/", '''
 <h2>Garage checks that use official figures already on this site</h2>
 <ol>
-<li>Measure ceiling height under door tracks, lights and any boiler flue, from the planned mat, not from an empty floor. Official SkyTrak figures already cited are a 9 or 10 ft ceiling and a 10 x 10 ft minimum.</li>
+<li>Measure ceiling height under door tracks, lights and any boiler flue, from the planned mat, not from an empty floor. Official SkyTrak figures already cited, re-read 30 Nov 2026, are a 9 or 10 ft ceiling and a generally suggested 12 ft of width.</li>
 <li>For a camera unit, leave official side width (plus 1 to 2 ft if you play both hands, on official SkyTrak wording). For a radar unit, leave official depth: Garmin R10 1.8 to 2.4 m behind the tee plus 2.4 m of ball flight; Rapsodo 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026).</li>
 <li>Keep electronics dry. Official ST MAX care notes say not to allow the unit to get wet and not to expose it to extreme temperatures. Damp walls are covered on [[link:/golf/damp-garage-golf-simulator/|damp UK garages]].</li>
 <li>New sockets, lighting or an extractor are electrical work for a qualified electrician. See [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics]].</li>
 </ol>
-<p>An official comfortable SkyTrak enclosure is 16 to 17 ft deep. If the garage is shorter, start with a net rather than a full screen bay. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</p>
+<p>An official SkyTrak comfortable room depth is 17 ft, from SkyTrak's experience, re-read 30 Nov 2026. If the garage is shorter, start with a net rather than a full screen bay. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</p>
 ''')
 
 _add("/golf/golf-simulator-projectors/", '''
@@ -278,10 +278,10 @@ _add("/golf/room-measuring-checklist/", '''
 <thead><tr><th>What to record</th><th>Official figure already cited, for comparison</th></tr></thead>
 <tbody>
 <tr><td>Ceiling height at the planned tee, under lights and door tracks</td><td>SkyTrak official: 9 or 10 ft</td></tr>
-<tr><td>Width at the tee, including both hands if needed</td><td>SkyTrak official: 10 x 10 ft minimum, plus 1 to 2 ft of width if you play both hands</td></tr>
+<tr><td>Width at the tee, including both hands if needed</td><td>SkyTrak official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands</td></tr>
 <tr><td>Depth behind a radar unit</td><td>Garmin R10 official: 1.8 to 2.4 m behind the tee, plus 2.4 m of ball flight. Rapsodo official FAQ, 30 Nov 2026: 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total</td></tr>
 <tr><td>Standing distance to a screen</td><td>SimSpace official care guide (6 August 2024): 10 to 12 ft, and 12 to 16 inches from the screen to any wall</td></tr>
-<tr><td>Comfortable enclosure depth</td><td>SkyTrak official: 16 to 17 ft</td></tr>
+<tr><td>Comfortable enclosure depth</td><td>SkyTrak official, re-read 30 Nov 2026: 17 ft comfortable room depth from SkyTrak's experience</td></tr>
 </tbody>
 </table></div>
 <p>Write the figures in metres and in feet. The conversion we use on this site is 1 m = 3.28084 ft, labelled as ours, not a maker figure.</p>
@@ -320,7 +320,7 @@ _add("/golf/golf-simulator-garden-room/", '''
 <ul>
 <li>Square Golf's official Home page is indoor only, and asks for little or no sunlight on the unit.</li>
 <li>Official ST MAX care notes say not to allow the unit to get wet and not to expose it to extreme temperatures.</li>
-<li>Official SkyTrak room figures (9 or 10 ft ceiling, 10 x 10 ft minimum, 16 to 17 ft as a comfortable enclosure) are the same as in a garage. Measure under beams, not at the door.</li>
+<li>Official SkyTrak room figures, re-read 30 Nov 2026 (9 or 10 ft ceiling wording, 12 ft of width generally suggested, 17 ft comfortable room depth), are the same as in a garage. Measure under beams, not at the door.</li>
 <li>New supply to an outbuilding is electrical work. Official Electrical Safety First and Building Regulations notes already cited on the electrics and power pages still apply. Use a qualified electrician.</li>
 </ul>
 <p>Lighting and glare matter more in a room with glass. See [[link:/golf/golf-simulator-lighting-and-glare/|lighting and glare]]. Moisture is covered on [[link:/golf/damp-garage-golf-simulator/|damp garages]].</p>
@@ -359,7 +359,7 @@ _add("/golf/enclosure-vs-open-bay/", '''
 <tbody>
 <tr><td>Open bay with a net</td><td>You want shot numbers first, and you do not yet need a projected picture</td><td>Dated net and monitor baskets on [[link:/golf/golf-simulators-under-1000/|under £1,000]]</td></tr>
 <tr><td>Impact screen, no full enclosure</td><td>You want a picture, and you can leave the official SimSpace 12 to 16 inch wall gap and 10 to 12 ft standing distance</td><td>SimSpace official care guide, 6 August 2024</td></tr>
-<tr><td>Full enclosure</td><td>You want the ball contained and a picture, and the room is deep enough</td><td>Official SkyTrak comfortable enclosure: 16 to 17 ft. Dated enclosure prices are on the enclosure guide</td></tr>
+<tr><td>Full enclosure</td><td>You want the ball contained and a picture, and the room is deep enough</td><td>Official SkyTrak comfortable room depth: 17 ft, from SkyTrak's experience, re-read 30 Nov 2026. Dated enclosure prices are on the enclosure guide</td></tr>
 </tbody>
 </table></div>
 ''')
@@ -381,7 +381,7 @@ _add("/compare/radar-vs-camera-launch-monitors/", '''
 <thead><tr><th>Type, with examples on this site</th><th>Official placement already cited</th><th>What to measure first</th></tr></thead>
 <tbody>
 <tr><td>Radar behind the ball: Garmin R10, Rapsodo MLM2PRO, Shot Scope LM1</td><td>R10: 1.8 to 2.4 m behind plus 2.4 m of flight. MLM2PRO: 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026). LM1: about 1.4 to 1.5 m (55 in) behind</td><td>Depth from a wall or door behind the tee, and a clear ball flight</td></tr>
-<tr><td>Camera beside the ball: SkyTrak ST MAX, Garmin R50, Square Golf Home</td><td>ST MAX official: 10 x 10 ft minimum, plus 1 to 2 ft of width if you play both hands. R50 official: about 0.5 m beside the tee. Square official: indoor, little or no sunlight</td><td>Width at the tee, and lighting on the ball</td></tr>
+<tr><td>Camera beside the ball: SkyTrak ST MAX, Garmin R50, Square Golf Home</td><td>ST MAX official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands. R50 official: about 0.5 m beside the tee. Square official: indoor, little or no sunlight</td><td>Width at the tee, and lighting on the ball</td></tr>
 </tbody>
 </table></div>
 <p>Software and membership notes differ by model and are collected on [[link:/golf/golf-simulator-running-costs/|running costs]] and the [[link:/golf/golf-simulator-software/|software]] guide. We do not rank accuracy.</p>
@@ -393,7 +393,7 @@ _add("/golf/golf-simulator-impact-screens/", '''
 <ol>
 <li>Confirm you have that depth after the hitting mat, not only wall-to-wall.</li>
 <li>Choose a short-throw projector from official throw ratios on [[link:/golf/golf-simulator-projectors/|projectors]] once the image width is known.</li>
-<li>If the room is shorter than an official 16 to 17 ft SkyTrak enclosure, you may still use a screen with the SimSpace standing distance, or start with a net. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</li>
+<li>If the room is shorter than SkyTrak's official 17 ft comfortable room depth, re-read 30 Nov 2026, you may still use a screen with the SimSpace standing distance, or start with a net. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</li>
 </ol>
 <p>Care, cleaning and when to replace a screen are on [[link:/golf/impact-screen-care/|impact screen care]]. Dated enclosure prices are on [[link:/golf/golf-simulator-enclosures/|enclosures]].</p>
 ''')
@@ -442,7 +442,7 @@ MORE = {
 """,
 "/golf/simulators/": """
 <h2>Official depth that separates a net bay from a picture bay</h2>
-<p>Official SkyTrak wording already cited is 16 to 17 ft as a comfortable enclosure. Official SimSpace screen wording (care guide, 6 August 2024) is 10 to 12 ft standing distance and 12 to 16 inches from the screen to any wall. If your garage is shorter than that enclosure figure, a net and a launch monitor may still fit official placement for a behind-the-ball or beside-the-ball unit. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</p>
+<p>Official SkyTrak wording already cited, re-read 30 Nov 2026, is a 17 ft comfortable room depth from SkyTrak's experience. Official SimSpace screen wording (care guide, 6 August 2024) is 10 to 12 ft standing distance and 12 to 16 inches from the screen to any wall. If your garage is shorter than that enclosure figure, a net and a launch monitor may still fit official placement for a behind-the-ball or beside-the-ball unit. See [[link:/golf/enclosure-vs-open-bay/|enclosure vs open bay]].</p>
 <p>A projected picture also needs official throw depth in front of the screen. Worked distances for a 2.4 m 16:9 image are about 1.66 to 1.99 m for official BenQ 0.69 to 0.83 throw, and about 1.18 m for official Optoma 0.49:1 throw. Those figures are on [[link:/golf/golf-simulator-projectors/|projectors]] and the model hubs.</p>
 """,
 "/golf/launch-monitors-under-1000/": """

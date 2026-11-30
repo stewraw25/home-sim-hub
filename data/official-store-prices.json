@@ -1,0 +1,62 @@
+{
+  "checked": "30 Nov 2026",
+  "zone": "Europe/London",
+  "items": [
+    {
+      "slug": "playseat-challenge",
+      "source": "Official Playseat UK store",
+      "url": "https://www.playseat.com/en-gb/products/playseat-challenge-actifit",
+      "price": "199.00",
+      "currency": "GBP",
+      "avail": "Stock availability unknown on the official page",
+      "official_size": "136 x 54 x 96 cm, 9 kg; official recommended driver length 120 to 220 cm, official recommended driver weight 20 to 120 kg",
+      "note": "Dated official store figure only. The Amazon UK snapshot was left unchanged because a same-ASIN corePrice was not verified."
+    },
+    {
+      "slug": "playseat-trophy",
+      "source": "Official Playseat UK store",
+      "url": "https://www.playseat.com/en-gb/products/playseat-trophy-logitech",
+      "price": "549.00",
+      "currency": "GBP",
+      "avail": "Stock availability unknown on the official page",
+      "official_size": "140 x 58 x 100 cm, 16 kg; official MPN G.00320; official recommended driver length 120 to 220 cm, official recommended driver weight 20 to 120 kg",
+      "note": "Dated official store figure only. The Amazon UK snapshot was left unchanged because a same-ASIN corePrice was not verified."
+    },
+    {
+      "slug": "gt-omega-inertia-seat",
+      "source": "Official GT Omega UK store",
+      "url": "https://www.gtomega.co.uk/products/inertia-bucket-seat",
+      "price": "229.95",
+      "list_price": "269.95",
+      "currency": "GBP",
+      "avail": "Sold out on the official UK store",
+      "official_size": "Official tech specs: width 60 cm, height 90 cm, length 54 cm",
+      "note": "The official UK store showed a list price of \u00a3269.95 and a sale price of \u00a3229.95, and listed the seat as sold out, on 30 Nov 2026. The Amazon UK snapshot was left unchanged because a same-ASIN corePrice was not verified."
+    },
+    {
+      "slug": "simspace-enclosure",
+      "source": "Official SimSpace UK store, enclosure collection",
+      "url": "https://www.simspacegolf.co.uk/collections/enclosures",
+      "price": "1,349.99",
+      "currency": "GBP",
+      "model": "SIM 2",
+      "official_size": "Official SIM 2 frame 9'10 x 8'2 x 4'11 ft / 3 x 2.5 x 1.5 m (width x height x depth). The Amazon UK listing frame size of 118.11 x 98.43 in matches the official width and height only.",
+      "note": "The Amazon listing model number is SIM/002. Official UK store price for SIM 2 was \u00a31,349.99 on 30 Nov 2026. The Amazon UK snapshot of \u00a31,349.00 was left unchanged because a same-ASIN corePrice was not verified. Official SIM 5 dimensions on that collection page disagreed with the US collection page, so they were not used."
+    },
+    {
+      "slug": "optoma-gt1080hdr",
+      "source": null,
+      "note": "No official UK sterling price was found on optoma.co.uk for the GT1080HDR on 30 Nov 2026. Other regional Optoma product pages were not used as a UK price. The Amazon UK snapshot was left unchanged."
+    },
+    {
+      "slug": "costway-hitting-mat",
+      "source": null,
+      "note": "The official COSTWAY UK store lists more than one golf hitting mat, at prices that were not confirmed as the same SKU as Amazon listing B0CNPY8TXY (a 5 x 3 ft / 5 x 4 ft variation page). No official store price was dated. The Amazon UK snapshot was left unchanged."
+    },
+    {
+      "slug": "amazon-basics-golf-net",
+      "source": null,
+      "note": "Amazon Basics is sold by Amazon, so there is no separate official brand store. A same-ASIN corePrice was still not verified. The Amazon UK snapshot was left unchanged and not re-dated."
+    }
+  ]
+}
