@@ -88,6 +88,11 @@ _mod_r11 = importlib.util.module_from_spec(_spec_r11)
 _spec_r11.loader.exec_module(_mod_r11)
 ROUND11_PAGES = _mod_r11.ROUND11_PAGES
 
+_spec_r12 = importlib.util.spec_from_file_location("pages_round12", os.path.join(_dir, "pages_round12.py"))
+_mod_r12 = importlib.util.module_from_spec(_spec_r12)
+_spec_r12.loader.exec_module(_mod_r12)
+ROUND12_PAGES = _mod_r12.ROUND12_PAGES
+
 
 
 
@@ -348,6 +353,13 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulator-gifts/"><div><h3>Christmas gift ideas</h3><p>Checked nets, mats and launch monitors, with dated Amazon UK prices for Christmas 2026.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/new-year-practice-plan/"><div><h3>New year practice plan</h3><p>A January practice order using official placement and dated putting mats, not a coaching programme.</p></div><span class="tile-cta">Read the plan &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/january-golf-simulator-setup/"><div><h3>January set-up plan</h3><p>A four-week planning order for starting a UK bay in January.</p></div><span class="tile-cta">Read the plan &rarr;</span></a>
+
+<a class="card tile" href="[[BP]]/golf/square-golf/"><div><h3>Square Golf</h3><p>Official UK Home placement, indoor-only and credit notes, plus dated prices.</p></div><span class="tile-cta">Open the Square hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/shot-scope-lm1/"><div><h3>Shot Scope LM1</h3><p>Official 1.4 to 1.5 m placement, free-app terms, and the dated Amazon UK price.</p></div><span class="tile-cta">Open the LM1 hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/garmin-approach-r10-vs-r50/"><div><h3>Garmin R10 vs R50</h3><p>Official placement, screen and ball notes for the two Garmin units.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/how-to-choose-a-golf-launch-monitor/"><div><h3>How to choose a launch monitor</h3><p>A decision order: measure official placement, then software, then dated prices.</p></div><span class="tile-cta">Read the order &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-in-a-shared-garage/"><div><h3>Shared garage</h3><p>Measure the remaining floor when a car still parks there, against official figures.</p></div><span class="tile-cta">Read the garage notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-computer-and-devices/"><div><h3>Computers and devices</h3><p>Official GSPro Windows 10 or 11 wording, plus phone, tablet and built-in screens.</p></div><span class="tile-cta">Read device notes &rarr;</span></a>
 
 </div>'''),
 
@@ -961,6 +973,11 @@ dict(
 <a class="card tile" href="[[BP]]/racing/logitech-g/"><div><h3>Logitech G</h3><p>G923, RS50 and G PRO, official torque notes and dated Amazon UK prices.</p></div><span class="tile-cta">Open the Logitech hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/thrustmaster-t300-rs-gt/"><div><h3>Thrustmaster T300 RS GT</h3><p>Official belt-drive note and the dated Amazon UK price.</p></div><span class="tile-cta">Open the T300 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/moza-r5-vs-logitech-g923/"><div><h3>MOZA R5 vs Logitech G923</h3><p>Direct drive bundle versus a geared kit, official specs and dated prices.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/gt-vs-formula-seating/"><div><h3>GT vs Formula seating</h3><p>Official F-GT footprints for the two sitting positions, with no invented angles.</p></div><span class="tile-cta">Compare positions &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/logitech-g923-vs-thrustmaster-t300/"><div><h3>G923 vs T300 RS GT</h3><p>Official drive-type wording and dated Amazon UK prices for the two kits.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/wheelbase-torque/"><div><h3>Wheelbase torque</h3><p>Official newton-metre figures, and a clear note where no official Nm was recorded.</p></div><span class="tile-cta">See official Nm &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-in-a-spare-room/"><div><h3>Sim racing in a spare room</h3><p>Official footprints and door-swing checks for a UK box room.</p></div><span class="tile-cta">Read the spare-room notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/golf-and-sim-racing-in-one-room/"><div><h3>Golf and racing in one room</h3><p>Official golf placement and official racing footprints, measured separately.</p></div><span class="tile-cta">Read the shared-room notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-budget-tiers/"><div><h3>Budget tiers</h3><p>Dated rig-and-wheel baskets, plus later monitor and VR add-ons.</p></div><span class="tile-cta">See tiers &rarr;</span></a>
 
 </div>
@@ -1143,6 +1160,7 @@ dict(
 *ROUND9_PAGES,
 *ROUND10_PAGES,
 *ROUND11_PAGES,
+*ROUND12_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1239,3 +1257,4 @@ _spec_r9d.loader.exec_module(_mod_r9d)
 _mod_r9d.apply_deepen(PAGES)
 _mod_r10.apply_diagrams(PAGES)
 _mod_r11.apply_round11(PAGES)
+_mod_r12.apply_round12_links(PAGES)

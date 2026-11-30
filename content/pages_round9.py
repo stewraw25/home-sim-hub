@@ -359,6 +359,7 @@ GOLF_START = _page(
     ("/golf/golf-simulator-small-rooms/", "Small rooms", "When official depth or width may not fit."),
     ("/golf/garage-vs-spare-room-vs-loft/", "Garage vs spare room vs loft", "The same official figures in three settings."),
     ("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, damp and electrics."),
+    ("/golf/golf-simulator-in-a-shared-garage/", "Shared garage", "Measure the remaining floor if a car still parks there."),
     ("/golf/golf-simulator-garden-room/", "Garden room", "Official indoor and keep-dry notes in an outbuilding."),
     ("/golf/golf-simulator-in-a-uk-flat/", "Golf simulator in a UK flat", "Space, lease and neighbour notes."),
     ("/golf/damp-garage-golf-simulator/", "Damp UK garages", "Official keep-dry notes, no invented humidity figure."),
@@ -391,12 +392,16 @@ GOLF_START = _page(
     ("/golf/bushnell-launch-pro/", "Bushnell Launch Pro", "Official Gold and GSPro notes."),
     ("/golf/uneekor/", "Uneekor", "EYE MINI and LITE official notes."),
     ("/golf/foresight-gc3/", "Foresight GC3", "Official notes, with no Amazon snapshot."),
+    ("/golf/square-golf/", "Square Golf", "Official UK Home placement, indoor-only and credit notes."),
+    ("/golf/shot-scope-lm1/", "Shot Scope LM1", "Official 1.4 to 1.5 m placement and free-app terms."),
+    ("/golf/how-to-choose-a-golf-launch-monitor/", "How to choose a launch monitor", "A decision order, not a ranking."),
     ("/golf/garmin-r10-vs-rapsodo-mlm2pro/", "R10 vs MLM2PRO", "Two behind-the-ball units."),
     ("/golf/garmin-r50-vs-skytrak-st-max/", "R50 vs ST MAX", "Two beside-the-ball units."),
     ("/golf/skytrak-st-max-vs-rapsodo-mlm2pro/", "ST MAX vs MLM2PRO", "Camera versus radar."),
     ("/golf/bushnell-lpi-vs-garmin-r50/", "Bushnell LPi vs R50", "A dated LPi listing compared with the R50."),
     ("/golf/shot-scope-lm1-vs-garmin-r10/", "Shot Scope LM1 vs R10", "Two behind-the-ball units under £1,000."),
     ("/golf/square-golf-vs-skytrak-st-max/", "Square Golf vs ST MAX", "Two indoor camera units."),
+    ("/golf/garmin-approach-r10-vs-r50/", "R10 vs R50", "Official Garmin placement, screen and ball notes."),
     ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Carry, spin and other terms."),
     ("/compare/launch-monitors-and-wheels/", "Launch monitors and wheels", "Sortable tables across both sides of the site."),
 ]) + """
@@ -433,6 +438,7 @@ GOLF_START = _page(
     ("/golf/golf-simulator-software/", "Golf simulator software", "Maker apps and third-party licences."),
     ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists."),
     ("/golf/gspro/", "GSPro", "Official support and $250 a year, read 30 Nov 2026."),
+    ("/golf/golf-simulator-computer-and-devices/", "Computers and devices", "Official GSPro Windows 10 or 11 wording, plus phones and built-in screens."),
     ("/golf/e6-connect/", "E6 CONNECT", "What the official manual lists."),
     ("/golf/awesome-golf/", "Awesome Golf", "Official Square FAQ; no invented device list."),
     ("/golf/tgc-2019/", "TGC 2019", "Official ProTee setup guides."),
@@ -482,6 +488,8 @@ RACE_START = _page(
     ("/racing/sim-racing-cable-management-and-power/", "Cables and power", "Slack, sockets and official extension-lead caution."),
     ("/racing/sim-racing-in-a-uk-flat/", "Sim racing in a UK flat", "Official footprints and neighbour courtesy."),
     ("/racing/sim-racing-in-a-garage/", "Sim racing in a garage", "Official temperature notes and cockpit weights."),
+    ("/racing/sim-racing-in-a-spare-room/", "Sim racing in a spare room", "Official footprints in a UK box room."),
+    ("/racing/golf-and-sim-racing-in-one-room/", "Golf and racing in one room", "Separate official measurements, no combined layout."),
 ]) + """
 <h2>2. Choose a mount</h2>
 """ + _links([
@@ -490,12 +498,14 @@ RACE_START = _page(
     ("/racing/folding-sim-racing-rigs/", "Folding sim racing rigs", "Official Playseat Challenge size."),
     ("/racing/cockpits-and-rigs/", "Cockpits and rigs", "Official Playseat and F-GT footprints."),
     ("/racing/next-level-racing-vs-playseat/", "Next Level Racing vs Playseat", "The two frames we list, side by side."),
+    ("/racing/gt-vs-formula-seating/", "GT vs Formula seating", "Official F-GT sizes for the two sitting positions."),
 ]) + """
 <h2>3. Wheels, pedals and add-ons</h2>
 """ + _links([
     ("/racing/wheels-by-budget/", "Wheels by budget", "Dated baskets, after the platform is known."),
     ("/racing/direct-drive-wheels/", "Direct drive wheels", "Official peak-torque figures already cited."),
     ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording."),
+    ("/racing/wheelbase-torque/", "Wheelbase torque", "Official Nm figures, and gaps where none was recorded."),
     ("/racing/pedals/", "Pedals", "Official Fanatec and Logitech force figures."),
     ("/racing/load-cell-vs-potentiometer-pedals/", "Load-cell pedals explained", "How those official force figures are described."),
     ("/racing/shifters-and-handbrakes/", "Shifters and handbrakes", "Official add-on notes, with no accessory prices."),
@@ -508,6 +518,7 @@ RACE_START = _page(
     ("/racing/thrustmaster-t300-rs-gt/", "Thrustmaster T300 RS GT", "Belt-driven wheel and three pedals."),
     ("/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/", "CSL DD vs R5 vs G PRO", "Three direct-drive options."),
     ("/racing/moza-r5-vs-logitech-g923/", "MOZA R5 vs Logitech G923", "Direct drive versus a geared kit."),
+    ("/racing/logitech-g923-vs-thrustmaster-t300/", "G923 vs T300 RS GT", "Official drive-type wording and dated prices."),
 ]) + """
 <h2>4. Displays and dated budgets</h2>
 """ + _links([
