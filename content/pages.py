@@ -678,6 +678,7 @@ dict(
 <a class="card tile" href="[[BP]]/racing/pedals/"><div><h3>Pedals</h3><p>Standalone Fanatec and Logitech sets, plus bundles that already include pedals.</p></div><span class="tile-cta">See pedals &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/wheel-stands-vs-cockpits/"><div><h3>Wheel stands vs cockpits</h3><p>Footprints for a stand, a folding seat and a fixed or profile cockpit.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/budget-sim-racing-rigs/"><div><h3>Budget sim racing rigs</h3><p>Example UK hardware baskets from a wheel stand to a profile frame, using dated prices.</p></div><span class="tile-cta">See price-band baskets &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-wheels-ps5-xbox-pc/"><div><h3>Wheels by platform</h3><p>Which listed wheels name PS5, PS4 or PC in the title.</p></div><span class="tile-cta">Check platforms &rarr;</span></a>
 </div>
 <h2>The parts of a sim racing set-up</h2>
 <ol>
