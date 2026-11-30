@@ -607,3 +607,118 @@ MORE_RACING_PAGES = [
     SCREENS_PAGE,
     RACE_GLOSS_PAGE,
 ]
+
+GOLF_FAQ_PAGE = dict(
+    path="/golf/faq/",
+    direct_answer=("What should you check before buying a UK home golf simulator?", "Measure ceiling height from the top of the hitting mat, then width and depth. Use those figures to choose a launch monitor type, then a net or enclosure, then software. Safety, lighting and sockets come after the layout is known. The questions below summarise the golf guides on this site."),
+    title="Home golf simulator FAQ (UK)",
+    short="Golf FAQ",
+    crumbs=GOLF,
+    type="article",
+    description="UK home golf simulator questions: planning order, ceiling height, launch monitor types, putting, safety and garage electrics, with links to the full guides.",
+    faq=[
+        ("In what order should you plan a UK home golf simulator?", "Measure the room first (ceiling height from the top of the hitting mat, then width and depth). Choose a launch monitor type that fits that depth, then a net or an enclosure and screen, then software, power and safety. See the planning-order guide."),
+        ("What ceiling height do you need?", "Makers cite 2.74 m to 3.05 m or more (9 to 10 ft+), measured from the top of the hitting mat to the lowest obstruction. SkyTrak says 10 ft typically offers ample clearance and many golfers manage with 9 ft. Confirm with a slow driver swing."),
+        ("Can a golf simulator fit in a small UK spare room?", "It depends on ceiling height first, then depth. A beside-the-ball camera unit saves the 1.8 to 2.7 m a radar unit wants behind the tee. Many UK spare rooms are lower than 2.74 m; if a slow driver swing cannot clear the ceiling, a full indoor driver bay may not be safe."),
+        ("Where do the Square Golf indoor unit and SkyTrak ST MAX sit?", "Both sit beside the ball and are listed for indoor use. Square Golf's official UK Home page places the 15 x 15 cm hitting-area centre 42 cm in front and 23 cm to the right of the monitor. SkyTrak's ST MAX page says it sits beside the ball, with a 4 x 4 in hitting zone, but does not publish a side-distance figure on that page."),
+        ("Do all launch monitors need a subscription?", "No. Shot Scope LM1 uses the free Shot Scope app with no subscription. Square Golf's official FAQ says there is no monthly or annual subscription for basic practice, including the driving range, with course simulation on a credit system. Other units, such as the Garmin R10 and R50, require an active subscription for virtual course play. Always check the maker's current terms."),
+        ("What is smash factor?", "Smash factor is ball speed divided by club-head speed. SkyTrak's official ST MAX data list includes smash factor. It is a measure of how efficiently club speed is transferred to the ball, not a score we have tested."),
+        ("Can a home golf simulator also read putts?", "Some can, some finish the hole in software instead. Square Golf's official UK Home page lists full swing and putting on one platform. SkyTrak's official ST MAX guides include Auto Putt, Putt It Out, Manual Input, Auto Fixed and Auto Two Putt, with gimme distances of 0, 3, 5 or 10 ft in Putt It Out. We have not listed putting mats or tested putting accuracy."),
+        ("Do you need a registered electrician for a garage golf simulator?", "If you only plug into an existing, sound socket, you may not need new wiring. If you need more sockets, a new circuit, or a supply to a garage or garden room, Electrical Safety First recommends a registered electrician who works to BS 7671 and can issue a safety certificate. Do not daisy-chain extension leads."),
+        ("What safety checks does a home bay need?", "Leave the maker's stated gap behind the net or impact screen (we also flag at least 30 cm), pad enclosure frames as Garmin's manuals ask, and keep cars, windows and anything fragile out of the hitting area. Camera units often need little or no direct sunlight. We have not measured noise."),
+        ("How do you work out projector distance from an impact screen?", "Multiply the image width by the official throw ratio. For a 2.4 m wide 16:9 image, BenQ TH671ST and AH700ST (0.69 to 0.83) sit about 1.66 to 1.99 m from the screen, and the Optoma GT1080HDR (0.49:1 fixed) sits around 1.18 m away."),
+    ],
+    related=[
+        ("/golf/planning-a-home-golf-simulator/", "Planning order", "The full measure-then-buy sequence."),
+        ("/golf/launch-monitor-glossary/", "Launch monitor glossary", "Smash factor, carry, spin and other terms."),
+        ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
+    ],
+    body='''<p class="lede">These answers are short versions of the golf guides on this site. Each one names the same official sources as the full page. We have not tested the products.</p>
+<ul>
+<li>[[link:/golf/planning-a-home-golf-simulator/|Planning order]] — measure, then monitor type, then net or enclosure, then software.</li>
+<li>[[link:/golf/golf-simulator-ceiling-height/|Ceiling height]] and [[link:/golf/golf-simulator-small-rooms/|small rooms]].</li>
+<li>[[link:/golf/square-golf-vs-skytrak-st-max/|Square Golf vs SkyTrak ST MAX]] and the [[link:/golf/launch-monitor-glossary/|launch monitor glossary]].</li>
+<li>[[link:/golf/putting-at-home/|Putting at home]], [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]], and [[link:/golf/garage-electrics-for-a-golf-simulator/|UK garage electrics]].</li>
+<li>[[link:/golf/golf-simulator-projector-placement/|Projector placement]] and [[link:/golf/golf-simulator-software/|software terms]].</li>
+</ul>
+<p>A list of every golf page is on the [[link:/sitemap/|HTML sitemap]].</p>
+'''
+)
+
+RACING_FAQ_PAGE = dict(
+    path="/racing/faq/",
+    direct_answer=("What should you check before buying a UK sim racing rig?", "Confirm the wheel's platform (PC, PS5 or Xbox) from the official page and the exact SKU, then choose a drive type (gear or belt kit, or direct drive), a mount that the cockpit maker lists as supported, and a display (one screen, three screens, or a headset you source separately). The questions below summarise the racing guides on this site."),
+    title="Sim racing FAQ (UK)",
+    short="Racing FAQ",
+    crumbs=RACE,
+    type="article",
+    description="Answers to common UK sim racing questions: direct drive vs belt, PS5 and PC compatibility, dated wheel prices, floor space, triple screens and load-cell pedals.",
+    faq=[
+        ("What is the difference between direct drive, belt and gear wheels?", "In a direct drive base, the wheel mounts on the motor shaft, with no belt or gear between them, as Fanatec and Logitech describe on official pages. Thrustmaster's official T300RS series page describes a dual-belt system and a 25 W brushless motor. Logitech's official G923 page lists a 2.3 Nm TRUEFORCE system and does not describe that wheel as direct drive."),
+        ("Which checked wheels work on PS5 or only on PC?", "On 24 Nov 2026 the Logitech G923 and RS50 listings were titled PS5/PC, the Thrustmaster T300 RS GT listing was titled PS5, PS4 and PC, and the Fanatec Gran Turismo DD Pro listing was titled PC, PS5 and PS4. The Fanatec CSL DD listing was titled PC. MOZA's official FAQ says most of its bases are for Windows PCs and that it does not support PS4 or PS5."),
+        ("Can a Fanatec CSL DD be upgraded for PlayStation later?", "No. Fanatec's official EU page says the CSL DD QR2 is not compatible with any PlayStation console and cannot be upgraded to achieve compatibility. It can work on Xbox with a Fanatec Xbox-licensed steering wheel, which we have not listed."),
+        ("What did example UK sim racing set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked that day: a Grefinity stand and Logitech G923 came to £249.98; a Playseat Challenge ActiFit and G923 came to £341.54; a Next Level Racing GTLite Pro and MOZA R5 bundle came to £637.98; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 came to £1,069.78. Totals exclude a PC or console, games, a screen and delivery."),
+        ("How much floor space does a home sim racing set-up need?", "A wheel stand takes roughly 57 x 48 cm, a folding Playseat Challenge ActiFit unfolds to 136 x 54 cm (9 kg), and a Next Level Racing F-GT cockpit measures 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode, from makers' and listing dimensions."),
+        ("What size screens does the Next Level Racing Elite triple stand take?", "Next Level Racing's official support page for the Elite Freestanding Triple Monitor Stand (NLR-E036) states three monitors from 21 to 43 inches, with VESA mounts from 75 x 75 mm to 200 x 200 mm. The Amazon UK listing we checked on 24 Nov 2026 was £349.99. The stand does not include the screens."),
+        ("Do you list VR headsets?", "No. This site has not recorded headset models or prices. If you want to race in VR, check the current support lists from the game and the headset maker, and still plan a wheel mount."),
+        ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. The Fanatec CSL Elite Pedals V2 listing we recorded on 24 Nov 2026 describes a load cell brake with up to 90 kg measured foot force on the pedal plate."),
+    ],
+    related=[
+        ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording."),
+        ("/racing/sim-racing-wheels-ps5-xbox-pc/", "Wheel platforms", "PS5, Xbox and PC notes for the listed wheels."),
+        ("/faq/", "All FAQs", "Golf and sim racing questions in one place."),
+    ],
+    body='''<p class="lede">These answers are short versions of the sim racing guides on this site. Prices are the Amazon UK snapshots checked on 24 Nov 2026, not live quotes. We have not tested the products.</p>
+<ul>
+<li>[[link:/racing/direct-drive-vs-belt/|Direct drive vs belt]] and [[link:/racing/wheels-by-budget/|wheels by budget]].</li>
+<li>[[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC, PS5 and Xbox compatibility]].</li>
+<li>[[link:/racing/budget-sim-racing-rigs/|Budget rig baskets]] and the [[link:/racing/room-and-setup-guide/|room and set-up guide]].</li>
+<li>[[link:/racing/monitors-triple-screens-vr/|Monitors, triples and VR]] and the [[link:/racing/sim-racing-glossary/|racing glossary]].</li>
+<li>[[link:/racing/pedals/|Pedals]] and [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]].</li>
+</ul>
+<p>A list of every racing page is on the [[link:/sitemap/|HTML sitemap]].</p>
+'''
+)
+
+FAQ_INDEX_PAGE = dict(
+    path="/faq/",
+    direct_answer=("Where are the [[SITE_NAME]] frequently asked questions?", "Golf questions, including planning order, ceiling height, launch monitors, putting, safety and garage electrics, are on the golf FAQ. Sim racing questions, including drive types, console compatibility, floor space and displays, are on the racing FAQ. Both pages include FAQPage structured data."),
+    title="Frequently asked questions",
+    short="FAQ",
+    type="article",
+    description="UK home golf simulator and sim racing FAQs from [[SITE_NAME]], covering planning, rooms, launch monitors, wheels, platforms and safety, with links to the full guides.",
+    related=[
+        ("/golf/faq/", "Golf FAQ", "Planning, rooms, monitors, putting, safety and electrics."),
+        ("/racing/faq/", "Sim racing FAQ", "Drive types, platforms, prices, space and displays."),
+        ("/sitemap/", "HTML sitemap", "Every page on the site, grouped by section."),
+    ],
+    body='''<p class="lede">Short answers to the questions people ask when planning a UK home golf bay or a sim racing rig. Each FAQ page expands the answers and points to the full guide, with official sources named there.</p>
+<div class="cards two">
+<a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Home golf FAQ</h3><p>Planning order, ceiling height, launch monitor types, putting, safety and garage electrics.</p></div><span class="tile-cta">Read golf questions &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Direct drive vs belt, PS5 and PC compatibility, dated prices, floor space and screens.</p></div><span class="tile-cta">Read racing questions &rarr;</span></a>
+</div>
+<p>Or browse [[link:/golf/|home golf]], [[link:/racing/|sim racing]], the [[link:/compare/|brand comparisons]], and the [[link:/sitemap/|HTML sitemap]].</p>
+'''
+)
+
+SITEMAP_PAGE = dict(
+    path="/sitemap/",
+    title="Sitemap",
+    short="Sitemap",
+    type="article",
+    description="An HTML sitemap of every [[SITE_NAME]] page, grouped into home golf, comparisons, sim racing and about, for the UK preview site.",
+    related=[
+        ("/faq/", "Frequently asked questions", "Short answers with links to the full guides."),
+        ("/golf/", "Home golf", "Launch monitors, rooms, nets and bays."),
+        ("/racing/", "Sim racing", "Wheels, rigs, platforms and displays."),
+    ],
+    body='''[[HTML_SITEMAP]]
+'''
+)
+
+MORE_HUB_PAGES = [
+    FAQ_INDEX_PAGE,
+    GOLF_FAQ_PAGE,
+    RACING_FAQ_PAGE,
+    SITEMAP_PAGE,
+]

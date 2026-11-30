@@ -192,7 +192,37 @@ SVGS = {
 </svg><figcaption>Typical indoor bay layout based on SkyTrak, Rapsodo and Garmin room-space guidance. Always check driver swing clearance before buying an enclosure.</figcaption></figure>''',
 }
 
+def html_sitemap_markup():
+    """Grouped list of every public page, used by the /sitemap/ page."""
+    groups = [
+        ("Home", lambda path: path == "/"),
+        ("Home golf", lambda path: path.startswith("/golf/")),
+        ("Compare", lambda path: path.startswith("/compare/")),
+        ("Sim racing", lambda path: path.startswith("/racing/")),
+        ("About this site", lambda path: path in {
+            "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/", "/sitemap/", "/faq/",
+        }),
+    ]
+    by_path = {pg["path"]: pg for pg in PAGES if pg["path"] != "/404.html"}
+    parts = [
+        '<p class="lede">Every page on [[SITE_NAME]], grouped by section. The site is still in preview (noindex) until a public domain is approved.</p>'
+    ]
+    for heading, match in groups:
+        items = [pg for path, pg in by_path.items() if match(path)]
+        items.sort(key=lambda pg: (pg["path"].count("/"), pg["path"]))
+        if not items:
+            continue
+        parts.append(f"<h2>{heading}</h2><ul>")
+        for pg in items:
+            label = "Home" if pg["path"] == "/" else sub_brand(pg.get("short") or pg["title"])
+            desc = esc(sub_brand(pg["description"]))
+            parts.append(f"<li>[[link:{pg['path']}|{label}]] — {desc}</li>")
+        parts.append("</ul>")
+    return "\n".join(parts)
+
+
 def render(body):
+    body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = sub_brand(body)
     body = re.sub(r"\[\[p:([\w-]+)\]\]", lambda m: product_card(m.group(1)), body)
     body = re.sub(
@@ -418,6 +448,7 @@ def layout(pg, body):
             ("About", "/about/"),
             ("Affiliate disclosure", "/affiliate-disclosure/"),
             ("Privacy", "/privacy/"),
+            ("Sitemap", "/sitemap/"),
             ("Contact", "/contact/"),
         ]
     )

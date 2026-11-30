@@ -26,6 +26,7 @@ _mod_m = importlib.util.module_from_spec(_spec_m)
 _spec_m.loader.exec_module(_mod_m)
 MORE_GOLF_PAGES = _mod_m.MORE_GOLF_PAGES
 MORE_RACING_PAGES = _mod_m.MORE_RACING_PAGES
+MORE_HUB_PAGES = _mod_m.MORE_HUB_PAGES
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -166,7 +167,8 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garage-electrics-for-a-golf-simulator/"><div><h3>UK garage electrics</h3><p>Registered electricians, extension leads, and when a new circuit may be notifiable.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/launch-monitor-glossary/"><div><h3>Launch monitor glossary</h3><p>Smash factor, carry, spin and other numbers, defined from makers' data lists.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
-<a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p><a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
+</div><span class="tile-cta">Read guide &rarr;</span></a>
 </div>'''),
 
 # ---------------- LAUNCH MONITORS HUB ----------------
@@ -684,7 +686,8 @@ dict(
 <a class="card tile" href="[[BP]]/racing/wheels-by-budget/"><div><h3>Wheels by budget</h3><p>Kits and direct drive bases grouped by Amazon UK prices checked on a stated date.</p></div><span class="tile-cta">See price bands &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/direct-drive-vs-belt/"><div><h3>Direct drive vs belt</h3><p>Official wording from Fanatec, Logitech and Thrustmaster on how the motor drives the rim.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/monitors-triple-screens-vr/"><div><h3>Monitors, triples and VR</h3><p>Official Next Level Racing triple-stand sizes, plus VR as a display option we have not listed.</p></div><span class="tile-cta">Read display options &rarr;</span></a>
-<a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p><a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Short answers on drive types, platforms, prices, floor space and screens.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
+</div><span class="tile-cta">Read glossary &rarr;</span></a>
 </div>
 <h2>The parts of a sim racing set-up</h2>
 <ol>
@@ -844,6 +847,7 @@ dict(
 
 *RACING_GUIDE_PAGES,
 *MORE_RACING_PAGES,
+*MORE_HUB_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -861,7 +865,7 @@ dict(
 </ul>
 <h2>How the site is paid for</h2>
 <p>We earn a commission from Amazon when you buy through some links, at no extra cost to you. See the [[link:/affiliate-disclosure/|affiliate disclosure]].</p>
-<p>Spotted something out of date? See the [[link:/contact/|contact page]].</p>'''),
+<p>Spotted something out of date? See the [[link:/contact/|contact page]]. Every page is listed on the [[link:/sitemap/|HTML sitemap]]. Common questions are on the [[link:/faq/|FAQ]].</p>'''),
 
 # ---------------- DISCLOSURE ----------------
 dict(
