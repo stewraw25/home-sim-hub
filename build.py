@@ -1013,6 +1013,7 @@ def layout(pg, body):
             ("Sim racing", "/racing/"),
             ("Flight sim", "/flight/"),
             ("Updates", "/updated/"),
+            ("Feeds", "/updated/#feeds"),
             ("About", "/about/"),
             ("Affiliate disclosure", "/affiliate-disclosure/"),
             ("Privacy", "/privacy/"),
@@ -1031,7 +1032,7 @@ def layout(pg, body):
 <html lang="{esc(LOCALE)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}
 <link rel="canonical" href="{full(path)}">
-<meta property="og:type" content="{"article" if pg.get("type")=="article" else "website"}"><meta property="og:site_name" content="{esc(NAME)}">
+{feed_link_tags(path)}<meta property="og:type" content="{"article" if pg.get("type")=="article" else "website"}"><meta property="og:site_name" content="{esc(NAME)}">
 <meta property="og:title" content="{esc(raw_title)}"><meta property="og:description" content="{esc(desc)}">
 <meta name="theme-color" content="#07261a">
 <meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full(og_path(path))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="{esc(LOCALE.replace("-", "_"))}">
@@ -1052,6 +1053,146 @@ def layout(pg, body):
 <p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves.</p>
 <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p></div></footer>
 {js_tag}</body></html>'''
+
+
+def feed_section(path):
+    if path.startswith("/golf/"):
+        return "golf"
+    if path.startswith("/racing/"):
+        return "racing"
+    if path.startswith("/flight/"):
+        return "flight"
+    if path.startswith("/compare/"):
+        return "compare"
+    return None
+
+
+def feed_link_tags(path):
+    """Alternate links for section RSS/Atom and the changelog JSON Feed."""
+    tags = []
+    sec = feed_section(path)
+    labels = {
+        "golf": "Home golf",
+        "racing": "Sim racing",
+        "flight": "Flight sim",
+        "compare": "Compare",
+    }
+    if sec:
+        tags.append(
+            f'<link rel="alternate" type="application/rss+xml" title="{esc(NAME)} {labels[sec]} RSS" href="{full(f"/feeds/{sec}.xml")}">'
+        )
+        tags.append(
+            f'<link rel="alternate" type="application/atom+xml" title="{esc(NAME)} {labels[sec]} Atom" href="{full(f"/feeds/{sec}.atom")}">'
+        )
+    if path in {"/", "/updated/", "/sitemap/"}:
+        tags.append(
+            f'<link rel="alternate" type="application/feed+json" title="{esc(NAME)} updates JSON Feed" href="{full("/feeds/updated.json")}">'
+        )
+    return ("\n".join(tags) + "\n") if tags else ""
+
+
+def rfc3339_date(iso_day):
+    """Turn a YYYY-MM-DD config date into an RFC 3339 timestamp."""
+    return f"{iso_day}T00:00:00+00:00"
+
+
+def rfc822_date(iso_day):
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    y, m, d = (int(x) for x in iso_day.split("-"))
+    return format_datetime(datetime(y, m, d, tzinfo=timezone.utc))
+
+
+def write_feeds():
+    """Per-section RSS and Atom feeds, plus a JSON Feed for the changelog."""
+    from datetime import datetime, timezone
+    sections = [
+        ("golf", "Home golf", lambda path: path.startswith("/golf/")),
+        ("racing", "Sim racing", lambda path: path.startswith("/racing/")),
+        ("flight", "Flight sim", lambda path: path.startswith("/flight/")),
+        ("compare", "Compare", lambda path: path.startswith("/compare/")),
+    ]
+    feed_dir = os.path.join(OUT, "feeds")
+    os.makedirs(feed_dir, exist_ok=True)
+    public = [pg for pg in PAGES if pg["path"] != "/404.html"]
+    updated = rfc3339_date(CFG["updated"])
+    published = rfc3339_date(CFG["published"])
+    rss_updated = rfc822_date(CFG["updated"])
+    for slug, label, match in sections:
+        items = [pg for pg in public if match(pg["path"])]
+        items.sort(key=lambda pg: pg["path"])
+        # RSS 2.0
+        rss = [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+            "<channel>",
+            f"<title>{xesc(NAME)} — {xesc(label)}</title>",
+            f"<link>{xesc(full('/' + slug + '/'))}</link>",
+            f"<description>{xesc(f'UK home-simulator guides in the {label} section of {NAME}. Official or dated figures only.')}</description>",
+            f"<language>{xesc(LOCALE.lower())}</language>",
+            f"<lastBuildDate>{xesc(rss_updated)}</lastBuildDate>",
+            f'<atom:link href="{xesc(full(f"/feeds/{slug}.xml"))}" rel="self" type="application/rss+xml"/>',
+        ]
+        for pg in items:
+            rss.extend([
+                "<item>",
+                f"<title>{xesc(sub_brand(pg['title']))}</title>",
+                f"<link>{xesc(full(pg['path']))}</link>",
+                f"<guid isPermaLink=\"true\">{xesc(full(pg['path']))}</guid>",
+                f"<pubDate>{xesc(rss_updated)}</pubDate>",
+                f"<description>{xesc(sub_brand(pg['description']))}</description>",
+                "</item>",
+            ])
+        rss.extend(["</channel>", "</rss>", ""])
+        open(os.path.join(feed_dir, f"{slug}.xml"), "w").write("\n".join(rss))
+        # Atom 1.0
+        atom = [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            f'<feed xmlns="http://www.w3.org/2005/Atom">',
+            f"<title>{xesc(NAME)} — {xesc(label)}</title>",
+            f'<link href="{xesc(full("/" + slug + "/"))}" rel="alternate"/>',
+            f'<link href="{xesc(full(f"/feeds/{slug}.atom"))}" rel="self"/>',
+            f"<id>{xesc(full('/' + slug + '/'))}</id>",
+            f"<updated>{xesc(updated)}</updated>",
+        ]
+        for pg in items:
+            atom.extend([
+                "<entry>",
+                f"<title>{xesc(sub_brand(pg['title']))}</title>",
+                f'<link href="{xesc(full(pg["path"]))}"/>',
+                f"<id>{xesc(full(pg['path']))}</id>",
+                f"<updated>{xesc(updated)}</updated>",
+                f"<published>{xesc(published)}</published>",
+                f"<summary>{xesc(sub_brand(pg['description']))}</summary>",
+                "</entry>",
+            ])
+        atom.extend(["</feed>", ""])
+        open(os.path.join(feed_dir, f"{slug}.atom"), "w").write("\n".join(atom))
+
+    changelog_path = os.path.join(ROOT, "data", "changelog.json")
+    if os.path.exists(changelog_path):
+        changelog = json.load(open(changelog_path))
+    else:
+        changelog = {"items": []}
+    jf = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": f"{NAME} updates",
+        "home_page_url": full("/updated/"),
+        "feed_url": full("/feeds/updated.json"),
+        "description": f"Dated changelog for {NAME}. Prices remain snapshots; official figures keep the date they were read.",
+        "language": LOCALE,
+        "items": [],
+    }
+    for item in changelog.get("items", []):
+        jf["items"].append({
+            "id": item.get("id") or item.get("url") or item.get("title"),
+            "url": full(item.get("url") or "/updated/"),
+            "title": item.get("title"),
+            "content_text": item.get("content_text"),
+            "date_published": item.get("date_published"),
+        })
+    open(os.path.join(feed_dir, "updated.json"), "w").write(json.dumps(jf, ensure_ascii=True, indent=2) + "\n")
+
 
 def main():
     global SOURCE_CSS
@@ -1112,6 +1253,7 @@ def main():
         sm.append(f"<url><loc>{xesc(full(p))}</loc><lastmod>{CFG['updated']}</lastmod></url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
+    write_feeds()
     if CFG["noindex"]:
         robots = (
             "# Preview build: keep search and AI crawlers out until the real domain is live.\n"

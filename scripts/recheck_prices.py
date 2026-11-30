@@ -102,26 +102,36 @@ def extract_price(html: str, asin: str) -> str | None:
     ASIN, or comparison widgets with other sterling amounts. Those must not
     be recorded as this listing's price.
     """
+    # Use %s for the ASIN so regex quantifiers like {0,4000} are not treated
+    # as str.format fields. Do not use an unscoped corePriceDisplay fallback:
+    # that widget can belong to a different ASIN.
     patterns = [
-        r'id="corePriceDisplay_desktop_feature_div".{0,4000}?id="price-asin"[^>]*value="{asin}".{{0,2000}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
-        r'data-csa-c-asin="{asin}"[^>]{{0,400}}data-feature-name="corePrice".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
-        r'data-feature-name="corePrice"[^>]{{0,400}}data-csa-c-asin="{asin}".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
-        r'id="corePrice_feature_div"[^>]{{0,400}}data-csa-c-asin="{asin}".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
-        r'id="corePriceDisplay_desktop_feature_div".{{0,3000}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'id="corePriceDisplay_desktop_feature_div".{0,4000}?id="price-asin"[^>]*value="%s".{0,2000}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'data-csa-c-asin="%s"[^>]{0,400}data-feature-name="corePrice".{0,2500}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'data-feature-name="corePrice"[^>]{0,400}data-csa-c-asin="%s".{0,2500}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'id="corePrice_feature_div"[^>]{0,400}data-csa-c-asin="%s".{0,2500}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
     ]
+    esc = re.escape(asin)
     for pat in patterns:
-        m = re.search(pat.format(asin=re.escape(asin)), html, re.S | re.I)
+        m = re.search(pat % esc, html, re.S | re.I)
         if m:
             return m.group(1)
     return None
 
 
 def extract_avail(html: str) -> str | None:
+    """Prefer the visible primary availability message for this listing."""
     m = re.search(
-        r'id="availability"[^>]*>.*?(?:<span[^>]*>)?\s*([^<]{{3,80}})',
+        r'id="availability"[^>]*>.{0,1200}?class="[^"]*primary-availability-message[^"]*"[^>]*>\s*([^<]{3,80})',
         html,
         re.S | re.I,
     )
+    if not m:
+        m = re.search(
+            r'id="availability"[^>]*>.{0,800}?(?:<span[^>]*>)?\s*([A-Za-z][^<]{2,80})',
+            html,
+            re.S | re.I,
+        )
     if not m:
         return None
     text = clean(m.group(1))
@@ -131,7 +141,6 @@ def extract_avail(html: str) -> str | None:
     if text.endswith(":") or lowered in {"size name", "colour", "color", "style", "pattern"}:
         return None
     if "stock" in lowered or "dispatch" in lowered or "delivery" in lowered or "unavailable" in lowered:
-        # Keep the first sentence only.
         text = re.split(r"[.\n]", text, maxsplit=1)[0].strip()
         return text or None
     return None

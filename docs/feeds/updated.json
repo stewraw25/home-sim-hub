@@ -1,0 +1,24 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Home Sim Hub updates",
+  "home_page_url": "https://stewraw25.github.io/home-sim-hub/updated/",
+  "feed_url": "https://stewraw25.github.io/home-sim-hub/feeds/updated.json",
+  "description": "Dated changelog for Home Sim Hub. Prices remain snapshots; official figures keep the date they were read.",
+  "language": "en-GB",
+  "items": [
+    {
+      "id": "2026-11-30",
+      "url": "https://stewraw25.github.io/home-sim-hub/updated/",
+      "title": "30 Nov 2026 updates",
+      "content_text": "Added a first home flight simulator section, putting guides, a changelog and dated table captions, official-source long-tail golf and sim-racing guides, then a flight depth batch: monitors versus VR versus triple screens, throttle quadrants, official-price budget tiers, and setting up Microsoft Flight Simulator 2024 with VR. A cross-vertical guide covers golf, racing and flight in one room using official footprints only. Per-section RSS and Atom feeds and a JSON Feed for this changelog were added. Successful same-ASIN Amazon UK price checks were applied; failed fetches and misparsed widgets were left unchanged. The preview remains noindex, and no domain was bought.",
+      "date_published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "2026-11-24",
+      "url": "https://stewraw25.github.io/home-sim-hub/updated/",
+      "title": "24 Nov 2026 site-wide Amazon UK hardware check",
+      "content_text": "Site-wide Amazon UK hardware check used as the default date on cards that have not had a later successful fetch. Published date for the preview site, still hosted as a noindex GitHub Pages build.",
+      "date_published": "2026-11-24T00:00:00+00:00"
+    }
+  ]
+}

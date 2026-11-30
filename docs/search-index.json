@@ -998,7 +998,7 @@
     {
       "title": "Garmin Approach R10 vs Approach R50 (UK official specs)",
       "url": "/golf/garmin-approach-r10-vs-r50/",
-      "description": "Official Garmin placement, screen, ball and Home Tee Hero notes for the Approach R10 and R50, plus Amazon UK prices checked 24 Nov 2026.",
+      "description": "Official Garmin placement, screen, ball and Home Tee Hero notes for the Approach R10 and R50, plus Amazon UK prices dated on each product card.",
       "excerpt": "Both units are Garmin launch monitors, but they sit in different places and show data on different screens. The comparison below uses Garmin's official manuals and Garmin's\u2026",
       "short": "R10 vs R50"
     },
@@ -1033,7 +1033,7 @@
     {
       "title": "Logitech G923 vs Thrustmaster T300 RS GT (UK)",
       "url": "/racing/logitech-g923-vs-thrustmaster-t300/",
-      "description": "Official Logitech G923 2.3 Nm TRUEFORCE and Thrustmaster T300 RS GT dual-belt notes, plus Amazon UK prices checked 24 Nov 2026. Not a feel test.",
+      "description": "Official Logitech G923 2.3 Nm TRUEFORCE and Thrustmaster T300 RS GT dual-belt notes, plus Amazon UK prices dated on each product card. Not a feel test.",
       "excerpt": "These two kits are the belt- or non-direct-drive wheel-and-pedal sets most often compared on this site. The notes below are from official maker pages and Amazon UK prices checked\u2026",
       "short": "G923 vs T300"
     },
@@ -1057,6 +1057,41 @@
       "description": "Official golf placement and official racing footprints for a shared UK room. Separate measurements, no invented combined layout or test.",
       "excerpt": "A spare room or garage can hold a golf bay and a racing rig only if each official footprint still works, and only if the two uses cannot hit each other. Treat them as two separate\u2026",
       "short": "Golf and racing in one room"
+    },
+    {
+      "title": "Flight sim monitors, VR and triple screens (UK)",
+      "url": "/flight/monitors-vs-vr-vs-triple-screens/",
+      "description": "Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing or headset list.",
+      "excerpt": "A home flight setup can use one screen, more than one screen, or a virtual reality headset. This page only uses official Microsoft Flight Simulator 2024 wording and official sizes\u2026",
+      "short": "Monitors vs VR vs triples"
+    },
+    {
+      "title": "Flight sim throttle quadrants (official sizes, UK)",
+      "url": "/flight/throttle-quadrants/",
+      "description": "Official sizes and store prices for the Logitech included throttle, Honeycomb Bravo and Thrustmaster TCA Quadrant Airbus Edition. No unofficial measurements.",
+      "excerpt": "A throttle quadrant is a separate (or included) set of thrust levers, rather than a single lever built into a sidestick base. The sizes and store prices below are from official\u2026",
+      "short": "Throttle quadrants"
+    },
+    {
+      "title": "Home flight sim budget tiers (official prices)",
+      "url": "/flight/budget-tiers/",
+      "description": "Dated official store prices only, in the currency published, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented hardware totals.",
+      "excerpt": "These tiers use official maker or platform store prices only, dated 30 Nov 2026 unless a row says otherwise, and kept in the currency the official page published. They are not\u2026",
+      "short": "Budget tiers"
+    },
+    {
+      "title": "Set up MSFS 2024 with VR (official notes)",
+      "url": "/flight/msfs-2024-vr/",
+      "description": "Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.",
+      "excerpt": "This page collects official Microsoft Flight Simulator 2024 wording for virtual reality on PC and for PS VR2 on PS5. It is not a headset test, and it does not invent a 2024 VR\u2026",
+      "short": "MSFS 2024 with VR"
+    },
+    {
+      "title": "Golf, racing and flight sims in one UK room",
+      "url": "/compare/one-room-three-sims/",
+      "description": "Official golf placement, official racing and flight footprints, and official PC requirements for a shared room. No invented combined layout or combined computer spec.",
+      "excerpt": "Some UK rooms are asked to hold a golf bay, a racing rig and a flight-sim desk or cockpit. This page puts official placement and footprint figures next to official computer\u2026",
+      "short": "One room, three sims"
     },
     {
       "title": "About Home Sim Hub",

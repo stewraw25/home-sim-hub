@@ -93,6 +93,11 @@ _mod_r12 = importlib.util.module_from_spec(_spec_r12)
 _spec_r12.loader.exec_module(_mod_r12)
 ROUND12_PAGES = _mod_r12.ROUND12_PAGES
 
+_spec_r12d = importlib.util.spec_from_file_location("pages_round12_depth", os.path.join(_dir, "pages_round12_depth.py"))
+_mod_r12d = importlib.util.module_from_spec(_spec_r12d)
+_spec_r12d.loader.exec_module(_mod_r12d)
+ROUND12_DEPTH_PAGES = _mod_r12d.ROUND12_DEPTH_PAGES
+
 
 
 
@@ -1161,6 +1166,7 @@ dict(
 *ROUND10_PAGES,
 *ROUND11_PAGES,
 *ROUND12_PAGES,
+*ROUND12_DEPTH_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1258,3 +1264,4 @@ _mod_r9d.apply_deepen(PAGES)
 _mod_r10.apply_diagrams(PAGES)
 _mod_r11.apply_round11(PAGES)
 _mod_r12.apply_round12_links(PAGES)
+_mod_r12d.apply_round12_depth(PAGES)

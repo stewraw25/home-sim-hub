@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Home Sim Hub — Flight sim</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/</link>
+<description>UK home-simulator guides in the Flight sim section of Home Sim Hub. Official or dated figures only.</description>
+<language>en-gb</language>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+<atom:link href="https://stewraw25.github.io/home-sim-hub/feeds/flight.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Home flight simulators (UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>UK home flight sim guides: official control sizes, MSFS 2024 and X-Plane 12 requirements, and a dated cockpit footprint.</description>
+</item>
+<item>
+<title>Home flight sim budget tiers (official prices)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/budget-tiers/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/budget-tiers/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Dated official store prices only, in the currency published, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented hardware totals.</description>
+</item>
+<item>
+<title>Home flight cockpit rig footprint (official sizes)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/cockpit-rig-footprint/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/cockpit-rig-footprint/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official NLR-S018 cockpit floor size and limits, plus a desk layout using official control dimensions.</description>
+</item>
+<item>
+<title>Flight sim monitors, VR and triple screens (UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/monitors-vs-vr-vs-triple-screens/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/monitors-vs-vr-vs-triple-screens/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing or headset list.</description>
+</item>
+<item>
+<title>Set up MSFS 2024 with VR (official notes)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/msfs-2024-vr/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/msfs-2024-vr/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.</description>
+</item>
+<item>
+<title>MSFS 2024 vs X-Plane 12 official requirements</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/msfs-2024-vs-x-plane-12/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/msfs-2024-vs-x-plane-12/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official MSFS 2024 and X-Plane 12 system requirements and official store prices recorded on 30 Nov 2026.</description>
+</item>
+<item>
+<title>Home flight simulator room and desk setup (UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/room-and-desk-setup/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/room-and-desk-setup/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Plan a flight sim desk with official Logitech, Honeycomb and Thrustmaster sizes, plus official software requirements.</description>
+</item>
+<item>
+<title>Flight sim rudder pedals for a UK home setup</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/rudder-pedals/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/rudder-pedals/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official Honeycomb Charlie pedal size and platform notes, plus twist-rudder on the official Thrustmaster TCA Sidestick page.</description>
+</item>
+<item>
+<title>Home flight simulator: start here (UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/start-here/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/start-here/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>A start-here order for every home flight simulator guide on this site, from desk or cockpit space to official MSFS 2024 and X-Plane 12 requirements.</description>
+</item>
+<item>
+<title>Flight sim throttle quadrants (official sizes, UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/throttle-quadrants/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/throttle-quadrants/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Official sizes and store prices for the Logitech included throttle, Honeycomb Bravo and Thrustmaster TCA Quadrant Airbus Edition. No unofficial measurements.</description>
+</item>
+<item>
+<title>Flight sim yokes vs sticks vs HOTAS (UK)</title>
+<link>https://stewraw25.github.io/home-sim-hub/flight/yokes-vs-sticks-vs-hotas/</link>
+<guid isPermaLink="true">https://stewraw25.github.io/home-sim-hub/flight/yokes-vs-sticks-vs-hotas/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Yokes, sidesticks and HOTAS compared from official Logitech, Honeycomb, Thrustmaster and NLR pages. No ranking.</description>
+</item>
+</channel>
+</rss>
