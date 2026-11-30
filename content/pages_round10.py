@@ -96,7 +96,7 @@ RACE_GIFTS = _page(
 XMAS = _page(
     "/compare/christmas-gifts-2026/",
     "Where are the dated Christmas 2026 gift ideas for home golf and sim racing?",
-    "Use the two gift guides already built from Amazon UK snapshots on this site. Golf hardware checked on 24 Nov 2026 includes a practice net from £46.74, a strike mat at £26.80, and the Shot Scope LM1 at £179.00, which added up to £252.54 that day. Putting mats were re-checked on 30 Nov 2026 at official 9 ft, 11 ft and 4 m lengths. Sim racing gifts start at a wheel stand at £49.99 and the Playseat Challenge ActiFit at £141.55, with official 136 x 54 x 96 cm size. These are dated prices, not live quotes, and they exclude software, games, delivery and a computer or console.",
+    "Use the two gift guides already built from Amazon UK snapshots on this site. Golf hardware checked on 24 Nov 2026 includes a practice net from £46.74, a strike mat at £26.80, and the Shot Scope LM1 at £172.00, which added up to £245.54 that day. Putting mats were re-checked on 30 Nov 2026 at official 9 ft, 11 ft and 4 m lengths. Sim racing gifts start at a wheel stand at £49.99 and the Playseat Challenge ActiFit at £141.55, with official 136 x 54 x 96 cm size. These are dated prices, not live quotes, and they exclude software, games, delivery and a computer or console.",
     "Christmas 2026 home golf and sim racing gifts (UK)",
     "Christmas gifts 2026", COMPARE,
     "A Christmas 2026 index of dated UK gift ideas for home golf practice and sim racing, pointing to the full gift guides and official room checks.",
@@ -111,7 +111,7 @@ XMAS = _page(
     ],
     """<p class="lede">Two gift guides on this site use only Amazon UK items we have already checked. This page points you to both, and to the official room figures to check before you order a larger item.</p>
 <h2>Home golf practice</h2>
-<p>The [[link:/golf/golf-simulator-gifts/|golf simulator gifts]] guide lists dated nets, hitting mats and launch monitors from the 24 Nov 2026 Amazon UK check, including a net, strike mat and Shot Scope LM1 combination that added up to £252.54 that day. Official putting lengths, re-checked 30 Nov 2026, are 9 ft (SKLZ), 11 ft (Me and My Golf) and 4 m (Wellputt), on [[link:/golf/putting-green-sizes/|putting green sizes]].</p>
+<p>The [[link:/golf/golf-simulator-gifts/|golf simulator gifts]] guide lists dated nets, hitting mats and launch monitors from the 24 Nov 2026 Amazon UK check, including a net, strike mat and Shot Scope LM1 combination that added up to £245.54 that day. Official putting lengths, re-checked 30 Nov 2026, are 9 ft (SKLZ), 11 ft (Me and My Golf) and 4 m (Wellputt), on [[link:/golf/putting-green-sizes/|putting green sizes]].</p>
 <p>A launch monitor still has to meet official placement. Radar units need official depth behind the tee; camera units need official side width and lighting. See the [[link:/golf/room-size-guide/|room size guide]] and the [[link:/golf/budget-builder/|budget builder]] if you want to add a dated total yourself.</p>
 <h2>Sim racing</h2>
 <p>The [[link:/racing/sim-racing-gifts/|sim racing gifts]] guide lists dated stands, folding seats and wheel kits, including official Playseat Challenge ActiFit size 136 x 54 x 96 cm and 9 kg, and official Next Level Racing F-GT footprints. Confirm the wheel supports the recipient's console or PC. Official platform notes are on [[link:/racing/sim-racing-games-and-platforms/|games and platforms]].</p>

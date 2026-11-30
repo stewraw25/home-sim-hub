@@ -9,7 +9,7 @@ UNDER_1000 = dict(
     path="/golf/golf-simulators-under-1000/",
     direct_answer=(
         "Can you put together a UK home golf simulator for under £1,000?",
-        "Yes, as a net-and-monitor practice set-up, using Amazon UK prices we have already recorded. Four hardware baskets added up under £1,000: £252.54, £489.32, £773.98 and £991.09 on 24 Nov 2026. None of those includes a short-throw projector. A projected bay using the projectors we have listed did not add up under £1,000 on those snapshots. Totals exclude software, delivery and a computer.",
+        "Yes, as a net-and-monitor practice set-up, using Amazon UK prices we have already recorded. Four hardware baskets added up under £1,000: £245.54, £540.93, £773.98 and £981.98 on 24 Nov 2026. None of those includes a short-throw projector. A projected bay using the projectors we have listed did not add up under £1,000 on those snapshots. Totals exclude software, delivery and a computer.",
     ),
     title="Golf simulators under £1,000 (UK dated baskets)",
     short="Simulators under £1,000",
@@ -17,7 +17,7 @@ UNDER_1000 = dict(
     type="article",
     description="UK home golf simulator hardware baskets under £1,000, summed from Amazon UK prices checked 24 Nov 2026. Projected bays sat above this band.",
     faq=[
-        ("Does under £1,000 include a projector and impact screen?", "Not in the baskets we can add up from listings we have checked. The lowest short-throw projector we recorded was £749.00 (BenQ TH671ST, 24 Nov 2026). Adding that to a net, mat and launch monitor pushed the total over £1,000."),
+        ("Does under £1,000 include a projector and impact screen?", "Not in the baskets we can add up from listings we have checked. The lowest short-throw projector we recorded was £738.99 (BenQ TH671ST, 30 Nov 2026). Adding that to a net, mat and launch monitor pushed the total over £1,000."),
         ("Are these live prices?", "No. They use Amazon UK prices recorded on 24 Nov 2026. Check the current listing, delivery and any software fee before you buy."),
         ("How is this different from launch monitors under £1,000?", "That page lists individual launch monitors under £1,000. This page adds up a monitor, a net and a mat into example set-ups in the same price band."),
     ],
@@ -33,15 +33,15 @@ UNDER_1000 = dict(
 <div class="tbl"><table>
 <thead><tr><th>Example set-up</th><th>Parts (prices checked 24 Nov 2026)</th><th>What you get</th><th>Sum</th></tr></thead>
 <tbody>
-<tr><td>Garden net and Shot Scope LM1</td><td>[[buy:amazon-basics-golf-net|Amazon Basics net]] ([[price:amazon-basics-golf-net]]) + [[buy:spurk-winter-strike-mat|Spurk strike mat]] ([[price:spurk-winter-strike-mat]]) + [[buy:shot-scope-lm1|Shot Scope LM1]] ([[price:shot-scope-lm1]])</td><td>Range-style practice with shot numbers. Shot Scope's published terms for the LM1 mobile app had no subscription, for range and net data, not course simulation.</td><td>£252.54</td></tr>
-<tr><td>Pop-up net and Garmin R10</td><td>[[buy:forza-7ft-net|FORZA 7 ft net]] ([[price:forza-7ft-net]]) + [[buy:costway-hitting-mat|COSTWAY mat]] ([[price:costway-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin Approach R10]] ([[price:garmin-approach-r10]])</td><td>Portable net practice. The R10 listing says virtual rounds need an active Garmin Golf membership.</td><td>£489.32</td></tr>
+<tr><td>Garden net and Shot Scope LM1</td><td>[[buy:amazon-basics-golf-net|Amazon Basics net]] ([[price:amazon-basics-golf-net]]) + [[buy:spurk-winter-strike-mat|Spurk strike mat]] ([[price:spurk-winter-strike-mat]]) + [[buy:shot-scope-lm1|Shot Scope LM1]] ([[price:shot-scope-lm1]])</td><td>Range-style practice with shot numbers. Shot Scope's published terms for the LM1 mobile app had no subscription, for range and net data, not course simulation.</td><td>£245.54</td></tr>
+<tr><td>Pop-up net and Garmin R10</td><td>[[buy:forza-7ft-net|FORZA 7 ft net]] ([[price:forza-7ft-net]]) + [[buy:costway-hitting-mat|COSTWAY mat]] ([[price:costway-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin Approach R10]] ([[price:garmin-approach-r10]])</td><td>Portable net practice. The R10 listing says virtual rounds need an active Garmin Golf membership.</td><td>£540.93</td></tr>
 <tr><td>3 m cage and Rapsodo MLM2PRO</td><td>[[buy:hillman-pgm-3m-cage|Hillman PGM 3 m cage]] ([[price:hillman-pgm-3m-cage]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]) + [[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]] ([[price:rapsodo-mlm2pro]])</td><td>A larger net and a stance mat. Rapsodo membership is required for full simulation tiers, on the terms we recorded.</td><td>£773.98</td></tr>
-<tr><td>Square Golf indoor and framed net</td><td>[[buy:square-golf-indoor|Square Golf indoor]] ([[price:square-golf-indoor]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>A beside-the-ball camera unit and a larger net. Official Square UK pricing has no monthly subscription; course play uses credits.</td><td>£991.09</td></tr>
+<tr><td>Square Golf indoor and framed net</td><td>[[buy:square-golf-indoor|Square Golf indoor]] ([[price:square-golf-indoor]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>A beside-the-ball camera unit and a larger net. Official Square UK pricing has no monthly subscription; course play uses credits.</td><td>£981.98</td></tr>
 </tbody>
 </table></div>
-<p class="small">£252.54 is £46.74 + £26.80 + £179.00. £489.32 is £59.49 + £52.44 + £377.39. £773.98 is £251.99 + £122.99 + £399.00. £991.09 is £649.00 + £219.10 + £122.99.</p>
+<p class="small">£245.54 is £46.74 + £26.80 + £172.00. £540.93 is £59.49 + £52.44 + £429.00. £773.98 is £251.99 + £122.99 + £399.00. £981.98 is £649.00 + £209.99 + £122.99.</p>
 <h2>Why a projected bay missed this band</h2>
-<p>The lowest short-throw projector we have listed is the [[buy:benq-th671st|BenQ TH671ST]] at [[price:benq-th671st]] on 24 Nov 2026. Adding that lamp projector, a [[buy:simspace-impact-screen|SimSpace impact screen]] at [[price:simspace-impact-screen]], a mat and a launch monitor takes the hardware over £1,000. Those projected examples are on the [[link:/golf/golf-simulators-under-2500/|under £2,500]] page.</p>
+<p>The lowest short-throw projector we have listed is the [[buy:benq-th671st|BenQ TH671ST]] at [[price:benq-th671st]] on 30 Nov 2026. Adding that lamp projector, a [[buy:simspace-impact-screen|SimSpace impact screen]] at [[price:simspace-impact-screen]], a mat and a launch monitor takes the hardware over £1,000. Those projected examples are on the [[link:/golf/golf-simulators-under-2500/|under £2,500]] page.</p>
 <p>Check room depth and ceiling height before you copy a basket that uses a behind-the-ball radar unit. See the [[link:/golf/room-size-guide/|room size guide]] and the [[link:/golf/budget-golf-simulator-builds/|budget calculator]].</p>
 <h2>Sources</h2><ul class="sources">
 <li>Amazon UK listings checked on 24 Nov 2026 (the hardware in the four baskets above).</li>
@@ -54,7 +54,7 @@ UNDER_2500 = dict(
     path="/golf/golf-simulators-under-2500/",
     direct_answer=(
         "What UK home golf simulator set-ups added up under £2,500?",
-        "On dated Amazon UK snapshots, the four under-£1,000 net-and-monitor baskets still sit in this band, plus a SkyTrak ST MAX framed-net set-up at £2,041.09 (24 Nov 2026) and two projected examples: £1,338.08 and £1,737.53 (24 Nov 2026). A Bushnell LPi projected example added up to £2,374.43 using the LPi price from 30 Nov 2026 and the other parts from 24 Nov 2026. The SimSpace enclosure garage-bay baskets we recorded at £2,684.33 and £4,005.94 sat above £2,500. Totals exclude software, delivery and a computer.",
+        "On dated Amazon UK snapshots, the four under-£1,000 net-and-monitor baskets still sit in this band, plus a SkyTrak ST MAX framed-net set-up at £2,031.98 (24 Nov 2026) and two projected examples: £1,311.96 and £1,718.41 (24 Nov 2026). A Bushnell LPi projected example added up to £2,355.31 using the LPi price from 30 Nov 2026 and the other parts from 24 Nov 2026. The SimSpace enclosure garage-bay baskets we recorded at £2,757.86 and £4,027.86 sat above £2,500. Totals exclude software, delivery and a computer.",
     ),
     title="Golf simulators under £2,500 (UK dated baskets)",
     short="Simulators under £2,500",
@@ -62,9 +62,9 @@ UNDER_2500 = dict(
     type="article",
     description="UK home golf simulator baskets under £2,500 from dated Amazon UK prices, including some projected set-ups, with mixed 24 and 30 Nov 2026 dates labelled.",
     faq=[
-        ("Does a SkyTrak ST MAX and net include a projector?", "Not in the £2,041.09 basket. That total is the ST MAX, a SimSpace Deluxe net and a GIRAFFYCO mat, checked on 24 Nov 2026. Adding the BenQ TH671ST at £749.00 would take it over £2,500."),
+        ("Does a SkyTrak ST MAX and net include a projector?", "Not in the £2,031.98 basket. That total is the ST MAX, a SimSpace Deluxe net and a GIRAFFYCO mat, checked on 24 Nov 2026. Adding the BenQ TH671ST at £738.99 would take it over £2,500."),
         ("Why is the Bushnell LPi basket dated differently?", "The LPi Amazon UK price was fetched on 30 Nov 2026. The net, mat, screen and projector in that example were checked on 24 Nov 2026. Both dates are shown."),
-        ("What sat just over £2,500?", "A SimSpace enclosure, GoSports screen, BenQ TH671ST, GIRAFFYCO mat and Garmin R10 added up to £2,684.33 on 24 Nov 2026. That basket is on the budget builds page."),
+        ("What sat just over £2,500?", "A SimSpace enclosure, GoSports screen, BenQ TH671ST, GIRAFFYCO mat and Garmin R10 added up to £2,757.86 on 30 Nov 2026, using each item's last checked price. That basket is on the budget builds page."),
     ],
     related=[
         ("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Net-and-monitor baskets in the lower band."),
@@ -74,27 +74,27 @@ UNDER_2500 = dict(
     ],
     js=True,
     body='''<p class="lede">This band includes every under-£1,000 net-and-monitor basket, then the next step up: a higher-priced camera unit into a net, or a projected picture using a short-throw projector we have already listed. Dates are shown next to each total.</p>
-<div class="callout">Hardware only. Software, delivery and a computer are not included. The enclosure-based garage bays on the [[link:/golf/budget-golf-simulator-builds/|budget builds]] page added up to £2,684.33 and £4,005.94 on 24 Nov 2026, so they sit above this band.</div>
+<div class="callout">Hardware only. Software, delivery and a computer are not included. The enclosure-based garage bays on the [[link:/golf/budget-golf-simulator-builds/|budget builds]] page added up to £2,757.86 and £4,027.86 on 24 Nov 2026, so they sit above this band.</div>
 <h2>Still in this band: net-and-monitor baskets (24 Nov 2026)</h2>
-<p>The four set-ups on [[link:/golf/golf-simulators-under-1000/|simulators under £1,000]] also sit here: £252.54, £489.32, £773.98 and £991.09.</p>
+<p>The four set-ups on [[link:/golf/golf-simulators-under-1000/|simulators under £1,000]] also sit here: £245.54, £540.93, £773.98 and £981.98.</p>
 <h2>Camera unit into a framed net (24 Nov 2026)</h2>
 <div class="tbl"><table>
 <thead><tr><th>Example set-up</th><th>Parts</th><th>Sum</th></tr></thead>
 <tbody>
-<tr><td>SkyTrak ST MAX and framed net</td><td>[[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]). The ST MAX listing included one year of software when we checked. Official SkyTrak membership renewals are priced in US dollars on SkyTrak's site.</td><td>£2,041.09</td></tr>
+<tr><td>SkyTrak ST MAX and framed net</td><td>[[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]). The ST MAX listing included one year of software when we checked. Official SkyTrak membership renewals are priced in US dollars on SkyTrak's site.</td><td>£2,031.98</td></tr>
 </tbody>
 </table></div>
-<p class="small">£2,041.09 is £1,699.00 + £219.10 + £122.99. Adding the [[buy:benq-th671st|BenQ TH671ST]] at [[price:benq-th671st]] would take this basket to £2,790.09, which is over £2,500.</p>
+<p class="small">£2,031.98 is £1,699.00 + £209.99 + £122.99. Adding the [[buy:benq-th671st|BenQ TH671ST]] at [[price:benq-th671st]] would take this basket to £2,790.09, which is over £2,500.</p>
 <h2>Projected examples</h2>
 <div class="tbl"><table>
 <thead><tr><th>Example set-up</th><th>Parts and dates</th><th>Sum</th></tr></thead>
 <tbody>
-<tr><td>Shot Scope LM1 projected net bay</td><td>[[buy:shot-scope-lm1|Shot Scope LM1]] + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] + [[buy:simspace-impact-screen|SimSpace impact screen]] + [[buy:benq-th671st|BenQ TH671ST]], all checked 24 Nov 2026. Needs radar depth behind the tee (Shot Scope: about 1.4 to 1.5 m) plus space to the screen.</td><td>£1,338.08</td></tr>
-<tr><td>Square Golf indoor projected net bay</td><td>[[buy:square-golf-indoor|Square Golf indoor]] + the same net, [[buy:costway-hitting-mat|COSTWAY mat]], SimSpace screen and TH671ST, all checked 24 Nov 2026. Official Square UK Home page: indoor only.</td><td>£1,737.53</td></tr>
-<tr><td>Bushnell LPi projected net bay</td><td>[[buy:bushnell-lpi|Bushnell LPi]] at [[price:bushnell-lpi]] on 30 Nov 2026, plus the SimSpace net, COSTWAY mat, SimSpace screen and TH671ST from 24 Nov 2026. Official LPi pages: indoor only; software subscription required for data.</td><td>£2,374.43</td></tr>
+<tr><td>Shot Scope LM1 projected net bay</td><td>[[buy:shot-scope-lm1|Shot Scope LM1]] + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] + [[buy:simspace-impact-screen|SimSpace impact screen]] + [[buy:benq-th671st|BenQ TH671ST]], all checked 24 Nov 2026. Needs radar depth behind the tee (Shot Scope: about 1.4 to 1.5 m) plus space to the screen.</td><td>£1,311.96</td></tr>
+<tr><td>Square Golf indoor projected net bay</td><td>[[buy:square-golf-indoor|Square Golf indoor]] + the same net, [[buy:costway-hitting-mat|COSTWAY mat]], SimSpace screen and TH671ST, all checked 24 Nov 2026. Official Square UK Home page: indoor only.</td><td>£1,718.41</td></tr>
+<tr><td>Bushnell LPi projected net bay</td><td>[[buy:bushnell-lpi|Bushnell LPi]] at [[price:bushnell-lpi]] on 30 Nov 2026, plus the SimSpace net, COSTWAY mat, SimSpace screen and TH671ST from 24 Nov 2026. Official LPi pages: indoor only; software subscription required for data.</td><td>£2,355.31</td></tr>
 </tbody>
 </table></div>
-<p class="small">£1,338.08 is £179.00 + £219.10 + £122.99 + £67.99 + £749.00. £1,737.53 is £649.00 + £219.10 + £52.44 + £67.99 + £749.00. £2,374.43 is £1,285.90 + £219.10 + £52.44 + £67.99 + £749.00.</p>
+<p class="small">£1,311.96 is £172.00 + £209.99 + £122.99 + £67.99 + £738.99. £1,718.41 is £649.00 + £209.99 + £52.44 + £67.99 + £738.99. £2,355.31 is £1,285.90 + £209.99 + £52.44 + £67.99 + £738.99.</p>
 <p>A projected bay still needs safe ball-to-screen distance, ceiling height from the mat, and the maker's gap behind the screen. See the [[link:/golf/room-size-guide/|room size guide]] and [[link:/golf/impact-screen-care/|impact screen care]].</p>
 <h2>Sources</h2><ul class="sources">
 <li>Amazon UK listings checked on 24 Nov 2026, and the Bushnell LPi listing fetched on 30 Nov 2026.</li>
@@ -170,7 +170,7 @@ SCREEN_CARE = dict(
     faq=[
         ("How far should a SimSpace screen sit from the wall?", "SimSpace's official care guide says to install the screen 12 to 16 inches from any wall, to prevent damage."),
         ("How should you dry a SimSpace screen after cleaning?", "The same official guide says to use a fan or a hairdryer on a low heat setting. It says to avoid air-drying a wet screen, because that can leave water stains."),
-        ("Do you list official UK replacement-screen prices?", "Not as a separate official sterling snapshot. On 24 Nov 2026 we listed a SimSpace Deluxe impact screen on Amazon UK at £67.99 (2.4 x 2.5 m) and a GoSports screen at £85.95. SimSpace's official shop also sells replacement Platinum and UltraMAX enclosure screens for its six enclosure sizes; check that shop for the current size and price."),
+        ("Do you list official UK replacement-screen prices?", "Not as a separate official sterling snapshot. On 24 Nov 2026 we listed a SimSpace Deluxe impact screen on Amazon UK at £67.99 (2.4 x 2.5 m) and a GoSports screen at £117.88. SimSpace's official shop also sells replacement Platinum and UltraMAX enclosure screens for its six enclosure sizes; check that shop for the current size and price."),
     ],
     related=[
         ("/golf/golf-simulator-impact-screens/", "Impact screen sizes", "The Amazon UK screens we have listed."),

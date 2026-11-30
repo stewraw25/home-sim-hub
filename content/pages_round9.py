@@ -218,13 +218,13 @@ COMPAT = _page(
 TH671 = _page(
     "/golf/benq-th671st/",
     "What official throw figures apply to the BenQ TH671ST in a golf bay?",
-    "Official BenQ TH671ST specifications list a throw ratio of 0.69 to 0.83. The worked distances already published on our throw-ratio page, for a 16:9 image, are about 1.38 to 1.66 m for a 2.0 m image, 1.66 to 1.99 m for a 2.4 m image, and 2.00 to 2.41 m for a 2.9 m image. The Amazon UK price was £749.00 when we checked on 24 Nov 2026.",
+    "Official BenQ TH671ST specifications list a throw ratio of 0.69 to 0.83. The worked distances already published on our throw-ratio page, for a 16:9 image, are about 1.38 to 1.66 m for a 2.0 m image, 1.66 to 1.99 m for a 2.4 m image, and 2.00 to 2.41 m for a 2.9 m image. The Amazon UK price was £738.99 when we checked on 30 Nov 2026.",
     "BenQ TH671ST short-throw projector for a golf simulator (UK)",
     "BenQ TH671ST", GOLF,
     "Official BenQ TH671ST throw ratio 0.69 to 0.83, worked distances for 2.0, 2.4 and 2.9 m images, and the Amazon UK price checked on 24 Nov 2026.",
     [
         ("How far should a TH671ST sit from a 2.4 m screen?", "Using the official 0.69 to 0.83 throw ratio, about 1.66 to 1.99 m from the screen for a 2.4 m wide 16:9 image. That is a planning figure, not a survey of your room."),
-        ("What did the Amazon UK listing cost?", "£749.00 when we checked on 24 Nov 2026. Prices change, so check the live listing before you buy."),
+        ("What did the Amazon UK listing cost?", "£738.99 when we checked on 30 Nov 2026. Prices change, so check the live listing before you buy."),
     ],
     [
         ("/golf/golf-simulator-projectors/", "Golf simulator projectors", "All three short-throw models, side by side."),
@@ -260,7 +260,7 @@ AH700 = _page(
     "BenQ AH700ST", GOLF,
     "Official BenQ AH700ST throw ratio 0.69 to 0.83, worked image distances, and the Amazon UK price checked on 24 Nov 2026.",
     [
-        ("Is the official throw the same as the TH671ST?", "Yes. Official BenQ specifications for both the AH700ST and the TH671ST list 0.69 to 0.83. The dated Amazon UK prices differ: AH700ST £1,749.00 and TH671ST £749.00, both checked on 24 Nov 2026."),
+        ("Is the official throw the same as the TH671ST?", "Yes. Official BenQ specifications for both the AH700ST and the TH671ST list 0.69 to 0.83. The dated Amazon UK prices differ: AH700ST £1,749.00 and TH671ST £738.99, both checked on 30 Nov 2026."),
         ("What did the Amazon UK listing cost?", "£1,749.00 when we checked on 24 Nov 2026. Prices change, so check the live listing before you buy."),
     ],
     [
@@ -301,7 +301,7 @@ GT1080 = _page(
     ],
     [
         ("/golf/golf-simulator-projectors/", "Golf simulator projectors", "All three short-throw models, side by side."),
-        ("/golf/benq-th671st/", "BenQ TH671ST", "Official throw 0.69 to 0.83, dated £749.00."),
+        ("/golf/benq-th671st/", "BenQ TH671ST", "Official throw 0.69 to 0.83, dated £738.99."),
         ("/golf/projector-throw-ratio-and-room-depth/", "Throw ratio and room depth", "How the distances are worked out."),
     ],
     """<p class="lede">The Optoma GT1080HDR is the shortest official throw of the three projectors we list. Figures below are official or already cited on this site. The price is a dated Amazon UK snapshot. We have not tested the projector.</p>

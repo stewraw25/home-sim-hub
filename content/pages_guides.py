@@ -137,7 +137,7 @@ ENCLOSURES_PAGE = dict(
 
 SCREENS_PAGE = dict(
     path="/golf/golf-simulator-impact-screens/",
-    direct_answer=("What impact screen sizes were listed on Amazon UK?", "Two replacement or bay screens were listed when we checked on [[checked]]: the SimSpace Deluxe screen at 2.4 x 2.5 m (£67.99, 2.73 kg, 20 bungee cords in the listing) and the GoSports screen with listed dimensions of 2.9 x 2.29 m / 108 x 82.5 in (£85.95). Leave the maker's buffer behind the fabric and pair the width with a short-throw projector throw ratio."),
+    direct_answer=("What impact screen sizes were listed on Amazon UK?", "Two replacement or bay screens were listed when we checked on [[checked]]: the SimSpace Deluxe screen at 2.4 x 2.5 m (£67.99, 2.73 kg, 20 bungee cords in the listing) and the GoSports screen with listed dimensions of 2.9 x 2.29 m / 108 x 82.5 in (£117.88). Leave the maker's buffer behind the fabric and pair the width with a short-throw projector throw ratio."),
     title="Golf simulator impact screens: sizes and set-up",
     short="Impact screens",
     crumbs=GOLF,
@@ -179,7 +179,7 @@ SCREENS_PAGE = dict(
 BUDGET_PAGE = dict(
     path="/golf/budget-golf-simulator-builds/",
     js=True,
-    direct_answer=("What did example UK home golf set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked on [[checked]]: a garden net, strike mat and Shot Scope LM1 came to £252.54; a pop-up net, mid-size mat and Garmin R10 came to £489.32; a 3 m cage, stance mat and Rapsodo MLM2PRO came to £773.98; a SimSpace enclosure, GoSports screen, BenQ TH671ST, stance mat and Garmin R10 came to £2,684.33. These are dated baskets, not live quotes, and they exclude software subscriptions and delivery."),
+    direct_answer=("What did example UK home golf set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked on [[checked]]: a garden net, strike mat and Shot Scope LM1 came to £245.54; a pop-up net, mid-size mat and Garmin R10 came to £540.93; a 3 m cage, stance mat and Rapsodo MLM2PRO came to £773.98; a SimSpace enclosure, GoSports screen, BenQ TH671ST, stance mat and Garmin R10 came to £2,757.86. These are dated baskets, not live quotes, and they exclude software subscriptions and delivery."),
     title="Budget golf simulator builds by UK price band",
     short="Budget builds",
     crumbs=GOLF,
@@ -208,16 +208,16 @@ BUDGET_PAGE = dict(
 <div class="tbl"><table>
 <thead><tr><th>Band (snapshot total)</th><th>Example parts</th><th>What it is for</th><th>Sum</th></tr></thead>
 <tbody>
-<tr><td>Garden net and entry monitor</td><td>[[buy:amazon-basics-golf-net|Amazon Basics net]] ([[price:amazon-basics-golf-net]]) + [[buy:spurk-winter-strike-mat|Spurk strike mat]] ([[price:spurk-winter-strike-mat]]) + [[buy:shot-scope-lm1|Shot Scope LM1]] ([[price:shot-scope-lm1]])</td><td>Outdoor or casual range practice with a free mobile app and no course-sim subscription on the Shot Scope terms we recorded</td><td>£252.54</td></tr>
-<tr><td>Pop-up net and Garmin R10</td><td>[[buy:forza-7ft-net|FORZA 7 ft net]] ([[price:forza-7ft-net]]) + [[buy:costway-hitting-mat|COSTWAY mat]] ([[price:costway-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin Approach R10]] ([[price:garmin-approach-r10]])</td><td>Portable net practice; Garmin virtual rounds need a Garmin Golf membership</td><td>£489.32</td></tr>
+<tr><td>Garden net and entry monitor</td><td>[[buy:amazon-basics-golf-net|Amazon Basics net]] ([[price:amazon-basics-golf-net]]) + [[buy:spurk-winter-strike-mat|Spurk strike mat]] ([[price:spurk-winter-strike-mat]]) + [[buy:shot-scope-lm1|Shot Scope LM1]] ([[price:shot-scope-lm1]])</td><td>Outdoor or casual range practice with a free mobile app and no course-sim subscription on the Shot Scope terms we recorded</td><td>£245.54</td></tr>
+<tr><td>Pop-up net and Garmin R10</td><td>[[buy:forza-7ft-net|FORZA 7 ft net]] ([[price:forza-7ft-net]]) + [[buy:costway-hitting-mat|COSTWAY mat]] ([[price:costway-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin Approach R10]] ([[price:garmin-approach-r10]])</td><td>Portable net practice; Garmin virtual rounds need a Garmin Golf membership</td><td>£540.93</td></tr>
 <tr><td>3 m cage and Rapsodo MLM2PRO</td><td>[[buy:hillman-pgm-3m-cage|Hillman PGM 3 m cage]] ([[price:hillman-pgm-3m-cage]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]) + [[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]] ([[price:rapsodo-mlm2pro]])</td><td>Larger net and a stance mat; Rapsodo membership is required for full simulation tiers</td><td>£773.98</td></tr>
-<tr><td>Camera monitor and SimSpace net</td><td>[[buy:square-golf-indoor|Square Golf indoor]] ([[price:square-golf-indoor]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>Beside-the-ball camera unit with a larger framed net; check the maker's set-up guide for placement</td><td>£991.09</td></tr>
-<tr><td>SkyTrak ST MAX and framed net</td><td>[[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>Beside-the-ball camera unit; the Amazon listing included 1 year of software when we checked</td><td>£2,041.09</td></tr>
-<tr><td>Garage bay with R10 and lamp projector</td><td>[[buy:simspace-enclosure|SimSpace enclosure]] ([[price:simspace-enclosure]]) + [[buy:gosports-impact-screen|GoSports screen]] ([[price:gosports-impact-screen]]) + [[buy:benq-th671st|BenQ TH671ST]] ([[price:benq-th671st]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin R10]] ([[price:garmin-approach-r10]])</td><td>Projected bay; needs enough depth for a radar unit (Garmin: 1.8 to 2.4 m behind the tee plus 2.4 m ball-to-net)</td><td>£2,684.33</td></tr>
-<tr><td>Garage bay with SkyTrak ST MAX</td><td>Same enclosure, screen, TH671ST and mat, plus [[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]])</td><td>Same bay with a beside-the-ball camera unit, which can suit a shorter garage</td><td>£4,005.94</td></tr>
+<tr><td>Camera monitor and SimSpace net</td><td>[[buy:square-golf-indoor|Square Golf indoor]] ([[price:square-golf-indoor]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>Beside-the-ball camera unit with a larger framed net; check the maker's set-up guide for placement</td><td>£981.98</td></tr>
+<tr><td>SkyTrak ST MAX and framed net</td><td>[[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]]) + [[buy:simspace-deluxe-net|SimSpace Deluxe net]] ([[price:simspace-deluxe-net]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]])</td><td>Beside-the-ball camera unit; the Amazon listing included 1 year of software when we checked</td><td>£2,031.98</td></tr>
+<tr><td>Garage bay with R10 and lamp projector</td><td>[[buy:simspace-enclosure|SimSpace enclosure]] ([[price:simspace-enclosure]]) + [[buy:gosports-impact-screen|GoSports screen]] ([[price:gosports-impact-screen]]) + [[buy:benq-th671st|BenQ TH671ST]] ([[price:benq-th671st]]) + [[buy:giraffyco-hitting-mat|GIRAFFYCO mat]] ([[price:giraffyco-hitting-mat]]) + [[buy:garmin-approach-r10|Garmin R10]] ([[price:garmin-approach-r10]])</td><td>Projected bay; needs enough depth for a radar unit (Garmin: 1.8 to 2.4 m behind the tee plus 2.4 m ball-to-net)</td><td>£2,757.86</td></tr>
+<tr><td>Garage bay with SkyTrak ST MAX</td><td>Same enclosure, screen, TH671ST and mat, plus [[buy:skytrak-st-max|SkyTrak ST MAX]] ([[price:skytrak-st-max]])</td><td>Same bay with a beside-the-ball camera unit, which can suit a shorter garage</td><td>£4,027.86</td></tr>
 </tbody>
 </table></div>
-<p class="small">Arithmetic uses the checked unit prices only. A different screen, projector or mat will change the total. The BenQ AH700ST laser projector was [[price:benq-ah700st]] when checked, £1,000.00 above the TH671ST, which would raise the two garage-bay totals by that amount.</p>
+<p class="small">Arithmetic uses the checked unit prices only. A different screen, projector or mat will change the total. The BenQ AH700ST laser projector was [[price:benq-ah700st]] when checked, £1,010.01 above the TH671ST, which would raise the two garage-bay totals by that amount.</p>
 <h2>What to check before you copy a basket</h2>
 <ul>
 <li>[[link:/golf/golf-simulator-ceiling-height/|Ceiling height]] from the top of the mat to the lowest track or beam.</li>
@@ -229,7 +229,7 @@ BUDGET_PAGE = dict(
 
 R10_VS_MLM_PAGE = dict(
     path="/golf/garmin-r10-vs-rapsodo-mlm2pro/",
-    direct_answer=("How do the Garmin Approach R10 and Rapsodo MLM2PRO compare?", "Both are behind-the-ball radar units listed under £400 on Amazon UK on [[checked]] (R10 £377.39, MLM2PRO £399.00). Garmin places the R10 1.8 to 2.4 m behind the tee, with the ball at least 2.4 m from the net. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft of total indoor depth. Garmin virtual rounds need a Garmin Golf membership; Rapsodo membership is required for full simulation and replay tiers."),
+    direct_answer=("How do the Garmin Approach R10 and Rapsodo MLM2PRO compare?", "Both are behind-the-ball radar units listed under £400 on Amazon UK on [[checked]] (R10 £429.00, MLM2PRO £399.00). Garmin places the R10 1.8 to 2.4 m behind the tee, with the ball at least 2.4 m from the net. The official Rapsodo golf FAQ, fetched 30 Nov 2026, places the MLM2PRO 7.5 ft behind the ball, with at least 8 ft to the net, a little more than 15 ft of total indoor depth. Garmin virtual rounds need a Garmin Golf membership; Rapsodo membership is required for full simulation and replay tiers."),
     title="Garmin Approach R10 vs Rapsodo MLM2PRO",
     short="R10 vs MLM2PRO",
     crumbs=GOLF,
@@ -367,7 +367,7 @@ MATS_PAGE = dict(
 
 PEDALS_PAGE = dict(
     path="/racing/pedals/",
-    direct_answer=("Which sim racing pedals were listed on Amazon UK?", "Two standalone pedal sets were checked on [[checked]]: Fanatec CSL Elite Pedals V2 at £214.99 and Logitech G PRO Racing Pedals at £269.99. Pedals are also bundled with the Logitech G923 (£199.99), Thrustmaster T300 RS GT (£299.99), MOZA R5 bundle (£359.00) and Fanatec Gran Turismo DD Pro (£504.95). Confirm console or PC support on the current listing."),
+    direct_answer=("Which sim racing pedals were listed on Amazon UK?", "Two standalone pedal sets were checked on [[checked]]: Fanatec CSL Elite Pedals V2 at £214.99 and Logitech G PRO Racing Pedals at £269.99. Pedals are also bundled with the Logitech G923 (£199.99), Thrustmaster T300 RS GT (£296.99), MOZA R5 bundle (£389.00) and Fanatec Gran Turismo DD Pro (£504.95). Confirm console or PC support on the current listing."),
     title="Sim racing pedals on Amazon UK",
     short="Pedals",
     crumbs=RACE,
@@ -416,7 +416,7 @@ PEDALS_PAGE = dict(
 
 BUDGET_RACE_PAGE = dict(
     path="/racing/budget-sim-racing-rigs/",
-    direct_answer=("What did example UK sim racing set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked on [[checked]]: a Grefinity wheel stand and Logitech G923 came to £249.98; a Playseat Challenge ActiFit and G923 came to £341.54; a Next Level Racing GTLite Pro and MOZA R5 bundle came to £637.98; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 came to £1,069.78. These are dated hardware baskets, not live quotes, and they exclude a PC or console, games and delivery."),
+    direct_answer=("What did example UK sim racing set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked on [[checked]]: a Grefinity wheel stand and Logitech G923 came to £249.98; a Playseat Challenge ActiFit and G923 came to £341.54; a Next Level Racing GTLite Pro and MOZA R5 bundle came to £668.00; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 came to £1,069.78. These are dated hardware baskets, not live quotes, and they exclude a PC or console, games and delivery."),
     title="Budget sim racing rigs by UK price band",
     short="Budget racing rigs",
     crumbs=RACE,
@@ -442,7 +442,7 @@ BUDGET_RACE_PAGE = dict(
 <tbody>
 <tr><td>Desk or stand and geared wheel</td><td>[[buy:grefinity-wheel-stand|Grefinity stand]] ([[price:grefinity-wheel-stand]]) + [[buy:logitech-g923|Logitech G923]] ([[price:logitech-g923]])</td><td>Stand listed at 57.4 x 48 x 80 cm, 10.1 kg; you still need a chair or existing desk space</td><td>£249.98</td></tr>
 <tr><td>Folding seat and geared wheel</td><td>[[buy:playseat-challenge|Playseat Challenge ActiFit]] ([[price:playseat-challenge]]) + [[buy:logitech-g923|Logitech G923]] ([[price:logitech-g923]])</td><td>Playseat FAQ: 136 x 54 x 96 cm, 9 kg, folds away</td><td>£341.54</td></tr>
-<tr><td>Folding cockpit and entry direct drive</td><td>[[buy:nlr-gtlite-pro|Next Level Racing GTLite Pro]] ([[price:nlr-gtlite-pro]]) + [[buy:moza-r5-bundle|MOZA R5 bundle]] ([[price:moza-r5-bundle]])</td><td>GTLite Pro is a foldable cockpit; check current maker dimensions and direct-drive mounting guidance</td><td>£637.98</td></tr>
+<tr><td>Folding cockpit and entry direct drive</td><td>[[buy:nlr-gtlite-pro|Next Level Racing GTLite Pro]] ([[price:nlr-gtlite-pro]]) + [[buy:moza-r5-bundle|MOZA R5 bundle]] ([[price:moza-r5-bundle]])</td><td>GTLite Pro is a foldable cockpit; check current maker dimensions and direct-drive mounting guidance</td><td>£668.00</td></tr>
 <tr><td>Folding seat and PlayStation direct drive</td><td>[[buy:playseat-challenge|Playseat Challenge ActiFit]] ([[price:playseat-challenge]]) + [[buy:fanatec-gt-dd-pro|Fanatec GT DD Pro]] ([[price:fanatec-gt-dd-pro]])</td><td>Same folding seat footprint; GT DD Pro listing covers PC, PS5 and PS4. Confirm the seat can take the base torque using the maker's guidance.</td><td>£646.50</td></tr>
 <tr><td>Profile frame, seat, PC direct drive and separate pedals</td><td>[[buy:gt-omega-prime-lite|GT Omega PRIME Lite]] ([[price:gt-omega-prime-lite]]) + [[buy:gt-omega-inertia-seat|INERTIA seat]] ([[price:gt-omega-inertia-seat]]) + [[buy:fanatec-csl-dd|Fanatec CSL DD]] ([[price:fanatec-csl-dd]]) + [[buy:fanatec-csl-elite-pedals-v2|CSL Elite Pedals V2]] ([[price:fanatec-csl-elite-pedals-v2]])</td><td>Frame and seat are sold separately; CSL DD listing is PC</td><td>£1,069.78</td></tr>
 </tbody>
@@ -467,7 +467,7 @@ BUDGET_RACE_PAGE = dict(
 
 STANDS_PAGE = dict(
     path="/racing/wheel-stands-vs-cockpits/",
-    direct_answer=("Should you use a wheel stand or a full cockpit in a UK room?", "A wheel stand such as the Grefinity unit (57.4 x 48 x 80 cm, 10.1 kg, £49.99) keeps your existing chair and packs down small. A folding cockpit such as the Playseat Challenge ActiFit (136 x 54 x 96 cm, 9 kg, £141.55) or Next Level Racing GTLite Pro (£278.98) gives a fixed seat position and can be stored. A fixed cockpit such as the Next Level Racing F-GT uses 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode (£395.00). Prices checked on [[checked]]."),
+    direct_answer=("Should you use a wheel stand or a full cockpit in a UK room?", "A wheel stand such as the Grefinity unit (57.4 x 48 x 80 cm, 10.1 kg, £49.99) keeps your existing chair and packs down small. A folding cockpit such as the Playseat Challenge ActiFit (136 x 54 x 96 cm, 9 kg, £141.55) or Next Level Racing GTLite Pro (£279.00) gives a fixed seat position and can be stored. A fixed cockpit such as the Next Level Racing F-GT uses 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode (£439.99). Prices checked on [[checked]]."),
     title="Sim racing wheel stands vs cockpits (UK)",
     short="Stands vs cockpits",
     crumbs=RACE,
@@ -515,7 +515,7 @@ STANDS_PAGE = dict(
 
 LM1_VS_R10_PAGE = dict(
     path="/golf/shot-scope-lm1-vs-garmin-r10/",
-    direct_answer=("How do the Shot Scope LM1 and Garmin Approach R10 compare?", "Both are behind-the-ball radar units. The Shot Scope LM1 was £179.00 on Amazon UK on [[checked]], sits about 1.4 to 1.5 m (55 in) behind the ball, and includes a 3.5 inch screen plus a free mobile app with no Shot Scope subscription (shot data, not course simulation). The Garmin Approach R10 was £377.39, sits 1.8 to 2.4 m behind the tee with at least 2.4 m of ball flight to the net, and needs a Garmin Golf membership for virtual rounds. The R10 listing also notes it is an international product sold from abroad."),
+    direct_answer=("How do the Shot Scope LM1 and Garmin Approach R10 compare?", "Both are behind-the-ball radar units. The Shot Scope LM1 was £172.00 on Amazon UK on [[checked]], sits about 1.4 to 1.5 m (55 in) behind the ball, and includes a 3.5 inch screen plus a free mobile app with no Shot Scope subscription (shot data, not course simulation). The Garmin Approach R10 was £429.00, sits 1.8 to 2.4 m behind the tee with at least 2.4 m of ball flight to the net, and needs a Garmin Golf membership for virtual rounds. The R10 listing also notes it is an international product sold from abroad."),
     title="Shot Scope LM1 vs Garmin Approach R10",
     short="LM1 vs R10",
     crumbs=GOLF,

@@ -83,6 +83,12 @@ _mod_r10 = importlib.util.module_from_spec(_spec_r10)
 _spec_r10.loader.exec_module(_mod_r10)
 ROUND10_PAGES = _mod_r10.ROUND10_PAGES
 
+_spec_r11 = importlib.util.spec_from_file_location("pages_round11", os.path.join(_dir, "pages_round11.py"))
+_mod_r11 = importlib.util.module_from_spec(_spec_r11)
+_spec_r11.loader.exec_module(_mod_r11)
+ROUND11_PAGES = _mod_r11.ROUND11_PAGES
+
+
 
 
 GOLF = [("Home golf", "/golf/")]
@@ -230,7 +236,7 @@ dict(
 # ---------------- GOLF HUB ----------------
 dict(
     path="/golf/",
-    direct_answer=("What do you need for a UK home golf setup?", "Start with a protective hitting mat and net (from £46.74) plus a launch monitor (from £179.00 for Shot Scope LM1 or £377.39 for Garmin R10), or step up to a full indoor bay with a padded enclosure, impact screen and short-throw projector."),
+    direct_answer=("What do you need for a UK home golf setup?", "Start with a protective hitting mat and net (from £46.74) plus a launch monitor (from £172.00 for Shot Scope LM1 or £429.00 for Garmin R10), or step up to a full indoor bay with a padded enclosure, impact screen and short-throw projector."),
     title="Home golf simulators and practice set-ups (UK)",
     short="Home golf",
     description="Everything that goes into a home golf bay in the UK: launch monitors, nets and impact screens, hitting mats, enclosures, projectors and room sizes.",
@@ -348,7 +354,7 @@ dict(
 # ---------------- LAUNCH MONITORS HUB ----------------
 dict(
     path="/golf/launch-monitors/",
-    direct_answer=("What launch monitors are listed on Amazon UK?", "Checked Amazon UK models run from £179.00 (Shot Scope LM1) and £377.39–£399.00 (Garmin Approach R10, Rapsodo MLM2PRO) up to £649.00–£1,699.00 (Square Golf, SkyTrak ST MAX) and £4,299.00 (Garmin Approach R50 with built-in 10 inch touchscreen). A later check on 30 Nov 2026 added the Bushnell Golf LPi Circle B Edition at £1,285.90."),
+    direct_answer=("What launch monitors are listed on Amazon UK?", "Checked Amazon UK models run from £172.00 (Shot Scope LM1), £399.00 (Rapsodo MLM2PRO) and £429.00 (Garmin Approach R10), up to £649.00–£1,699.00 (Square Golf, SkyTrak ST MAX) and £4,787.24 (Garmin Approach R50 with built-in 10 inch touchscreen). A later check on 30 Nov 2026 added the Bushnell Golf LPi Circle B Edition at £1,285.90."),
     title="Golf launch monitors on Amazon UK",
     short="Launch monitors",
     crumbs=GOLF,
@@ -391,7 +397,7 @@ dict(
 <tr><td>[[buy:shot-scope-lm1|Shot Scope LM1]]</td><td>[[price:shot-scope-lm1]]</td><td>1.4 to 1.5 m (55 in) behind the ball (Shot Scope UK spec)</td></tr>
 <tr><td>[[buy:garmin-approach-r10|Garmin Approach R10]]</td><td>[[price:garmin-approach-r10]]</td><td>1.8 to 2.4 m behind the tee</td></tr>
 <tr><td>[[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]]</td><td>[[price:rapsodo-mlm2pro]]</td><td>7.5 ft behind the ball; a little more than 15 ft total (official FAQ, 30 Nov 2026)</td></tr>
-<tr><td>[[buy:square-golf-indoor|Square Golf indoor launch monitor]]</td><td>[[price:square-golf-indoor]]</td><td>Beside the ball (check maker guide)</td></tr>
+<tr><td>[[buy:square-golf-indoor|Square Golf indoor launch monitor]]</td><td>[[price:square-golf-indoor]]</td><td>Official UK Home page: hitting-area centre 42 cm in front and 23 cm to the right; 15 x 15 cm zone. Do not assume this for Omni</td></tr>
 <tr><td>[[buy:square-golf-omni|Square Golf Omni]]</td><td>[[price:square-golf-omni]]</td><td>Beside the golfer, about 14 to 20 in from the tee (retailer figure)</td></tr>
 <tr><td>[[buy:skytrak-st-max|SkyTrak ST MAX]]</td><td>[[price:skytrak-st-max]]</td><td>Beside the ball</td></tr>
 <tr><td>[[buy:garmin-approach-r50|Garmin Approach R50]]</td><td>[[price:garmin-approach-r50]] (24 Nov 2026)</td><td>About 0.5 m to the side of the tee</td></tr>
@@ -491,7 +497,7 @@ dict(
 # ---------------- GUIDE: PROJECTORS ----------------
 dict(
     path="/golf/golf-simulator-projectors/",
-    direct_answer=("Which short-throw projector throw ratios fit a UK bay?", "For a 2.4 m wide 16:9 impact screen, the BenQ TH671ST (£749.00, 3,000 lm) and laser BenQ AH700ST (£1,749.00, 4,000 lm) mount roughly 1.66 to 1.99 m away (0.69–0.83 throw ratio), while the Optoma GT1080HDR (£795.99, 3,800 lm) mounts around 1.18 m away (0.49:1 fixed)."),
+    direct_answer=("Which short-throw projector throw ratios fit a UK bay?", "For a 2.4 m wide 16:9 impact screen, the BenQ TH671ST (£738.99, 3,000 lm) and laser BenQ AH700ST (£1,749.00, 4,000 lm) mount roughly 1.66 to 1.99 m away (0.69–0.83 throw ratio), while the Optoma GT1080HDR (£795.99, 3,800 lm) mounts around 1.18 m away (0.49:1 fixed)."),
     title="Golf simulator projectors: throw ratios and brightness (UK)",
     short="Simulator projectors",
     crumbs=GOLF,
@@ -713,7 +719,7 @@ dict(
 # ---------------- GUIDE: UNDER 1000 ----------------
 dict(
     path="/golf/launch-monitors-under-1000/",
-    direct_answer=("Which golf launch monitors under £1,000 were listed on Amazon UK?", "Four models were under £1,000 when checked on [[checked]]: Shot Scope LM1 (£179.00), Garmin Approach R10 (£377.39), Rapsodo MLM2PRO (£399.00) and Square Golf indoor (£649.00)."),
+    direct_answer=("Which golf launch monitors under £1,000 were listed on Amazon UK?", "Four models were under £1,000 when checked on [[checked]]: Shot Scope LM1 (£172.00), Garmin Approach R10 (£429.00), Rapsodo MLM2PRO (£399.00) and Square Golf indoor (£649.00)."),
     faq=[
         ("Which launch monitor under £1,000 has no subscription?", "Shot Scope LM1 uses the free Shot Scope mobile app with no subscription and includes a 3.5 inch colour screen on the unit."),
         ("Which under-£1,000 unit saves the most room depth?", "The Square Golf indoor unit is a camera launch monitor rather than a behind-the-ball radar unit, though you should verify its exact set-up guide before ordering."),
@@ -757,7 +763,7 @@ dict(
 # ---------------- GUIDE: GARAGE ----------------
 dict(
     path="/golf/garage-golf-simulator/",
-    direct_answer=("What checks come first for a UK garage golf simulator?", "Measure the lowest overhead obstruction — usually a garage door track, opener or beam — from the top of your hitting mat, leave at least 30 cm+ behind the screen, and pick a beside-the-ball camera monitor if total depth is under a little more than 15 ft (about 4.57 m), the official Rapsodo indoor total fetched 30 Nov 2026."),
+    direct_answer=("What checks come first for a UK garage golf simulator?", "Measure the lowest overhead obstruction — usually a garage door track, opener or beam — from the top of your hitting mat, leave the official SimSpace 12 to 16 in gap behind the screen, and pick a beside-the-ball camera monitor if total depth is under a little more than 15 ft (about 4.57 m), the official Rapsodo indoor total fetched 30 Nov 2026."),
     howto=dict(
         name="How to set up a golf simulator in a UK garage",
         steps=[
@@ -810,7 +816,7 @@ dict(
 # ---------------- GUIDE: R50 vs ST MAX ----------------
 dict(
     path="/golf/garmin-r50-vs-skytrak-st-max/",
-    direct_answer=("How do the Garmin Approach R50 and SkyTrak ST MAX differ?", "Both sit beside the ball to save room depth. The Garmin R50 (£4,299.00) includes a built-in 10 inch touchscreen and 3-camera tracking, while the SkyTrak ST MAX (£1,699.00) costs less than half as much and includes 1 year of software in its Amazon UK listing."),
+    direct_answer=("How do the Garmin Approach R50 and SkyTrak ST MAX differ?", "Both sit beside the ball to save room depth. The Garmin R50 (£4,787.24) includes a built-in 10 inch touchscreen and 3-camera tracking, while the SkyTrak ST MAX (£1,699.00) costs less than half as much and includes 1 year of software in its Amazon UK listing."),
     faq=[
         ("Do you need a separate PC or tablet for the Garmin Approach R50?", "The Amazon UK listing notes the Garmin Approach R50 includes a built-in 10 inch colour touchscreen display, though virtual course rounds still require an active Garmin Golf membership."),
         ("What software is included with the SkyTrak ST MAX?", "The Amazon UK listing checked on 24 Nov 2026 states 1 year of software is included with the SkyTrak ST MAX."),
@@ -848,7 +854,7 @@ dict(
 # ---------------- GUIDE: GARDEN NETS ----------------
 dict(
     path="/golf/golf-nets-for-the-garden/",
-    direct_answer=("What garden golf net sizes are available on Amazon UK?", "Checked options span 7 ft x 7 ft pop-up nets (FORZA £59.49) and 2.44 x 2.44 m portable nets (Amazon Basics £46.74) up to 2.5 x 2.5 x 3.84 m frames (SimSpace £219.10) and 3 x 3 m steel cages (Hillman PGM £251.99)."),
+    direct_answer=("What garden golf net sizes are available on Amazon UK?", "Checked options span 7 ft x 7 ft pop-up nets (FORZA £59.49) and 2.44 x 2.44 m portable nets (Amazon Basics £46.74) up to 2.5 x 2.5 x 3.84 m frames (SimSpace £209.99) and 3 x 3 m steel cages (Hillman PGM £251.99)."),
     faq=[
         ("How wide should a garden golf net be for full swings?", "Checked Amazon UK listings range from 7 ft x 7 ft (FORZA pop-up) and 2.44 m x 2.44 m (Amazon Basics) up to 2.5 m x 2.5 m x 3.84 m (SimSpace) and 3 m x 3 m (Hillman PGM cage)."),
         ("Can a pop-up garden net stay outside all year?", "Check each maker's listing: lighter pop-up nets are typically designed to pack away between sessions, whereas heavier steel-framed cages are built for semi-permanent garden use."),
@@ -1024,7 +1030,7 @@ dict(
 # ---------------- RACING: WHEELS ----------------
 dict(
     path="/racing/direct-drive-wheels/",
-    direct_answer=("Which sim racing wheels and direct drive bases are listed on Amazon UK?", "Checked Amazon UK listings run from geared and belt kits (Logitech G923 £199.99, Thrustmaster T300 RS GT £299.99) up to direct drive bases (Fanatec CSL DD £264.99 PC-only, MOZA R5 bundle £359.00, Logitech G RS50 £499.99, Fanatec GT DD Pro £504.95)."),
+    direct_answer=("Which sim racing wheels and direct drive bases are listed on Amazon UK?", "Checked Amazon UK listings run from geared and belt kits (Logitech G923 £199.99, Thrustmaster T300 RS GT £296.99) up to direct drive bases (Fanatec CSL DD £264.99 PC-only, MOZA R5 bundle £389.00, Logitech G RS50 £499.99, Fanatec GT DD Pro £504.95)."),
     faq=[
         ("What is the difference between geared and direct drive sim racing wheels?", "In a direct drive base such as the Fanatec CSL DD, MOZA R5 or Logitech G RS50, the wheel rim mounts directly to the motor shaft. Entry kits like the Logitech G923 drive the rim through internal gears."),
         ("Do direct drive wheel bases work on PS5 as well as PC?", "Only console-licensed models such as the Fanatec Gran Turismo DD Pro and Logitech G RS50 list PS5/PS4 compatibility; PC-only bases like the Fanatec CSL DD (PC) do not."),
@@ -1075,7 +1081,7 @@ dict(
 # ---------------- RACING: COCKPITS ----------------
 dict(
     path="/racing/cockpits-and-rigs/",
-    direct_answer=("What sim racing cockpits and stands were checked on Amazon UK?", "Options range from the Grefinity wheel stand (£49.99, no seat) and foldable Playseat Challenge ActiFit (£141.55) / NLR GTLite Pro (£278.98) up to rigid cockpits like the Playseat Trophy (£370.99), NLR F-GT (£395.00) and GT Omega PRIME Lite (£359.90, frame only)."),
+    direct_answer=("What sim racing cockpits and stands were checked on Amazon UK?", "Options range from the Grefinity wheel stand (£49.99, no seat) and foldable Playseat Challenge ActiFit (£141.55) / NLR GTLite Pro (£279.00) up to rigid cockpits like the Playseat Trophy (£370.99), NLR F-GT (£439.99) and GT Omega PRIME Lite (£359.90, frame only)."),
     faq=[
         ("Which sim racing cockpits come without a seat?", "Frames such as the GT Omega PRIME Lite and wheel stands like the Grefinity stand are sold without a seat, so you either use your own chair or add a separate bucket seat."),
         ("Can a foldable cockpit store away after racing?", "Yes. Both the Playseat Challenge ActiFit and Next Level Racing GTLite Pro are designed to fold between sessions."),
@@ -1136,6 +1142,7 @@ dict(
 *ROUND8_MORE_PAGES,
 *ROUND9_PAGES,
 *ROUND10_PAGES,
+*ROUND11_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1231,3 +1238,4 @@ _mod_r9d = importlib.util.module_from_spec(_spec_r9d)
 _spec_r9d.loader.exec_module(_mod_r9d)
 _mod_r9d.apply_deepen(PAGES)
 _mod_r10.apply_diagrams(PAGES)
+_mod_r11.apply_round11(PAGES)

@@ -17,7 +17,7 @@ SRC_RACE = '''<h2>Sources</h2><ul class="sources">
 
 GIFTS_PAGE = dict(
     path="/golf/golf-simulator-gifts/",
-    direct_answer=("What golf simulator equipment can you give as a UK Christmas gift?", "From Amazon UK listings already checked on [[checked]], gift-sized hardware starts at a practice net from £46.74, a strike mat at £26.80, and the Shot Scope LM1 launch monitor at £179.00. A net, strike mat and LM1 added up to £252.54 that day. Larger camera units and projectors cost more. These are dated prices, not live quotes, and they exclude software fees and delivery."),
+    direct_answer=("What golf simulator equipment can you give as a UK Christmas gift?", "From Amazon UK listings already checked on [[checked]], gift-sized hardware starts at a practice net from £46.74, a strike mat at £26.80, and the Shot Scope LM1 launch monitor at £172.00. A net, strike mat and LM1 added up to £245.54 that day. Larger camera units and projectors cost more. These are dated prices, not live quotes, and they exclude software fees and delivery."),
     title="Golf simulator gift ideas for UK golfers (Christmas 2026)",
     short="Golf simulator gifts",
     crumbs=GOLF,
@@ -46,7 +46,7 @@ GIFTS_PAGE = dict(
 <tr><td>[[buy:shot-scope-lm1|Shot Scope LM1]]</td><td>A behind-the-ball radar launch monitor. The Shot Scope app had no subscription on the terms we recorded. Needs room depth for a radar unit.</td><td>[[price:shot-scope-lm1]]</td></tr>
 </tbody>
 </table></div>
-<p>One dated combination: the Amazon Basics net, Spurk strike mat and Shot Scope LM1 added up to £252.54 on [[checked]]. See [[link:/golf/budget-golf-simulator-builds/|budget builds]] for the working.</p>
+<p>One dated combination: the Amazon Basics net, Spurk strike mat and Shot Scope LM1 added up to £245.54 on [[checked]]. See [[link:/golf/budget-golf-simulator-builds/|budget builds]] for the working.</p>
 <h2>Mid-size practice gifts</h2>
 <div class="tbl"><table>
 <thead><tr><th>Item</th><th>What it is</th><th>Price checked</th></tr></thead>
@@ -58,9 +58,9 @@ GIFTS_PAGE = dict(
 <tr><td>[[buy:hillman-pgm-3m-cage|Hillman PGM 3 m cage]]</td><td>A larger practice cage; measure the garden or garage first.</td><td>[[price:hillman-pgm-3m-cage]]</td></tr>
 </tbody>
 </table></div>
-<p>A dated pop-up net, COSTWAY mat and Garmin R10 added up to £489.32 on [[checked]]. A 3 m cage, GIRAFFYCO mat and Rapsodo MLM2PRO added up to £773.98.</p>
+<p>A dated pop-up net, COSTWAY mat and Garmin R10 added up to £540.93 on [[checked]]. A 3 m cage, GIRAFFYCO mat and Rapsodo MLM2PRO added up to £773.98.</p>
 <h2>Larger gifts (check the room first)</h2>
-<p>A projected bay or a higher-priced camera unit is a big present and only fits if the room does. On [[checked]], the [[buy:skytrak-st-max|SkyTrak ST MAX]] was £1,699.00 and the [[buy:benq-th671st|BenQ TH671ST]] short-throw projector was £749.00. Use the [[link:/golf/room-size-guide/|room size checker]] before you order anything this size, and read [[link:/golf/golf-simulator-for-beginners/|golf simulator for beginners]] if this is their first set-up.</p>
+<p>A projected bay or a higher-priced camera unit is a big present and only fits if the room does. On [[checked]], the [[buy:skytrak-st-max|SkyTrak ST MAX]] was £1,699.00 and the [[buy:benq-th671st|BenQ TH671ST]] short-throw projector was £738.99. Use the [[link:/golf/room-size-guide/|room size checker]] before you order anything this size, and read [[link:/golf/golf-simulator-for-beginners/|golf simulator for beginners]] if this is their first set-up.</p>
 [[p:shot-scope-lm1]][[p:garmin-approach-r10]][[p:square-golf-indoor]][[p:amazon-basics-golf-net]][[p:spurk-winter-strike-mat]]
 ''' + SRC_CHECKED)
 
@@ -123,7 +123,7 @@ BEGINNER_GOLF_PAGE = dict(
     description="A UK beginner's path to a home golf simulator: measure the room, start with a monitor, mat and net, then add a screen and projector only if you want a projected bay.",
     faq=[
         ("What is the difference between a launch monitor and a simulator?", "A launch monitor measures the shot. A simulator adds a screen, enclosure, projector and course software around one. You can start with the monitor, a mat and a net."),
-        ("How much did a simple first set-up add up to on 24 Nov 2026?", "A garden net, strike mat and Shot Scope LM1 came to £252.54 on Amazon UK that day. That is a dated hardware snapshot, not a live quote, and it excludes software and delivery."),
+        ("How much did a simple first set-up add up to on 24 Nov 2026?", "A garden net, strike mat and Shot Scope LM1 came to £245.54 on Amazon UK that day. That is a dated hardware snapshot, not a live quote, and it excludes software and delivery."),
         ("Do you need a putting mat on day one?", "No. A hitting mat and a net cover full swings. Add a putting mat only if you have a clear floor of the right length. Official SKLZ Accelerator Pro length is 9 feet; the Wellputt listing is 4 m."),
     ],
     related=[
@@ -137,7 +137,7 @@ BEGINNER_GOLF_PAGE = dict(
 <h2>2. Understand the two types of launch monitor</h2>
 <p>A behind-the-ball radar unit (for example the Shot Scope LM1, Garmin R10 or Rapsodo MLM2PRO) needs more floor depth. A beside-the-ball camera unit (for example Square Golf indoor or SkyTrak ST MAX) saves the space behind you, but is often listed for indoor use and can be sensitive to sunlight. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</p>
 <h2>3. Start with a mat, a net and shot data</h2>
-<p>A [[link:/golf/golf-hitting-mats/|hitting mat]] protects the floor. A [[link:/golf/golf-nets-for-the-garden/|practice net]] stops the ball. The launch monitor shows numbers on a phone, tablet or its own screen. On [[checked]], a simple net, strike mat and Shot Scope LM1 basket added up to £252.54. Use the [[link:/golf/budget-golf-simulator-builds/|budget calculator]] to try other combinations; those prices are dated snapshots.</p>
+<p>A [[link:/golf/golf-hitting-mats/|hitting mat]] protects the floor. A [[link:/golf/golf-nets-for-the-garden/|practice net]] stops the ball. The launch monitor shows numbers on a phone, tablet or its own screen. On [[checked]], a simple net, strike mat and Shot Scope LM1 basket added up to £245.54. Use the [[link:/golf/budget-golf-simulator-builds/|budget calculator]] to try other combinations; those prices are dated snapshots.</p>
 <h2>4. Add a projected bay only if you want the picture</h2>
 <p>An [[link:/golf/golf-simulator-enclosures/|enclosure]], [[link:/golf/golf-simulator-impact-screens/|impact screen]] and [[link:/golf/golf-simulator-projectors/|short-throw projector]] turn the same monitor into a course-play bay. Check software terms: some apps are free for practice, while virtual courses may need a membership or credits. See [[link:/golf/golf-simulator-software/|software]].</p>
 <h2>5. Safety, neighbours and power</h2>

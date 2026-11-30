@@ -31,7 +31,7 @@ THROW = dict(
 <div class="tbl"><table>
 <thead><tr><th>Model</th><th>Official throw ratio</th><th>Source</th><th>Price snapshot</th></tr></thead>
 <tbody>
-<tr><td>[[buy:benq-th671st|BenQ TH671ST]]</td><td>0.69 to 0.83 (1.2x zoom)</td><td>Official BenQ TH671ST specifications</td><td>[[price:benq-th671st]] on 24 Nov 2026</td></tr>
+<tr><td>[[buy:benq-th671st|BenQ TH671ST]]</td><td>0.69 to 0.83 (1.2x zoom)</td><td>Official BenQ TH671ST specifications</td><td>[[price:benq-th671st]] on 30 Nov 2026</td></tr>
 <tr><td>[[buy:optoma-gt1080hdr|Optoma GT1080HDR]]</td><td>0.49:1 (fixed)</td><td>Official Optoma GT1080HDR product page</td><td>[[price:optoma-gt1080hdr]] on 24 Nov 2026</td></tr>
 <tr><td>[[buy:benq-ah700st|BenQ AH700ST]]</td><td>0.69 to 0.83 (1.2x zoom)</td><td>Official BenQ AH700ST specifications</td><td>[[price:benq-ah700st]] on 24 Nov 2026</td></tr>
 </tbody>
@@ -113,7 +113,7 @@ ENCLOSURE_VS = dict(
     path="/golf/enclosure-vs-open-bay/",
     direct_answer=(
         "Should you use an enclosure or an open net bay for a home golf simulator?",
-        "An enclosure is a framed bay that holds an impact screen and catches mishits at the sides. An open bay is a net or cage with, or without, a separate screen. On 24 Nov 2026 the listed SimSpace enclosure was £1,349.00. Example open-bay nets on the same day ran from the Amazon Basics net at £46.74 to the SimSpace Deluxe net at £219.10 and the Hillman PGM 3 m cage at £251.99. A projected picture needs a screen and a short-throw projector as well; those projected baskets sat above £1,000 on our snapshots. We have not tested either layout.",
+        "An enclosure is a framed bay that holds an impact screen and catches mishits at the sides. An open bay is a net or cage with, or without, a separate screen. On 24 Nov 2026 the listed SimSpace enclosure was £1,349.00. Example open-bay nets on the same day ran from the Amazon Basics net at £46.74 to the SimSpace Deluxe net at £209.99 and the Hillman PGM 3 m cage at £251.99. A projected picture needs a screen and a short-throw projector as well; those projected baskets sat above £1,000 on our snapshots. We have not tested either layout.",
     ),
     title="Golf simulator enclosure vs open bay (UK)",
     short="Enclosure vs open bay",
@@ -141,7 +141,7 @@ ENCLOSURE_VS = dict(
 <tr><td>Space</td><td>Use the official net or screen gap, plus any radar distance, from the [[link:/golf/room-size-guide/|room size guide]].</td><td>SkyTrak's official plan-your-space page suggests 16 to 17 ft of depth for a comfortable enclosure, plus width for the swing.</td></tr>
 </tbody>
 </table></div>
-<p>Example dated totals: four open net-and-monitor baskets added up to £252.54, £489.32, £773.98 and £991.09 on 24 Nov 2026, on [[link:/golf/golf-simulators-under-1000/|simulators under £1,000]]. Enclosure garage-bay baskets on the budget-builds page added up to £2,684.33 and £4,005.94 on the same day, which sat above the [[link:/golf/golf-simulators-under-2500/|under-£2,500]] band.</p>
+<p>Example dated totals: four open net-and-monitor baskets added up to £245.54, £540.93, £773.98 and £981.98 on 24 Nov 2026, on [[link:/golf/golf-simulators-under-1000/|simulators under £1,000]]. Enclosure garage-bay baskets on the budget-builds page added up to £2,757.86 and £4,027.86 on the same day, which sat above the [[link:/golf/golf-simulators-under-2500/|under-£2,500]] band.</p>
 <p>For screen cleaning, wall gap and replacement notes, see [[link:/golf/impact-screen-care/|impact screen care]]. For the catching surface on its own, see [[link:/golf/golf-net-vs-impact-screen/|net vs impact screen]].</p>
 <h2>Sources</h2><ul class="sources">
 <li>SkyTrak, plan your space: https://www.skytrakgolf.com/pages/plan-your-space</li>
@@ -240,7 +240,7 @@ NET_VS_SCREEN = dict(
     path="/golf/golf-net-vs-impact-screen/",
     direct_answer=(
         "Should a beginner start with a golf net or an impact screen?",
-        "A practice net stops the ball and is enough for a launch monitor that shows shot numbers on a phone or tablet. An impact screen is a fabric surface you can also project a course onto, and it needs a short-throw projector and usually a frame or enclosure. On 24 Nov 2026, listed nets started at £46.74 (Amazon Basics) and listed screens were £67.99 (SimSpace Deluxe, 2.4 x 2.5 m) and £85.95 (GoSports). The lowest listed short-throw projector was the BenQ TH671ST at £749.00, so a projected bay with those parts did not add up under £1,000. We have not tested nets or screens.",
+        "A practice net stops the ball and is enough for a launch monitor that shows shot numbers on a phone or tablet. An impact screen is a fabric surface you can also project a course onto, and it needs a short-throw projector and usually a frame or enclosure. On 24 Nov 2026, listed nets started at £46.74 (Amazon Basics) and listed screens were £67.99 (SimSpace Deluxe, 2.4 x 2.5 m) and £117.88 (GoSports). The lowest listed short-throw projector was the BenQ TH671ST at £738.99, so a projected bay with those parts did not add up under £1,000. We have not tested nets or screens.",
     ),
     title="Golf net vs impact screen for beginners (UK)",
     short="Net vs impact screen",
@@ -279,7 +279,7 @@ BUDGET_TIERS = dict(
     path="/racing/sim-racing-budget-tiers/",
     direct_answer=(
         "What did UK sim racing set-ups add up to in dated price bands?",
-        "From Amazon UK prices already recorded on this site: a Grefinity wheel stand and Logitech G923 added up to £249.98 on 24 Nov 2026; a Playseat Challenge ActiFit and G923 added up to £341.54 the same day; a Next Level Racing GTLite Pro and MOZA R5 bundle added up to £637.98; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 added up to £1,069.78. A Philips 27 inch 1080p monitor fetched on 30 Nov 2026 was £79.00, and the PlayStation VR2 Horizon bundle that day was £543.99. Totals exclude a PC or console, games and delivery. They are snapshots, not a ranking.",
+        "From Amazon UK prices already recorded on this site: a Grefinity wheel stand and Logitech G923 added up to £249.98 on 24 Nov 2026; a Playseat Challenge ActiFit and G923 added up to £341.54 the same day; a Next Level Racing GTLite Pro and MOZA R5 bundle added up to £668.00; a GT Omega PRIME Lite frame, INERTIA seat, Fanatec CSL DD and CSL Elite Pedals V2 added up to £1,069.78. A Philips 27 inch 1080p monitor fetched on 30 Nov 2026 was £79.00, and the PlayStation VR2 Horizon bundle that day was £543.99. Totals exclude a PC or console, games and delivery. They are snapshots, not a ranking.",
     ),
     title="Sim racing budget tiers (UK dated baskets)",
     short="Sim racing budget tiers",
@@ -304,11 +304,11 @@ BUDGET_TIERS = dict(
 <tbody>
 <tr><td>Wheel stand and geared kit</td><td>[[buy:grefinity-wheel-stand|Grefinity stand]] ([[price:grefinity-wheel-stand]]) + [[buy:logitech-g923|Logitech G923]] ([[price:logitech-g923]]). You still need your own chair and a desk or the stand's tray for the wheel.</td><td>£249.98</td></tr>
 <tr><td>Folding seat and geared kit</td><td>[[buy:playseat-challenge|Playseat Challenge ActiFit]] ([[price:playseat-challenge]]) + Logitech G923. Official Challenge FAQ: 136 x 54 x 96 cm, 9 kg, folds away.</td><td>£341.54</td></tr>
-<tr><td>Foldable cockpit and direct-drive bundle</td><td>[[buy:nlr-gtlite-pro|Next Level Racing GTLite Pro]] ([[price:nlr-gtlite-pro]]) + [[buy:moza-r5-bundle|MOZA R5 bundle]] ([[price:moza-r5-bundle]]). Official MOZA pages list the R5 at 5.5 Nm, for PC.</td><td>£637.98</td></tr>
+<tr><td>Foldable cockpit and direct-drive bundle</td><td>[[buy:nlr-gtlite-pro|Next Level Racing GTLite Pro]] ([[price:nlr-gtlite-pro]]) + [[buy:moza-r5-bundle|MOZA R5 bundle]] ([[price:moza-r5-bundle]]). Official MOZA pages list the R5 at 5.5 Nm, for PC.</td><td>£668.00</td></tr>
 <tr><td>Frame, seat, PC direct drive and pedals</td><td>GT Omega PRIME Lite, INERTIA seat, [[buy:fanatec-csl-dd|Fanatec CSL DD]] and CSL Elite Pedals V2, as already summed on the budget rigs page. Official Fanatec EU pages: the listed CSL DD is a PC base.</td><td>£1,069.78</td></tr>
 </tbody>
 </table></div>
-<p class="small">£249.98 is £49.99 + £199.99. £341.54 is £141.55 + £199.99. £637.98 is £278.98 + £359.00. The £1,069.78 basket is taken from the budget rigs page, which lists the four unit prices that add up to that total.</p>
+<p class="small">£249.98 is £49.99 + £199.99. £341.54 is £141.55 + £199.99. £668.00 is £279.00 + £389.00. The £1,069.78 basket is taken from the budget rigs page, which lists the four unit prices that add up to that total.</p>
 <h2>Display add-ons (30 Nov 2026)</h2>
 <p>These were fetched later, so do not add them to a 24 Nov 2026 basket and treat the result as a single-date total.</p>
 <ul>

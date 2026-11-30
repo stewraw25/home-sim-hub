@@ -48,7 +48,19 @@ def clean(s: str) -> str:
 def fetch_dp(asin: str) -> dict:
     url = f"https://www.amazon.co.uk/dp/{asin}"
     proc = subprocess.run(
-        ["curl", "-sL", "-A", UA, "-H", "Accept-Language: en-GB", url],
+        [
+            "curl",
+            "-sL",
+            "--connect-timeout",
+            "12",
+            "--max-time",
+            "25",
+            "-A",
+            UA,
+            "-H",
+            "Accept-Language: en-GB",
+            url,
+        ],
         capture_output=True,
         text=True,
         errors="ignore",
@@ -74,20 +86,56 @@ def fetch_dp(asin: str) -> dict:
         return rec
     m = re.search(r'id="productTitle"[^>]*>(.*?)</span>', html, re.S)
     rec["title"] = clean(m.group(1)) if m else None
-    m = re.search(
-        r'id="(?:corePriceDisplay_desktop_feature_div|corePrice_feature_div|apex_desktop)".*?'
-        r'<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
-        html,
-        re.S,
-    )
-    rec["price"] = m.group(1) if m else None
-    m = re.search(r'id="availability".*?<span[^>]*>(.*?)</span>', html, re.S)
-    rec["avail"] = clean(m.group(1)) if m else None
+    rec["price"] = extract_price(html, asin)
+    rec["avail"] = extract_avail(html)
     if rec["price"] and rec["title"]:
         rec["ok"] = True
     else:
         rec["error"] = rec["error"] or "no featured price or title"
     return rec
+
+
+def extract_price(html: str, asin: str) -> str | None:
+    """Prefer a featured price whose widget is for this ASIN.
+
+    Amazon pages often include an early apex_desktop block for a different
+    ASIN, or comparison widgets with other sterling amounts. Those must not
+    be recorded as this listing's price.
+    """
+    patterns = [
+        r'id="corePriceDisplay_desktop_feature_div".{0,4000}?id="price-asin"[^>]*value="{asin}".{{0,2000}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'data-csa-c-asin="{asin}"[^>]{{0,400}}data-feature-name="corePrice".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'data-feature-name="corePrice"[^>]{{0,400}}data-csa-c-asin="{asin}".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'id="corePrice_feature_div"[^>]{{0,400}}data-csa-c-asin="{asin}".{{0,2500}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+        r'id="corePriceDisplay_desktop_feature_div".{{0,3000}}?<span class="a-offscreen">\s*£([\d,]+\.\d\d)',
+    ]
+    for pat in patterns:
+        m = re.search(pat.format(asin=re.escape(asin)), html, re.S | re.I)
+        if m:
+            return m.group(1)
+    return None
+
+
+def extract_avail(html: str) -> str | None:
+    m = re.search(
+        r'id="availability"[^>]*>.*?(?:<span[^>]*>)?\s*([^<]{{3,80}})',
+        html,
+        re.S | re.I,
+    )
+    if not m:
+        return None
+    text = clean(m.group(1))
+    if not text:
+        return None
+    lowered = text.lower()
+    if text.endswith(":") or lowered in {"size name", "colour", "color", "style", "pattern"}:
+        return None
+    if "stock" in lowered or "dispatch" in lowered or "delivery" in lowered or "unavailable" in lowered:
+        # Keep the first sentence only.
+        text = re.split(r"[.\n]", text, maxsplit=1)[0].strip()
+        return text or None
+    return None
+
 
 
 def main() -> int:

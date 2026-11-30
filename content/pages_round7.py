@@ -352,7 +352,7 @@ FOLD = dict(
     path="/racing/folding-sim-racing-rigs/",
     direct_answer=(
         "Which folding sim racing rigs have official sizes you can cite?",
-        "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and says the seat folds away (Amazon UK £141.55 on 24 Nov 2026). The Next Level Racing GTLite Pro is described as foldable and was £278.98 on the same date; we have not quoted a packed size for it because we do not have an official figure to cite. Check the cockpit maker's mounting guidance before you put a strong wheel base on a folding frame. We have not folded or load-tested either product.",
+        "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and says the seat folds away (Amazon UK £141.55 on 24 Nov 2026). The Next Level Racing GTLite Pro is described as foldable and was £279.00 on the same date; we have not quoted a packed size for it because we do not have an official figure to cite. Check the cockpit maker's mounting guidance before you put a strong wheel base on a folding frame. We have not folded or load-tested either product.",
     ),
     title="Folding sim racing rigs for UK rooms",
     short="Folding sim racing rigs",

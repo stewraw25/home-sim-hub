@@ -18,6 +18,7 @@ DYNAMIC_CLASSES = {
     "bb-name",
     "bb-price",
     "bb-src",
+    "table-price-note",
 }
 DYNAMIC_IDS = {
     "room-fit-results",

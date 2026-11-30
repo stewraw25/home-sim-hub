@@ -70,6 +70,8 @@ def og_path(path):
         return "/og-golf.png"
     if path.startswith("/racing/"):
         return "/og-racing.png"
+    if path.startswith("/flight/"):
+        return "/og.png"
     if path.startswith("/compare/"):
         return "/og-compare.png"
     return "/og.png"
@@ -300,6 +302,31 @@ SVGS = {
 <text x="88" y="322" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e40af">Official F-GT maximum: 130 kg</text>
 <text x="430" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Set a position you can hold. We do not publish a maker seating angle or medical advice.</text>
 </svg><figcaption>Illustrative seating diagram drawn for this site, not to scale. Official Playseat Challenge ActiFit size: 136 x 54 x 96 cm, 9 kg. Official Next Level Racing F-GT: 140 x 60 x 125 cm in GT layout, or 170 x 60 x 100 cm in Formula layout, with a 130 kg maximum. The seated figure is an illustration only; we do not invent a joint angle. Official Logitech G PRO floor-mounted pedal guidance, already cited on the seating page, is that 30 kg is likely the maximum unless the pedals are secured.</figcaption></figure>'''
+,
+    "flight-desk": '''<figure class="diagram-box"><svg viewBox="0 0 800 360" role="img" aria-label="Illustrative top view of a desk flight-sim layout and a dedicated cockpit footprint, labelled with official Logitech, Honeycomb, Thrustmaster and Next Level Racing sizes, not to scale">
+<rect width="800" height="360" rx="14" fill="#f8faf8" stroke="#d1e3d6"/>
+<text x="24" y="28" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#14532d">Desk layout (illustrative)</text>
+<text x="430" y="28" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#14532d">Dedicated frame (illustrative)</text>
+<!-- desk -->
+<rect x="24" y="48" width="380" height="220" rx="8" fill="#fff" stroke="#166534" stroke-width="2"/>
+<rect x="120" y="70" width="124" height="186" rx="6" fill="#dcfce7" stroke="#166534"/>
+<text x="132" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#14532d">Logitech yoke</text>
+<text x="132" y="176" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Official 31 x 46.4 cm</text>
+<rect x="260" y="120" width="70" height="70" rx="6" fill="#e0f2fe" stroke="#1e40af"/>
+<text x="268" y="150" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e40af">Throttle</text>
+<text x="268" y="164" font-family="system-ui,sans-serif" font-size="10" fill="#334155">17.5 x 17.5 cm</text>
+<rect x="70" y="280" width="200" height="54" rx="6" fill="#fef3c7" stroke="#92400e"/>
+<text x="80" y="302" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#92400e">Honeycomb Charlie pedals</text>
+<text x="80" y="318" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Official 498 x 457 mm, under the desk</text>
+<!-- cockpit -->
+<rect x="430" y="48" width="346" height="250" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="468" y="78" width="270" height="175" rx="6" fill="#dbeafe" stroke="#1e40af"/>
+<text x="500" y="150" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">NLR-S018 official size</text>
+<text x="500" y="170" font-family="system-ui,sans-serif" font-size="12" fill="#1e3a8a">153 x 99 x 122 cm, 49.5 kg</text>
+<text x="500" y="188" font-family="system-ui,sans-serif" font-size="11" fill="#334155">User height 120 to 210 cm</text>
+<text x="500" y="204" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Supported maximum 150 kg</text>
+<text x="24" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Sidestick alternative: official Thrustmaster TCA 195 x 195 x 225 mm. Honeycomb Alpha: 273 x 410 mm, not including clamp.</text>
+</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Official sizes shown: Logitech UK Flight Yoke 31 cm wide x 46.4 cm long and included throttle quadrant 17.5 x 17.5 cm; Honeycomb Charlie rudder pedals 498 x 457 mm; Honeycomb Alpha 273 x 410 mm not including the mounting plate or clamp; Thrustmaster TCA Sidestick 195 x 195 x 225 mm; Next Level Racing Flight Simulator (NLR-S018) 153 x 99 x 122 cm, 49.5 kg, supported user height 120 to 210 cm, supported maximum 150 kg. All official figures were read on 30 Nov 2026. The drawing is not a room plan and does not include a monitor stand.</figcaption></figure>''',
 
 }
 
@@ -310,8 +337,9 @@ def html_sitemap_markup():
         ("Home golf", lambda path: path.startswith("/golf/")),
         ("Compare", lambda path: path.startswith("/compare/")),
         ("Sim racing", lambda path: path.startswith("/racing/")),
+        ("Flight sim", lambda path: path.startswith("/flight/")),
         ("About this site", lambda path: path in {
-            "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/", "/sitemap/", "/faq/",
+            "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/", "/sitemap/", "/faq/", "/updated/",
         }),
     ]
     by_path = {pg["path"]: pg for pg in PAGES if pg["path"] != "/404.html"}
@@ -501,6 +529,13 @@ def section_link_fallbacks(path):
             "/golf/golf-simulator-for-beginners/",
             "/golf/golf-simulators-under-1000/",
         ]
+    if path.startswith("/flight/"):
+        return [
+            "/flight/start-here/",
+            "/flight/room-and-desk-setup/",
+            "/flight/msfs-2024-vs-x-plane-12/",
+            "/flight/cockpit-rig-footprint/",
+        ]
     return [
         "/about/",
         "/sitemap/",
@@ -510,6 +545,8 @@ def section_link_fallbacks(path):
         "/faq/",
         "/golf/",
         "/racing/",
+        "/flight/",
+        "/updated/",
     ]
 
 
@@ -611,6 +648,61 @@ def minify_asset(name, text):
     return text
 
 
+
+def annotate_priced_tables(body):
+    """Add a visible last-checked caption to every table that shows a dated price."""
+
+    def repl(m):
+        table = m.group(0)
+        if re.search(r"<caption\b", table, re.I):
+            return table
+        slugs = re.findall(r"\[\[price:([\w-]+)\]\]", table)
+        dates = []
+        seen = set()
+        for slug in slugs:
+            if slug not in PRODUCTS:
+                continue
+            d = checked_on(PRODUCTS[slug])
+            if d not in seen:
+                seen.add(d)
+                dates.append(d)
+        has_price = bool(slugs) or ("£" in table) or bool(re.search(r"data-checked=", table))
+        if not has_price:
+            return table
+        if dates:
+            if len(dates) == 1:
+                note = (
+                    f"Amazon UK prices in this table were last checked on {dates[0]}. "
+                    "Prices change often, so confirm the live listing before you buy."
+                )
+            else:
+                note = (
+                    "Amazon UK prices in this table were last checked on "
+                    + ", ".join(dates)
+                    + ", depending on the item. Prices change often, so confirm the live listing before you buy."
+                )
+        elif re.search(r"data-checked=", table):
+            note = (
+                "Amazon UK prices in this table include a last-checked date in the date column. "
+                "Prices change often, so confirm the live listing before you buy."
+            )
+        else:
+            note = (
+                "Where this table shows a sterling price, treat it as a dated snapshot "
+                f"(site-wide hardware check {CFG['price_checked']}, unless a later date is given next to the item). "
+                "Prices change often, so confirm the live listing before you buy."
+            )
+        return re.sub(
+            r"(<table\b[^>]*>)",
+            r'\1<caption class="table-price-note">' + note + "</caption>",
+            table,
+            count=1,
+            flags=re.I,
+        )
+
+    return re.sub(r"<table\b.*?</table>", repl, body, flags=re.S | re.I)
+
+
 def render(body):
 
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
@@ -629,6 +721,7 @@ def render(body):
         lambda m: f'<a href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
         body,
     )
+    body = annotate_priced_tables(body)
     body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"{CUR_SYM}{PRODUCTS[m.group(1)]['price']}", body)
     body = re.sub(r"\[\[link:([^|\]]+)\|([^\]]+)\]\]", lambda m: f'<a href="{u(m.group(1))}">{esc(m.group(2))}</a>', body)
     body = re.sub(r"\[\[svg:([\w-]+)\]\]", lambda m: SVGS[m.group(1)], body)
@@ -918,6 +1011,8 @@ def layout(pg, body):
             ("Home golf", "/golf/"),
             ("Compare brands", "/compare/"),
             ("Sim racing", "/racing/"),
+            ("Flight sim", "/flight/"),
+            ("Updates", "/updated/"),
             ("About", "/about/"),
             ("Affiliate disclosure", "/affiliate-disclosure/"),
             ("Privacy", "/privacy/"),
@@ -1033,7 +1128,7 @@ def main():
         f"# {NAME}",
         f"> {sub_brand(CFG['tagline'])}. Last updated {CFG['updated']}.",
         "",
-        f"{NAME} publishes factual UK buying and room-sizing guides for home golf simulator bays and sim racing rigs. "
+        f"{NAME} publishes factual UK buying and room-sizing guides for home golf simulator bays, sim racing rigs and home flight simulators. "
         f"Every measurement and specification is cited from manufacturers' manuals, official product pages, and {STORE_LABEL} listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
         "We do not test products hands-on and do not publish star ratings or review scores.",
         "",

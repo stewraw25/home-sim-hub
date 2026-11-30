@@ -1,0 +1,119 @@
+{
+  "checked": "30 Nov 2026",
+  "checked_iso": "2026-11-30",
+  "source": "Public Amazon UK product pages fetched with a simple HTTP GET (no login).",
+  "note": "Only these ASINs were fetched on this date. Earlier catalogue items remain dated 24 Nov 2026 unless re-checked.",
+  "items": [
+    {
+      "slug": "sklz-accelerator-pro",
+      "asin": "B013BYCKDQ",
+      "title": "SKLZ Golf Training Bundles, Improve Accuracy and Speed, Indoor/Outdoor Practice for All Skill Levels",
+      "price": "44.99",
+      "avail": "In stock",
+      "url": "https://www.amazon.co.uk/dp/B013BYCKDQ",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2986876,
+      "captcha": false
+    },
+    {
+      "slug": "wellputt-4m",
+      "asin": "B0789LW4WW",
+      "title": "WELLPUTT - Golf Putting Training Mat - 4m / 13ft Black",
+      "price": "104.30",
+      "avail": "In stock",
+      "url": "https://www.amazon.co.uk/dp/B0789LW4WW",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2361905,
+      "captcha": false
+    },
+    {
+      "slug": "me-and-my-golf-breaking-ball",
+      "asin": "B0B75FDK6V",
+      "title": "ME AND MY GOLF Breaking Ball Putting Mat - Simulate Breaking Putts At Home",
+      "price": "49.99",
+      "avail": "Only 2 left in stock.",
+      "url": "https://www.amazon.co.uk/dp/B0B75FDK6V",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2586137,
+      "captcha": false
+    },
+    {
+      "slug": "philips-27m2n3200nf",
+      "asin": "B0F9YNCCH8",
+      "title": "PHILIPS 27M2N3200NF 27 Inch FHD Monitor, 144Hz, IPS, 1ms MPRT, Adaptive Sync, G-Sync Comp., HDR10, (1920x1080,HDMI 1x 2.0,DP 1x 1.4) Black",
+      "price": "79.00",
+      "avail": "In stock",
+      "url": "https://www.amazon.co.uk/dp/B0F9YNCCH8",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2787504,
+      "captcha": false
+    },
+    {
+      "slug": "asus-vg279qe5a",
+      "asin": "B0F8NQZ4B4",
+      "title": "ASUS TUF Gaming VG279QE5A Gaming Monitor – 27-inch, Full HD(1920x1080), Overclock to 146Hz(Above 144Hz), IPS, ELMB Sync, 1ms MPRT, Stereo speaker, Variable Overdrive, DisplayWidget Center",
+      "price": "98.99",
+      "avail": "In stock",
+      "url": "https://www.amazon.co.uk/dp/B0F8NQZ4B4",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2019632,
+      "captcha": false
+    },
+    {
+      "slug": "asus-vg27aqml5a",
+      "asin": "B0F9Z1D5S3",
+      "title": "ASUS TUF Gaming Series 5 - VG27AQML5A Gaming Monitor – 27-inch QHD Fast-IPS panel, 300Hz, 0.3ms, G-SYNC, AMD FreeSync Premium, DisplayHDR 400, 95% DCI-P3, DisplayWidget Center, Gaming AI, HDMI 2.1",
+      "price": "229.00",
+      "avail": "In stock",
+      "url": "https://www.amazon.co.uk/dp/B0F9Z1D5S3",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2779783,
+      "captcha": false
+    },
+    {
+      "slug": "psvr2-horizon-bundle",
+      "asin": "B0C2Q2V5ZR",
+      "title": "PlayStation VR2 + Horizon Call of the Mountain",
+      "price": "543.99",
+      "avail": "Only 1 left in stock.",
+      "url": "https://www.amazon.co.uk/dp/B0C2Q2V5ZR",
+      "checked": "30 Nov 2026",
+      "fetch_len": 1985091,
+      "captcha": false
+    },
+    {
+      "slug": "logitech-g-pro-wheel",
+      "asin": "B0DCBQ2BJ4",
+      "title": "Logitech G PRO Direct Drive 11Nm Sim Racing Base & Racing Wheel Kit PS5/PC",
+      "price": "728.97",
+      "avail": "Usually dispatched within 3 to 7 months",
+      "url": "https://www.amazon.co.uk/dp/B0DCBQ2BJ4",
+      "checked": "30 Nov 2026",
+      "fetch_len": 2034990,
+      "captcha": false
+    },
+    {
+      "slug": "bushnell-lpi",
+      "asin": "B0FYR5FMFF",
+      "title": "Bushnell Golf LPi – Circle B Edition",
+      "price": "1,285.90",
+      "avail": "Only 1 left in stock.",
+      "url": "https://www.amazon.co.uk/dp/B0FYR5FMFF",
+      "checked": "30 Nov 2026",
+      "fetch_len": 1909671,
+      "captcha": false
+    }
+  ],
+  "skipped": [
+    {
+      "asin": "B0C7VRQ29K",
+      "title": "Meta Quest 3 128GB - Breakthrough mixed reality - Powerful performance, White",
+      "reason": "Amazon UK page fetched on 30 Nov 2026 did not show a reliable featured offer or availability. Parsed on-page prices were mixed and the first off-screen amount was £15.38, which is not a credible headset price. Not listed."
+    },
+    {
+      "asin": "B0DLLLSKTX",
+      "title": "SkyTrak+ Portable Golf Sim Studio",
+      "reason": "Public Amazon UK page was marked currently unavailable, with no featured offer, so no price snapshot was recorded and no SkyTrak+ vs Garmin R50 page was added."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ LPI_VS_R50_PAGE = dict(
     path="/golf/bushnell-lpi-vs-garmin-r50/",
     direct_answer=(
         "How do the Bushnell LPi and Garmin Approach R50 compare?",
-        "Both are camera launch monitors meant to sit in an indoor bay. The Bushnell Golf LPi Circle B Edition was £1,285.90 on Amazon UK on 30 Nov 2026; official Bushnell pages describe it as indoor-only, with no on-unit display, a 7 x 10 inch hitting zone, and a software subscription for ball and club data. The Garmin Approach R50 was £4,299.00 on 24 Nov 2026; the listing describes a built-in 10 inch touchscreen, and Garmin's official manual places it about 0.5 m (1.5 ft) to the side of the tee. We have not tested either unit.",
+        "Both are camera launch monitors meant to sit in an indoor bay. The Bushnell Golf LPi Circle B Edition was £1,285.90 on Amazon UK on 30 Nov 2026; official Bushnell pages describe it as indoor-only, with no on-unit display, a 7 x 10 inch hitting zone, and a software subscription for ball and club data. The Garmin Approach R50 was £4,787.24 on 24 Nov 2026; the listing describes a built-in 10 inch touchscreen, and Garmin's official manual places it about 0.5 m (1.5 ft) to the side of the tee. We have not tested either unit.",
     ),
     title="Bushnell LPi vs Garmin Approach R50",
     short="LPi vs R50",
@@ -59,7 +59,7 @@ WHEEL_H2H_PAGE = dict(
     path="/racing/fanatec-csl-dd-vs-moza-r5-vs-logitech-g-pro/",
     direct_answer=(
         "How do the Fanatec CSL DD, MOZA R5 and Logitech G PRO compare?",
-        "All three are direct drive, but they are not the same kind of package. Official pages list 5 Nm peak for the Fanatec CSL DD (8 Nm with the optional Boost Kit 180), 5.5 Nm peak for the MOZA R5, and 11 Nm for the Logitech G PRO Racing Wheel. On Amazon UK the CSL DD wheel base was £264.99 (24 Nov 2026, base only, PC), the MOZA R5 bundle was £359.00 (24 Nov 2026, official platform PC), and the Logitech G PRO PS5/PC kit was £728.97 on 30 Nov 2026, usually dispatched in 3 to 7 months, with pedals sold separately.",
+        "All three are direct drive, but they are not the same kind of package. Official pages list 5 Nm peak for the Fanatec CSL DD (8 Nm with the optional Boost Kit 180), 5.5 Nm peak for the MOZA R5, and 11 Nm for the Logitech G PRO Racing Wheel. On Amazon UK the CSL DD wheel base was £264.99 (24 Nov 2026, base only, PC), the MOZA R5 bundle was £389.00 (24 Nov 2026, official platform PC), and the Logitech G PRO PS5/PC kit was £728.97 on 30 Nov 2026, usually dispatched in 3 to 7 months, with pedals sold separately.",
     ),
     title="Fanatec CSL DD vs MOZA R5 vs Logitech G PRO",
     short="CSL DD vs R5 vs G PRO",
@@ -109,7 +109,7 @@ NLR_VS_PLAYSEAT_PAGE = dict(
     path="/racing/next-level-racing-vs-playseat/",
     direct_answer=(
         "How do Next Level Racing and Playseat cockpits compare for a UK room?",
-        "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and the seat folds away (Amazon UK £141.55 on 24 Nov 2026). Next Level Racing's official F-GT support page lists 140 x 60 x 125 cm in GT mode or 170 x 60 x 100 cm in Formula mode, with a 130 kg maximum (£395.00 on 24 Nov 2026). Next Level Racing also lists a folding GTLite Pro at £278.98, and Playseat a Trophy Logitech G Edition at £370.99, on the same date. These are dated snapshots, not a ranking.",
+        "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and the seat folds away (Amazon UK £141.55 on 24 Nov 2026). Next Level Racing's official F-GT support page lists 140 x 60 x 125 cm in GT mode or 170 x 60 x 100 cm in Formula mode, with a 130 kg maximum (£439.99 on 24 Nov 2026). Next Level Racing also lists a folding GTLite Pro at £279.00, and Playseat a Trophy Logitech G Edition at £370.99, on the same date. These are dated snapshots, not a ranking.",
     ),
     title="Next Level Racing vs Playseat cockpits (UK)",
     short="NLR vs Playseat",

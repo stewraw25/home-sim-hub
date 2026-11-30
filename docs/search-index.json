@@ -912,10 +912,80 @@
       "short": "Cockpit accessories"
     },
     {
+      "title": "Home flight simulators (UK)",
+      "url": "/flight/",
+      "description": "UK home flight sim guides: official control sizes, MSFS 2024 and X-Plane 12 requirements, and a dated cockpit footprint.",
+      "excerpt": "This is a first set of UK home flight simulator guides. Every size, system requirement and store price names the official page we read, and the date we read it. We have not flown\u2026",
+      "short": "Flight sim"
+    },
+    {
+      "title": "Home flight simulator: start here (UK)",
+      "url": "/flight/start-here/",
+      "description": "A start-here order for every home flight simulator guide on this site, from desk or cockpit space to official MSFS 2024 and X-Plane 12 requirements.",
+      "excerpt": "Use this page as a reading order for the flight guides on this site. Official sizes and store prices are dated 30 Nov 2026 on the pages that quote them. We have not tested the\u2026",
+      "short": "Flight: start here"
+    },
+    {
+      "title": "Home flight simulator room and desk setup (UK)",
+      "url": "/flight/room-and-desk-setup/",
+      "description": "Plan a flight sim desk with official Logitech, Honeycomb and Thrustmaster sizes, plus official software requirements.",
+      "excerpt": "A home flight simulator can live on a desk or on a dedicated cockpit frame. This page is about the desk path, using only official control sizes we read on 30 Nov 2026. We have not\u2026",
+      "short": "Room and desk setup"
+    },
+    {
+      "title": "Flight sim yokes vs sticks vs HOTAS (UK)",
+      "url": "/flight/yokes-vs-sticks-vs-hotas/",
+      "description": "Yokes, sidesticks and HOTAS compared from official Logitech, Honeycomb, Thrustmaster and NLR pages. No ranking.",
+      "excerpt": "Home flight controls usually come as a yoke, a sidestick or joystick, or a separate stick and throttle (often called HOTAS). This page only uses official maker wording and sizes we\u2026",
+      "short": "Yokes, sticks and HOTAS"
+    },
+    {
+      "title": "Flight sim rudder pedals for a UK home setup",
+      "url": "/flight/rudder-pedals/",
+      "description": "Official Honeycomb Charlie pedal size and platform notes, plus twist-rudder on the official Thrustmaster TCA Sidestick page.",
+      "excerpt": "Rudder pedals are a floor unit for yaw and, on many models, toe brakes. Some joysticks also offer a twist axis so you can yaw without a floor unit. This page quotes official pages\u2026",
+      "short": "Rudder pedals"
+    },
+    {
+      "title": "MSFS 2024 vs X-Plane 12 official requirements",
+      "url": "/flight/msfs-2024-vs-x-plane-12/",
+      "description": "Official MSFS 2024 and X-Plane 12 system requirements and official store prices recorded on 30 Nov 2026.",
+      "excerpt": "This comparison uses only official requirement tables and official store prices we read on 30 Nov 2026. It is not a performance test, and it is not a suggestion to buy one\u2026",
+      "short": "MSFS 2024 vs X-Plane 12"
+    },
+    {
+      "title": "Home flight cockpit rig footprint (official sizes)",
+      "url": "/flight/cockpit-rig-footprint/",
+      "description": "Official NLR-S018 cockpit floor size and limits, plus a desk layout using official control dimensions.",
+      "excerpt": "A dedicated flight cockpit has a published floor size. A desk setup does not, beyond the official size of each control. This page uses the official Next Level Racing support\u2026",
+      "short": "Cockpit-rig footprint"
+    },
+    {
+      "title": "Putting mats compared (UK dated prices)",
+      "url": "/golf/putting-mats-compared/",
+      "description": "Three UK putting mats compared: official SKLZ 9 ft, listed 11 ft and 4 m sizes, with Amazon UK prices dated 30 Nov 2026.",
+      "excerpt": "This is a side-by-side of the three putting mats we have already checked on Amazon UK. Official or listed sizes are unchanged from the guide. This page adds a dated comparison\u2026",
+      "short": "Putting mats compared"
+    },
+    {
+      "title": "Putting practice drills for a UK home mat (no coaching claims)",
+      "url": "/golf/putting-practice-drills/",
+      "description": "Generic home putting-mat practice ideas that use official SKLZ 3, 5 and 7 ft marks and listed 11 ft or 4 m lengths. Not coaching, not a handicap claim, and not a test.",
+      "excerpt": "These are simple ways to use a putting mat you already have at home. They use official or listed marks on the mats we have already recorded. They are not coaching, not a lesson\u2026",
+      "short": "Putting practice drills"
+    },
+    {
+      "title": "What we updated on this site",
+      "url": "/updated/",
+      "description": "A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what was added in each build.",
+      "excerpt": "This page is the dated record of what changed on Home Sim Hub. Prices on product cards and in tables are still snapshots. Confirm the live listing or official store before you buy\u2026",
+      "short": "Updates"
+    },
+    {
       "title": "About Home Sim Hub",
       "url": "/about/",
       "description": "Who runs Home Sim Hub, how we research products, and how the site makes money.",
-      "excerpt": "Home Sim Hub is a UK website about setting up home simulators, starting with golf and sim racing. How we research We use makers' manuals and set-up pages, and Amazon UK listings\u2026",
+      "excerpt": "Home Sim Hub is a UK website about setting up home simulators, starting with golf, sim racing and a first set of home flight simulator guides. Dated changes are listed on the page\u2026",
       "short": "About"
     },
     {
