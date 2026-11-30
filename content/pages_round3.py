@@ -102,7 +102,7 @@ JANUARY_PAGE = dict(
 <p>The [[link:/golf/budget-golf-simulator-builds/|budget calculator]] uses Amazon UK prices recorded on [[checked]]. Those totals are planning snapshots. Before you pay, check the current price, delivery date and whether a membership is required. See [[link:/golf/golf-simulator-software/|software and subscriptions]].</p>
 <h2>Week 4 — install carefully</h2>
 <ul>
-<li>Leave the maker's stated gap behind a net or impact screen, and at least 30 cm. Pad enclosure frames as Garmin's manuals ask. See [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]].</li>
+<li>Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is 12 to 16 inches from any wall for a SimSpace screen. Follow the maker you actually use if they publish a different figure. Pad enclosure frames as Garmin's manuals ask. See [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]].</li>
 <li>If you need more sockets or a new garage circuit, use a registered electrician. See [[link:/golf/garage-electrics-for-a-golf-simulator/|UK garage electrics]].</li>
 <li>Camera units such as Square Golf Home are indoor only and should be kept out of direct sun.</li>
 </ul>

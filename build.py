@@ -123,7 +123,7 @@ SVGS = {
 <!-- Telemetry pills -->
 <rect x="86" y="48" width="112" height="44" rx="8" fill="rgba(6,31,22,0.82)" stroke="rgba(134,239,172,0.3)"/>
 <text x="96" y="66" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#86efac">ROOM CLEARANCE</text>
-<text x="96" y="83" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">2.7m – 3.0m+ H</text>
+<text x="96" y="83" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">9–10 ft H</text>
 </svg>''',
 
     "compare-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustrative drawing comparing radar launch-monitor placement behind the tee with camera placement beside the ball, not to scale">

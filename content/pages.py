@@ -98,6 +98,11 @@ _mod_r12d = importlib.util.module_from_spec(_spec_r12d)
 _spec_r12d.loader.exec_module(_mod_r12d)
 ROUND12_DEPTH_PAGES = _mod_r12d.ROUND12_DEPTH_PAGES
 
+_spec_r13 = importlib.util.spec_from_file_location("pages_round13", os.path.join(_dir, "pages_round13.py"))
+_mod_r13 = importlib.util.module_from_spec(_spec_r13)
+_spec_r13.loader.exec_module(_mod_r13)
+ROUND13_PAGES = _mod_r13.ROUND13_PAGES
+
 
 
 
@@ -172,7 +177,7 @@ dict(
 <tbody>
 <tr><td><strong>Garden net &amp; entry monitor</strong></td><td>Outdoor swing room + clearance behind net</td><td>FORZA / Amazon Basics net + Shot Scope LM1 or Garmin R10</td><td>[[link:/golf/start-here/|Golf: start here]] &middot; [[link:/golf/golf-nets-for-the-garden/|Garden nets]]</td></tr>
 <tr><td><strong>Compact indoor camera bay</strong></td><td>Saves ~2 m behind golfer; ~0.4–0.5 m beside tee</td><td>Square Golf, SkyTrak ST MAX, Uneekor or Garmin R50</td><td>[[link:/compare/radar-vs-camera-launch-monitors/|Radar vs camera]]</td></tr>
-<tr><td><strong>Full garage simulator bay</strong></td><td>2.74–3.05 m+ ceiling clearance; 30 cm+ screen buffer</td><td>SimSpace enclosure + impact screen + BenQ / Optoma projector</td><td>[[link:/golf/garage-golf-simulator/|Garage guide]] &middot; [[link:/golf/golf-simulator-projectors/|Projectors]]</td></tr>
+<tr><td><strong>Full garage simulator bay</strong></td><td>Official 9 to 10 ft (2.74 to 3.05 m) ceiling figures already cited; official SimSpace screen gap 12 to 16 in from the wall</td><td>SimSpace enclosure + impact screen + BenQ / Optoma projector</td><td>[[link:/golf/garage-golf-simulator/|Garage guide]] &middot; [[link:/golf/golf-simulator-projectors/|Projectors]]</td></tr>
 <tr><td><strong>Home sim racing rig</strong></td><td>~136 x 54 cm (folding) to 170 x 60 cm (cockpit)</td><td>Logitech, Thrustmaster, Fanatec or MOZA + Playseat / NLR</td><td>[[link:/racing/start-here/|Racing: start here]] &middot; [[link:/compare/sim-racing-brands/|Compare racing brands]]</td></tr>
 </tbody>
 </table></div>
@@ -432,7 +437,7 @@ dict(
     direct_answer=("What components go into a home golf simulator bay?", "A complete bay combines 6 parts: a launch monitor, an impact screen, a padded enclosure with side netting, a hitting mat, a short-throw projector, and simulator software."),
     faq=[
         ("Do I need a short-throw projector for a home golf bay?", "Short-throw projectors such as the BenQ AH700ST, BenQ TH671ST and Optoma GT1080HDR mount closer to the impact screen so your body does not cast a shadow over the image."),
-        ("How much space should be left behind an impact screen or net?", "Leave at least 30 cm (and always follow the screen or enclosure maker's stated clearance) so the stretched screen does not strike the wall behind it."),
+        ("How much space should be left behind an impact screen or net?", "Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is to install a SimSpace screen 12 to 16 inches from any wall, to prevent damage. That official figure is for SimSpace screens. If the maker of the screen or net you actually use publishes a different clearance, follow that."),
     ],
     title="Home golf simulator bays: enclosures, screens and projectors",
     short="Simulator bays",
@@ -1167,6 +1172,7 @@ dict(
 *ROUND11_PAGES,
 *ROUND12_PAGES,
 *ROUND12_DEPTH_PAGES,
+    *ROUND13_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1265,3 +1271,4 @@ _mod_r10.apply_diagrams(PAGES)
 _mod_r11.apply_round11(PAGES)
 _mod_r12.apply_round12_links(PAGES)
 _mod_r12d.apply_round12_depth(PAGES)
+_mod_r13.apply_round13_links(PAGES)

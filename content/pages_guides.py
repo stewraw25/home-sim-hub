@@ -103,7 +103,7 @@ ENCLOSURES_PAGE = dict(
         ("GoSports golf simulator impact screen", "/golf/golf-simulator-impact-screens/#gosports-impact-screen"),
     ],
     faq=[
-        ("How much space should you leave behind an enclosure?", "Leave the clearance the enclosure or screen maker states. On this site we also note at least 30 cm so a stretched screen does not strike the wall behind it. Always follow the maker if their figure is larger."),
+        ("How much space should you leave behind an enclosure?", "Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is to install a SimSpace screen 12 to 16 inches from any wall, to prevent damage. That official figure is for SimSpace screens. If the maker of the screen or net you actually use publishes a different clearance, follow that."),
         ("Do enclosure frames need padding?", "Garmin's launch monitor manuals ask for padding on enclosure frames to reduce ricochet if a mishit strikes the tube rather than the screen or side netting."),
         ("What size is the SimSpace enclosure on Amazon UK?", "The Amazon UK listing checked on [[checked]] gives a frame size of 118.11 x 98.43 inches, which is about 3.00 m x 2.50 m, at £1,349.00. Confirm the current listing and which dimension is width, depth or height before you order."),
     ],
@@ -127,7 +127,7 @@ ENCLOSURES_PAGE = dict(
 [[p:simspace-enclosure]]
 <h2>Fit and safety checks</h2>
 <ul>
-<li>Leave the maker's stated free space behind the screen or fabric so it cannot hit the wall when a ball strikes it. We also flag at least 30 cm as a planning buffer; use the larger of that and the maker's figure.</li>
+<li>Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is 12 to 16 inches from any wall for a SimSpace screen. Follow the maker you actually use if they publish a different figure.</li>
 <li>Garmin's manuals ask for a net or screen high and wide enough for high or wayward shots, and for padding on enclosure frames to reduce ricochet.</li>
 <li>If left- and right-handed golfers share the bay, SkyTrak suggests adding 1 to 2 ft of width, and a beside-the-ball camera unit will need moving to the other side of the mat.</li>
 <li>Keep cars, windows and anything fragile outside the hitting area.</li>
@@ -148,7 +148,7 @@ SCREENS_PAGE = dict(
         ("GoSports golf simulator impact screen", "/golf/golf-simulator-impact-screens/#gosports-impact-screen"),
     ],
     faq=[
-        ("How far should an impact screen sit from the wall?", "Leave the clearance the screen or enclosure maker states, and at least 30 cm so the stretched fabric does not strike the wall. Use the larger figure."),
+        ("How far should an impact screen sit from the wall?", "Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is to install a SimSpace screen 12 to 16 inches from any wall, to prevent damage. That official figure is for SimSpace screens. If the maker of the screen or net you actually use publishes a different clearance, follow that."),
         ("How does screen width change projector placement?", "Multiply image width by the projector's throw ratio. For a 2.4 m wide 16:9 image, BenQ TH671ST and AH700ST (0.69–0.83) sit about 1.66 to 1.99 m away; the Optoma GT1080HDR (0.49:1) sits around 1.18 m away."),
     ],
     related=[
@@ -169,7 +169,7 @@ SCREENS_PAGE = dict(
 [[p:simspace-impact-screen]][[p:gosports-impact-screen]]
 <h2>Set-up points from makers' guidance</h2>
 <ul>
-<li>Leave the maker's stated gap behind the fabric, and at least 30 cm, so the screen cannot hit the wall on impact.</li>
+<li>Leave the clearance the screen, net or enclosure maker states. Official SimSpace care guidance, already cited on this site, is 12 to 16 inches from any wall for a SimSpace screen. Follow the maker you actually use if they publish a different figure.</li>
 <li>Pair screen width with a [[link:/golf/golf-simulator-projectors/|short-throw projector]]. Distance is roughly image width multiplied by throw ratio.</li>
 <li>Garmin's manuals ask for a screen or net high and wide enough for high or wayward shots, and for padded frames around it.</li>
 <li>A practice net is a different product: it may not be a projection surface. See [[link:/golf/golf-simulator-enclosures/|enclosures]] if you are moving from a net to a projected bay.</li>
