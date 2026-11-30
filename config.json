@@ -11,5 +11,27 @@
   "noindex": true,
   "price_checked": "24 Nov 2026",
   "published": "2026-11-24",
-  "updated": "2026-11-30"
+  "updated": "2026-11-30",
+  "locale": "en-GB",
+  "amazon_store": "www.amazon.co.uk",
+  "store_label": "Amazon UK",
+  "currency": "GBP",
+  "currency_symbol": "£",
+  "locales": [
+    {
+      "code": "en-GB",
+      "label": "UK",
+      "live": true
+    },
+    {
+      "code": "en-US",
+      "label": "US",
+      "live": false
+    },
+    {
+      "code": "en-CA",
+      "label": "Canada",
+      "live": false
+    }
+  ]
 }
