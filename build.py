@@ -12,8 +12,9 @@ from xml.sax.saxutils import escape as xesc
 from css_inline import attach_css
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(ROOT, "docs")
-CFG = json.load(open(os.path.join(ROOT, "config.json")))
+CFG_PATH = os.environ.get("HSH_CONFIG", os.path.join(ROOT, "config.json"))
+OUT = os.environ.get("HSH_OUT", os.path.join(ROOT, "docs"))
+CFG = json.load(open(CFG_PATH))
 SECTIONS = json.load(open(os.path.join(ROOT, "sections.json")))
 PRODUCTS = {p["slug"]: p for p in json.load(open(os.path.join(ROOT, "data", "products.json")))}
 COMPARE_ATTRS = json.load(open(os.path.join(ROOT, "data", "compare-attrs.json")))
@@ -231,7 +232,7 @@ SVGS = {
 <line x1="740" y1="58" x2="740" y2="338" stroke="#d97706" stroke-width="2"/>
 <text x="620" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">12 ft width suggested</text>
 <text x="608" y="216" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">Official SkyTrak, plus</text>
-<text x="608" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if both hands</text>
+<text x="608" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if L and R share</text>
 <line x1="36" y1="368" x2="620" y2="368" stroke="#1d4ed8" stroke-width="2"/>
 <text x="180" y="392" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e40af">Official SkyTrak comfortable room depth: 17 ft</text>
 <rect x="500" y="188" width="22" height="18" rx="3" fill="#15803d"/>
@@ -239,7 +240,7 @@ SVGS = {
 <rect x="620" y="188" width="26" height="18" rx="3" fill="#1d4ed8"/>
 <text x="80" y="250" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">If you use a radar unit, leave official depth behind the tee: Garmin R10 1.8 to 2.4 m, or Rapsodo 7.5 ft (FAQ 30 Nov 2026), plus official flight to the net.</text>
 <text x="36" y="32" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Top-down bay (illustrative, not to scale)</text>
-</svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands, and a 17 ft comfortable room depth from SkyTrak's experience. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
+</svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if left- and right-handed golfers share the bay, and a 17 ft comfortable room depth from SkyTrak's experience. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
     "projector-throw": '''<figure class="diagram-box"><svg viewBox="0 0 800 340" role="img" aria-label="Illustrative projector throw diagram for a 2.4 metre wide image, using official BenQ 0.69 to 0.83 and official Optoma 0.49 to 1 throw ratios, not to scale">
 <rect width="800" height="340" rx="10" fill="#f8fafc"/>
 <text x="24" y="28" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Throw geometry for a 2.4 m wide 16:9 image (illustrative)</text>
@@ -506,6 +507,117 @@ def body_link_targets(body):
     return targets
 
 
+_PILLAR_MAP_PATH = os.path.join(ROOT, "data", "pillar-map.json")
+_PILLAR_RAW = json.load(open(_PILLAR_MAP_PATH)) if os.path.exists(_PILLAR_MAP_PATH) else {"clusters": []}
+
+
+def _join_link_phrases(links):
+    if not links:
+        return ""
+    if len(links) == 1:
+        return links[0]
+    if len(links) == 2:
+        return f"{links[0]} and {links[1]}"
+    return f"{', '.join(links[:-1])} and {links[-1]}"
+
+
+def _insert_before_sources(body, html):
+    m = re.search(r'(?is)<h2[^>]*>\s*(?:Sources|Official sources)\b', body)
+    if m:
+        return body[:m.start()] + html + body[m.start():]
+    return body.rstrip() + "\n" + html
+
+
+def resolve_clusters():
+    known = {pg["path"] for pg in PAGES if pg["path"] != "/404.html"}
+    out = []
+    for raw in _PILLAR_RAW.get("clusters") or []:
+        pillar = raw["pillar"]
+        children = raw.get("children")
+        if isinstance(children, str) and children.startswith("auto:"):
+            prefix = children[5:]
+            children = sorted(p for p in known if p.startswith(prefix) and p != pillar)
+        else:
+            children = [p for p in (children or []) if p in known and p != pillar]
+        out.append({
+            "id": raw.get("id") or pillar,
+            "pillar": pillar,
+            "label": raw.get("label") or pillar,
+            "kind": raw.get("kind") or "topic",
+            "children": children,
+        })
+    return out
+
+
+CLUSTERS = resolve_clusters()
+
+
+def _page_targets(pg, body):
+    """Count only links that already appear in the page body.
+
+    The related-card list is capped at three items, so a path sitting in
+    pg['related'] is not necessarily rendered. Pillar completeness has to
+    look at the body itself.
+    """
+    return body_link_targets(body)
+
+
+def ensure_cluster_links(pg, body):
+    """Make sure each pillar links to its children, and each child links back
+    to its topic pillar and to two or three siblings. Section-root back-links
+    are left to breadcrumbs, which already point at /golf/, /racing/, /flight/
+    and /compare/.
+    """
+    path = pg["path"]
+    if path in ("/", "/404.html"):
+        return body
+    additions = []
+    for cluster in CLUSTERS:
+        if cluster["pillar"] != path:
+            continue
+        have = _page_targets(pg, body)
+        missing = [ch for ch in cluster["children"] if ch not in have]
+        if not missing:
+            continue
+        items = "".join(
+            f"<li>[[link:{ch}|{page_short_title(ch)}]]</li>" for ch in missing
+        )
+        additions.append(
+            "<h2>More guides in this cluster</h2>\n"
+            "<p>Further guides that belong with this page:</p>\n"
+            f"<ul>\n{items}</ul>\n"
+        )
+    for cluster in CLUSTERS:
+        if path not in cluster["children"]:
+            continue
+        have = _page_targets(pg, body)
+        # Section roots already appear in breadcrumbs; do not repeat that back-link.
+        needs_back = cluster["kind"] != "section" and cluster["pillar"] not in have
+        siblings = [ch for ch in cluster["children"] if ch != path]
+        have_sibs = [ch for ch in siblings if ch in have]
+        want = 3 if len(have_sibs) == 0 else max(0, 2 - len(have_sibs))
+        extra = [ch for ch in siblings if ch not in have][:want]
+        if not needs_back and not extra:
+            continue
+        extra_links = [f"[[link:{ch}|{page_short_title(ch)}]]" for ch in extra]
+        if needs_back and extra_links:
+            sentence = (
+                f'This guide sits in the [[link:{cluster["pillar"]}|{page_short_title(cluster["pillar"])}]] '
+                f"cluster, alongside {_join_link_phrases(extra_links)}."
+            )
+        elif needs_back:
+            sentence = (
+                f'This guide sits in the [[link:{cluster["pillar"]}|{page_short_title(cluster["pillar"])}]] cluster.'
+            )
+        else:
+            sentence = f"Other guides in this cluster include {_join_link_phrases(extra_links)}."
+        additions.append(f"<p>{sentence}</p>\n")
+    if not additions:
+        return body
+    return _insert_before_sources(body, "\n".join(additions))
+
+
+
 def section_link_fallbacks(path):
     if path.startswith("/racing/"):
         return [
@@ -703,6 +815,32 @@ def annotate_priced_tables(body):
     return re.sub(r"<table\b.*?</table>", repl, body, flags=re.S | re.I)
 
 
+_CHECK_SEG = re.compile(r"(</p>|</li>|</tr>|</h[1-6]>|(?<=[.?!])\s+(?=[A-Z<\[]))")
+
+def resolve_checked_dates(body):
+    """Round 14: give [[checked]] the product card's own date.
+
+    Within one sentence, list item, paragraph or table row, if [[checked]]
+    sits next to one or more [[price:ID]] macros, use that product's own
+    check date (or a neutral pointer to the cards if the dates differ).
+    Segments with no price macro keep the original site-wide check date.
+    """
+    body = re.sub(r"\[\[checked:([\w-]+)\]\]", lambda m: checked_on(PRODUCTS[m.group(1)]), body)
+    if "[[checked]]" not in body:
+        return body
+    parts = _CHECK_SEG.split(body)
+    out = []
+    for seg in parts:
+        if seg and "[[checked]]" in seg:
+            ids = re.findall(r"\[\[price:([\w-]+)\]\]", seg)
+            dates = {checked_on(PRODUCTS[i]) for i in ids if i in PRODUCTS}
+            if len(dates) == 1:
+                seg = seg.replace("[[checked]]", dates.pop())
+            elif len(dates) > 1:
+                seg = seg.replace("[[checked]]", "the date on each product card")
+        out.append(seg)
+    return "".join(out)
+
 def render(body):
 
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
@@ -722,6 +860,7 @@ def render(body):
         body,
     )
     body = annotate_priced_tables(body)
+    body = resolve_checked_dates(body)
     body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"{CUR_SYM}{PRODUCTS[m.group(1)]['price']}", body)
     body = re.sub(r"\[\[link:([^|\]]+)\|([^\]]+)\]\]", lambda m: f'<a href="{u(m.group(1))}">{esc(m.group(2))}</a>', body)
     body = re.sub(r"\[\[svg:([\w-]+)\]\]", lambda m: SVGS[m.group(1)], body)
@@ -1226,7 +1365,7 @@ def main():
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     urls = []
     for pg in PAGES:
-        body = render(ensure_contextual_links(pg, pg["body"]))
+        body = render(ensure_contextual_links(pg, ensure_cluster_links(pg, pg["body"])))
         da = pg.get("direct_answer")
         da_text = (da[0] + " " + da[1]) if da else ""
         faq_text = " ".join(q + " " + a for q, a in pg.get("faq", [])) + " " + da_text

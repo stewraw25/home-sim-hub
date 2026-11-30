@@ -272,7 +272,7 @@ R10_VS_MLM_PAGE = dict(
 
 SOFTWARE_PAGE = dict(
     path="/golf/golf-simulator-software/",
-    direct_answer=("Which golf launch monitors need a paid software subscription?", "Shot Scope LM1 includes its mobile app with no subscription (shot data, not course simulation). FlightScope Mevo+ bundles E6 courses and can link to GSPro without a FlightScope fee (a GSPro licence is separate). Foresight GC3 includes FSX Play with no recurring Foresight fee. Garmin, Rapsodo, SkyTrak (after the included first year on the listing we checked), Uneekor and Bushnell Launch Pro require a paid membership for full course play or some third-party links."),
+    direct_answer=("Which golf launch monitors need a paid software subscription?", "Shot Scope LM1 includes its mobile app with no subscription (shot data, not course simulation). FlightScope Mevo+ bundles E6 courses and can link to GSPro without a FlightScope fee (a GSPro licence is separate). Foresight GC3 keeps ball and club data on the free Foresight+ tier, on official Foresight help updated 22 Oct 2026; courses and third-party software need a paid tier unless the account holds an eligible FSX licence. Garmin, Rapsodo, SkyTrak (after the included first year on the listing we checked), Uneekor and Bushnell Launch Pro require a paid membership for full course play or some third-party links."),
     title="Golf simulator software and subscriptions (UK)",
     short="Simulator software",
     crumbs=GOLF,
@@ -305,7 +305,7 @@ SOFTWARE_PAGE = dict(
 <tbody>
 <tr><td>Shot Scope LM1 ([[price:shot-scope-lm1]])</td><td>On-unit 3.5 inch screen and free Shot Scope mobile app</td><td>No Shot Scope subscription; this is range and net data, not course simulation</td></tr>
 <tr><td>FlightScope Mevo+ (£1,759 UK retail, not an Amazon UK card on this site)</td><td>FS Golf app and bundled E6 courses; direct GSPro link</td><td>No FlightScope hardware subscription; a GSPro licence is still separate</td></tr>
-<tr><td>Foresight GC3 (£7,500 UK retail, not an Amazon UK card on this site)</td><td>Ball and club data plus FSX Play</td><td>No recurring Foresight fee on the terms we recorded</td></tr>
+<tr><td>Foresight GC3 (£7,500 UK retail, not an Amazon UK card on this site)</td><td>Ball and club data on the free Foresight+ tier</td><td>Silver $199 or Gold $599 a year in US dollars for more, on official Foresight help updated 22 Oct 2026; an eligible FSX licence includes Silver and Course Pass</td></tr>
 <tr><td>Garmin R10 / R50 ([[price:garmin-approach-r10]] / [[price:garmin-approach-r50]])</td><td>Shot metrics and practice range (R50 also has a built-in 10 inch touchscreen)</td><td>Garmin Golf membership required for virtual rounds</td></tr>
 <tr><td>Rapsodo MLM2PRO ([[price:rapsodo-mlm2pro]])</td><td>Core launch monitor session data</td><td>Rapsodo membership for full simulation and replay tiers</td></tr>
 <tr><td>SkyTrak ST MAX ([[price:skytrak-st-max]])</td><td>Amazon UK listing checked on [[checked]] included 1 year of software</td><td>Annual renewal after year 1 for sim packages, on the listing terms we recorded</td></tr>

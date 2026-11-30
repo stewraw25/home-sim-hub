@@ -5,8 +5,8 @@ Swap site_name / brand_wordmark / tagline in config.json and re-run to rebrand a
 import html, json, os, subprocess, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CFG = json.load(open(os.path.join(ROOT, "config.json")))
-STATIC = os.path.join(ROOT, "static")
+CFG = json.load(open(os.environ.get("HSH_CONFIG", os.path.join(ROOT, "config.json"))))
+STATIC = os.environ.get("HSH_STATIC", os.path.join(ROOT, "static"))
 os.makedirs(STATIC, exist_ok=True)
 
 SITE_NAME = CFG["site_name"]

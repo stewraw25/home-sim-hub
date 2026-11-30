@@ -23,7 +23,7 @@ SQUARE = _page(
     ],
     [
         ("/golf/square-golf-vs-skytrak-st-max/", "Square Golf vs SkyTrak ST MAX", "Two indoor camera units, official placement side by side."),
-        ("/golf/awesome-golf/", "Awesome Golf", "Official Square FAQ notes for this software."),
+        ("/golf/awesome-golf/", "Awesome Golf", "Official device list and dated UK price."),
         ("/golf/how-to-choose-a-golf-launch-monitor/", "How to choose a launch monitor", "Radar or camera, then software, then the dated price."),
     ],
     """<p class="lede">This hub gathers official Square Golf UK Home placement, indoor-only and credit notes already cited on this site, plus dated prices. It is not a review, and we have not tested the unit. Figures for the Home model must not be copied onto Omni.</p>
@@ -275,7 +275,7 @@ COMPUTERS = _page(
 <li>Shot Scope's official UK page describes a mobile app for LM1 range and net data.</li>
 <li>Official Square FAQ wording describes an app, including handedness selection, and credits for course play.</li>
 </ul>
-<p>We have not recorded dated official PC hardware lists for E6 CONNECT, Awesome Golf or TGC 2019, so we do not invent them. Those official device lists, where we have them, stay on their hubs: [[link:/golf/e6-connect/|E6 CONNECT]], [[link:/golf/awesome-golf/|Awesome Golf]] and [[link:/golf/tgc-2019/|TGC 2019]].</p>
+<p>Official minimum computer lists for Awesome Golf (Windows help page, updated 26 Nov 2026) and TGC 2019 (ProTee support, dated 27 Sep 2024) are on their hubs. We have not recorded a dated official computer list for E6 CONNECT, so we do not invent one. Those official device lists, where we have them, stay on their hubs: [[link:/golf/e6-connect/|E6 CONNECT]], [[link:/golf/awesome-golf/|Awesome Golf]] and [[link:/golf/tgc-2019/|TGC 2019]].</p>
 <h2>What this means for a UK budget</h2>
 <p>The [[link:/golf/budget-builder/|budget builder]] and the dated baskets on [[link:/golf/budget-golf-simulator-builds/|budget builds]] still exclude a computer or tablet, delivery, and any licence we have not dated. If you plan to use GSPro, add a Windows 10 or 11 PC that you have checked against the official FAQ, in addition to the hardware total. Power and sockets for a PC, projector and launch monitor are planning items on [[link:/golf/golf-simulator-power-and-ventilation/|power and ventilation]]; any new circuit is work for a qualified electrician.</p>
 <p>Official software compatibility, including units that are not on the GSPro list, is on [[link:/golf/golf-simulator-software/|golf simulator software]].</p>

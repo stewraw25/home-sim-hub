@@ -112,6 +112,10 @@ _spec_r14 = importlib.util.spec_from_file_location("pages_round14", os.path.join
 _mod_r14 = importlib.util.module_from_spec(_spec_r14)
 _spec_r14.loader.exec_module(_mod_r14)
 
+_spec_r14f = importlib.util.spec_from_file_location("pages_round14_factcheck", os.path.join(_dir, "pages_round14_factcheck.py"))
+_mod_r14f = importlib.util.module_from_spec(_spec_r14f)
+_spec_r14f.loader.exec_module(_mod_r14f)
+
 
 
 
@@ -298,7 +302,7 @@ dict(
 <a class="card tile" href="[[BP]]/compare/golf-simulator-software-compatibility/"><div><h3>Software compatibility</h3><p>Official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 lists, dated where we read them.</p></div><span class="tile-cta">Open the matrix &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/gspro/"><div><h3>GSPro</h3><p>Official support and the $250 a year price, read 30 Nov 2026.</p></div><span class="tile-cta">Open the GSPro hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/e6-connect/"><div><h3>E6 CONNECT</h3><p>What the official E6 CONNECT manual lists, with no invented licence price.</p></div><span class="tile-cta">Open the E6 CONNECT hub &rarr;</span></a>
-<a class="card tile" href="[[BP]]/golf/awesome-golf/"><div><h3>Awesome Golf</h3><p>Official Square and other cited notes, with no invented licence price.</p></div><span class="tile-cta">Open the Awesome Golf hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/awesome-golf/"><div><h3>Awesome Golf</h3><p>Official device list and dated UK price, read 30 Nov 2026.</p></div><span class="tile-cta">Open the Awesome Golf hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/tgc-2019/"><div><h3>TGC 2019</h3><p>Official ProTee setup guides we can point to, and no invented licence price.</p></div><span class="tile-cta">Open the TGC 2019 hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-software/"><div><h3>Software and subscriptions</h3><p>Which brands include a free app and which gate course play behind a membership.</p></div><span class="tile-cta">See software terms &rarr;</span></a>
 </div>
@@ -1283,3 +1287,4 @@ _mod_r12d.apply_round12_depth(PAGES)
 _mod_r13.apply_round13_links(PAGES)
 _mod_r13q.apply_round13_quality(PAGES)
 _mod_r14.apply_round14_depth(PAGES)
+_mod_r14f.apply_round14_factcheck(PAGES)

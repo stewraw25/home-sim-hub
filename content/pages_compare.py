@@ -48,7 +48,7 @@ COMPARE_PAGE = dict(
     ],
     faq=[
         ("Which launch monitor brands need the least room depth?", "Photometric camera units that sit beside the ball — including Garmin Approach R50, SkyTrak ST MAX, Square Golf, Bushnell Launch Pro, Foresight GC3 and Uneekor EYE MINI / EYE MINI LITE — do not need 1.8 to 2.7 m of open floor behind the golfer. You still need safe ball-to-screen distance and full swing clearance."),
-        ("Which launch monitor brands have no mandatory subscription?", "Shot Scope LM1 uses the free Shot Scope mobile app with no subscription. Foresight GC3 (sold in the UK at £7,500) includes FSX Play software with no recurring fee. FlightScope Mevo+ includes bundled E6 courses and supports direct GSPro connection without a FlightScope subscription, though third-party sim software licences still apply separately."),
+        ("Which launch monitor brands have no mandatory subscription?", "Shot Scope LM1 uses the free Shot Scope mobile app with no subscription. Foresight GC3 (sold in the UK at £7,500) keeps ball and club data on the free Foresight+ tier, on official Foresight help updated 22 Oct 2026; courses and third-party software need a paid tier unless the account holds an eligible FSX licence. FlightScope Mevo+ includes bundled E6 courses and supports direct GSPro connection without a FlightScope subscription, though third-party sim software licences still apply separately."),
         ("Which launch monitors work without a gaming PC?", "Shot Scope LM1 has its own 3.5 inch screen and mobile app. Garmin Approach R50 has a built-in 10 inch touchscreen. Garmin R10, Rapsodo MLM2PRO and Uneekor EYE MINI support mobile or iPad apps (Uneekor EYE MINI LITE requires a wired Windows PC)."),
         ("Are Amazon product prices on this page live?", "No. Amazon UK prices shown here were checked on 24 Nov 2026 and change frequently. Always check Amazon UK or the maker's UK store for the current price before buying."),
         ("Do you test these simulator brands hands-on?", "No. We research every figure from makers' manuals, official UK product pages and Amazon UK listings, and we have not tested these products ourselves."),
@@ -160,7 +160,7 @@ COMPARE_PAGE = dict(
   <td><strong>Bushnell / Foresight</strong><br><span class="small">Launch Pro / GC3</span></td>
   <td><span class="badge badge-camera">3-camera IR</span></td>
   <td>Beside ball (7" x 10" hitting zone)</td>
-  <td>Launch Pro: Foresight+ sub for club data/sim (note: US region check every 45 days). GC3: FSX Play included, no sub</td>
+  <td>Launch Pro: Foresight+ sub for club data/sim (note: US region check every 45 days). GC3: free Foresight+ tier for ball and club data; paid Silver or Gold tiers for more (official help, 22 Oct 2026)</td>
   <td>£2,490 (Launch Pro EU) / £7,500 (GC3 UK)</td>
   <td>https://bushnellgolfeurope.com/product/launch-pro/</td>
 </tr>
@@ -187,7 +187,7 @@ COMPARE_PAGE = dict(
 <tr><td><strong>Uneekor EYE MINI</strong></td><td>Yes (on-unit)</td><td>Optional (iOS VIEW Air or PC)</td><td>Standard balls (club stickers for club data)</td><td>£2,000+</td></tr>
 <tr><td><strong>Bushnell Launch Pro</strong></td><td>Yes (3" x 2" LCD)</td><td>Optional (PC for Premier sim)</td><td>Standard balls (club markers for club data)</td><td>£2,000+</td></tr>
 <tr><td><strong>Garmin Approach R50</strong></td><td>Yes (10" touchscreen)</td><td>No (standalone display)</td><td>Standard balls (club sticker for face-to-path)</td><td>£2,000+</td></tr>
-<tr><td><strong>Foresight GC3</strong></td><td>Yes (on-unit LCD)</td><td>Optional (PC for FSX Play)</td><td>Standard balls (club markers for club data)</td><td>£2,000+</td></tr>
+<tr><td><strong>Foresight GC3</strong></td><td>Yes (on-unit LCD)</td><td>Optional (PC for Foresight Premier)</td><td>Standard balls (official GC3 page lists club data from three cameras)</td><td>£2,000+</td></tr>
 </tbody>
 </table></div>
 
@@ -315,7 +315,7 @@ COMPARE_PAGE = dict(
       <p class="small">Sibling hardware platforms built on Foresight's three-camera infrared tracking beside the ball.</p>
       <ul class="brand-specs">
         <li><strong>Bushnell Launch Pro (£2,490 Bushnell Europe):</strong> Lower upfront hardware cost; club data and simulation require an annual Foresight+ membership. Check UK/EU vs US unit terms carefully (Bushnell notes US Launch Pro units require a US internet check every 45 days).</li>
-        <li><strong>Foresight GC3 (£7,500 UK retail):</strong> Unlocked outright purchase with FSX Play included and no recurring subscription.</li>
+        <li><strong>Foresight GC3 (£7,500 UK retail):</strong> Ball and club data on the free Foresight+ tier. Silver ($199 a year) or Gold ($599 a year, which adds third-party software access such as GSPro) for more, in US dollars, on official Foresight help updated 22 Oct 2026.</li>
       </ul>
     </div>
     <div class="brand-foot">
@@ -426,14 +426,14 @@ RADAR_VS_CAMERA_PAGE = dict(
 
 SUBSCRIPTIONS_PAGE = dict(
     path="/compare/launch-monitor-subscriptions/",
-    direct_answer=("Which golf launch monitors have no mandatory subscription?", "Shot Scope LM1 (£172.00) includes its mobile app free for life, FlightScope Mevo+ (£1,759) bundles E6 courses with direct GSPro support and no FlightScope fee, and Foresight GC3 (£7,500) includes FSX Play outright. Garmin, Rapsodo, SkyTrak, Uneekor and Bushnell Launch Pro require paid memberships for full course simulation or third-party links."),
+    direct_answer=("Which golf launch monitors have no mandatory subscription?", "Shot Scope LM1 (£172.00) includes its mobile app free for life, FlightScope Mevo+ (£1,759) bundles E6 courses with direct GSPro support and no FlightScope fee, and Foresight GC3 (£7,500) keeps ball and club data on the free Foresight+ tier, on official Foresight help updated 22 Oct 2026; courses and third-party software need a paid tier unless the account holds an eligible FSX licence. Garmin, Rapsodo, SkyTrak, Uneekor and Bushnell Launch Pro require paid memberships for full course simulation or third-party links."),
     title="Golf launch monitor subscriptions & software compared (UK)",
     short="Subscriptions compared",
     crumbs=COMP,
     type="article",
     description="Which golf launch monitor brands require an annual subscription in the UK: Shot Scope, Garmin, Rapsodo, SkyTrak, Uneekor, FlightScope and Bushnell/Foresight.",
     faq=[
-        ("Which launch monitors work out of the box with no ongoing fee?", "Shot Scope LM1 includes the Shot Scope mobile app free for life. FlightScope Mevo+ charges no FlightScope subscription and bundles E6 courses. Foresight GC3 (£7,500 UK retail) includes FSX Play with no recurring subscription."),
+        ("Which launch monitors work out of the box with no ongoing fee?", "Shot Scope LM1 includes the Shot Scope mobile app free for life. FlightScope Mevo+ charges no FlightScope subscription and bundles E6 courses. Foresight GC3 (£7,500 UK retail) keeps ball and club data on the free Foresight+ tier, on official Foresight help updated 22 Oct 2026; courses and third-party software need a paid tier unless the account holds an eligible FSX licence."),
         ("Does GSPro require a brand subscription as well?", "It depends on the brand. FlightScope Mevo+ supports direct GSPro connection without a FlightScope fee, whereas Uneekor EYE MINI / LITE and Bushnell Launch Pro require an active paid software tier from the hardware maker in addition to a GSPro licence."),
     ],
     related=[
@@ -449,7 +449,7 @@ SUBSCRIPTIONS_PAGE = dict(
 <tbody>
 <tr><td><strong>Shot Scope LM1</strong> ([[price:shot-scope-lm1]])</td><td>On-unit 3.5" screen + free Shot Scope mobile app</td><td>No subscription required (range/net data only, not course sim)</td><td>Shot Scope UK product page</td></tr>
 <tr><td><strong>FlightScope Mevo+</strong> (£1,759 UK retail)</td><td>FS Golf app + bundled E6 courses; direct GSPro link</td><td>No FlightScope hardware fee (3rd-party GSPro licence separate)</td><td>FlightScope / UK retail docs</td></tr>
-<tr><td><strong>Foresight GC3</strong> (£7,500 UK retail)</td><td>Full ball &amp; club data + FSX Play software</td><td>No recurring Foresight fee</td><td>Foresight UK retail specs</td></tr>
+<tr><td><strong>Foresight GC3</strong> (£7,500 UK retail)</td><td>Ball &amp; club data on the free Foresight+ tier</td><td>Silver $199 or Gold $599 a year (US dollars) for more; Course Pass needs Silver or higher; an eligible FSX licence includes Silver and Course Pass</td><td>Official Foresight help, updated 22 Oct 2026 (UK retail figure undated)</td></tr>
 <tr><td><strong>Garmin R10 / R50</strong> ([[price:garmin-approach-r10]] / [[price:garmin-approach-r50]])</td><td>Shot metrics &amp; practice range</td><td>Garmin Golf membership required for virtual rounds</td><td>Amazon UK listings</td></tr>
 <tr><td><strong>Rapsodo MLM2PRO</strong> ([[price:rapsodo-mlm2pro]])</td><td>Core launch monitor session data</td><td>Rapsodo membership for full simulation &amp; replay tiers</td><td>Rapsodo FAQ</td></tr>
 <tr><td><strong>SkyTrak ST MAX</strong> ([[price:skytrak-st-max]])</td><td>Amazon UK listing includes 1-year software</td><td>Annual renewal required after year 1 for sim packages</td><td>Amazon UK listing</td></tr>

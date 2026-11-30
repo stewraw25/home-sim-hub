@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "2026-11-30-r14-factcheck",
+      "url": "/updated/",
+      "title": "30 Nov 2026 software and wheel fact-check",
+      "date_published": "2026-11-30T23:10:00+00:00",
+      "content_text": "Software and wheel pages were re-read against makers' own pages. Awesome Golf now has its official launch-monitor list, official UK prices (£14.99 a month, £149.99 a year, £349.99 lifetime at normal prices) and official computer requirements, replacing the old note that no list or price had been recorded. Foresight GC3 now uses the official GC3 specification table and the official Foresight+ tiers (Free, Silver $199, Gold $599 a year, updated 22 Oct 2026), replacing the older wording that FSX Play came with no recurring fee. MOZA R5 now cites MOZA's own bundle page and support article (5.5 Nm, PC, base size, 50 mm desk-clamp limit). The Thrustmaster T300 RS GT now cites the official user manual (PS5, PS4 and PC, USB switch, 10 cm vent gap, M6 screw-length limits). TGC 2019 gained ProTee's official computer requirements; E6 CONNECT gained official E6 Golf store prices in US dollars; Uneekor gained official UK store prices and specifications dated 30 Nov 2026; the BenQ AH700ST gained its official 3.3 kg net weight, which differs from the Amazon listing. Product-card dates now flow into the sentences next to each price, and one dead Rapsodo FAQ link was replaced."
+    },
+    {
+      "id": "2026-11-30-r15",
+      "url": "/updated/",
+      "title": "30 Nov 2026 official-price retry and fact-check sweep",
+      "date_published": "2026-11-30T23:30:00+00:00",
+      "content_text": "Official Optoma, COSTWAY and Amazon Basics UK store pages were retried. No official UK sterling price was found for the Optoma GT1080HDR on optoma.co.uk. Official COSTWAY UK hitting-mat prices were dated for official SKUs only, and were not treated as the same product as the Amazon listing. A same-ASIN Amazon featured price was still not verified for the Amazon Basics net. Every remaining buyer, comparison and setup page was checked against official sources, and a few SkyTrak width paraphrases were tightened to the official left- and right-handed wording. Internal links were tightened so each pillar lists its children and each child links back to its topic pillar and to siblings. A dry-run name-swap script is ready for when a site name is picked. The preview remains noindex, and no domain was bought."
+    },
+    {
       "id": "2026-11-30-r13",
       "url": "/updated/",
       "title": "30 Nov 2026 quality pass and research policy",

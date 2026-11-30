@@ -31,7 +31,7 @@
       "currency": "GBP",
       "avail": "Sold out on the official UK store",
       "official_size": "Official tech specs: width 60 cm, height 90 cm, length 54 cm",
-      "note": "The official UK store showed a list price of \u00a3269.95 and a sale price of \u00a3229.95, and listed the seat as sold out, on 30 Nov 2026. The Amazon UK snapshot was left unchanged because a same-ASIN corePrice was not verified."
+      "note": "The official UK store showed a list price of £269.95 and a sale price of £229.95, and listed the seat as sold out, on 30 Nov 2026. The Amazon UK snapshot was left unchanged because a same-ASIN corePrice was not verified."
     },
     {
       "slug": "simspace-enclosure",
@@ -41,22 +41,99 @@
       "currency": "GBP",
       "model": "SIM 2",
       "official_size": "Official SIM 2 frame 9'10 x 8'2 x 4'11 ft / 3 x 2.5 x 1.5 m (width x height x depth). The Amazon UK listing frame size of 118.11 x 98.43 in matches the official width and height only.",
-      "note": "The Amazon listing model number is SIM/002. Official UK store price for SIM 2 was \u00a31,349.99 on 30 Nov 2026. The Amazon UK snapshot of \u00a31,349.00 was left unchanged because a same-ASIN corePrice was not verified. Official SIM 5 dimensions on that collection page disagreed with the US collection page, so they were not used."
+      "note": "The Amazon listing model number is SIM/002. Official UK store price for SIM 2 was £1,349.99 on 30 Nov 2026. The Amazon UK snapshot of £1,349.00 was left unchanged because a same-ASIN corePrice was not verified. Official SIM 5 dimensions on that collection page disagreed with the US collection page, so they were not used."
     },
     {
       "slug": "optoma-gt1080hdr",
       "source": null,
-      "note": "No official UK sterling price was found on optoma.co.uk for the GT1080HDR on 30 Nov 2026. Other regional Optoma product pages were not used as a UK price. The Amazon UK snapshot was left unchanged."
+      "retried": "30 Nov 2026, evening, Europe/London",
+      "note": "Retried official Optoma UK (optoma.co.uk) on 30 Nov 2026, evening, Europe/London. The official UK product-details and /product/ paths for GT1080HDR returned 404. The official UK search-hints API (POST /Products/Search/GetSearchHints, language en-GB), which does return current models such as GT2000HDR and UHD38, returned no hit for GT1080HDR. A search for GT1080 returned only GT1080Darbee and GT1080e, both marked end-of-life, and not GT1080HDR. No official UK sterling price was published on optoma.co.uk. Other-region Optoma pages were not used as a UK price. The Amazon UK snapshot was left unchanged."
     },
     {
       "slug": "costway-hitting-mat",
       "source": null,
-      "note": "The official COSTWAY UK store lists more than one golf hitting mat, at prices that were not confirmed as the same SKU as Amazon listing B0CNPY8TXY (a 5 x 3 ft / 5 x 4 ft variation page). No official store price was dated. The Amazon UK snapshot was left unchanged."
+      "retried": "30 Nov 2026, evening, Europe/London",
+      "amazon_asin": "B0CNPY8TXY",
+      "note": "Retried official COSTWAY UK store pages on 30 Nov 2026, evening, Europe/London. The Amazon UK listing B0CNPY8TXY is a 5 x 3 ft / 5 x 4 ft variation page (one listed size is 152 x 92 cm; another listed dimension is 152.4 x 152.4 cm). Official COSTWAY UK mats that include 2 rubber tees and 2 alignment sticks were found, but they were not confirmed as the same SKU as that Amazon listing: official sizes are 152 x 92 cm and 152 x 117 cm (not 5 x 4 ft), official thicknesses and SKUs differ, and official sterling prices differ from the dated Amazon snapshot of £52.44. Official store prices below are dated only for those official SKUs. They were not written onto the Amazon product card.",
+      "related_official_skus": [
+        {
+          "source": "Official COSTWAY UK store",
+          "url": "https://www.costway.co.uk/20-mm-golf-hitting-mat-includes-2-rubber-tees-and-2-alignment-sticks.html",
+          "name": "20 mm Golf Hitting Mat Includes 2 Rubber Tees and 2 Alignment Sticks",
+          "parent_sku": "SP38077SP38078",
+          "sizes": [
+            {
+              "label": "S",
+              "sku": "SP38077",
+              "official_size": "152 cm x 92 cm (L x W)",
+              "thickness": "20 mm",
+              "net_weight": "4 kg",
+              "price": "64.95",
+              "list_price": "140.95",
+              "currency": "GBP",
+              "avail": "In stock on the official page (oos=0)"
+            },
+            {
+              "label": "L",
+              "sku": "SP38078",
+              "official_size": "152 cm x 117 cm (L x W)",
+              "thickness": "20 mm",
+              "net_weight": "5 kg",
+              "price": "64.95",
+              "list_price": "183.95",
+              "currency": "GBP",
+              "avail": "In stock on the official page (oos=0)"
+            }
+          ]
+        },
+        {
+          "source": "Official COSTWAY UK store",
+          "url": "https://www.costway.co.uk/25-mm-golf-hitting-mat-includes-2-rubber-tees-and-2-alignment-sticks.html",
+          "name": "25 mm Golf Hitting Mat Includes 2 Rubber Tees and 2 Alignment Sticks",
+          "sku": "SP38079",
+          "mpn": "86125049",
+          "official_size": "152 cm x 92 cm (L x W)",
+          "thickness": "25 mm",
+          "net_weight": "4.5 kg",
+          "price": "72.95",
+          "list_price": "147.95",
+          "currency": "GBP",
+          "avail": "In stock on the official page (schema.org InStock)"
+        },
+        {
+          "source": "Official COSTWAY UK store",
+          "url": "https://www.costway.co.uk/premium-golf-practice-hitting-mat-3-in-1-with-synthetic-grass-turf.html",
+          "name": "Premium Golf Practice Hitting Mat 3-In-1 with Synthetic Grass Turf",
+          "parent_sku": "SP38082SP38084",
+          "sizes": [
+            {
+              "label": "27 mm",
+              "sku": "SP38082",
+              "price": "79.95",
+              "list_price": "150.95",
+              "currency": "GBP",
+              "avail": "Out of stock on the official page (oos=1)"
+            },
+            {
+              "label": "32 mm",
+              "sku": "SP38084",
+              "official_size": "152 cm x 117 cm (L x W) is the dimension printed on this product page",
+              "price": "92.95",
+              "list_price": "188.95",
+              "currency": "GBP",
+              "avail": "In stock on the official page (oos=0)"
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "amazon-basics-golf-net",
-      "source": null,
-      "note": "Amazon Basics is sold by Amazon, so there is no separate official brand store. A same-ASIN corePrice was still not verified. The Amazon UK snapshot was left unchanged and not re-dated."
+      "source": "Official Amazon UK product page (Amazon Basics has no separate brand store)",
+      "url": "https://www.amazon.co.uk/dp/B07C8P5M3L",
+      "retried": "30 Nov 2026, evening, Europe/London",
+      "note": "Retried the official Amazon UK product page for ASIN B07C8P5M3L on 30 Nov 2026, evening, Europe/London. The official title on that page was still “Amazon Basics Portable Driving Practice Golf Net”, and the official size variant “2.44 m x 2.44 m” was listed as available. A sterling amount of £46.74 appeared on the page, but it was in a price widget tagged to a different ASIN (B0812BY8GD, the variation parent). A same-ASIN featured corePrice for B07C8P5M3L was not verified, so no official store price was dated and the Amazon UK snapshot was left unchanged and not re-dated."
     }
-  ]
+  ],
+  "retried": "30 Nov 2026, evening, Europe/London"
 }

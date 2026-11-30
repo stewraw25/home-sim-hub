@@ -211,7 +211,7 @@ _add("/golf/garmin-r50-vs-skytrak-st-max/", '''
 <thead><tr><th>Topic</th><th>Garmin Approach R50</th><th>SkyTrak ST MAX</th></tr></thead>
 <tbody>
 <tr><td>Where the unit sits</td><td>Official Garmin guidance: about 0.5 m beside the tee, with a 10-inch touchscreen</td><td>Official SkyTrak ST MAX user guide: a clean white ball on the red laser dot, with a logo or marking facing the lens for spin</td></tr>
-<tr><td>Room notes already cited</td><td>Official side placement, plus a tracking sticker for face-to-path</td><td>Official 9 or 10 ft ceiling wording, 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands, and a 17 ft comfortable room depth, re-read 30 Nov 2026</td></tr>
+<tr><td>Room notes already cited</td><td>Official side placement, plus a tracking sticker for face-to-path</td><td>Official 9 or 10 ft ceiling wording, 12 ft of width generally suggested, plus 1 to 2 ft of width if left- and right-handed golfers share the bay, and a 17 ft comfortable room depth, re-read 30 Nov 2026</td></tr>
 <tr><td>Software we can cite</td><td>Amazon UK listings say virtual rounds need an active Garmin Golf membership. We opened Garmin's official UK membership page on 30 Nov 2026 and could not read a sterling price</td><td>Official SkyTrak membership page, read 30 Nov 2026: Essential $99.99, Core Foresight $299.99, Core Trackman $349.99, Elite $599.99 a year in US dollars as published. The ST MAX Amazon listing included one year of software when checked on 24 Nov 2026</td></tr>
 <tr><td>Dated Amazon UK price</td><td>[[price:garmin-approach-r50]]</td><td>[[price:skytrak-st-max]]</td></tr>
 </tbody>
@@ -241,7 +241,7 @@ _add("/golf/garage-golf-simulator/", '''
 <h2>Garage checks that use official figures already on this site</h2>
 <ol>
 <li>Measure ceiling height under door tracks, lights and any boiler flue, from the planned mat, not from an empty floor. Official SkyTrak figures already cited, re-read 30 Nov 2026, are a 9 or 10 ft ceiling and a generally suggested 12 ft of width.</li>
-<li>For a camera unit, leave official side width (plus 1 to 2 ft if you play both hands, on official SkyTrak wording). For a radar unit, leave official depth: Garmin R10 1.8 to 2.4 m behind the tee plus 2.4 m of ball flight; Rapsodo 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026).</li>
+<li>For a camera unit, leave official side width (plus 1 to 2 ft if left- and right-handed golfers share the bay, on official SkyTrak wording). For a radar unit, leave official depth: Garmin R10 1.8 to 2.4 m behind the tee plus 2.4 m of ball flight; Rapsodo 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026).</li>
 <li>Keep electronics dry. Official ST MAX care notes say not to allow the unit to get wet and not to expose it to extreme temperatures. Damp walls are covered on [[link:/golf/damp-garage-golf-simulator/|damp UK garages]].</li>
 <li>New sockets, lighting or an extractor are electrical work for a qualified electrician. See [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics]].</li>
 </ol>
@@ -278,7 +278,7 @@ _add("/golf/room-measuring-checklist/", '''
 <thead><tr><th>What to record</th><th>Official figure already cited, for comparison</th></tr></thead>
 <tbody>
 <tr><td>Ceiling height at the planned tee, under lights and door tracks</td><td>SkyTrak official: 9 or 10 ft</td></tr>
-<tr><td>Width at the tee, including both hands if needed</td><td>SkyTrak official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands</td></tr>
+<tr><td>Width at the tee, including left- and right-handed golfers if needed</td><td>SkyTrak official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if left- and right-handed golfers share the bay</td></tr>
 <tr><td>Depth behind a radar unit</td><td>Garmin R10 official: 1.8 to 2.4 m behind the tee, plus 2.4 m of ball flight. Rapsodo official FAQ, 30 Nov 2026: 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total</td></tr>
 <tr><td>Standing distance to a screen</td><td>SimSpace official care guide (6 August 2024): 10 to 12 ft, and 12 to 16 inches from the screen to any wall</td></tr>
 <tr><td>Comfortable enclosure depth</td><td>SkyTrak official, re-read 30 Nov 2026: 17 ft comfortable room depth from SkyTrak's experience</td></tr>
@@ -381,7 +381,7 @@ _add("/compare/radar-vs-camera-launch-monitors/", '''
 <thead><tr><th>Type, with examples on this site</th><th>Official placement already cited</th><th>What to measure first</th></tr></thead>
 <tbody>
 <tr><td>Radar behind the ball: Garmin R10, Rapsodo MLM2PRO, Shot Scope LM1</td><td>R10: 1.8 to 2.4 m behind plus 2.4 m of flight. MLM2PRO: 7.5 ft behind, at least 8 ft to the net, a little more than 15 ft total (official FAQ, 30 Nov 2026). LM1: about 1.4 to 1.5 m (55 in) behind</td><td>Depth from a wall or door behind the tee, and a clear ball flight</td></tr>
-<tr><td>Camera beside the ball: SkyTrak ST MAX, Garmin R50, Square Golf Home</td><td>ST MAX official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if you play both hands. R50 official: about 0.5 m beside the tee. Square official: indoor, little or no sunlight</td><td>Width at the tee, and lighting on the ball</td></tr>
+<tr><td>Camera beside the ball: SkyTrak ST MAX, Garmin R50, Square Golf Home</td><td>ST MAX official, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if left- and right-handed golfers share the bay. R50 official: about 0.5 m beside the tee. Square official: indoor, little or no sunlight</td><td>Width at the tee, and lighting on the ball</td></tr>
 </tbody>
 </table></div>
 <p>Software and membership notes differ by model and are collected on [[link:/golf/golf-simulator-running-costs/|running costs]] and the [[link:/golf/golf-simulator-software/|software]] guide. We do not rank accuracy.</p>

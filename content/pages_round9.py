@@ -98,27 +98,74 @@ E6 = _page(
 
 AWESOME = _page(
     "/golf/awesome-golf/",
-    "What official Awesome Golf compatibility can you cite?",
-    "Square Golf official FAQ, already cited on this site, lists Awesome Golf as compatible with Square, with a separate third-party licence. We have not recorded an official Awesome Golf device list that names the other launch monitors on this site, and we have not recorded a dated official Awesome Golf subscription price.",
-    "Awesome Golf software: official compatibility we can cite (UK)",
+    "Which launch monitors does Awesome Golf officially support, and what does it cost in the UK?",
+    "The official Awesome Golf launch-monitor page, read on 30 Nov 2026, lists connection guides for Garmin Approach R10 and R50, Rapsodo MLM2PRO and MLM2XPRO, Square Golf Home and Omni, Uneekor EYE MINI, Foresight GC3 (and other Foresight models), Bushnell Launch Pro and LPi, and FlightScope Mevo+ (and other FlightScope models). SkyTrak and Shot Scope are not on that list. Official UK pricing, read the same day, is £14.99 a month, £149.99 a year or £349.99 for a lifetime licence at normal prices, each with a 14-day free trial. Awesome Golf says Rapsodo, Foresight and Bushnell units also need the maker's own paid plan before they will connect.",
+    "Awesome Golf software: official device list and UK price (UK)",
     "Awesome Golf", GOLF,
-    "Official Square Golf FAQ lists Awesome Golf as compatible with Square. We do not invent support for other monitors, or a price we have not dated.",
+    "Official Awesome Golf launch-monitor list and UK prices, read 30 Nov 2026, plus the maker plans Awesome Golf says Rapsodo, Foresight and Bushnell units need. No ratings.",
     [
-        ("Which monitors on this site officially work with Awesome Golf?", "The official source we can cite is Square Golf FAQ, which lists Awesome Golf for Square units, with a separate third-party licence. We have not recorded an official Awesome Golf page that lists Garmin, SkyTrak, Rapsodo, Shot Scope, Uneekor, Bushnell or Foresight."),
-        ("How much does Awesome Golf cost?", "We have not recorded a dated official Awesome Golf subscription or licence price, so we do not quote one. Check Awesome Golf official site for the current figure."),
+        ("Which monitors on this site officially work with Awesome Golf?", "On the official Awesome Golf launch-monitor page, read 30 Nov 2026: Garmin Approach R10 and R50, Rapsodo MLM2PRO, Square Golf Home, Uneekor EYE MINI, Foresight GC3, Bushnell Launch Pro and FlightScope Mevo+. SkyTrak ST MAX and Shot Scope LM1 are not on that list, and the EYE MINI LITE is not named separately."),
+        ("How much does Awesome Golf cost in the UK?", "Official UK pricing, read 30 Nov 2026: £14.99 a month, £149.99 a year, or £349.99 one-off for a lifetime licence, at normal prices. A time-limited Cyber Monday offer, ending 3 Dec 2026, was also showing that day. Every plan starts with a 14-day free trial."),
+        ("Do I need anything else for a Rapsodo, Foresight or Bushnell unit?", "Yes, on official Awesome Golf help pages updated 26 Nov 2026. The MLM2PRO and MLM2XPRO need an active paid Rapsodo membership. Foresight and Bushnell units need an active Foresight Plus/FSX Gold subscription. Those are separate from the Awesome Golf licence."),
+        ("Does Awesome Golf need a gaming PC?", "No, on the official Windows help page. It lists Windows 10 or later, an 11th-generation Intel Core i5 or comparable processor, 4 GB of memory, integrated graphics and 4 GB of free storage. The app also runs on iOS, Android, ChromeOS and macOS."),
     ],
     [
         ("/compare/golf-simulator-software-compatibility/", "Software compatibility", "Official lists side by side."),
         ("/golf/gspro/", "GSPro", "Official GSPro support and the dated $250 a year price."),
         ("/golf/golf-simulator-software/", "Golf simulator software", "The software overview."),
     ],
-    """<p class="lede">Awesome Golf is third-party golf software. We only repeat official compatibility we can point to. We have not tested the app, and we do not fill gaps from retailer lists.</p>
-<h2>What we can cite</h2>
-<p>Square Golf official FAQ lists Awesome Golf, alongside GSPro and E6 CONNECT, as compatible with Square, and says you need a separate third-party licence. That is a Square official statement, not a full Awesome Golf device list.</p>
-<p>We have not recorded an official Awesome Golf supported-devices page that names Garmin Approach R10 or R50, SkyTrak ST MAX, Rapsodo MLM2PRO, Shot Scope LM1, Uneekor, Bushnell Launch Pro or Foresight GC3. Until we can cite such a page, we do not claim support for those units.</p>
-<h2>Price</h2>
-<p>We have not recorded a dated official Awesome Golf licence or subscription price, so we do not quote one. Check the official Awesome Golf site for the current figure that applies to you. Dated official prices we do have, such as Square credits and SkyTrak membership, are on [[link:/golf/golf-simulator-running-costs/|running costs]].</p>
+    """<p class="lede">Awesome Golf is third-party golf software. Everything below comes from official Awesome Golf pages read on 30 Nov 2026, or from launch-monitor makers' own pages. We have not tested the app, and we do not rank it against other software.</p>
+<h2>Official launch-monitor list, read 30 Nov 2026</h2>
+<p>The official Awesome Golf launch-monitor page links a connection guide for each supported model. For the units covered on this site, it says:</p>
+<div class="tbl"><table>
+<thead><tr><th scope="col">Unit on this site</th><th scope="col">On the official Awesome Golf list?</th><th scope="col">Maker plan Awesome Golf says you also need</th></tr></thead>
+<tbody>
+<tr><td>[[link:/golf/garmin-approach-r10/|Garmin Approach R10]]</td><td>Yes</td><td>None named on the pages we read</td></tr>
+<tr><td>[[link:/golf/garmin-approach-r50/|Garmin Approach R50]]</td><td>Yes</td><td>None named on the pages we read</td></tr>
+<tr><td>[[link:/golf/rapsodo-mlm2pro/|Rapsodo MLM2PRO]]</td><td>Yes (MLM2XPRO is also listed)</td><td>An active paid Rapsodo membership</td></tr>
+<tr><td>[[link:/golf/square-golf/|Square Golf Home]]</td><td>Yes (Omni is also listed)</td><td>None named on the pages we read. Square Golf's own FAQ also lists Awesome Golf, with a separate third-party licence</td></tr>
+<tr><td>[[link:/golf/uneekor/|Uneekor EYE MINI]]</td><td>Yes, as EYE MINI. The EYE MINI LITE is not named separately</td><td>None named on the Awesome Golf pages we read</td></tr>
+<tr><td>[[link:/golf/foresight-gc3/|Foresight GC3]]</td><td>Yes (GC3S, GCQuad, QuadMAX, GCHawk, Falcon and GC2 (2026) are also listed)</td><td>An active Foresight Plus/FSX Gold subscription</td></tr>
+<tr><td>[[link:/golf/bushnell-launch-pro/|Bushnell Launch Pro]]</td><td>Yes (LPi is also listed)</td><td>An active Foresight Plus/FSX Gold subscription</td></tr>
+<tr><td>FlightScope Mevo+</td><td>Yes, as Mevo+ (Plus). Other FlightScope models are also listed</td><td>None named on the pages we read</td></tr>
+<tr><td>[[link:/golf/skytrak-st-max/|SkyTrak ST MAX]]</td><td>No. SkyTrak is not on the list</td><td>Not applicable</td></tr>
+<tr><td>[[link:/golf/shot-scope-lm1/|Shot Scope LM1]]</td><td>No. Shot Scope is not on the list</td><td>Not applicable</td></tr>
+</tbody>
+</table></div>
+<p>A listed model is official compatibility wording, not a test by us. If your exact model is not on the official page, Awesome Golf asks owners to contact its support team. We do not claim support it has not published.</p>
+<h2>Maker plans that sit on top of the licence</h2>
+<p>Two official Awesome Golf help pages, both last updated 26 Nov 2026, say some makers block third-party software unless their own plan is active:</p>
+<ul>
+<li>Rapsodo MLM2PRO and MLM2XPRO need an active paid Rapsodo membership, the tier Rapsodo sells above its free app. Awesome Golf says this is enforced by Rapsodo. The earlier six-month extended trial that came with new Rapsodo units has ended. The standard 14-day trial remains.</li>
+<li>Foresight Sports and Bushnell units need an active Foresight Plus/FSX Gold subscription. Awesome Golf says new Plus/FSX Gold subscribers no longer get a year of Awesome Golf included.</li>
+</ul>
+<p>Foresight's own help pages, updated 22 Oct 2026, price the Foresight+ Gold tier at $599 a year in US dollars. See [[link:/golf/foresight-gc3/|Foresight GC3]] for the full official tier list. We have not converted that figure to sterling.</p>
+<h2>Official UK price, read 30 Nov 2026</h2>
+<div class="tbl"><table>
+<thead><tr><th scope="col">Plan</th><th scope="col">Normal official UK price</th><th scope="col">Notes on the official page</th></tr></thead>
+<tbody>
+<tr><td>Monthly</td><td>£14.99 a month</td><td>14-day free trial, cancel any time</td></tr>
+<tr><td>Annual</td><td>£149.99 a year</td><td>14-day free trial</td></tr>
+<tr><td>Lifetime</td><td>£349.99 one-off</td><td>14-day free trial</td></tr>
+</tbody>
+</table></div>
+<p>On 30 Nov 2026 the official page also showed a Cyber Monday offer on the Annual and Lifetime plans, ending 3 Dec 2026 at 8:00 GMT. We list the normal prices because that offer will have ended. The official page says each licence is multi-platform, with no per-device fees, and covers every game mode, course and update.</p>
+<p>Awesome Golf is not in our dated [[link:/golf/budget-builder/|budget builder]] yet. Other dated official software prices, such as GSPro, SkyTrak membership and Square Golf credits, are on [[link:/golf/golf-simulator-running-costs/|running costs]].</p>
+<h2>Official computer requirements</h2>
+<p>The official Windows help page, last updated 26 Nov 2026, lists a minimum of Windows 10 or later, an 11th-generation Intel Core i5 or a comparable AMD or ARM processor, 4 GB of memory, integrated graphics and 4 GB of free storage. It says there is no need for a gaming PC. The official pricing page lists apps for Windows, macOS, iOS, Android and ChromeOS, and casting to a TV or projector by AirPlay, Chromecast or HDMI.</p>
+<p>That is a different official table from [[link:/golf/gspro/|GSPro]], which is Windows-only on its official FAQ. Check the requirements for the software you will actually run.</p>
+<h2>Who this fits, from official wording</h2>
+<ul>
+<li>It fits if your exact launch monitor is on the official Awesome Golf list and you will keep any maker plan that Awesome Golf names for that unit.</li>
+<li>It fits a household that wants to play on a phone, tablet, Mac, Chromebook or a modest Windows laptop. On the official pages, a gaming PC is not needed.</li>
+<li>It does not fit a SkyTrak ST MAX or a Shot Scope LM1 on the official list we read. Check those makers' own software pages instead.</li>
+</ul>
 <h2>Sources</h2><ul class="sources">
+<li>Awesome Golf official launch-monitor list, read 30 Nov 2026: https://www.awesome-golf.com/en/launch-monitors</li>
+<li>Awesome Golf official UK pricing, read 30 Nov 2026: https://www.awesome-golf.com/en/pricing/gb</li>
+<li>Awesome Golf official Windows requirements, updated 26 Nov 2026: https://www.awesome-golf.com/en/docs/reference/devices/windows</li>
+<li>Awesome Golf official help, Rapsodo membership requirement, updated 26 Nov 2026: <a href="https://www.awesome-golf.com/en/docs/concepts/understanding-rapsodo-premium-requirement" rel="noopener" target="_blank">awesome-golf.com help article on the Rapsodo requirement</a></li>
+<li>Awesome Golf official help, Foresight Plus/FSX Gold requirement, updated 26 Nov 2026: https://www.awesome-golf.com/en/docs/concepts/understanding-foresight-sports-plus-requirement</li>
 <li>Square Golf official FAQ (third-party software, including Awesome Golf): https://squaregolf.com/pages/faq-gq</li>
 </ul>"""
 )
@@ -168,13 +215,13 @@ TGC = _page(
 COMPAT = _page(
     "/compare/golf-simulator-software-compatibility/",
     "Which official pages say which launch monitors work with which golf software?",
-    "Use official lists only. GSPro official page, read on 30 Nov 2026, includes Garmin R10 and R50, Rapsodo MLM2PRO, Square Home, Uneekor EYE MINI and LITE, Foresight GC3, Bushnell Launch Pro and FlightScope Mevo+, and does not officially include SkyTrak. The official E6 CONNECT manual lists SkyTrak and Uneekor/QED, among others, and does not name several units we cover. Square official FAQ lists GSPro, E6 CONNECT and Awesome Golf for Square. Official ProTee TGC 2019 support includes guides for SkyTrak, SkyTrak Plus, Garmin R10 and FlightScope Mevo+ and X3.",
+    "Use official lists only. GSPro official page, read on 30 Nov 2026, includes Garmin R10 and R50, Rapsodo MLM2PRO, Square Home, Uneekor EYE MINI and LITE, Foresight GC3, Bushnell Launch Pro and FlightScope Mevo+, and does not officially include SkyTrak. The official E6 CONNECT manual lists SkyTrak and Uneekor/QED, among others, and does not name several units we cover. Square official FAQ lists GSPro, E6 CONNECT and Awesome Golf for Square. The official Awesome Golf list, read 30 Nov 2026, names Garmin R10 and R50, Rapsodo MLM2PRO, Square Home, Uneekor EYE MINI, Foresight GC3, Bushnell Launch Pro and FlightScope Mevo+, and not SkyTrak or Shot Scope. Official ProTee TGC 2019 support includes guides for SkyTrak, SkyTrak Plus, Garmin R10 and FlightScope Mevo+ and X3.",
     "Golf simulator software compatibility (official lists, UK)",
     "Software compatibility", COMPARE,
     "A matrix of official GSPro, E6 CONNECT, Awesome Golf and TGC 2019 compatibility for the launch monitors on this site, dated where we read the official page.",
     [
         ("Why are some cells blank or marked as not found?", "If we have not read an official page that names that pairing, we do not invent it. A retailer list or a forum post is not enough."),
-        ("Where are the dated subscription prices?", "GSPro $250 a year and SkyTrak membership figures were read from official pages on 30 Nov 2026. Square credit prices were read from Square official UK pricing page on the same date. We have not recorded dated official E6 CONNECT, Awesome Golf or TGC 2019 licence prices."),
+        ("Where are the dated subscription prices?", "GSPro $250 a year and SkyTrak membership figures were read from official pages on 30 Nov 2026. Square credit prices were read from Square official UK pricing page on the same date. Awesome Golf UK prices and E6 Golf store prices (in US dollars) were read from official pages on 30 Nov 2026. We have not recorded a dated official TGC 2019 licence price."),
     ],
     [
         ("/golf/gspro/", "GSPro", "Official support and the dated $250 a year price."),
@@ -183,18 +230,18 @@ COMPAT = _page(
     ],
     """<p class="lede">This matrix only uses official compatibility pages or official maker FAQs already cited in the software hubs. A blank or &quot;not found&quot; cell means we have not found an official source, not that the pairing is impossible.</p>
 <div class="tbl"><table>
-<thead><tr><th>Launch monitor</th><th>GSPro (official list, 30 Nov 2026)</th><th>E6 CONNECT</th><th>Awesome Golf</th><th>TGC 2019</th></tr></thead>
+<thead><tr><th>Launch monitor</th><th>GSPro (official list, 30 Nov 2026)</th><th>E6 CONNECT</th><th>Awesome Golf (official list, 30 Nov 2026)</th><th>TGC 2019</th></tr></thead>
 <tbody>
-<tr><td>Garmin Approach R10</td><td>On the official GSPro list</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee R10 setup guide</td></tr>
-<tr><td>Garmin Approach R50</td><td>On the official GSPro list</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>Rapsodo MLM2PRO</td><td>On the official list; paid Rapsodo membership named by GSPro</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>Square Golf Home</td><td>On the official GSPro list as Square (Home)</td><td>Square official FAQ lists E6 CONNECT</td><td>Square official FAQ lists Awesome Golf</td><td>Official ProTee guide not found</td></tr>
-<tr><td>SkyTrak / ST MAX</td><td>Not on the official GSPro list. SkyTrak is named as an unsupported example</td><td>Official manual lists SkyTrak, not ST MAX by name</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guides for SkyTrak and SkyTrak Plus; ST MAX not named</td></tr>
-<tr><td>Shot Scope LM1</td><td>Not on the official list</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>Uneekor EYE MINI / LITE</td><td>On the official list; Uneekor Pro Package required</td><td>Official manual lists Uneekor/QED</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>Foresight GC3</td><td>On the official list; FSX 2020 or FSX Play required</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>Bushnell Launch Pro</td><td>On the official list; Gold membership required</td><td>Not named in the official manual section we cite</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee guide not found</td></tr>
-<tr><td>FlightScope Mevo+</td><td>On the official GSPro list</td><td>Manual lists FlightScope X3, X2 and Xi, not Mevo+ by name. FlightScope materials already cited say Mevo+ can include E6 courses</td><td>Official Awesome Golf list not recorded</td><td>Official ProTee FlightScope guide names Mevo+ and X3</td></tr>
+<tr><td>Garmin Approach R10</td><td>On the official GSPro list</td><td>Not named in the official manual section we cite</td><td>On the official Awesome Golf list</td><td>Official ProTee R10 setup guide</td></tr>
+<tr><td>Garmin Approach R50</td><td>On the official GSPro list</td><td>Not named in the official manual section we cite</td><td>On the official Awesome Golf list</td><td>Official ProTee guide not found</td></tr>
+<tr><td>Rapsodo MLM2PRO</td><td>On the official list; paid Rapsodo membership named by GSPro</td><td>Not named in the official manual section we cite</td><td>On the official list; paid Rapsodo membership required, on Awesome Golf help</td><td>Official ProTee guide not found</td></tr>
+<tr><td>Square Golf Home</td><td>On the official GSPro list as Square (Home)</td><td>Square official FAQ lists E6 CONNECT</td><td>On the official Awesome Golf list as Square Golf Home; Square official FAQ also lists it</td><td>Official ProTee guide not found</td></tr>
+<tr><td>SkyTrak / ST MAX</td><td>Not on the official GSPro list. SkyTrak is named as an unsupported example</td><td>Official manual lists SkyTrak, not ST MAX by name</td><td>Not on the official Awesome Golf list read 30 Nov 2026</td><td>Official ProTee guides for SkyTrak and SkyTrak Plus; ST MAX not named</td></tr>
+<tr><td>Shot Scope LM1</td><td>Not on the official list</td><td>Not named in the official manual section we cite</td><td>Not on the official Awesome Golf list read 30 Nov 2026</td><td>Official ProTee guide not found</td></tr>
+<tr><td>Uneekor EYE MINI / LITE</td><td>On the official list; Uneekor Pro Package required</td><td>Official manual lists Uneekor/QED</td><td>EYE MINI on the official list; LITE not named separately</td><td>Official ProTee guide not found</td></tr>
+<tr><td>Foresight GC3</td><td>On the official list; FSX 2020 or FSX Play required</td><td>Not named in the official manual section we cite</td><td>On the official list; Foresight Plus/FSX Gold required, on Awesome Golf help</td><td>Official ProTee guide not found</td></tr>
+<tr><td>Bushnell Launch Pro</td><td>On the official list; Gold membership required</td><td>Not named in the official manual section we cite</td><td>On the official list (and LPi); Foresight Plus/FSX Gold required, on Awesome Golf help</td><td>Official ProTee guide not found</td></tr>
+<tr><td>FlightScope Mevo+</td><td>On the official GSPro list</td><td>Manual lists FlightScope X3, X2 and Xi, not Mevo+ by name. FlightScope materials already cited say Mevo+ can include E6 courses</td><td>On the official list as Mevo+ (Plus)</td><td>Official ProTee FlightScope guide names Mevo+ and X3</td></tr>
 </tbody>
 </table></div>
 <h2>Dated official software prices we can cite</h2>
@@ -202,7 +249,9 @@ COMPAT = _page(
 <li>GSPro: $250 a year, official GSPro page, read 30 Nov 2026.</li>
 <li>SkyTrak membership, official page read 30 Nov 2026: Essential $99.99, Core Foresight $299.99, Core Trackman $349.99, Elite $599.99 a year, in US dollars as published.</li>
 <li>Square Golf official UK pricing, read 30 Nov 2026: no monthly subscription; course-play credits from &pound;2.99 for 100 credits to &pound;19.99 for 1,000, after 1,000 welcome credits.</li>
-<li>E6 CONNECT, Awesome Golf and TGC 2019: no dated official licence price recorded on this site.</li>
+<li>Awesome Golf official UK pricing, read 30 Nov 2026: &pound;14.99 a month, &pound;149.99 a year or &pound;349.99 for a lifetime licence, at normal prices, each with a 14-day free trial.</li>
+<li>E6 Golf official store, read 30 Nov 2026: E6 Golf CORE at a regular $300 and E6 Golf PRO at a regular $600 for an annual subscription, in US dollars, with the licence chosen per tracking system. Sale prices were also showing that day.</li>
+<li>TGC 2019: no dated official licence price recorded on this site.</li>
 </ul>
 <p>Full write-ups: [[link:/golf/gspro/|GSPro]], [[link:/golf/e6-connect/|E6 CONNECT]], [[link:/golf/awesome-golf/|Awesome Golf]] and [[link:/golf/tgc-2019/|TGC 2019]]. Maker-app terms are on [[link:/golf/golf-simulator-software/|golf simulator software]] and [[link:/golf/golf-simulator-running-costs/|running costs]].</p>
 <h2>Sources</h2><ul class="sources">
@@ -212,6 +261,9 @@ COMPAT = _page(
 <li>Square Golf official UK pricing, read 30 Nov 2026: https://squaregolf.co.uk/pages/pricing</li>
 <li>ProTee Customer Support, TGC 2019 section: https://csc.protee-united.com/hc/en-us/sections/360003455813-The-Golf-Club-Simulator-2019</li>
 <li>SkyTrak official membership plans, read 30 Nov 2026: https://www.skytrakgolf.com/pages/membership</li>
+<li>Awesome Golf official launch-monitor list, read 30 Nov 2026: https://www.awesome-golf.com/en/launch-monitors</li>
+<li>Awesome Golf official UK pricing, read 30 Nov 2026: https://www.awesome-golf.com/en/pricing/gb</li>
+<li>E6 Golf official store, read 30 Nov 2026: https://e6golf.com/</li>
 </ul>"""
 )
 
@@ -440,7 +492,7 @@ GOLF_START = _page(
     ("/golf/gspro/", "GSPro", "Official support and $250 a year, read 30 Nov 2026."),
     ("/golf/golf-simulator-computer-and-devices/", "Computers and devices", "Official GSPro Windows 10 or 11 wording, plus phones and built-in screens."),
     ("/golf/e6-connect/", "E6 CONNECT", "What the official manual lists."),
-    ("/golf/awesome-golf/", "Awesome Golf", "Official Square FAQ; no invented device list."),
+    ("/golf/awesome-golf/", "Awesome Golf", "Official device list and dated UK price."),
     ("/golf/tgc-2019/", "TGC 2019", "Official ProTee setup guides."),
     ("/golf/golf-simulator-running-costs/", "Running costs", "Official membership and credit prices, not electricity."),
 ]) + """

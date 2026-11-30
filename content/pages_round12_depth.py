@@ -264,7 +264,7 @@ THREE = _page(
 <p>Reading orders are [[link:/golf/start-here/|golf: start here]], [[link:/racing/start-here/|sim racing: start here]] and [[link:/flight/start-here/|flight: start here]].</p>
 <h2>Sources</h2>
 <ul class="sources">
-<li>Rapsodo golf FAQ, read 30 Nov 2026: https://rapsodo.com/pages/frequently-asked-questions</li>
+<li>Rapsodo golf FAQ, read 30 Nov 2026: https://rapsodo.com/pages/frequently-asked-golf-questions-faq</li>
 <li>SkyTrak, plan your space: https://www.skytrakgolf.com/pages/plan-your-space</li>
 <li>Garmin Approach R10 official owner’s manual placement, already cited on this site</li>
 <li>Square Golf official UK Home page placement, already cited on this site</li>

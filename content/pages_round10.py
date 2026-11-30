@@ -21,7 +21,7 @@ BUDGET = _page(
     [
         ("Is this a live Amazon total?", "No. Hardware prices are dated Amazon UK snapshots. Software figures are official prices we have already recorded, with the date and source shown on each line. Check the live listing or official page before you buy."),
         ("Why is some of the total in US dollars?", "Official GSPro and SkyTrak membership pages publish prices in US dollars. We quote those figures as published and do not convert them to sterling."),
-        ("Are E6 CONNECT, Awesome Golf or TGC 2019 in the list?", "No. We have not recorded a dated official licence price for those, so they are not in the builder. See the software hubs."),
+        ("Are E6 CONNECT, Awesome Golf or TGC 2019 in the list?", "Not yet. Official Awesome Golf UK prices and E6 Golf store prices were first dated on 30 Nov 2026 and are on their software hubs, but they have not been added to the builder. TGC 2019 has no dated official price on this site."),
     ],
     [
         ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Worked example baskets from the same dated cards."),

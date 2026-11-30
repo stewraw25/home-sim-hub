@@ -1,0 +1,201 @@
+{
+  "note": "Topic and section clusters used at build time to keep internal links complete. Section roots already appear in breadcrumbs; topic hubs need an in-body link from each child.",
+  "clusters": [
+    {
+      "id": "golf-section",
+      "pillar": "/golf/",
+      "label": "home golf",
+      "kind": "section",
+      "children": "auto:/golf/"
+    },
+    {
+      "id": "racing-section",
+      "pillar": "/racing/",
+      "label": "sim racing",
+      "kind": "section",
+      "children": "auto:/racing/"
+    },
+    {
+      "id": "flight-section",
+      "pillar": "/flight/",
+      "label": "flight sim",
+      "kind": "section",
+      "children": "auto:/flight/"
+    },
+    {
+      "id": "compare-section",
+      "pillar": "/compare/",
+      "label": "compare brands",
+      "kind": "section",
+      "children": "auto:/compare/"
+    },
+    {
+      "id": "launch-monitors",
+      "pillar": "/golf/launch-monitors/",
+      "label": "launch monitors",
+      "kind": "topic",
+      "children": [
+        "/golf/garmin-approach-r10/",
+        "/golf/garmin-approach-r50/",
+        "/golf/skytrak-st-max/",
+        "/golf/rapsodo-mlm2pro/",
+        "/golf/bushnell-launch-pro/",
+        "/golf/uneekor/",
+        "/golf/foresight-gc3/",
+        "/golf/square-golf/",
+        "/golf/shot-scope-lm1/",
+        "/golf/how-to-choose-a-golf-launch-monitor/",
+        "/golf/launch-monitors-under-1000/",
+        "/golf/how-launch-monitors-work/",
+        "/golf/launch-monitor-setup-and-alignment/",
+        "/golf/used-golf-launch-monitors/"
+      ]
+    },
+    {
+      "id": "projectors",
+      "pillar": "/golf/golf-simulator-projectors/",
+      "label": "golf simulator projectors",
+      "kind": "topic",
+      "children": [
+        "/golf/benq-th671st/",
+        "/golf/benq-ah700st/",
+        "/golf/optoma-gt1080hdr/",
+        "/golf/golf-simulator-projector-placement/",
+        "/golf/projector-throw-ratio-and-room-depth/",
+        "/compare/golf-simulator-projectors/"
+      ]
+    },
+    {
+      "id": "software",
+      "pillar": "/golf/golf-simulator-software/",
+      "label": "golf simulator software",
+      "kind": "topic",
+      "children": [
+        "/golf/gspro/",
+        "/golf/e6-connect/",
+        "/golf/awesome-golf/",
+        "/golf/tgc-2019/",
+        "/compare/golf-simulator-software-compatibility/"
+      ]
+    },
+    {
+      "id": "putting",
+      "pillar": "/golf/putting-at-home/",
+      "label": "putting at home",
+      "kind": "topic",
+      "children": [
+        "/golf/putting-green-sizes/",
+        "/golf/putting-mats-compared/",
+        "/golf/putting-practice-drills/"
+      ]
+    },
+    {
+      "id": "nets-mats",
+      "pillar": "/golf/nets-and-mats/",
+      "label": "nets and mats",
+      "kind": "topic",
+      "children": [
+        "/golf/golf-hitting-mats/",
+        "/golf/golf-nets-for-the-garden/",
+        "/golf/golf-mats-compared/",
+        "/golf/golf-net-vs-impact-screen/",
+        "/golf/alignment-sticks/",
+        "/golf/hitting-strip-replacements/",
+        "/golf/short-game-and-chipping-into-a-net/"
+      ]
+    },
+    {
+      "id": "enclosures",
+      "pillar": "/golf/golf-simulator-enclosures/",
+      "label": "enclosures and screens",
+      "kind": "topic",
+      "children": [
+        "/golf/golf-simulator-impact-screens/",
+        "/golf/impact-screen-care/",
+        "/golf/side-netting-and-enclosure-padding/",
+        "/golf/enclosure-vs-open-bay/"
+      ]
+    },
+    {
+      "id": "room-size",
+      "pillar": "/golf/room-size-guide/",
+      "label": "room size and setup",
+      "kind": "topic",
+      "children": [
+        "/golf/how-to-measure-a-golf-simulator-room/",
+        "/golf/room-measuring-checklist/",
+        "/golf/golf-simulator-ceiling-height/",
+        "/golf/golf-simulator-small-rooms/",
+        "/golf/garage-vs-spare-room-vs-loft/",
+        "/golf/garage-golf-simulator/",
+        "/golf/golf-simulator-garden-room/",
+        "/golf/golf-simulator-in-a-uk-flat/",
+        "/golf/golf-simulator-in-a-conservatory/",
+        "/golf/golf-simulator-in-a-shared-garage/",
+        "/golf/damp-garage-golf-simulator/",
+        "/golf/golf-simulator-lighting-and-glare/",
+        "/golf/golf-simulator-power-and-ventilation/",
+        "/golf/golf-simulator-noise-and-neighbours/",
+        "/golf/golf-simulator-safety-and-neighbours/",
+        "/golf/garage-electrics-for-a-golf-simulator/",
+        "/golf/golf-simulator-flooring/",
+        "/golf/planning-a-home-golf-simulator/"
+      ]
+    },
+    {
+      "id": "racing-wheels",
+      "pillar": "/racing/direct-drive-wheels/",
+      "label": "wheels and wheel bases",
+      "kind": "topic",
+      "children": [
+        "/racing/fanatec/",
+        "/racing/moza-r5/",
+        "/racing/logitech-g/",
+        "/racing/thrustmaster-t300-rs-gt/",
+        "/racing/wheels-by-budget/",
+        "/racing/direct-drive-vs-belt/",
+        "/racing/wheelbase-torque/",
+        "/racing/sim-racing-wheels-ps5-xbox-pc/"
+      ]
+    },
+    {
+      "id": "racing-cockpits",
+      "pillar": "/racing/cockpits-and-rigs/",
+      "label": "cockpits and rigs",
+      "kind": "topic",
+      "children": [
+        "/racing/wheel-stands-vs-cockpits/",
+        "/racing/folding-sim-racing-rigs/",
+        "/racing/desk-setup-vs-cockpit/",
+        "/racing/cockpit-accessories/",
+        "/racing/next-level-racing-vs-playseat/",
+        "/racing/gt-vs-formula-seating/"
+      ]
+    },
+    {
+      "id": "racing-pedals",
+      "pillar": "/racing/pedals/",
+      "label": "pedals",
+      "kind": "topic",
+      "children": [
+        "/racing/load-cell-vs-potentiometer-pedals/"
+      ]
+    },
+    {
+      "id": "racing-setup",
+      "pillar": "/racing/room-and-setup-guide/",
+      "label": "sim racing room and setup",
+      "kind": "topic",
+      "children": [
+        "/racing/sim-racing-room-size/",
+        "/racing/sim-racing-in-a-uk-flat/",
+        "/racing/sim-racing-in-a-garage/",
+        "/racing/sim-racing-in-a-loft/",
+        "/racing/sim-racing-in-a-spare-room/",
+        "/racing/sim-racing-seating-position/",
+        "/racing/sim-racing-cable-management-and-power/",
+        "/racing/planning-a-sim-racing-setup/"
+      ]
+    }
+  ]
+}
