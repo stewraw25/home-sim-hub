@@ -38,6 +38,11 @@ _mod_r4 = importlib.util.module_from_spec(_spec_r4)
 _spec_r4.loader.exec_module(_mod_r4)
 ROUND4_PAGES = _mod_r4.ROUND4_PAGES
 
+_spec_r5 = importlib.util.spec_from_file_location("pages_round5", os.path.join(_dir, "pages_round5.py"))
+_mod_r5 = importlib.util.module_from_spec(_spec_r5)
+_spec_r5.loader.exec_module(_mod_r5)
+ROUND5_PAGES = _mod_r5.ROUND5_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -173,6 +178,8 @@ dict(
 <a class="card tile" href="[[BP]]/golf/planning-a-home-golf-simulator/"><div><h3>Planning order</h3><p>Measure the room first, then choose a monitor type, then a net or enclosure, then software.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/square-golf-vs-skytrak-st-max/"><div><h3>Square Golf vs SkyTrak ST MAX</h3><p>Two beside-the-ball indoor units compared from official placement and software notes.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-small-rooms/"><div><h3>Small rooms and spare rooms</h3><p>When ceiling height rules out a driver, and which monitor type fits a short room.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-lighting-and-glare/"><div><h3>Lighting and glare</h3><p>Keeping light off the screen and the swing area visible.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/left-handed-golf-simulator-setup/"><div><h3>Left-handed setup</h3><p>A checklist for left-handed golfers and shared bays.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-garden-room/"><div><h3>Garden rooms and sheds</h3><p>Garden nets versus a dry enclosed bay, and indoor-only launch monitors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -740,6 +747,8 @@ dict(
 <a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Short answers on drive types, platforms, prices, floor space and screens.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-cable-management-and-power/"><div><h3>Cables and power</h3><p>General planning for cable routing and sockets around a rig.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-seating-position/"><div><h3>Seating position</h3><p>A checklist for pedals, wheel and screen positions.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 
 </div>
 <h2>The parts of a sim racing set-up</h2>
@@ -905,6 +914,7 @@ dict(
 *MORE_HUB_PAGES,
 *ROUND3_PAGES,
 *ROUND4_PAGES,
+*ROUND5_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
