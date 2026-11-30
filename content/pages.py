@@ -145,6 +145,7 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulator-impact-screens/"><div><h3>Impact screens</h3><p>Checked screen sizes and how width changes projector distance.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-golf-simulator-builds/"><div><h3>Budget builds by price band</h3><p>Example hardware baskets from a garden net to a full garage bay, using dated prices.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/garmin-r10-vs-rapsodo-mlm2pro/"><div><h3>Garmin R10 vs Rapsodo MLM2PRO</h3><p>Two behind-the-ball units under £400 compared on placement, depth and software.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/shot-scope-lm1-vs-garmin-r10/"><div><h3>Shot Scope LM1 vs Garmin R10</h3><p>The two lowest-priced behind-the-ball units compared on software terms and placement.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-hitting-mats/"><div><h3>Hitting mats</h3><p>Strike strips versus stance mats, listed sizes and thickness.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 </div>'''),
 

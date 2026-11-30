@@ -230,6 +230,7 @@ R10_VS_MLM_PAGE = dict(
         ("Do both need a subscription for course play?", "Yes, for full simulation features as published when we checked. Garmin's listings say virtual rounds need an active Garmin Golf membership. Rapsodo's FAQ says membership is required for full simulation and replay tiers. Neither is a free-app device in the way Shot Scope describes the LM1."),
     ],
     related=[
+        ("/golf/shot-scope-lm1-vs-garmin-r10/", "Shot Scope LM1 vs Garmin R10", "The two lowest-priced behind-the-ball units compared."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Includes Shot Scope LM1 and Square Golf indoor as well."),
         ("/golf/garmin-r50-vs-skytrak-st-max/", "Garmin R50 vs SkyTrak ST MAX", "Two beside-the-ball camera units compared."),
         ("/compare/launch-monitor-subscriptions/", "Subscriptions compared", "Software terms across eight brands."),
@@ -481,6 +482,49 @@ STANDS_PAGE = dict(
 </ul>
 ''' + SRC_RACE)
 
+LM1_VS_R10_PAGE = dict(
+    path="/golf/shot-scope-lm1-vs-garmin-r10/",
+    direct_answer=("How do the Shot Scope LM1 and Garmin Approach R10 compare?", "Both are behind-the-ball radar units. The Shot Scope LM1 was £179.00 on Amazon UK on [[checked]], sits about 1.4 to 1.5 m (55 in) behind the ball, and includes a 3.5 inch screen plus a free mobile app with no Shot Scope subscription (shot data, not course simulation). The Garmin Approach R10 was £377.39, sits 1.8 to 2.4 m behind the tee with at least 2.4 m of ball flight to the net, and needs a Garmin Golf membership for virtual rounds. The R10 listing also notes it is an international product sold from abroad."),
+    title="Shot Scope LM1 vs Garmin Approach R10",
+    short="LM1 vs R10",
+    crumbs=GOLF,
+    type="article",
+    description="Shot Scope LM1 and Garmin Approach R10 compared from makers' specifications and Amazon UK prices checked 24 Nov 2026: placement, software and room depth.",
+    faq=[
+        ("Which of the two has no software subscription?", "Shot Scope states that the LM1 mobile app is free with no subscription. It covers range and net shot data, not virtual course play. Garmin's listings say virtual rounds on the R10 need an active Garmin Golf membership."),
+        ("Do they need the same room depth?", "Both sit behind the ball, so both need a deeper room than a beside-the-ball camera unit. Shot Scope places the LM1 about 1.4 to 1.5 m behind the ball. Garmin places the R10 1.8 to 2.4 m behind the tee and wants at least 2.4 m from ball to net."),
+    ],
+    related=[
+        ("/golf/garmin-r10-vs-rapsodo-mlm2pro/", "Garmin R10 vs Rapsodo MLM2PRO", "The two closest-priced behind-the-ball units under £400."),
+        ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Includes Square Golf indoor as well."),
+        ("/golf/budget-golf-simulator-builds/", "Budget builds", "Example baskets that use the LM1 or the R10."),
+    ],
+    body='''<p class="lede">The Shot Scope LM1 and Garmin Approach R10 are the two lowest-priced behind-the-ball radar units we recorded on Amazon UK on [[checked]]. This comparison uses each maker's published placement figures and the software terms already recorded on this site. We have not tested either unit.</p>
+<h2>Side by side (makers' figures and checked prices)</h2>
+<div class="tbl"><table>
+<thead><tr><th>Factor</th><th>Shot Scope LM1</th><th>Garmin Approach R10</th></tr></thead>
+<tbody>
+<tr><td>Amazon UK price ([[checked]])</td><td>[[price:shot-scope-lm1]]</td><td>[[price:garmin-approach-r10]]</td></tr>
+<tr><td>Where it sits</td><td>Behind the ball (radar)</td><td>Behind the ball (radar)</td></tr>
+<tr><td>Placement (maker)</td><td>About 1.4 to 1.5 m (55 in) behind the ball (Shot Scope UK spec)</td><td>1.8 to 2.4 m (6 to 8 ft) behind the tee</td></tr>
+<tr><td>Ball flight (maker)</td><td>Check Shot Scope guide plus net clearance</td><td>Ball at least 2.4 m from the net</td></tr>
+<tr><td>On-unit display</td><td>3.5 inch colour screen (Shot Scope UK page / listing)</td><td>No built-in course screen; pairs with a compatible smartphone and the Garmin Golf app (listing)</td></tr>
+<tr><td>Software terms (as recorded)</td><td>Free Shot Scope mobile app, no subscription; range and net data, not course simulation</td><td>Shot metrics and practice range; Garmin Golf membership required for virtual rounds</td></tr>
+<tr><td>Listed size and power</td><td>Product dimensions 20.32 x 20.32 x 30.48 cm; 625.96 g (listing)</td><td>8.9 x 7.1 x 2.5 cm; 340 g; up to 10 hours battery (listing)</td></tr>
+<tr><td>Other listing notes</td><td>Sold as a UK Shot Scope product on the listing we checked</td><td>Amazon UK listing says this is an international product sold from abroad, which may differ from a UK version</td></tr>
+</tbody>
+</table></div>
+<h2>Amazon UK product details</h2>
+[[p:shot-scope-lm1]][[p:garmin-approach-r10]]
+<h2>How to choose between them on paper</h2>
+<ul>
+<li>If you want shot numbers into a net with no membership, the LM1 matches that brief on Shot Scope's published terms.</li>
+<li>If you want Garmin's practice tools and can pay a membership for virtual rounds, compare the R10's current Garmin Golf terms and the international-product note on the listing.</li>
+<li>Both need room behind the golfer. If depth is tight, see [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]] and the [[link:/golf/garmin-r10-vs-rapsodo-mlm2pro/|R10 vs MLM2PRO]] page for the next price step up.</li>
+</ul>
+''' + SRC_GOLF)
+
+
 GUIDE_PAGES = [
     CEILING_PAGE,
     ENCLOSURES_PAGE,
@@ -489,6 +533,7 @@ GUIDE_PAGES = [
     R10_VS_MLM_PAGE,
     SOFTWARE_PAGE,
     MATS_PAGE,
+    LM1_VS_R10_PAGE,
 ]
 
 RACING_GUIDE_PAGES = [
