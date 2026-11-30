@@ -178,6 +178,7 @@ SCREENS_PAGE = dict(
 
 BUDGET_PAGE = dict(
     path="/golf/budget-golf-simulator-builds/",
+    js=True,
     direct_answer=("What did example UK home golf set-ups add up to on 24 Nov 2026?", "Summed from Amazon UK prices checked on [[checked]]: a garden net, strike mat and Shot Scope LM1 came to £252.54; a pop-up net, mid-size mat and Garmin R10 came to £489.32; a 3 m cage, stance mat and Rapsodo MLM2PRO came to £773.98; a SimSpace enclosure, GoSports screen, BenQ TH671ST, stance mat and Garmin R10 came to £2,684.33. These are dated baskets, not live quotes, and they exclude software subscriptions and delivery."),
     title="Budget golf simulator builds by UK price band",
     short="Budget builds",
@@ -196,6 +197,13 @@ BUDGET_PAGE = dict(
     ],
     body='''<p class="lede">These are example baskets built from Amazon UK items we have already listed, added up at the prices checked on [[checked]]. They are planning snapshots, not live quotes and not kits we have built or tested. Check the current Amazon price, delivery, and any software fee before you order.</p>
 <div class="callout">Totals below are hardware only. They do not include subscription or third-party simulator licences, a computer or tablet you may already own, or delivery.</div>
+<div class="room-tool" id="budget-calculator" data-budget-cats="launch-monitor,net,mat,enclosure,screen,projector">
+<h2>Add up a hardware basket from the checked prices</h2>
+<p class="small">Tick any combination of the Amazon UK items already listed on this site. The total uses the prices recorded on [[checked]]. It is a planning snapshot, not a live quote, and it excludes software, delivery and a computer or tablet. Nothing is sent off this page.</p>
+<div id="budget-groups"></div>
+<p class="budget-total" id="budget-total" role="status" aria-live="polite">Enable JavaScript to add items up, or use the example baskets below.</p>
+<script type="application/json" id="budget-data">[[BUDGET_JSON]]</script>
+</div>
 <h2>Example baskets (prices checked [[checked]])</h2>
 <div class="tbl"><table>
 <thead><tr><th>Band (snapshot total)</th><th>Example parts</th><th>What it is for</th><th>Sum</th></tr></thead>

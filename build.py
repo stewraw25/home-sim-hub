@@ -221,8 +221,37 @@ def html_sitemap_markup():
     return "\n".join(parts)
 
 
+
+def budget_json():
+    cats = {
+        "launch-monitor": "Launch monitors",
+        "net": "Nets and cages",
+        "mat": "Hitting mats",
+        "enclosure": "Enclosures",
+        "screen": "Impact screens",
+        "projector": "Projectors",
+        "wheel": "Wheel bases and kits",
+        "pedals": "Pedals",
+        "cockpit": "Cockpits",
+        "seat": "Seats",
+        "stand": "Wheel stands",
+        "monitor-stand": "Monitor stands",
+    }
+    items = []
+    for slug, p in PRODUCTS.items():
+        raw = str(p["price"]).replace(",", "")
+        items.append({
+            "slug": slug,
+            "name": p["name"],
+            "cat": p["cat"],
+            "cat_label": cats.get(p["cat"], p["cat"]),
+            "price": raw,
+        })
+    return json.dumps(items, ensure_ascii=True)
+
 def render(body):
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
+    body = body.replace("[[BUDGET_JSON]]", budget_json())
     body = sub_brand(body)
     body = re.sub(r"\[\[p:([\w-]+)\]\]", lambda m: product_card(m.group(1)), body)
     body = re.sub(

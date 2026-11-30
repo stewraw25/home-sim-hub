@@ -377,3 +377,16 @@ footer.site p{margin:8px 0;line-height:1.55;color:#94a3b8}
 }
 .aeo-answer h2{font-size:1.05rem;margin:2px 0 6px;color:var(--fg)}
 .aeo-answer p{margin:0;color:#1e293b;font-size:15px;line-height:1.55}
+
+.room-choices{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 16px}
+@media(min-width:700px){.room-choices{grid-template-columns:repeat(3,1fr)}}
+.room-choices fieldset{margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:#f8fafc}
+.room-choices legend{font-size:13px;font-weight:700;padding:0 4px}
+.room-choices label{display:block;font-size:13.5px;margin:4px 0;cursor:pointer}
+.budget-group{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;background:#fff}
+.budget-group legend{font-weight:700;padding:0 4px}
+.budget-item{display:flex;align-items:flex-start;gap:8px;margin:6px 0;font-size:14px;cursor:pointer}
+.budget-item input{margin-top:3px}
+.budget-item span:first-of-type{flex:1}
+.budget-price{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.budget-total{margin:8px 0 0;padding:12px 14px;border-radius:11px;background:#ecfdf5;border:1px solid #a7f3d0;font-size:15px}

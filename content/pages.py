@@ -28,6 +28,11 @@ MORE_GOLF_PAGES = _mod_m.MORE_GOLF_PAGES
 MORE_RACING_PAGES = _mod_m.MORE_RACING_PAGES
 MORE_HUB_PAGES = _mod_m.MORE_HUB_PAGES
 
+_spec_r3 = importlib.util.spec_from_file_location("pages_round3", os.path.join(_dir, "pages_round3.py"))
+_mod_r3 = importlib.util.module_from_spec(_spec_r3)
+_spec_r3.loader.exec_module(_mod_r3)
+ROUND3_PAGES = _mod_r3.ROUND3_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -169,6 +174,10 @@ dict(
 <a class="card tile" href="[[BP]]/golf/launch-monitor-glossary/"><div><h3>Launch monitor glossary</h3><p>Smash factor, carry, spin and other numbers, defined from makers' data lists.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-for-beginners/"><div><h3>Golf simulator for beginners</h3><p>Measure first, then start with a monitor, mat and net. Add a projected bay later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-gifts/"><div><h3>Christmas gift ideas</h3><p>Checked nets, mats and launch monitors, with dated Amazon UK prices for Christmas 2026.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/january-golf-simulator-setup/"><div><h3>January set-up plan</h3><p>A four-week planning order for starting a UK bay in January.</p></div><span class="tile-cta">Read the plan &rarr;</span></a>
+
 </div>'''),
 
 # ---------------- LAUNCH MONITORS HUB ----------------
@@ -391,23 +400,42 @@ dict(
         ("/golf/launch-monitors/", "Launch monitors on Amazon UK", "Compare behind-the-ball vs beside-the-ball units."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "How to measure from the mat to the lowest obstruction."),
     ],
-    body='''<p class="lede">Three measurements decide whether a golf simulator fits: ceiling height, room width and room depth. Each launch monitor maker publishes its own figures, so start with the one you're considering.</p>
+    body='''<p class="lede">A UK home golf bay is decided by three measurements: ceiling height from the top of the hitting mat, room width, and room depth. Enter yours in the checker, then compare them with the Garmin, Rapsodo and SkyTrak figures in the table.</p>
 <div class="callout">The quickest check, which SkyTrak suggests: stand where you'd hit, take a slow practice swing with your driver, and see whether you clear the ceiling, walls and lights.</div>
 <div class="room-tool" id="room-checker">
 <h2>Check your room against makers' published figures</h2>
-<p class="small">Enter your room dimensions in metres (measured from the top of the hitting mat to the lowest beam or door track) or pick a UK preset:</p>
+<p class="small">Enter your room dimensions in metres, measured from the top of the hitting mat to the lowest beam, light or door track. The results use only the SkyTrak, Rapsodo and Garmin figures already cited in the table below. Nothing is sent off this page.</p>
 <div class="preset-row">
-  <button type="button" class="preset-btn" data-room-preset="2.40,2.80,5.00">UK single garage (2.4 × 2.8 × 5.0 m)</button>
-  <button type="button" class="preset-btn" data-room-preset="2.80,5.00,5.40">Double garage (2.8 × 5.0 × 5.4 m)</button>
-  <button type="button" class="preset-btn" data-room-preset="2.40,3.20,3.80">Spare room (2.4 × 3.2 × 3.8 m)</button>
-  <button type="button" class="preset-btn" data-room-preset="3.10,3.80,5.20">Garden cabin / studio (3.1 × 3.8 × 5.2 m)</button>
+  <button type="button" class="preset-btn" data-room-preset="2.40,2.80,5.00">Example 2.4 × 2.8 × 5.0 m</button>
+  <button type="button" class="preset-btn" data-room-preset="2.80,5.00,5.40">Example 2.8 × 5.0 × 5.4 m</button>
+  <button type="button" class="preset-btn" data-room-preset="2.40,3.20,3.80">Example 2.4 × 3.2 × 3.8 m</button>
+  <button type="button" class="preset-btn" data-room-preset="3.10,3.80,5.20">Example 3.1 × 3.8 × 5.2 m</button>
 </div>
+<p class="small">The preset buttons fill example numbers only. They are not official UK garage or spare-room standards.</p>
 <div class="room-inputs">
-  <div class="room-field"><label for="rm-h">Ceiling height (m)</label><input id="rm-h" type="number" step="0.05" min="1.5" max="6" value="2.80"></div>
-  <div class="room-field"><label for="rm-w">Room width (m)</label><input id="rm-w" type="number" step="0.1" min="1.5" max="10" value="3.50"></div>
-  <div class="room-field"><label for="rm-d">Room depth (m)</label><input id="rm-d" type="number" step="0.1" min="1.5" max="12" value="4.90"></div>
+  <div class="room-field"><label for="rm-h">Ceiling height (m)</label><input id="rm-h" type="number" step="0.05" min="1.5" max="6" value="2.80" inputmode="decimal"></div>
+  <div class="room-field"><label for="rm-w">Room width (m)</label><input id="rm-w" type="number" step="0.1" min="1.5" max="10" value="3.50" inputmode="decimal"></div>
+  <div class="room-field"><label for="rm-d">Room depth (m)</label><input id="rm-d" type="number" step="0.1" min="1.5" max="12" value="4.90" inputmode="decimal"></div>
 </div>
-<div class="room-results" id="room-fit-results"><p class="small">Enable JavaScript to compare your measurements live against the table below.</p></div>
+<div class="room-choices">
+  <fieldset>
+    <legend>Swing you want to clear</legend>
+    <label><input type="radio" name="rm-swing" value="driver" checked> Full driver</label>
+    <label><input type="radio" name="rm-swing" value="irons"> Irons and wedges only</label>
+  </fieldset>
+  <fieldset>
+    <legend>Launch monitor type</legend>
+    <label><input type="radio" name="rm-monitor" value="either" checked> Not sure yet</label>
+    <label><input type="radio" name="rm-monitor" value="radar"> Behind-the-ball radar</label>
+    <label><input type="radio" name="rm-monitor" value="camera"> Beside-the-ball camera</label>
+  </fieldset>
+  <fieldset>
+    <legend>Who will use the bay</legend>
+    <label><input type="radio" name="rm-hands" value="one" checked> One handedness</label>
+    <label><input type="radio" name="rm-hands" value="both"> Left- and right-handed golfers</label>
+  </fieldset>
+</div>
+<div class="room-results" id="room-fit-results" role="status" aria-live="polite"><p class="small">Enable JavaScript to compare your measurements live against the makers' figures below.</p></div>
 </div>
 [[svg:radar-vs-camera]]
 <h2>Makers' published figures</h2>
@@ -688,6 +716,8 @@ dict(
 <a class="card tile" href="[[BP]]/racing/monitors-triple-screens-vr/"><div><h3>Monitors, triples and VR</h3><p>Official Next Level Racing triple-stand sizes, plus VR as a display option we have not listed.</p></div><span class="tile-cta">Read display options &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Short answers on drive types, platforms, prices, floor space and screens.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
+
 </div>
 <h2>The parts of a sim racing set-up</h2>
 <ol>
@@ -848,6 +878,7 @@ dict(
 *RACING_GUIDE_PAGES,
 *MORE_RACING_PAGES,
 *MORE_HUB_PAGES,
+*ROUND3_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
