@@ -401,3 +401,209 @@ MORE_GOLF_PAGES = [
     PUTTING_PAGE,
     GLOSSARY_PAGE,
 ]
+
+SRC_WHEELS = '''<h2>Sources</h2><ul class="sources">
+<li>Logitech G official G923 product page (2.3 Nm TRUEFORCE heading): https://www.logitechg.com/en-us/shop/p/g923-trueforce-sim-racing-wheel</li>
+<li>Logitech G official RS50 System page (direct drive, up to 8 Nm peak, contrast with gear or belt motors): https://www.logitechg.com/en-us/shop/p/rs50-system</li>
+<li>Thrustmaster official T300RS page (T300RS series including T300RS GT: dual-belt system, 25 W brushless motor; platform notes): https://www.thrustmaster.com/en-us/products/t300rs/</li>
+<li>Fanatec official EU CSL DD QR2 (5 Nm) page (direct-drive definition, 5 Nm peak, Boost Kit 180 to 8 Nm, platform notes): https://www.fanatec.com/eu/en/p/wheel-bases/csl_dd_qr2l_90_eu/csl-dd-qr2l-5-nm-eu</li>
+<li>MOZA Racing official wheel-base FAQ (Windows PC support; PlayStation and Xbox notes): https://support.mozaracing.com/en/support/solutions/articles/70000627811-wheel-base-faqs</li>
+<li>Amazon UK listings checked on [[checked]].</li>
+</ul>'''
+
+SRC_SCREENS = '''<h2>Sources</h2><ul class="sources">
+<li>Next Level Racing, Elite Freestanding Triple Monitor Stand (NLR-E036) support page: https://support.nextlevelracing.com/hc/en-us/articles/13069802702351-Elite-Free-Standing-Triple-Monitor-Stand-Black-Edition-NLR-E036</li>
+<li>Next Level Racing F-GT support page (cockpit compatibility notes): https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
+<li>Amazon UK listings checked on [[checked]] (Next Level Racing F-GT monitor stand and Elite triple monitor stand).</li>
+</ul>'''
+
+WHEELS_BUDGET_PAGE = dict(
+    path="/racing/wheels-by-budget/",
+    direct_answer=("Which sim racing wheels were listed on Amazon UK in each price band?", "On [[checked]], wheel-and-pedal kits started at £199.99 (Logitech G923) and £299.99 (Thrustmaster T300 RS GT). Direct drive options ran from a PC wheel base at £264.99 (Fanatec CSL DD, wheel and pedals sold separately) to bundles at £359.00 (MOZA R5), £499.99 (Logitech G RS50) and £504.95 (Fanatec Gran Turismo DD Pro). These are dated snapshots, not live quotes."),
+    title="Sim racing wheels by UK budget (dated prices)",
+    short="Wheels by budget",
+    crumbs=RACE,
+    type="article",
+    description="Sim racing wheels and direct drive bases grouped by Amazon UK price bands checked 24 Nov 2026, from a £199.99 kit to a £504.95 bundle.",
+    faq=[
+        ("Is a cheaper direct drive base a complete kit?", "Not always. The Fanatec CSL DD listing we checked is a wheel base only, at £264.99. You still need a compatible Fanatec wheel and pedals. The MOZA R5, Logitech G RS50 and Fanatec GT DD Pro listings we checked are sold as base-and-wheel (and, for the R5, pedal) packages."),
+        ("Do these prices include a cockpit or a screen?", "No. They are wheel, base and, where bundled, pedal prices only. Example mounts are added up separately on the budget rigs page."),
+    ],
+    related=[
+        ("/racing/budget-sim-racing-rigs/", "Budget rig baskets", "Dated totals that add a stand or cockpit to a wheel."),
+        ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "How the drive types differ, from official maker pages."),
+        ("/racing/sim-racing-wheels-ps5-xbox-pc/", "PC vs console compatibility", "What each checked listing and official page says about platforms."),
+    ],
+    body='''<p class="lede">The groups below use Amazon UK prices recorded on [[checked]]. They are a way to compare what was on the shelf at that date, not a ranking and not a live quote. Confirm the current price, what is in the box, and the platform on the listing before you buy.</p>
+<h2>Wheel and pedal kits (geared or belt)</h2>
+<div class="tbl"><table>
+<thead><tr><th>Product</th><th>Drive type (official or listing)</th><th>Platforms (checked listing title)</th><th>Price checked</th></tr></thead>
+<tbody>
+<tr><td>[[buy:logitech-g923|Logitech G923]]</td><td>Official G923 page: 2.3 Nm TRUEFORCE racing system. Not described there as direct drive</td><td>PS5, PC</td><td>[[price:logitech-g923]]</td></tr>
+<tr><td>[[buy:thrustmaster-t300-rs-gt|Thrustmaster T300 RS GT]]</td><td>Official T300RS series page: dual-belt system and 25 W brushless motor</td><td>PS5, PS4, PC</td><td>[[price:thrustmaster-t300-rs-gt]]</td></tr>
+</tbody>
+</table></div>
+[[p:logitech-g923]][[p:thrustmaster-t300-rs-gt]]
+<h2>Direct drive bases and bundles</h2>
+<div class="tbl"><table>
+<thead><tr><th>Product</th><th>What is in the listing</th><th>Official torque or drive note</th><th>Platforms (see also the compatibility page)</th><th>Price checked</th></tr></thead>
+<tbody>
+<tr><td>[[buy:fanatec-csl-dd|Fanatec CSL DD]]</td><td>Wheel base only</td><td>Official EU page: 5 Nm peak; optional Boost Kit 180 unlocks 8 Nm</td><td>Amazon title: PC. Official page also covers Xbox with a licensed wheel, and says it is not compatible with PlayStation</td><td>[[price:fanatec-csl-dd]]</td></tr>
+<tr><td>[[buy:moza-r5-bundle|MOZA R5 bundle]]</td><td>Direct drive base, wheel and two pedals (listing)</td><td>Officially described as a direct drive base; we have not cited a newton-metre figure from an official product page here</td><td>MOZA official FAQ: most bases are supported on Windows PCs; PlayStation is not supported</td><td>[[price:moza-r5-bundle]]</td></tr>
+<tr><td>[[buy:logitech-rs50|Logitech G RS50]]</td><td>Direct drive base, wheel hub and round wheel (listing and official System page)</td><td>Official System page: direct drive, up to 8 Nm peak torque</td><td>Amazon title: PS5, PC</td><td>[[price:logitech-rs50]]</td></tr>
+<tr><td>[[buy:fanatec-gt-dd-pro|Fanatec Gran Turismo DD Pro]]</td><td>Officially licensed PlayStation bundle (listing title)</td><td>Amazon listing text: 5 Nm direct drive servo motor</td><td>Amazon title: PC, PS5, PS4</td><td>[[price:fanatec-gt-dd-pro]]</td></tr>
+</tbody>
+</table></div>
+[[p:fanatec-csl-dd]][[p:moza-r5-bundle]][[p:logitech-rs50]][[p:fanatec-gt-dd-pro]]
+<p>To add a stand or cockpit at dated prices, see [[link:/racing/budget-sim-racing-rigs/|budget sim racing rigs]]. For how the drive types differ, see [[link:/racing/direct-drive-vs-belt/|direct drive vs belt]].</p>
+''' + SRC_WHEELS)
+
+DD_VS_BELT_PAGE = dict(
+    path="/racing/direct-drive-vs-belt/",
+    direct_answer=("What is the difference between direct drive, belt and gear sim racing wheels?", "In a direct drive base, the wheel mounts on the motor shaft, with no belt or gear between them. Fanatec's official CSL DD page and Logitech's official RS50 System page both describe it that way. Thrustmaster's official T300RS series page describes a dual-belt system linked to a 25 W brushless motor. Logitech's official G923 page lists a 2.3 Nm TRUEFORCE system and does not describe that wheel as direct drive."),
+    title="Direct drive vs belt sim racing wheels explained",
+    short="Direct drive vs belt",
+    crumbs=RACE,
+    type="article",
+    description="How direct drive, belt and gear sim racing wheels differ, using official wording from Fanatec, Logitech and Thrustmaster, plus dated Amazon UK prices.",
+    faq=[
+        ("Does direct drive always cost more than a belt kit?", "Not on every dated snapshot. On [[checked]] the Fanatec CSL DD wheel base was £264.99, which is below the Thrustmaster T300 RS GT kit at £299.99, but the CSL DD listing is a base only: you still need a wheel and pedals. Complete direct drive bundles we checked were £359.00 to £504.95."),
+        ("Do makers quote torque the same way?", "No. Official pages may give peak newton-metres, a motor wattage, or only a product heading. Logitech lists 2.3 Nm on the G923 page and up to 8 Nm peak on the RS50 System page. Fanatec lists 5 Nm peak on the CSL DD, or 8 Nm with the optional Boost Kit 180. Thrustmaster's T300RS page quotes a 25 W brushless motor and does not state a newton-metre figure on that page. These figures are not interchangeable test results from us."),
+    ],
+    related=[
+        ("/racing/wheels-by-budget/", "Wheels by budget", "The same units grouped by dated Amazon UK prices."),
+        ("/racing/direct-drive-wheels/", "Wheels and bases listed", "Product cards for every checked wheel."),
+        ("/racing/sim-racing-wheels-ps5-xbox-pc/", "PC vs console", "Platform notes, including bases that cannot be upgraded for PlayStation."),
+    ],
+    body='''<p class="lede">Force feedback is the motor in the wheel base pushing back as you steer. How that motor is connected to the rim is the difference between a gear or belt kit and a direct drive base. The wording below is taken from official maker pages. We have not tested the wheels and we do not rank how they feel.</p>
+<h2>The three drive types, in the makers' words</h2>
+<div class="tbl"><table>
+<thead><tr><th>Type</th><th>Official description we are citing</th><th>Example on this site</th></tr></thead>
+<tbody>
+<tr><td>Direct drive</td><td>Fanatec (CSL DD official EU page): the steering wheel is mounted directly to the motor shaft, with no belt or gear drive in between. Logitech (RS50 System official page): direct drive with up to 8 Nm of peak torque, set against gear- or belt-driven motors</td><td>[[buy:fanatec-csl-dd|Fanatec CSL DD]], [[buy:moza-r5-bundle|MOZA R5]], [[buy:logitech-rs50|Logitech G RS50]], [[buy:fanatec-gt-dd-pro|Fanatec GT DD Pro]]</td></tr>
+<tr><td>Dual-belt</td><td>Thrustmaster official T300RS page, which also covers the T300RS GT in that series: a dual-belt system linked to a 25 W brushless motor, with Hall-effect (H.E.A.R.T) magnetic sensors listed at up to 16-bit resolution</td><td>[[buy:thrustmaster-t300-rs-gt|Thrustmaster T300 RS GT]]</td></tr>
+<tr><td>Not described as direct drive</td><td>Logitech official G923 page: a 2.3 Nm TRUEFORCE racing system. TRUEFORCE is described there as force feedback tied to in-game physics. The page does not call the G923 a direct drive base</td><td>[[buy:logitech-g923|Logitech G923]]</td></tr>
+</tbody>
+</table></div>
+<h2>What that means when you plan a rig</h2>
+<ul>
+<li>A direct drive base can deliver more peak torque than the 2.3 Nm on Logitech's G923 page (Fanatec's CSL DD is officially 5 Nm peak, or 8 Nm with an optional boost kit; the RS50 is officially up to 8 Nm peak). Check that your [[link:/racing/wheel-stands-vs-cockpits/|stand or cockpit]] maker lists the base as supported. Next Level Racing, for example, says the F-GT includes strengthening kits for direct drive wheels.</li>
+<li>A belt or non-direct-drive kit is often sold as a wheel and pedal set, which is simpler if you are starting out. It still needs a solid mount.</li>
+<li>Newton-metre figures from different makers are not a test we have run, and a 25 W motor rating is not the same kind of number as a peak-torque rating.</li>
+</ul>
+<p>Dated prices and what is in each box are on [[link:/racing/wheels-by-budget/|wheels by budget]]. Platform support is on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC vs console wheels]].</p>
+''' + SRC_WHEELS)
+
+COMPAT_PAGE = dict(
+    path="/racing/sim-racing-wheels-ps5-xbox-pc/",
+    direct_answer=("Which checked sim racing wheels work on PC, PS5 or Xbox?", "Use the listing title and the maker's current official page for the exact SKU. On [[checked]], the Logitech G923 and RS50 listings were titled PS5/PC, the Thrustmaster T300 RS GT listing was titled PS5, PS4 and PC, and the Fanatec GT DD Pro listing was titled PC, PS5 and PS4. The Fanatec CSL DD listing was titled PC; Fanatec's official EU page says that base works on PC, can work on Xbox with a licensed Fanatec wheel, and is not compatible with PlayStation. MOZA's official FAQ says most of its bases are for Windows PCs and that it does not support PS4 or PS5."),
+    title="Sim racing wheels for PS5, Xbox and PC (UK)",
+    short="Wheel platforms",
+    crumbs=RACE,
+    type="article",
+    description="PC, PlayStation and Xbox notes for the sim racing wheels on this site, taken from official maker pages and Amazon UK listing titles checked 24 Nov 2026.",
+    faq=[
+        ("Can a PC direct drive base be upgraded for PlayStation later?", "Not in the case of the Fanatec CSL DD. Fanatec's official EU page says the CSL DD QR2 is not compatible with any PlayStation console and cannot be upgraded to achieve compatibility. If you need official PlayStation support, choose a model whose official page or licensed listing says so, such as the Fanatec Gran Turismo DD Pro listing we checked."),
+        ("Does every Logitech wheel work on both PlayStation and Xbox?", "No. Logitech sells platform-specific versions. The Amazon UK G923 and RS50 listings we checked are titled PS5/PC. Do not assume an Xbox-titled version is the same SKU."),
+        ("Will a MOZA R5 work on a PS5?", "MOZA's official wheel-base FAQ says its products do not currently support PS4 or PS5, and that most bases are officially supported only on Windows PCs. The FAQ also describes a separate Xbox-licensed R3 bundle and ESX wheel, which are not the R5 bundle listed on this site."),
+    ],
+    related=[
+        ("/racing/wheels-by-budget/", "Wheels by budget", "Dated prices for the same units."),
+        ("/racing/direct-drive-wheels/", "Wheel product cards", "The listings these platform notes refer to."),
+        ("/compare/sim-racing-brands/", "Sim racing brands", "A shorter platform table by brand."),
+    ],
+    body='''<p class="lede">Console support is usually built into a specific, licensed SKU. It is not something you can assume from the brand name alone. The table combines official maker pages with the Amazon UK listing titles we recorded on [[checked]]. If they differ, follow the official page for the exact model, and check the listing you are about to buy.</p>
+<div class="tbl"><table>
+<thead><tr><th>Product (checked listing)</th><th>Amazon UK title (checked)</th><th>Official maker notes we are citing</th></tr></thead>
+<tbody>
+<tr><td>[[buy:logitech-g923|Logitech G923]]</td><td>PS5/PC</td><td>Official G923 product page is the TRUEFORCE wheel range; Logitech also sells other platform versions. Use the title of the SKU you buy</td></tr>
+<tr><td>[[buy:thrustmaster-t300-rs-gt|Thrustmaster T300 RS GT]]</td><td>PS5, PS4 and PC</td><td>Official T300RS page lists PC, PS3 and PS4 in its platform picker, and publishes a PS5 game list with a note that, at the time of that publication, PS5 compatibility of the full range had not been tested or endorsed by Sony Interactive Entertainment. Check Thrustmaster's current compatibility information for the games you play</td></tr>
+<tr><td>[[buy:fanatec-csl-dd|Fanatec CSL DD]]</td><td>PC</td><td>Official EU CSL DD QR2 page: compatible with PC when used with a Fanatec steering wheel; compatible with Xbox One and Xbox Series X|S when used with a Fanatec Xbox-licensed steering wheel (we have not listed one); not compatible with any PlayStation console and cannot be upgraded for PlayStation</td></tr>
+<tr><td>[[buy:moza-r5-bundle|MOZA R5 bundle]]</td><td>Platform not clear on the title we recorded</td><td>Official wheel-base FAQ: most MOZA bases and wheels are officially supported only on Windows PCs and cannot be used directly on PS4, PS5, or Xbox. PlayStation is not supported. A separate Xbox-licensed R3 bundle and ESX wheel are described; those are not the R5 bundle listed here</td></tr>
+<tr><td>[[buy:logitech-rs50|Logitech G RS50]]</td><td>PS5/PC</td><td>Official RS50 System page describes a direct drive system and discusses multi-platform use. The Amazon UK kit we checked is titled PS5/PC; confirm the SKU if you need Xbox support</td></tr>
+<tr><td>[[buy:fanatec-gt-dd-pro|Fanatec Gran Turismo DD Pro]]</td><td>PC, PS5, PS4; "Officially Licensed PlayStation"</td><td>We are citing the checked listing title for platforms. Check Fanatec's current official bundle page for the exact SKU before you buy</td></tr>
+</tbody>
+</table></div>
+<p>A wheel that works on a console still has to be supported by the individual game. Makers publish separate game lists, which change. Pedals, shifters and a cockpit do not usually add console support that the base lacks.</p>
+''' + SRC_WHEELS)
+
+SCREENS_PAGE = dict(
+    path="/racing/monitors-triple-screens-vr/",
+    direct_answer=("Should a sim racing rig use one monitor, three screens or VR?", "A single TV or monitor is the usual starting point and needs only a stand or a desk. A triple-screen stand holds three displays for a wider view; the Next Level Racing Elite freestanding stand we checked is listed, and on Next Level Racing's official support page, for three screens from 21 to 43 inches with VESA patterns from 75 x 75 mm up to 200 x 200 mm. VR is a headset instead of, or as well as, a monitor. We have not listed headsets or checked headset prices, so check the game and headset makers' current support lists."),
+    title="Sim racing monitors, triple screens and VR (UK)",
+    short="Monitors, triples and VR",
+    crumbs=RACE,
+    type="article",
+    description="Single monitors, official Next Level Racing triple-stand sizes, and VR as a display option for a UK sim racing rig, with no invented headset products.",
+    faq=[
+        ("What size screens does the Next Level Racing Elite triple stand take?", "Next Level Racing's official support page for the Elite Freestanding Triple Monitor Stand (NLR-E036) states three monitors from 21 to 43 inches, with VESA mounts covering 75 x 75, 100 x 100, 150 x 150, 200 x 100, 100 x 200 and 200 x 200 mm. The Amazon UK listing we checked on [[checked]] was £349.99."),
+        ("Do you list VR headsets?", "No. This site has not recorded headset models or prices. If you want to race in VR, check the current support lists from the game and from the headset maker, and still plan a wheel mount as you would for a monitor."),
+        ("Does a triple stand include the screens?", "No. The Next Level Racing Elite stand we listed is a stand only. You still buy compatible monitors separately. We have not listed monitors on this site."),
+    ],
+    related=[
+        ("/racing/cockpits-and-rigs/", "Cockpits and stands", "Frames, seats and the two checked monitor stands."),
+        ("/racing/room-and-setup-guide/", "Room and set-up guide", "Floor space for the cockpit before you add screens."),
+        ("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Whether your mount can also take a monitor stand."),
+    ],
+    body='''<p class="lede">The wheel and pedals still need a picture in front of them. That can be one screen, three screens on a dedicated stand, or a VR headset. We list two Next Level Racing stands on Amazon UK. We have not listed monitors or VR headsets, and we have not tested field of view or performance.</p>
+<h2>One TV or monitor</h2>
+<p>A single screen on a desk, a wall, or a cockpit-mounted stand is the simplest layout. The [[buy:nlr-f-gt-monitor-stand|Next Level Racing F-GT monitor stand]] is listed as compatible with the Next Level Racing F-GT cockpit (Amazon UK price [[price:nlr-f-gt-monitor-stand]] on [[checked]]). We have not recorded a maximum screen size for that stand on an official page, so check Next Level Racing's current support notes for the screen you want to fit.</p>
+<h2>Triple screens</h2>
+<p>A triple stand holds three monitors side by side. The [[buy:nlr-elite-triple-stand|Next Level Racing Elite triple monitor stand]] (Amazon UK [[price:nlr-elite-triple-stand]] on [[checked]], model NLR-E036) is described on Next Level Racing's official support page as a freestanding stand for three monitors from 21 to 43 inches. Official VESA patterns listed there are 75 x 75, 100 x 100, 150 x 150, 200 x 100, 100 x 200 and 200 x 200 mm. The stand does not include the screens. Confirm desk or floor space, and that your PC can run the resolution you want; we do not publish suggested graphics-card specifications.</p>
+[[p:nlr-f-gt-monitor-stand]][[p:nlr-elite-triple-stand]]
+<h2>VR</h2>
+<p>Some racing games can display the cockpit in a VR headset instead of on a monitor. We have not listed headsets, compared models, or checked prices, so this is only a planning note:</p>
+<ul>
+<li>Support varies by game and by headset. Use the official lists from those makers.</li>
+<li>A headset does not replace a wheel, pedals or a solid mount.</li>
+<li>You may still want a monitor for menus, pit apps or non-VR games.</li>
+</ul>
+<p>Platform notes for the wheels themselves are on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC vs console wheels]].</p>
+''' + SRC_SCREENS)
+
+RACE_GLOSS_PAGE = dict(
+    path="/racing/sim-racing-glossary/",
+    direct_answer=("What do sim racing terms such as direct drive, load cell and newton-metres mean?", "Direct drive means the wheel rim is mounted on the motor shaft, with no belt or gear in between (Fanatec and Logitech official wording). A load cell brake measures force, not only pedal travel; Fanatec lists up to 90 kg measured foot force on the CSL Elite Pedals V2 plate. Newton-metres (Nm) are the torque figures makers quote for a wheel base, often as a peak value. These are definitions from official pages and listings, not results from our tests."),
+    title="Sim racing glossary (UK)",
+    short="Racing glossary",
+    crumbs=RACE,
+    type="article",
+    description="Plain-English sim racing terms: direct drive, belt drive, force feedback, load cell, Hall sensors, newton-metres, VESA and quick release, from official maker pages.",
+    faq=[
+        ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. Fanatec's Amazon listing for the CSL Elite Pedals V2, which we recorded on [[checked]], describes a load cell brake with up to 90 kg measured foot force on the pedal plate."),
+        ("What does VESA mean on a monitor stand?", "VESA is the hole pattern on the back of a monitor, measured in millimetres. Next Level Racing's official Elite triple-stand page lists patterns from 75 x 75 mm to 200 x 200 mm. The stand and the monitor must share a listed pattern."),
+    ],
+    related=[
+        ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording in one place."),
+        ("/racing/pedals/", "Pedals guide", "Load-cell and bundled pedal sets."),
+        ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Where VESA patterns are used."),
+    ],
+    body='''<p class="lede">Sim racing listings use a short set of technical words. The definitions below follow official maker pages and the Amazon UK listings we recorded on [[checked]]. They are not test results, and they are not a buying rank.</p>
+<div class="tbl"><table>
+<thead><tr><th>Term</th><th>What it means on this site</th></tr></thead>
+<tbody>
+<tr><td>Wheel base</td><td>The motor unit the wheel rim attaches to. Some products are a base only (for example the Fanatec CSL DD listing); others are sold as a base, rim and pedals together.</td></tr>
+<tr><td>Force feedback (FFB)</td><td>The motor in the base pushing and pulling the rim to represent the car and the road. How that motor is connected to the rim is the drive type.</td></tr>
+<tr><td>Direct drive</td><td>The rim mounts on the motor shaft, with no belt or gear in between. Cited from Fanatec's official CSL DD page and Logitech's official RS50 System page.</td></tr>
+<tr><td>Belt drive (dual-belt)</td><td>A belt, or two belts, sits between the motor and the rim. Thrustmaster's official T300RS series page describes a dual-belt system linked to a 25 W brushless motor.</td></tr>
+<tr><td>Gear drive</td><td>Gears sit between the motor and the rim. Logitech's official RS50 page contrasts direct drive with gear- or belt-driven motors. The official G923 page does not use the phrase "gear drive"; it describes a 2.3 Nm TRUEFORCE system.</td></tr>
+<tr><td>Newton-metre (Nm)</td><td>A unit of torque. Official examples on this site: Logitech G923 2.3 Nm; Fanatec CSL DD 5 Nm peak, or 8 Nm with the optional Boost Kit 180; Logitech RS50 up to 8 Nm peak. These are maker figures, not our measurements, and they are not always quoted on the same basis.</td></tr>
+<tr><td>TRUEFORCE</td><td>Logitech's name for force feedback that uses in-game physics data. It appears on official G923 and RS50 pages. It is not the same thing as direct drive: the G923 page lists TRUEFORCE at 2.3 Nm; the RS50 page lists TRUEFORCE on a direct drive base.</td></tr>
+<tr><td>Hall sensor / H.E.A.R.T</td><td>A contactless magnetic position sensor. Thrustmaster's official T300RS page describes its patented H.E.A.R.T (HallEffect AccuRate Technology) system at up to 16-bit resolution. Fanatec also lists a contactless Hall position sensor on the official CSL DD page. Fanatec's CSL Elite Pedals V2 listing describes Hall sensors on the clutch and throttle.</td></tr>
+<tr><td>Load cell</td><td>A sensor that measures force. On a brake pedal, that means how hard you press. The Fanatec CSL Elite Pedals V2 listing describes up to 90 kg measured foot force on the pedal plate (sensor rated above 200 kg on that listing).</td></tr>
+<tr><td>Quick release (QR)</td><td>A coupling that lets you remove or swap the wheel rim. Fanatec's official CSL DD page describes its QR2 system. Other brands use their own standards; they are not automatically interchangeable.</td></tr>
+<tr><td>Boost kit</td><td>On Fanatec's official CSL DD page, the optional Boost Kit 180 is a higher-capacity power supply that unlocks 8 Nm peak torque, up from 5 Nm.</td></tr>
+<tr><td>VESA</td><td>The mounting-hole pattern on the back of a monitor, in millimetres. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]] for the patterns Next Level Racing lists on the Elite triple stand.</td></tr>
+<tr><td>Triple screen</td><td>Three monitors side by side on a stand, used to widen the view. The stand we list does not include the monitors.</td></tr>
+<tr><td>VR</td><td>A headset display used by some racing games. We have not listed headsets on this site.</td></tr>
+</tbody>
+</table></div>
+''' + SRC_WHEELS + SRC_SCREENS)
+
+MORE_RACING_PAGES = [
+    WHEELS_BUDGET_PAGE,
+    DD_VS_BELT_PAGE,
+    COMPAT_PAGE,
+    SCREENS_PAGE,
+    RACE_GLOSS_PAGE,
+]

@@ -538,48 +538,8 @@ GUIDE_PAGES = [
     LM1_VS_R10_PAGE,
 ]
 
-PLATFORM_PAGE = dict(
-    path="/racing/sim-racing-wheels-ps5-xbox-pc/",
-    direct_answer=("Which sim racing wheels on Amazon UK are listed for PS5 or PC?", "From the listing titles checked on [[checked]]: Logitech G923 (PS5/PC), Thrustmaster T300 RS GT (PS5, PS4, PC), Logitech RS50 (PS5/PC), Fanatec Gran Turismo DD Pro (PC, PS5, PS4) and Fanatec CSL DD QR2 base (PC). The MOZA R5 title names no platform. None of the titles names Xbox, so check the current listing and maker page before buying."),
-    title="Sim racing wheels for PS5, Xbox and PC: UK listing check",
-    short="Wheel platforms",
-    crumbs=RACE,
-    type="article",
-    description="Which sim racing wheels on Amazon UK name PS5, PS4 or PC in the listing title, checked 24 Nov 2026, and what to verify for Xbox.",
-    faq=[
-        ("Do any of the listed wheels name Xbox?", "No listing title we checked names Xbox. That does not prove a wheel is unsupported, so confirm on the maker's compatibility page."),
-        ("Is a PC-only wheel base usable on PS5?", "The Fanatec CSL DD QR2 listing title says PC only. The listing title is the only support information we cite here."),
-    ],
-    related=[
-        ("/racing/direct-drive-wheels/", "Wheels and pedals", "Full list with prices."),
-        ("/racing/pedals/", "Pedals", "Standalone and bundled sets."),
-        ("/racing/budget-sim-racing-rigs/", "Budget rigs", "Dated example baskets."),
-        ("/compare/sim-racing-brands/", "Brands compared", "Platform and price-band table."),
-    ],
-    body='''<p class="lede">Platform support is the first filter for a wheel. The table below only repeats what each Amazon UK listing title says on [[checked]]. We have not tested any of these wheels.</p>
-<div class="tbl"><table>
-<thead><tr><th>Wheel</th><th>Platforms in the listing title</th><th>Price checked</th></tr></thead>
-<tbody>
-<tr><td>[[buy:logitech-g923|Logitech G923]]</td><td>PS5 / PC</td><td>[[price:logitech-g923]]</td></tr>
-<tr><td>[[buy:thrustmaster-t300-rs-gt|Thrustmaster T300 RS GT]]</td><td>PS5, PS4 and PC</td><td>[[price:thrustmaster-t300-rs-gt]]</td></tr>
-<tr><td>[[buy:logitech-rs50|Logitech G RS50]]</td><td>PS5 / PC</td><td>[[price:logitech-rs50]]</td></tr>
-<tr><td>[[buy:fanatec-gt-dd-pro|Fanatec Gran Turismo DD Pro]]</td><td>PC, PS5, PS4</td><td>[[price:fanatec-gt-dd-pro]]</td></tr>
-<tr><td>[[buy:fanatec-csl-dd|Fanatec CSL DD QR2 base]]</td><td>PC</td><td>[[price:fanatec-csl-dd]]</td></tr>
-<tr><td>[[buy:moza-r5-bundle|MOZA R5 bundle]]</td><td>None named in the title</td><td>[[price:moza-r5-bundle]]</td></tr>
-</tbody>
-</table></div>
-<h2>Before you buy</h2>
-<ul>
-<li>Xbox is not named in any title above. Check the maker's own compatibility list.</li>
-<li>Check that the pedals are included. See [[link:/racing/pedals/|the pedals page]].</li>
-<li>Measure the space for your mount: [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]] and the [[link:/racing/room-and-setup-guide/|room guide]].</li>
-</ul>
-<p>Prices change often; the listing is the source of truth.</p>
-<p>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</p>''')
-
 RACING_GUIDE_PAGES = [
     PEDALS_PAGE,
     BUDGET_RACE_PAGE,
     STANDS_PAGE,
-    PLATFORM_PAGE,
 ]

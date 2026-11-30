@@ -25,6 +25,7 @@ _spec_m = importlib.util.spec_from_file_location("pages_more", os.path.join(_dir
 _mod_m = importlib.util.module_from_spec(_spec_m)
 _spec_m.loader.exec_module(_mod_m)
 MORE_GOLF_PAGES = _mod_m.MORE_GOLF_PAGES
+MORE_RACING_PAGES = _mod_m.MORE_RACING_PAGES
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -668,6 +669,7 @@ dict(
     related=[
         ("/compare/", "Compare all brands", "Includes Logitech, Thrustmaster, Fanatec, MOZA, Playseat, NLR and GT Omega."),
         ("/golf/", "Home golf bays", "Explore launch monitors, nets and simulator bays."),
+        ("/racing/wheels-by-budget/", "Wheels by budget", "Dated Amazon UK price bands for kits and direct drive bases."),
     ],
     body='''<p class="lede">A sim racing set-up needs a wheel and pedals, something solid to mount them on, and a screen in front of you. This section covers each part and how much room it takes.</p>
 <h2>Explore sim racing</h2>
@@ -678,7 +680,11 @@ dict(
 <a class="card tile" href="[[BP]]/racing/pedals/"><div><h3>Pedals</h3><p>Standalone Fanatec and Logitech sets, plus bundles that already include pedals.</p></div><span class="tile-cta">See pedals &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/wheel-stands-vs-cockpits/"><div><h3>Wheel stands vs cockpits</h3><p>Footprints for a stand, a folding seat and a fixed or profile cockpit.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/budget-sim-racing-rigs/"><div><h3>Budget sim racing rigs</h3><p>Example UK hardware baskets from a wheel stand to a profile frame, using dated prices.</p></div><span class="tile-cta">See price-band baskets &rarr;</span></a>
-<a class="card tile" href="[[BP]]/racing/sim-racing-wheels-ps5-xbox-pc/"><div><h3>Wheels by platform</h3><p>Which listed wheels name PS5, PS4 or PC in the title.</p></div><span class="tile-cta">Check platforms &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-wheels-ps5-xbox-pc/"><div><h3>Wheels by platform</h3><p>Official maker notes and checked listing titles for PS5, Xbox and PC.</p></div><span class="tile-cta">Check platforms &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/wheels-by-budget/"><div><h3>Wheels by budget</h3><p>Kits and direct drive bases grouped by Amazon UK prices checked on a stated date.</p></div><span class="tile-cta">See price bands &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/direct-drive-vs-belt/"><div><h3>Direct drive vs belt</h3><p>Official wording from Fanatec, Logitech and Thrustmaster on how the motor drives the rim.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/monitors-triple-screens-vr/"><div><h3>Monitors, triples and VR</h3><p>Official Next Level Racing triple-stand sizes, plus VR as a display option we have not listed.</p></div><span class="tile-cta">Read display options &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-glossary/"><div><h3>Sim racing glossary</h3><p>Direct drive, load cell, newton-metres, VESA and other listing terms defined.</p></div><span class="tile-cta">Read glossary &rarr;</span></a>
 </div>
 <h2>The parts of a sim racing set-up</h2>
 <ol>
@@ -837,6 +843,7 @@ dict(
 <p>For floor space, see the [[link:/racing/room-and-setup-guide/|room and set-up guide]]. To choose a format, see [[link:/racing/wheel-stands-vs-cockpits/|wheel stands vs cockpits]] and the [[link:/racing/budget-sim-racing-rigs/|budget rig baskets]].</p>'''),
 
 *RACING_GUIDE_PAGES,
+*MORE_RACING_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
