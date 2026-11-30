@@ -175,7 +175,7 @@ COMPARE_PAGE = dict(
 <tr><td><strong>Garmin Approach R10</strong></td><td>No (LED indicator)</td><td>No (Garmin Golf app)</td><td>Works with standard balls; Titleist RCT option</td><td>Under £500</td></tr>
 <tr><td><strong>Rapsodo MLM2PRO</strong></td><td>No (app device)</td><td>No (mobile/tablet)</td><td>Rapsodo RPT balls for spin metrics</td><td>Under £500</td></tr>
 <tr><td><strong>Square Golf indoor / Omni</strong></td><td>Check listing</td><td>No / Windows &amp; mobile</td><td>Marked balls / club stickers per model</td><td>£500 – £2,000</td></tr>
-<tr><td><strong>SkyTrak ST MAX</strong></td><td>No</td><td>PC / iPad / Mac</td><td>Standard golf balls</td><td>£500 – £2,000</td></tr>
+<tr><td><strong>SkyTrak ST MAX</strong></td><td>No</td><td>PC / iPad / Mac</td><td>Official ST MAX guide: clean white ball; logo or marking facing the lens for spin</td><td>£500 – £2,000</td></tr>
 <tr><td><strong>FlightScope Mevo+</strong></td><td>No</td><td>No (mobile/iPad or PC)</td><td>Metallic dot stickers or Titleist RCT balls for indoor spin</td><td>£500 – £2,000</td></tr>
 <tr><td><strong>Uneekor EYE MINI LITE</strong></td><td>No (LED status)</td><td>Yes (Windows PC + Ethernet)</td><td>Standard balls (club stickers for club data)</td><td>£500 – £2,000</td></tr>
 <tr><td><strong>Uneekor EYE MINI</strong></td><td>Yes (on-unit)</td><td>Optional (iOS VIEW Air or PC)</td><td>Standard balls (club stickers for club data)</td><td>£2,000+</td></tr>

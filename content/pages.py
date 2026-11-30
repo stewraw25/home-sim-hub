@@ -63,6 +63,11 @@ _mod_r7b = importlib.util.module_from_spec(_spec_r7b)
 _spec_r7b.loader.exec_module(_mod_r7b)
 ROUND7_MORE_PAGES = _mod_r7b.ROUND7_MORE_PAGES
 
+_spec_r8 = importlib.util.spec_from_file_location("pages_round8", os.path.join(_dir, "pages_round8.py"))
+_mod_r8 = importlib.util.module_from_spec(_spec_r8)
+_spec_r8.loader.exec_module(_mod_r8)
+ROUND8_PAGES = _mod_r8.ROUND8_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -288,6 +293,11 @@ dict(
 <a class="card tile" href="[[BP]]/golf/golf-simulator-in-a-uk-flat/"><div><h3>Golf simulator in a UK flat</h3><p>The same official space figures, plus lease, neighbours and safety notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/damp-garage-golf-simulator/"><div><h3>Damp UK garages</h3><p>Official keep-dry and screen-care notes, with no invented humidity figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/used-golf-launch-monitors/"><div><h3>Used launch monitors</h3><p>A checklist for model, accounts, firmware and accessories. No used prices.</p></div><span class="tile-cta">Read checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/garmin-approach-r10/"><div><h3>Garmin Approach R10</h3><p>Official behind-the-tee placement and the Amazon UK price checked 24 Nov 2026.</p></div><span class="tile-cta">Open the R10 hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/garmin-approach-r50/"><div><h3>Garmin Approach R50</h3><p>Official side-of-tee placement, built-in screen, and the dated Amazon UK price.</p></div><span class="tile-cta">Open the R50 hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/skytrak-st-max/"><div><h3>SkyTrak ST MAX</h3><p>Official space figures and the dated Amazon UK price. This is ST MAX, not SkyTrak+.</p></div><span class="tile-cta">Open the ST MAX hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/rapsodo-mlm2pro/"><div><h3>Rapsodo MLM2PRO</h3><p>Official set-up and RPT spin notes, with the dated Amazon UK price.</p></div><span class="tile-cta">Open the MLM2PRO hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/skytrak-st-max-vs-rapsodo-mlm2pro/"><div><h3>ST MAX vs MLM2PRO</h3><p>Camera versus behind-the-ball, official specs and dated prices side by side.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-for-beginners/"><div><h3>Golf simulator for beginners</h3><p>Measure first, then start with a monitor, mat and net. Add a projected bay later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-gifts/"><div><h3>Christmas gift ideas</h3><p>Checked nets, mats and launch monitors, with dated Amazon UK prices for Christmas 2026.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
@@ -887,6 +897,11 @@ dict(
 <a class="card tile" href="[[BP]]/racing/desk-setup-vs-cockpit/"><div><h3>Desk setup vs cockpit</h3><p>Official footprints and a Logitech note on floor-mounted load-cell pedals.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/folding-sim-racing-rigs/"><div><h3>Folding sim racing rigs</h3><p>Official Playseat Challenge size, plus the listed GTLite Pro, with no invented packed figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/load-cell-vs-potentiometer-pedals/"><div><h3>Load-cell pedals explained</h3><p>Official Fanatec and Logitech force figures for the two standalone sets we list.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/fanatec/"><div><h3>Fanatec</h3><p>CSL DD, GT DD Pro and CSL Elite Pedals V2, official figures and dated prices.</p></div><span class="tile-cta">Open the Fanatec hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/moza-r5/"><div><h3>MOZA R5</h3><p>Official 5.5 Nm and the dated Amazon UK bundle price.</p></div><span class="tile-cta">Open the R5 hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/logitech-g/"><div><h3>Logitech G</h3><p>G923, RS50 and G PRO, official torque notes and dated Amazon UK prices.</p></div><span class="tile-cta">Open the Logitech hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/thrustmaster-t300-rs-gt/"><div><h3>Thrustmaster T300 RS GT</h3><p>Official belt-drive note and the dated Amazon UK price.</p></div><span class="tile-cta">Open the T300 hub &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/moza-r5-vs-logitech-g923/"><div><h3>MOZA R5 vs Logitech G923</h3><p>Direct drive bundle versus a geared kit, official specs and dated prices.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-budget-tiers/"><div><h3>Budget tiers</h3><p>Dated rig-and-wheel baskets, plus later monitor and VR add-ons.</p></div><span class="tile-cta">See tiers &rarr;</span></a>
 
 </div>
@@ -1064,6 +1079,7 @@ dict(
 *ROUND6_PAGES,
 *ROUND7_PAGES,
 *ROUND7_MORE_PAGES,
+*ROUND8_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

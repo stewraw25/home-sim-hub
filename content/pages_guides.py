@@ -341,6 +341,7 @@ MATS_PAGE = dict(
         ("/golf/nets-and-mats/", "Nets and mats hub", "Practice nets and cages as well as mats."),
         ("/golf/golf-simulator-ceiling-height/", "Ceiling height guide", "Why you measure from the top of the mat."),
         ("/compare/nets-and-mats-brands/", "Net and mat brands compared", "Side-by-side sizes and checked prices."),
+        ("/golf/golf-mats-compared/", "Hitting mats compared", "The same three mats in one dated table."),
     ],
     body='''<p class="lede">A hitting mat protects the floor or lawn and gives a level surface for a launch monitor. The listings we checked on [[checked]] split into a small strike strip and larger mats you can stand on.</p>
 <h2>Checked mats compared</h2>
