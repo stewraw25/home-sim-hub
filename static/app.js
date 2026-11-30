@@ -21,6 +21,7 @@ document.addEventListener("click", function (e) {
       h.value = vals[0];
       w.value = vals[1];
       d.value = vals[2];
+      syncRoomFieldsFromMetres();
       updateRoomFit();
     }
   }
@@ -34,12 +35,80 @@ function roomChoice(name, fallback) {
   return el ? el.value : fallback;
 }
 
+var M_TO_FT = 3.28084;
+
+function roomUnits() {
+  return roomChoice("rm-units", "m");
+}
+
+function metresFromFtIn(ftId, inId) {
+  var ft = roomVal(ftId);
+  var inch = roomVal(inId);
+  return (ft + inch / 12) / M_TO_FT;
+}
+
+function splitFtIn(metres) {
+  var totalFt = metres * M_TO_FT;
+  var ft = Math.floor(totalFt + 1e-9);
+  var inch = Math.round((totalFt - ft) * 12);
+  if (inch === 12) {
+    ft += 1;
+    inch = 0;
+  }
+  return { ft: ft, inch: inch };
+}
+
+function fmtMeasure(metres, makerUnit) {
+  var m = Math.round(metres * 100) / 100;
+  var parts = splitFtIn(metres);
+  var imperial = parts.ft + " ft" + (parts.inch ? " " + parts.inch + " in" : "");
+  if (makerUnit === "ft") return imperial + " (" + m + " m)";
+  return m + " m (" + imperial + ")";
+}
+
+function fmtEntered(metres) {
+  return fmtMeasure(metres, roomUnits() === "ft" ? "ft" : "m");
+}
+
+function roomDimMetres(dim) {
+  if (roomUnits() === "ft") return metresFromFtIn("rm-" + dim + "-ft", "rm-" + dim + "-in");
+  return roomVal("rm-" + dim);
+}
+
+function syncRoomFieldsFromMetres() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("rm-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(roomVal("rm-" + dim));
+    var ftEl = document.getElementById("rm-" + dim + "-ft");
+    var inEl = document.getElementById("rm-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+
+function syncRoomFieldsFromImperial() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("rm-" + dim);
+    if (!el) return;
+    var m = metresFromFtIn("rm-" + dim + "-ft", "rm-" + dim + "-in");
+    el.value = (Math.round(m * 100) / 100).toFixed(2);
+  });
+}
+
+function applyRoomUnitPanels() {
+  var unit = roomUnits();
+  document.querySelectorAll("[data-unit-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-unit-panel") !== unit;
+  });
+}
+
 function updateRoomFit() {
   var box = document.getElementById("room-fit-results");
   if (!box) return;
-  var h = roomVal("rm-h");
-  var w = roomVal("rm-w");
-  var d = roomVal("rm-d");
+  var h = roomDimMetres("h");
+  var w = roomDimMetres("w");
+  var d = roomDimMetres("d");
   var swing = roomChoice("rm-swing", "driver");
   var mon = roomChoice("rm-monitor", "either");
   var hands = roomChoice("rm-hands", "one");
@@ -124,33 +193,59 @@ function updateRoomFit() {
   }
 
   var cards = [
-    '<div class="fit-card ' + ceilCls + '"><strong>Ceiling (' + h.toFixed(2) + " m)</strong>" + ceilNote + "</div>",
-    '<div class="fit-card ' + widthCls + '"><strong>Width (' + w.toFixed(2) + " m)</strong>" + widthNote + "</div>",
+    '<div class="fit-card ' + ceilCls + '"><strong>Ceiling (' + fmtEntered(h) + ")</strong>" + ceilNote + "</div>",
+    '<div class="fit-card ' + widthCls + '"><strong>Width (' + fmtEntered(w) + ")</strong>" + widthNote + "</div>",
   ];
   if (mon === "radar" || mon === "either") {
-    cards.push('<div class="fit-card ' + radarCls + '"><strong>Behind-the-ball radar (depth ' + d.toFixed(2) + " m)</strong>" + radarNote + "</div>");
+    cards.push('<div class="fit-card ' + radarCls + '"><strong>Behind-the-ball radar (depth ' + fmtEntered(d) + ")</strong>" + radarNote + "</div>");
   }
   if (mon === "camera" || mon === "either") {
-    cards.push('<div class="fit-card ' + camCls + '"><strong>Beside-the-ball camera (depth ' + d.toFixed(2) + " m)</strong>" + camNote + "</div>");
+    cards.push('<div class="fit-card ' + camCls + '"><strong>Beside-the-ball camera (depth ' + fmtEntered(d) + ")</strong>" + camNote + "</div>");
   }
   if (mon === "camera" || mon === "either") {
     cards.push('<div class="fit-card ' + bayCls + '"><strong>Full projected enclosure</strong>' + bayNote + "</div>");
   }
-  box.innerHTML = cards.join("");
+  var note = '<p class="room-measure-note">Conversions use 1 m = 3.28084 ft and are ours, not the maker\'s. Official figures in the notes use the maker\'s original unit first.</p>';
+  box.innerHTML = note + cards.join("");
 }
 
 document.addEventListener("input", function (e) {
   if (!e.target) return;
-  if (e.target.id === "rm-h" || e.target.id === "rm-w" || e.target.id === "rm-d") updateRoomFit();
+  var id = e.target.id || "";
+  if (id === "rm-h" || id === "rm-w" || id === "rm-d") {
+    syncRoomFieldsFromMetres();
+    updateRoomFit();
+  }
+  if (/-ft$|-in$/.test(id) && id.indexOf("rm-") === 0) {
+    syncRoomFieldsFromImperial();
+    updateRoomFit();
+  }
   if (e.target.name === "rm-swing" || e.target.name === "rm-monitor" || e.target.name === "rm-hands") updateRoomFit();
   if (e.target.closest && e.target.closest("#budget-calculator")) updateBudget();
 });
 document.addEventListener("change", function (e) {
   if (!e.target) return;
+  if (e.target.name === "rm-units") {
+    if (e.target.value === "ft") syncRoomFieldsFromMetres();
+    else syncRoomFieldsFromImperial();
+    applyRoomUnitPanels();
+    updateRoomFit();
+  }
   if (e.target.name === "rm-swing" || e.target.name === "rm-monitor" || e.target.name === "rm-hands") updateRoomFit();
   if (e.target.closest && e.target.closest("#budget-calculator")) updateBudget();
 });
-if (document.getElementById("room-fit-results")) updateRoomFit();
+if (document.getElementById("room-fit-results")) {
+  syncRoomFieldsFromMetres();
+  applyRoomUnitPanels();
+  updateRoomFit();
+}
+
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "print-checklist") {
+    e.preventDefault();
+    window.print();
+  }
+});
 
 function money(n) {
   return "£" + n.toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 });

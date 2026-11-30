@@ -9,6 +9,7 @@ _minify_site = "/tmp/py-minify/lib/python3.13/site-packages"
 if os.path.isdir(_minify_site) and _minify_site not in sys.path:
     sys.path.insert(0, _minify_site)
 from xml.sax.saxutils import escape as xesc
+from css_inline import attach_css
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
@@ -25,6 +26,11 @@ PAGES = pages_mod.PAGES
 BASE_URL = CFG["base_url"].rstrip("/")
 BASE_PATH = urlparse(BASE_URL).path.rstrip("/")
 TAG = CFG["amazon_tag"]
+STORE = CFG.get("amazon_store") or "www.amazon.co.uk"
+STORE_LABEL = CFG.get("store_label") or "Amazon UK"
+CURRENCY = CFG.get("currency") or "GBP"
+CUR_SYM = CFG.get("currency_symbol") or "£"
+LOCALE = CFG.get("locale") or "en-GB"
 NAME = CFG["site_name"]
 PARTS = CFG.get("brand_wordmark") or [NAME, ""]
 P1 = PARTS[0]
@@ -45,7 +51,7 @@ def full(path):
     return BASE_URL + path
 
 def amz(asin):
-    return f"https://www.amazon.co.uk/dp/{asin}?tag={TAG}"
+    return f"https://{STORE}/dp/{asin}?tag={TAG}"
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -57,7 +63,7 @@ def checked_on(p):
     return p.get("checked") or CFG["price_checked"]
 
 def price_text(p):
-    return f"£{p['price']} when we checked on {checked_on(p)}. Prices change often, so check Amazon for the current price."
+    return f"{CUR_SYM}{p['price']} when we checked on {checked_on(p)}. Prices change often, so check Amazon for the current price."
 
 def og_path(path):
     if path.startswith("/golf/"):
@@ -76,8 +82,8 @@ def product_card(slug):
     notes = "".join(f'<p class="note">{esc(n)}</p>' for n in p["notes"])
     return (
         f'<div class="product" id="{slug}">'
-        f'<div class="product-head"><h3>{esc(p["name"])}</h3><span class="price-pill">£{esc(p["price"])}</span></div>'
-        f'<p class="small">Amazon UK listing: {esc(p["title"][:140])} (ASIN {p["asin"]})</p>'
+        f'<div class="product-head"><h3>{esc(p["name"])}</h3><span class="price-pill">{CUR_SYM}{esc(p["price"])}</span></div>'
+        f'<p class="small">{esc(STORE_LABEL)} listing: {esc(p["title"][:140])} (ASIN {p["asin"]})</p>'
         f'<p class="price">{price_text(p)}</p>'
         + (f'<p class="small">What the Amazon listing says:</p><ul>{lis}</ul>' if lis else "")
         + (f'<p class="facts">Listing details: {facts}</p>' if facts else "")
@@ -299,7 +305,7 @@ def compare_rows(kind):
                 f'data-checked="{esc(checked)}" data-placement="{esc(item["placement_key"])}" '
                 f'data-setting="{esc(setting_key)}">'
                 f'<td><a href="{href}" rel="sponsored nofollow noopener" target="_blank">{esc(name)}</a></td>'
-                f"<td>£{esc(p['price'])}</td>"
+                f"<td>{CUR_SYM}{esc(p['price'])}</td>"
                 f"<td>{esc(checked)}</td>"
                 f"<td>{esc(item['placement'])}</td>"
                 f"<td>{esc(setting_label)}</td>"
@@ -313,7 +319,7 @@ def compare_rows(kind):
                 f'data-checked="{esc(checked)}" data-platform="{esc(platforms)}" '
                 f'data-placement="{esc(item.get("placement_key", ""))}">'
                 f'<td><a href="{href}" rel="sponsored nofollow noopener" target="_blank">{esc(name)}</a></td>'
-                f"<td>£{esc(p['price'])}</td>"
+                f"<td>{CUR_SYM}{esc(p['price'])}</td>"
                 f"<td>{esc(checked)}</td>"
                 f"<td>{esc(item.get('placement', ''))}</td>"
                 f"<td>{esc(item.get('platform', ''))}</td>"
@@ -516,7 +522,7 @@ def render(body):
         lambda m: f'<a href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
         body,
     )
-    body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"£{PRODUCTS[m.group(1)]['price']}", body)
+    body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"{CUR_SYM}{PRODUCTS[m.group(1)]['price']}", body)
     body = re.sub(r"\[\[link:([^|\]]+)\|([^\]]+)\]\]", lambda m: f'<a href="{u(m.group(1))}">{esc(m.group(2))}</a>', body)
     body = re.sub(r"\[\[svg:([\w-]+)\]\]", lambda m: SVGS[m.group(1)], body)
     body = body.replace("[[checked]]", CFG["price_checked"]).replace("[[BP]]", BASE_PATH)
@@ -556,6 +562,85 @@ def build_related_html(rel):
             f'<span class="tile-cta">Read guide &rarr;</span></a>'
         )
     return '<section class="related-sec"><h2>Related guides &amp; comparisons</h2><div class="cards three">' + "".join(cards) + "</div></section>"
+
+
+def locale_switch_html():
+    """List live editions only. Do not emit links or hreflang for unbuilt locales."""
+    locales = CFG.get("locales") or [{"code": LOCALE, "label": "UK", "live": True}]
+    live_parts = []
+    pending = []
+    for loc in locales:
+        label = loc.get("label") or loc.get("code")
+        if loc.get("live"):
+            if loc.get("code") == LOCALE:
+                live_parts.append(f'<span aria-current="true">{esc(label)}</span>')
+            elif loc.get("url"):
+                live_parts.append(f'<a href="{esc(loc["url"])}">{esc(label)}</a>')
+            else:
+                live_parts.append(esc(label))
+        else:
+            pending.append(label)
+    html_parts = ['<nav class="locale-switch" aria-label="Site edition">']
+    if live_parts:
+        html_parts.append(" · ".join(live_parts) if len(live_parts) > 1 else "".join(live_parts))
+    if pending:
+        if len(pending) == 1:
+            note = f"{pending[0]} edition is not available yet"
+        elif len(pending) == 2:
+            note = f"{pending[0]} and {pending[1]} editions are not available yet"
+        else:
+            note = f"{', '.join(pending[:-1])} and {pending[-1]} editions are not available yet"
+        html_parts.append(f'<span class="locale-soon">{esc(note)}</span>')
+    html_parts.append("</nav>")
+    return "".join(html_parts)
+
+
+def hreflang_tags(path):
+    """Only emit hreflang when at least two editions are live and have a URL."""
+    locales = [loc for loc in (CFG.get("locales") or []) if loc.get("live") and loc.get("url")]
+    if len(locales) < 2:
+        return ""
+    tags = []
+    for loc in locales:
+        href = loc["url"].rstrip("/") + path
+        tags.append(f'<link rel="alternate" hreflang="{esc(loc.get("code") or "")}" href="{esc(href)}">')
+    return "".join(tags)
+
+
+def validate_json_ld(out_dir):
+    """Parse every application/ld+json block and reject Review schema."""
+    import pathlib
+    errors = []
+    for html_path in pathlib.Path(out_dir).rglob("*.html"):
+        if html_path.name.startswith("google") and html_path.name.endswith(".html"):
+            continue
+        text = html_path.read_text()
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, flags=re.S)
+        if not blocks:
+            errors.append(f"{html_path}: no JSON-LD blocks")
+            continue
+        has_faq_html = 'class="faq-sec"' in text
+        has_faq_ld = False
+        for raw in blocks:
+            try:
+                obj = json.loads(raw)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{html_path}: JSON-LD parse error: {exc}")
+                continue
+            if not isinstance(obj, dict) or "@context" not in obj or "@type" not in obj:
+                errors.append(f"{html_path}: JSON-LD missing @context or @type")
+                continue
+            typ = obj.get("@type")
+            if typ in ("Review", "AggregateRating"):
+                errors.append(f"{html_path}: forbidden Review/AggregateRating schema")
+            if typ == "FAQPage":
+                has_faq_ld = True
+        if has_faq_html and not has_faq_ld:
+            errors.append(f"{html_path}: FAQ section without FAQPage JSON-LD")
+    if errors:
+        raise SystemExit("JSON-LD check failed:\n" + "\n".join(errors))
+    print(f"JSON-LD parse check: all blocks valid under {out_dir}")
+
 
 def layout(pg, body):
     path = pg["path"]
@@ -671,7 +756,7 @@ def layout(pg, body):
             }
         )
     ldjson = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
-    has_links = "amazon.co.uk/dp/" in body or pg.get("disclosure", True)
+    has_links = f"{STORE}/dp/" in body or pg.get("disclosure", True)
     disc = f'<div class="disc-bar"><div class="wrap">{DISC_SHORT.format(name=esc(NAME), dl=u("/affiliate-disclosure/"))}</div></div>' if has_links else ""
     try:
         updated_display = __import__("datetime").datetime.strptime(CFG["updated"], "%Y-%m-%d").strftime("%-d %b %Y")
@@ -679,8 +764,8 @@ def layout(pg, body):
         updated_display = CFG["updated"]
     dated = (
         f'<p class="meta">Last updated <time datetime="{CFG["updated"]}">{updated_display}</time>. '
-        f'Amazon UK prices were checked on the date shown on each product card (site-wide check {CFG["price_checked"]}) and can change. '
-        f"Researched from makers' published documents and Amazon UK listings. We have not tested these products.</p>"
+        f'{STORE_LABEL} prices were checked on the date shown on each product card (site-wide check {CFG["price_checked"]}) and can change. '
+        f"Researched from makers' published documents and {STORE_LABEL} listings. We have not tested these products.</p>"
         if path != "/404.html"
         else ""
     )
@@ -741,15 +826,15 @@ def layout(pg, body):
     js_tag = f'<script src="{u("/app.js")}" defer></script>'
 
     return f'''<!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{esc(LOCALE)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}
 <link rel="canonical" href="{full(path)}">
 <meta property="og:type" content="{"article" if pg.get("type")=="article" else "website"}"><meta property="og:site_name" content="{esc(NAME)}">
 <meta property="og:title" content="{esc(raw_title)}"><meta property="og:description" content="{esc(desc)}">
 <meta name="theme-color" content="#07261a">
-<meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full(og_path(path))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full(og_path(path))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="{esc(LOCALE.replace("-", "_"))}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}"><link rel="stylesheet" href="{u("/style.css")}">
+<link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}">{hreflang_tags(path)}[[CSS_TAGS]]
 {ldjson}</head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site"><div class="wrap"><a class="logo" href="{u("/")}">{LOGO_ICON}<span>{wordmark_html}</span></a><nav class="main" aria-label="Main">{nav}</nav>
@@ -761,11 +846,15 @@ def layout(pg, body):
 {disc}{hero_html}
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
-<p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. The original site-wide Amazon UK price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and Amazon UK listings and have not tested them ourselves.</p>
+{locale_switch_html()}
+<p>As an Amazon Associate, {esc(NAME)} earns from qualifying purchases. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves.</p>
 <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p></div></footer>
 {js_tag}</body></html>'''
 
 def main():
+    global SOURCE_CSS
+    SOURCE_CSS = open(os.path.join(ROOT, "static", "style.css")).read()
+    deferred_css = {}
     preserved = []
     if os.path.exists(OUT):
         for name in os.listdir(OUT):
@@ -804,6 +893,9 @@ def main():
         m = BLOCK.search(raw_check)
         assert not m, f"blocked word in {pg['path']}: {m.group(0) if m else ''}"
         doc = layout(pg, body)
+        doc, css_name, css_text = attach_css(doc, SOURCE_CSS, u)
+        if css_name:
+            deferred_css[css_name] = css_text
         target = (
             os.path.join(OUT, pg["path"].strip("/"), "index.html")
             if pg["path"] != "/404.html"
@@ -835,7 +927,7 @@ def main():
         f"> {sub_brand(CFG['tagline'])}. Last updated {CFG['updated']}.",
         "",
         f"{NAME} publishes factual UK buying and room-sizing guides for home golf simulator bays and sim racing rigs. "
-        f"Every measurement and specification is cited from manufacturers' manuals, official UK product pages, and Amazon UK listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
+        f"Every measurement and specification is cited from manufacturers' manuals, official product pages, and {STORE_LABEL} listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
         "We do not test products hands-on and do not publish star ratings or review scores.",
         "",
         "## Key Pages",
@@ -849,9 +941,15 @@ def main():
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(llms_lines) + "\n")
     if CFG.get("custom_domain") and not CFG["noindex"]:
         open(os.path.join(OUT, "CNAME"), "w").write(CFG["custom_domain"] + "\n")
+    css_dir = os.path.join(OUT, "css")
+    if deferred_css:
+        os.makedirs(css_dir, exist_ok=True)
+        for name, text in deferred_css.items():
+            open(os.path.join(css_dir, name), "w").write(text)
+    validate_json_ld(OUT)
     index = build_search_index()
     open(os.path.join(OUT, "search-index.json"), "w").write(json.dumps(index, ensure_ascii=True, indent=2) + "\n")
-    print(f"Built {len(urls)} pages into docs/ (noindex={CFG['noindex']}, base={BASE_URL}, name={NAME}, search={len(index['pages'])})")
+    print(f"Built {len(urls)} pages into docs/ (noindex={CFG['noindex']}, base={BASE_URL}, name={NAME}, search={len(index['pages'])}, css={len(deferred_css)} deferred)")
 
 if __name__ == "__main__":
     main()

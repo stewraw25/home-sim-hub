@@ -12,7 +12,7 @@ LIGHT = _page(
     "/golf/golf-simulator-lighting-and-glare/",
     "How should you light a home golf simulator bay?",
     "Aim for even, soft light that does not fall on the screen or the launch monitor. Cameras and projectors both struggle with strong direct light, so keep bright bulbs out of the ball area and the screen face, and check your launch monitor maker's guidance for its own lighting advice.",
-    "Golf Simulator Lighting and Glare",
+    "Golf simulator lighting and glare (UK)",
     "Lighting and glare", GOLF,
     "General guidance on lighting a home golf bay: avoiding glare on the screen, helping camera monitors and keeping the swing area visible.",
     [("Do camera launch monitors care about light?", "Makers of camera-based units publish their own lighting guidance, so read the official manual for yours. As a general rule, avoid harsh light directly on the ball area."),
@@ -44,7 +44,7 @@ LH = _page(
     "/golf/left-handed-golf-simulator-setup/",
     "What changes in a home golf bay for a left-handed golfer?",
     "Camera units that sit beside the ball need to move to the other side of the tee for a left-handed golfer. SkyTrak's official space guidance also asks for an extra 1 to 2 ft of width if left- and right-handed golfers share a bay. Behind-the-ball radar units stay on the target line, subject to each maker's official placement. Check the official guide for your model and software before you buy.",
-    "Left-Handed Golf Simulator Setup",
+    "Left-handed golf simulator setup (UK)",
     "Left-handed setup", GOLF,
     "Left-handed home golf bay layout from official SkyTrak width notes and beside-the-ball camera placement, plus a checklist for shared bays.",
     [("Where does a camera launch monitor sit for a left-handed golfer?", "Beside-the-ball camera units move to the other side of the tee. Garmin's official R50 manual places that unit about 0.5 m (1.5 ft) to the side of the tee, facing it, so the side follows the player. Official Bushnell LPi pages list a 7 x 10 inch hitting zone but no side-distance figure, so use Bushnell's current guide."),
@@ -86,14 +86,16 @@ CABLE = _page(
     "/racing/sim-racing-cable-management-and-power/",
     "How should you manage cables and power for a sim racing rig?",
     "Plan where the wheel base, pedals, PC and any screens plug in before you build, keep power cables tidy and away from moving parts, and use the maker's supplied power supplies. Do not overload a socket or extension lead, and ask a qualified electrician if you need new sockets.",
-    "Sim Racing Cable Management and Power",
+    "Sim racing cable management and power (UK)",
     "Cables and power", RACE,
     "General guidance on cable routing, power supplies and socket planning for a sim racing rig, without any product claims.",
     [("Can I use an extension lead for a sim rig?", "Many people do, but check the rating on the lead, do not daisy chain, and read the maker's guidance for any high-power unit. If unsure, ask a qualified electrician."),
      ("Should power and USB cables be bundled together?", "General practice is to keep them tidy but not tightly wound together, and clear of moving parts such as pedals and the wheel.")],
     [("/racing/room-and-setup-guide/", "Room and setup guide", "Space and layout for a rig."),
      ("/racing/cockpits-and-rigs/", "Cockpits and rigs", "The frames we have listed."),
-     ("/racing/direct-drive-wheels/", "Direct drive wheels", "Bases that need their own power supply.")],
+     ("/racing/direct-drive-wheels/", "Direct drive wheels", "Bases that need their own power supply."),
+     ("/racing/folding-sim-racing-rigs/", "Folding sim racing rigs", "Leave cable slack if the frame folds away."),
+     ("/golf/golf-simulator-power-and-ventilation/", "Power and ventilation", "The same socket and lead caution.")],
     '''<p class="lede">A rig with wheel base, pedals, shifter, handbrake and screens can have a lot of cables. This is general planning advice with no product figures. Follow the maker's instructions for anything you buy.</p>
 <h2>Plan before you build</h2>
 <ul>
@@ -104,30 +106,46 @@ CABLE = _page(
 <h2>Keep cables away from moving parts</h2>
 <p>Route cables along the frame, clear of pedal arms, the wheel base shaft and the seat slider, and fix them with clips or ties that are not over-tightened.</p>
 <h2>Power supplies and sockets</h2>
-<p>Use the power supplies supplied with each product. Do not overload a socket or chain extension leads. If you need extra sockets in a garage or spare room, that is fixed wiring: see the questions on our [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics guide]], which apply equally to a rig, and use a qualified electrician.</p>
-<h2>Sources</h2><ul class="sources"><li>Official manuals for each device you buy.</li></ul>''')
+<p>Use the power supplies supplied with each product. Do not overload a socket or chain extension leads. If you need extra sockets in a garage or spare room, that is fixed wiring: see the questions on our [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics guide]], which apply equally to a rig, and use a qualified electrician. The same cautious notes are collected on [[link:/golf/golf-simulator-power-and-ventilation/|golf simulator power and ventilation]].</p>
+<h2>Official connections on listed hardware</h2>
+<p>The two standalone pedal sets we list have official connection notes worth planning around: Fanatec's CSL Elite Pedals V2 official page describes an RJ12 connection to a compatible Fanatec wheel base, or USB to a PC. Logitech's official G PRO pages describe USB to a PC, or a connection through a compatible Logitech wheel. Leave slack on those cables if the rig folds; see [[link:/racing/folding-sim-racing-rigs/|folding sim racing rigs]]. Plan the whole order on [[link:/racing/planning-a-sim-racing-setup/|planning a sim racing setup]].</p>
+<h2>Sources</h2><ul class="sources">
+<li>Official manuals for each device you buy.</li>
+<li>Fanatec, CSL Elite Pedals V2 product page (RJ12 or USB): https://www.fanatec.com/us/en/p/pedals/csl_ep_v2/csl-elite-pedals-v2</li>
+<li>Logitech G, PRO Racing Pedals product pages and set-up guide.</li>
+</ul>''')
 
 ERGO = _page(
     "/racing/sim-racing-seating-position/",
     "How should you set your seating position for sim racing?",
     "Sit so you can fully press each pedal without stretching, hold the wheel with a slight bend in your elbows, and see the screen comfortably without leaning. Adjust one thing at a time, and stop if anything hurts.",
-    "Sim Racing Seating Position",
+    "Sim racing seating position (UK)",
     "Seating position", RACE,
     "A general checklist for setting wheel, pedal and screen positions in a sim racing rig, with no medical or performance claims.",
     [("Is there one correct seating position?", "No. Bodies and cars differ, so use this as a starting checklist and adjust for comfort."),
      ("Does a cockpit make positioning easier?", "A frame with adjustable rails can make it easier to dial in, but it depends on the model. Check the maker's adjustment range.")],
     [("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Which suits your space."),
      ("/racing/pedals/", "Pedals", "The pedal sets we have listed."),
-     ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Screen options.")],
+     ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Screen options."),
+     ("/racing/desk-setup-vs-cockpit/", "Desk setup vs cockpit", "How the mount changes pedal and wheel placement."),
+     ("/racing/load-cell-vs-potentiometer-pedals/", "Load-cell pedals", "Official force figures, and why a secure mount matters.")],
     '''<p class="lede">A comfortable position helps you stay relaxed over a longer session. This is a general checklist, not medical advice, and we make no performance claims.</p>
 <ol>
 <li><strong>Pedals first:</strong> sit so you can press each pedal fully with a slight bend left in your knee.</li>
 <li><strong>Wheel next:</strong> with your back against the seat, your arms should reach the wheel with a slight bend in the elbows.</li>
 <li><strong>Screen last:</strong> place the screen so you can see it without leaning forward. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</li>
 </ol>
+<h2>The mount changes what you can adjust</h2>
+<p>A desk and a wheel stand leave you in your existing chair, so pedal reach and wheel height are harder to lock in. Official Next Level Racing F-GT figures already cited on this site are 140 x 60 x 125 cm in GT mode or 170 x 60 x 100 cm in Formula mode; those two official layouts put the pedals and wheel in different places, so set the mode first. A folding seat such as the official Playseat Challenge ActiFit (136 x 54 x 96 cm, 9 kg) has its own adjustment range; check the current maker page. Compare mounts on [[link:/racing/desk-setup-vs-cockpit/|desk setup vs cockpit]] and [[link:/racing/folding-sim-racing-rigs/|folding sim racing rigs]].</p>
+<p>If you use load-cell pedals on the floor, official Logitech G PRO guidance is that 30 kg is likely the maximum unless the pedals are secured, and that lower values may be needed to stop them sliding. That is maker guidance, not a seating angle. See [[link:/racing/load-cell-vs-potentiometer-pedals/|load-cell pedals explained]].</p>
 <h2>Adjust and recheck</h2>
 <p>Change one setting at a time and drive for a while before changing another. Take breaks, and stop if you feel pain or numbness. Seek advice from a health professional if it persists.</p>
-<p>New to all this? Start with [[link:/racing/sim-racing-for-beginners/|sim racing for beginners]].</p>
-<h2>Sources</h2><ul class="sources"><li>Seat, wheel and pedal makers' adjustment guidance for your own equipment.</li></ul>''')
+<p>New to all this? Start with [[link:/racing/sim-racing-for-beginners/|sim racing for beginners]], or the longer [[link:/racing/planning-a-sim-racing-setup/|planning order]].</p>
+<h2>Sources</h2><ul class="sources">
+<li>Seat, wheel and pedal makers' adjustment guidance for your own equipment.</li>
+<li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
+<li>Next Level Racing F-GT support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
+<li>Logitech, PRO Racing Pedals set-up guide (PDF), floor-mounted Brake Force note: https://www.logitech.com/assets/66192/pro-racing-pedals-web-qsg.pdf</li>
+</ul>''')
 
 ROUND5_PAGES = [LIGHT, LH, CABLE, ERGO]

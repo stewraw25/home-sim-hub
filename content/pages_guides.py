@@ -256,7 +256,7 @@ R10_VS_MLM_PAGE = dict(
 <tr><td>Ball flight / total depth (maker)</td><td>Ball at least 2.4 m from the net</td><td>A little more than 14 ft total indoor depth</td></tr>
 <tr><td>Listed size and weight</td><td>8.9 x 7.1 x 2.5 cm; 340 g; up to 10 hours battery (listing)</td><td>Product dimensions 14 x 24 x 10 cm; 453.59 g (listing)</td></tr>
 <tr><td>Software terms (as recorded)</td><td>Shot metrics and practice range; Garmin Golf membership required for virtual rounds</td><td>Core session data; Rapsodo membership for full simulation and replay tiers</td></tr>
-<tr><td>Indoor spin note</td><td>Check Garmin's current indoor guidance</td><td>Rapsodo notes marked, RCT or RPT balls indoors for spin on this class of unit</td></tr>
+<tr><td>Indoor spin note</td><td>Garmin and Titleist describe Titleist RCT balls for indoor use with the Approach R10; see the golf balls guide</td><td>Official MLM2PRO FAQ: any golf ball for speed, launch and carry; a Titleist or Callaway RPT ball is required to show spin numbers (RPT is not RCT)</td></tr>
 <tr><td>Other listing notes</td><td>Amazon UK listing says this is an international product sold from abroad, which may differ from a UK version</td><td>Listing describes it as a mobile launch monitor plus golf simulator</td></tr>
 </tbody>
 </table></div>
@@ -384,6 +384,8 @@ PEDALS_PAGE = dict(
         ("/racing/direct-drive-wheels/", "Wheels and wheel bases", "Geared, belt and direct drive units, some sold with pedals."),
         ("/racing/budget-sim-racing-rigs/", "Budget sim racing baskets", "Example totals that include bundled or separate pedals."),
         ("/compare/sim-racing-brands/", "Sim racing brands compared", "Platform and price-band table."),
+        ("/racing/load-cell-vs-potentiometer-pedals/", "Load-cell pedals explained", "Official Fanatec and Logitech force figures for these two sets."),
+        ("/racing/planning-a-sim-racing-setup/", "Planning order", "Platform and wheel before you choose standalone pedals."),
     ],
     body='''<p class="lede">Pedals are either bundled with a wheel base or sold as a standalone set. The notes below come from Amazon UK listings checked on [[checked]] and from the brand comparison already on this site. We have not tested the pedals.</p>
 <h2>Standalone pedal sets</h2>
@@ -405,7 +407,8 @@ PEDALS_PAGE = dict(
 <tr><td>[[buy:fanatec-gt-dd-pro|Fanatec Gran Turismo DD Pro]]</td><td>PC, PS5, PS4</td><td>[[price:fanatec-gt-dd-pro]]</td></tr>
 </tbody>
 </table></div>
-<p>The Fanatec CSL DD wheel base ([[price:fanatec-csl-dd]]) is listed as PC and is sold as a base, so a separate pedal set is part of that path. See [[link:/racing/direct-drive-wheels/|wheels and bases]] and [[link:/racing/cockpits-and-rigs/|cockpits and rigs]] for mounts.</p>
+<p>Official Fanatec wording for the CSL Elite Pedals V2 is a load-cell brake with up to 90 kg measured foot force on the pedal plate and Hall-effect sensors on the throttle and clutch. Official Logitech wording for the G PRO Racing Pedals is a load-cell brake with force recognition up to 100 kg, and a G HUB default of 30 kg to reach full input. Those official figures, and a note about floor-mounted use, are on [[link:/racing/load-cell-vs-potentiometer-pedals/|load-cell pedals explained]]. We do not state a sensor type for bundled kits where we lack an official page to cite.</p>
+<p>The Fanatec CSL DD wheel base ([[price:fanatec-csl-dd]]) is listed as PC and is sold as a base, so a separate pedal set is part of that path. See [[link:/racing/direct-drive-wheels/|wheels and bases]] and [[link:/racing/cockpits-and-rigs/|cockpits and rigs]] for mounts, and [[link:/racing/planning-a-sim-racing-setup/|planning a sim racing setup]] for the order of decisions.</p>
 ''' + SRC_RACE)
 
 BUDGET_RACE_PAGE = dict(

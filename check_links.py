@@ -9,6 +9,7 @@ CFG = json.load(open("config.json"))
 BASE_URL = CFG["base_url"].rstrip("/")
 BP = urlparse(BASE_URL).path.rstrip("/")
 TAG = CFG["amazon_tag"]
+STORE = CFG.get("amazon_store") or "www.amazon.co.uk"
 VOID = {"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
 
 class DOMAudit(HTMLParser):
@@ -111,7 +112,7 @@ for dp, _, fs in os.walk(ROOT):
             tag, href = m.group(0), m.group(1)
             if 'target="_blank"' in tag and "noopener" not in tag:
                 errs.append(("missing noopener", p, href))
-            if "amazon.co.uk/dp/" in href:
+            if f"{STORE}/dp/" in href:
                 if f"tag={TAG}" not in href:
                     errs.append(("bad tag", p, href))
                 if 'rel="sponsored nofollow' not in tag:
@@ -136,14 +137,24 @@ for dp, _, fs in os.walk(ROOT):
             else:
                 errs.append(("relative/odd", p, href))
 
-        # JSON-LD check
+        # JSON-LD check: every block must parse, and FAQ sections need FAQPage.
         ld_blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', s)
         if not ld_blocks:
             errs.append(("missing json-ld", p))
+        has_faq_ld = False
         for raw_ld in ld_blocks:
-            obj = json.loads(raw_ld)
-            if "@context" not in obj or "@type" not in obj:
-                errs.append(("bad json-ld keys", p, obj))
+            try:
+                obj = json.loads(raw_ld)
+            except json.JSONDecodeError as exc:
+                errs.append(("json-ld parse", p, str(exc)))
+                continue
+            if not isinstance(obj, dict) or "@context" not in obj or "@type" not in obj:
+                errs.append(("bad json-ld keys", p, obj if isinstance(obj, dict) else type(obj).__name__))
+                continue
+            if obj.get("@type") == "FAQPage":
+                has_faq_ld = True
+        if 'class="faq-sec"' in s and not has_faq_ld:
+            errs.append(("faq without FAQPage json-ld", p))
         if re.search(r'(?i)"@type": ?"(Review|AggregateRating)"', s):
             errs.append(("review schema", p))
 

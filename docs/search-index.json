@@ -235,7 +235,7 @@
     {
       "title": "Golf launch monitor glossary (UK)",
       "url": "/golf/launch-monitor-glossary/",
-      "description": "Plain-English definitions of golf launch monitor terms such as ball speed, club speed, smash factor, carry, launch angle and spin, based on makers' published data lists.",
+      "description": "Plain-English launch monitor terms such as smash factor, carry and spin axis, taken from official SkyTrak, Shot Scope and Square Golf data lists.",
       "excerpt": "Launch monitors report a short list of numbers after each shot. The wording below is the ordinary meaning of those terms as used on official data lists. We have not tested devices\u2026",
       "short": "Launch monitor glossary"
     },
@@ -264,7 +264,7 @@
       "title": "Sim racing cockpits, rigs, seats and monitor stands on Amazon UK",
       "url": "/racing/cockpits-and-rigs/",
       "description": "Sim racing cockpits, foldable seats, wheel stands, seats and monitor stands on Amazon UK, with makers' dimensions and prices checked 24 Nov 2026.",
-      "excerpt": "From a folding seat that stores against a wall to an aluminium profile rig, these are the cockpit options listed on Amazon UK when we checked. Product Type Price checked Grefinity\u2026",
+      "excerpt": "From a folding seat that stores against a wall to an aluminium profile rig, these are the cockpit options listed on Amazon UK when we checked. Official footprints and a\u2026",
       "short": "Cockpits and rigs"
     },
     {
@@ -401,28 +401,28 @@
       "short": "NLR vs Playseat"
     },
     {
-      "title": "Golf Simulator Lighting and Glare",
+      "title": "Golf simulator lighting and glare (UK)",
       "url": "/golf/golf-simulator-lighting-and-glare/",
       "description": "General guidance on lighting a home golf bay: avoiding glare on the screen, helping camera monitors and keeping the swing area visible.",
       "excerpt": "Lighting is easy to ignore until the picture looks washed out or the unit will not read shots. This is general planning advice, not a test of any product, and we quote no figures\u2026",
       "short": "Lighting and glare"
     },
     {
-      "title": "Left-Handed Golf Simulator Setup",
+      "title": "Left-handed golf simulator setup (UK)",
       "url": "/golf/left-handed-golf-simulator-setup/",
       "description": "Left-handed home golf bay layout from official SkyTrak width notes and beside-the-ball camera placement, plus a checklist for shared bays.",
       "excerpt": "Most published set-ups assume a right-handed golfer. The changes that we can cite are official placement and width notes, not tests from us. Confirm the current official guide for\u2026",
       "short": "Left-handed setup"
     },
     {
-      "title": "Sim Racing Cable Management and Power",
+      "title": "Sim racing cable management and power (UK)",
       "url": "/racing/sim-racing-cable-management-and-power/",
       "description": "General guidance on cable routing, power supplies and socket planning for a sim racing rig, without any product claims.",
       "excerpt": "A rig with wheel base, pedals, shifter, handbrake and screens can have a lot of cables. This is general planning advice with no product figures. Follow the maker's instructions for\u2026",
       "short": "Cables and power"
     },
     {
-      "title": "Sim Racing Seating Position",
+      "title": "Sim racing seating position (UK)",
       "url": "/racing/sim-racing-seating-position/",
       "description": "A general checklist for setting wheel, pedal and screen positions in a sim racing rig, with no medical or performance claims.",
       "excerpt": "A comfortable position helps you stay relaxed over a longer session. This is a general checklist, not medical advice, and we make no performance claims. Pedals first: sit so you\u2026",
@@ -525,6 +525,111 @@
       "description": "UK sim racing hardware in dated price bands, from a \u00a3249.98 stand-and-wheel basket on 24 Nov 2026 up to listed cockpits, monitors and VR.",
       "excerpt": "These tiers group dated baskets already published on the and pages, then show display add-ons fetched later. They are planning snapshots, not kits we have built. Rig and wheel\u2026",
       "short": "Sim racing budget tiers"
+    },
+    {
+      "title": "Golf balls for a home golf simulator (UK)",
+      "url": "/golf/golf-balls-for-a-simulator/",
+      "description": "Official ball notes for SkyTrak ST MAX, Rapsodo MLM2PRO, Garmin Approach R10 and R50, and Square Golf, plus a SimSpace unmarked-ball care note. No ball prices or tests.",
+      "excerpt": "The ball you hit matters as much as the monitor, but the official advice is not the same for every unit. The notes below come from makers' current pages and manuals. We have not\u2026",
+      "short": "Golf balls for a simulator"
+    },
+    {
+      "title": "How to measure a golf simulator room (UK)",
+      "url": "/golf/how-to-measure-a-golf-simulator-room/",
+      "description": "How to measure golf simulator ceiling height, width and depth from the hitting mat, using official SkyTrak, Rapsodo and Garmin figures.",
+      "excerpt": "A tape measure and a slow practice swing will tell you more than a product page. This sequence uses only official SkyTrak, Rapsodo and Garmin figures already cited on the and the\u2026",
+      "short": "How to measure a room"
+    },
+    {
+      "title": "Golf simulator in a UK flat or apartment",
+      "url": "/golf/golf-simulator-in-a-uk-flat/",
+      "description": "Planning a golf simulator in a UK flat, using official space figures plus lease and neighbour notes. No invented noise or ceiling stats.",
+      "excerpt": "A flat can host a practice set-up, but the limits are the same official space figures used in a house, plus whatever your lease, tenancy or building rules already say. This is\u2026",
+      "short": "Golf simulator in a UK flat"
+    },
+    {
+      "title": "Damp UK garages and golf simulators",
+      "url": "/golf/damp-garage-golf-simulator/",
+      "description": "Planning a golf simulator in a damp UK garage, using official SkyTrak keep-dry notes and SimSpace screen-care guidance. No invented humidity figures or tests.",
+      "excerpt": "UK garages are often colder and damper than the house, especially in winter, when condensation forms on walls, floors and metal doors. That matters for launch monitors, projectors\u2026",
+      "short": "Damp garage golf simulators"
+    },
+    {
+      "title": "Buying a used golf launch monitor (UK)",
+      "url": "/golf/used-golf-launch-monitors/",
+      "description": "A UK checklist for buying a used golf launch monitor: exact model, accounts, firmware, software terms and accessories. No used prices, tests or reviews.",
+      "excerpt": "A used launch monitor can be a sensible way to get a unit that already fits your room, but the checks are about identity, accounts and official terms, not about a price we can\u2026",
+      "short": "Used launch monitors"
+    },
+    {
+      "title": "How to plan a sim racing setup (UK)",
+      "url": "/racing/planning-a-sim-racing-setup/",
+      "description": "A UK planning order for a sim racing rig: platform, wheel, pedals, mount, display, then floor space and power. Dated baskets, no ranking.",
+      "excerpt": "Buying a rig is easier if you settle the platform and the room before you fall for a bundle. This order matches the advice already on , with more detail on each step. It is not a\u2026",
+      "short": "Planning a sim racing setup"
+    },
+    {
+      "title": "Sim racing desk setup vs cockpit (UK)",
+      "url": "/racing/desk-setup-vs-cockpit/",
+      "description": "Desk, wheel-stand and cockpit mounts compared with official Playseat and Next Level Racing footprints, plus Logitech floor-mount pedal notes.",
+      "excerpt": "The right mount is the one that fits the room, the chair you already have, and the way the pedal maker says the pedals should be used. The figures below are official dimensions or\u2026",
+      "short": "Desk setup vs cockpit"
+    },
+    {
+      "title": "Folding sim racing rigs for UK rooms",
+      "url": "/racing/folding-sim-racing-rigs/",
+      "description": "Folding sim racing seats and cockpits for UK rooms, with the official Playseat Challenge ActiFit size and dated Amazon UK prices. No invented packed dimensions or tests.",
+      "excerpt": "A folding seat is a way to get a dedicated driving position without giving the room up permanently. The only official packed-away size we can cite on this page is Playseat's\u2026",
+      "short": "Folding sim racing rigs"
+    },
+    {
+      "title": "Load-cell sim racing pedals explained (UK)",
+      "url": "/racing/load-cell-vs-potentiometer-pedals/",
+      "description": "Official Fanatec and Logitech load-cell brake figures for the two standalone pedal sets listed here. Dated prices, no tests or ranking.",
+      "excerpt": "Pedal listings often talk about a load-cell brake. The useful distinction is between a sensor that measures force and a sensor that measures how far the pedal moves. The figures\u2026",
+      "short": "Load-cell pedals explained"
+    },
+    {
+      "title": "Glossary: golf launch monitors and sim racing (UK)",
+      "url": "/glossary/",
+      "description": "Official golf launch monitor and sim racing glossaries: smash factor, carry, spin axis, direct drive and load cell, from maker pages.",
+      "excerpt": "Two glossaries collect the technical words used on this site. The definitions follow official maker pages and dated listings. They are not test results, and they do not invent\u2026",
+      "short": "Glossary"
+    },
+    {
+      "title": "How golf launch monitors work (UK)",
+      "url": "/golf/how-launch-monitors-work/",
+      "description": "How radar and photometric (camera) golf launch monitors work, described from official Garmin, SkyTrak, Rapsodo and Square Golf pages. No accuracy tests or invented stats.",
+      "excerpt": "A launch monitor is a measuring device. Some of the units on this site use radar; others use high-speed cameras. The notes below come from official maker pages. They are not a test\u2026",
+      "short": "How launch monitors work"
+    },
+    {
+      "title": "Golf simulator room measuring checklist (UK)",
+      "url": "/golf/room-measuring-checklist/",
+      "description": "A printable UK checklist for measuring a golf simulator room against official SkyTrak, Garmin and Rapsodo figures. No invented standard room size.",
+      "excerpt": "Use this as a pre-purchase list. Print the page, or copy the items into a notebook, and fill in the numbers at the hitting mat. The official SkyTrak, Rapsodo and Garmin figures are\u2026",
+      "short": "Room measuring checklist"
+    },
+    {
+      "title": "Golf simulator power and ventilation (UK)",
+      "url": "/golf/golf-simulator-power-and-ventilation/",
+      "description": "UK guidance on sockets, leads and fresh air for a home golf simulator, with a registered electrician for any new circuit. No invented wattage figures.",
+      "excerpt": "A home bay usually needs power for a launch monitor, and may also need it for a projector, a PC or laptop, a router and lighting. This page is a planning checklist, not a wiring\u2026",
+      "short": "Power and ventilation"
+    },
+    {
+      "title": "Golf simulator noise and neighbours (UK)",
+      "url": "/golf/golf-simulator-noise-and-neighbours/",
+      "description": "Courtesy and building-rule notes for a UK home golf bay, without invented decibel figures or legal limits. Safety and rebound stay on the existing safety page.",
+      "excerpt": "A home bay makes more than one kind of sound: the club into the mat, the ball into a net or screen, a projector fan, and sometimes a voice in a game. We have not measured any of\u2026",
+      "short": "Noise and neighbours"
+    },
+    {
+      "title": "Winter golf practice at home (UK)",
+      "url": "/golf/winter-golf-practice-at-home/",
+      "description": "UK winter golf practice at home: indoor nets, official keep-dry notes, dated putting mats and the January planning path. No invented weather or performance claims.",
+      "excerpt": "Winter is when a UK home set-up earns its keep, but cold, wet and dark rooms change the plan. This page points to official care notes and to dated kit already listed on this site\u2026",
+      "short": "Winter practice at home"
     },
     {
       "title": "About Home Sim Hub",

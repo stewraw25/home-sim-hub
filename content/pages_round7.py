@@ -34,7 +34,7 @@ BALLS = dict(
 <tbody>
 <tr><td>[[buy:skytrak-st-max|SkyTrak ST MAX]]</td><td>Place a clean, white golf ball on the red laser dot (or the base of a tee on the dot). For spin results, the official user guide says to use some kind of marking on the ball, such as its brand logo, facing toward the lens before you hit.</td><td>Official SkyTrak ST MAX user guide (PDF)</td></tr>
 <tr><td>[[buy:rapsodo-mlm2pro|Rapsodo MLM2PRO]]</td><td>The official FAQ says the MLM2PRO works with any type of golf ball. A Titleist or Callaway RPT ball is required to show spin numbers, used indoors, with the ball selected in session set-up. The same FAQ says foam or plastic balls are not captured, and that spin metrics also need a membership. Extra RPT balls are sold on Rapsodo.com.</td><td>Official Rapsodo golf FAQ, MLM2PRO section</td></tr>
-<tr><td>[[buy:garmin-approach-r10|Garmin Approach R10]]</td><td>Garmin and Titleist describe Titleist RCT (Radar Capture Technology) balls for indoor use with the R10. Titleist's official RCT page lists the Approach R10 among devices validated with RCT indoors, and says the device must have current firmware. A Garmin blog comparing the R10 and R50 says that, indoors, radar units measure total spin if you use Titleist RCT balls, and calculate spin axis from launch direction and club path.</td><td>Titleist RCT page; Garmin Approach R50 vs R10 blog; Garmin newsroom note on R10 and RCT</td></tr>
+<tr><td>[[buy:garmin-approach-r10|Garmin Approach R10]]</td><td>Garmin and Titleist describe Titleist RCT (Radar Capture Technology) balls for indoor use with the R10. Titleist's official RCT page lists the Approach R10 among devices validated with RCT indoors, and says the device needs current firmware. A Garmin blog comparing the R10 and R50 says that, indoors, radar units measure total spin if you use Titleist RCT balls, and calculate spin axis from launch direction and club path.</td><td>Titleist RCT page; Garmin Approach R50 vs R10 blog; Garmin newsroom note on R10 and RCT</td></tr>
 <tr><td>[[buy:garmin-approach-r50|Garmin Approach R50]]</td><td>The same Garmin blog describes the R50 as a camera unit that can measure total spin and spin axis indoors and outdoors. Titleist's published RCT validated list, when we read it, named the Approach R10 and not the R50. Check Garmin's current manual for any later ball note.</td><td>Garmin Approach R50 vs R10 blog; Titleist RCT page</td></tr>
 <tr><td>[[buy:square-golf-indoor|Square Golf HOME / indoor]]</td><td>Official Square Golf FAQ wording: you can use white or light-coloured commercial golf balls, which provide predicted spin rates based on statistics; a dedicated club sticker is used to calculate spin axis. The official Home Edition troubleshooting FAQ says to use a brightly coloured ball and avoid dark grey balls, that reflective shoes or clothing may interfere, that spin rate needs a dedicated golf ball or the supplied club sticker, and that dedicated balls are consumables whose printed markings may wear off.</td><td>Official Square Golf FAQ, "Can I use regular golf balls?"; official FAQ-TS-HE</td></tr>
 </tbody>
@@ -78,7 +78,7 @@ MEASURE = dict(
     short="How to measure a room",
     crumbs=GOLF,
     type="article",
-    description="A UK how-to for measuring golf simulator ceiling height, width and depth from the hitting mat, using already-cited SkyTrak, Rapsodo and Garmin figures. No invented room standards.",
+    description="How to measure golf simulator ceiling height, width and depth from the hitting mat, using official SkyTrak, Rapsodo and Garmin figures.",
     faq=[
         ("Should you measure from the floor or the hitting mat?", "Measure ceiling height from the top of the hitting mat to the lowest obstruction. The mat adds thickness, and garage door tracks often sit lower than the ceiling board."),
         ("Is projector throw distance the same as room depth?", "No. Throw distance is lens to image. You still need a hitting area, the official gap behind a net or screen, and any behind-the-ball radar distance. Those are separate measurements."),
@@ -122,7 +122,7 @@ FLAT = dict(
     short="Golf simulator in a UK flat",
     crumbs=GOLF,
     type="article",
-    description="Planning a home golf simulator in a UK flat: the same official SkyTrak, Rapsodo and Garmin space figures, plus lease, neighbours and safety notes. No invented noise or ceiling stats.",
+    description="Planning a golf simulator in a UK flat, using official space figures plus lease and neighbour notes. No invented noise or ceiling stats.",
     faq=[
         ("Is a UK flat usually high enough for a driver?", "Many are lower than the 2.74 m (9 ft) figure that SkyTrak and Rapsodo discuss, once you measure from the mat to a light fitting. That is a measurement you have to take, not a standard we can invent. If a slow driver swing cannot clear the ceiling, a full indoor driver bay may not be safe."),
         ("Does a camera launch monitor help in a short room?", "It can help with depth. A beside-the-ball camera unit does not need the 1.8 to 2.7 m a radar unit wants behind the tee. Ceiling height still applies, because the swing does not get shorter."),
@@ -271,7 +271,7 @@ PLAN_RACE = dict(
     short="Planning a sim racing setup",
     crumbs=RACE,
     type="article",
-    description="A UK planning order for a home sim racing rig: platform, wheel, pedals, mount, display, then floor space and power. Official compatibility notes and dated baskets, no ranking.",
+    description="A UK planning order for a sim racing rig: platform, wheel, pedals, mount, display, then floor space and power. Dated baskets, no ranking.",
     faq=[
         ("Should you buy the cockpit first?", "Usually not. The wheel's platform and the maker's mounting guidance should come before a frame. A folding seat or a desk clamp may also have different torque limits from a fixed cockpit."),
         ("Do the dated baskets replace this order?", "No. The budget-tier and budget-rig pages add up hardware we have already listed, on a stated date. They assume you already know the platform and the mount."),
@@ -311,7 +311,7 @@ DESK = dict(
     short="Desk setup vs cockpit",
     crumbs=RACE,
     type="article",
-    description="Desk, wheel-stand and cockpit sim racing mounts compared with official Playseat and Next Level Racing footprints and official Logitech floor-mount pedal notes. Dated prices only, no ranking.",
+    description="Desk, wheel-stand and cockpit mounts compared with official Playseat and Next Level Racing footprints, plus Logitech floor-mount pedal notes.",
     faq=[
         ("Can load-cell pedals sit loose on the floor under a desk?", "Official Logitech G PRO Racing Pedals set-up guidance says that, for floor-mounted use, 30 kg is likely the maximum unless the pedals are secured, for example pushed against a wall under a desk, and that lower values may be needed to stop them sliding. That is maker guidance, not a test of your floor."),
         ("What is the smallest official folding footprint you can cite?", "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and says the seat folds away. The Next Level Racing GTLite Pro is also described as foldable; we have not quoted a packed size for it because we do not have an official figure to cite."),
@@ -404,7 +404,7 @@ LOADCELL = dict(
     short="Load-cell pedals explained",
     crumbs=RACE,
     type="article",
-    description="Official Fanatec and Logitech load-cell brake figures for the two standalone pedal sets listed on this site, and why a secure mount matters. Dated Amazon UK prices, no tests or ranking.",
+    description="Official Fanatec and Logitech load-cell brake figures for the two standalone pedal sets listed here. Dated prices, no tests or ranking.",
     faq=[
         ("What does a load cell measure?", "Force, or how hard you press, rather than only how far the pedal travels. Fanatec's official CSL Elite Pedals V2 page describes a load-cell brake used with Hall-effect sensors on the throttle and clutch. Logitech's official PRO Racing Pedals pages describe a load-cell brake with Hall-effect sensors on the other pedals."),
         ("What official force figures can you cite?", "Fanatec states up to 90 kg measured foot force on the pedal plate, with the load-cell sensor rated at more than 200 kg, and says the amount of force needed can be adjusted in its tuning menu or Control Panel. Logitech states force recognition up to 100 kg, and its official set-up guide says the G HUB Brake Force default of 30 equals 30 kg to reach full brake input, with a maximum of 100 kg."),

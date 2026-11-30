@@ -398,7 +398,7 @@ GLOSSARY_PAGE = dict(
 <tr><td>Smash factor</td><td>Ball speed divided by club-head speed.</td><td>SkyTrak ST MAX official data list; Shot Scope LM1 UK page (real-time smash factor)</td></tr>
 <tr><td>Launch angle</td><td>The upward angle of the ball's initial flight.</td><td>SkyTrak ST MAX; Square Golf Home</td></tr>
 <tr><td>Side angle / direction</td><td>The left or right starting direction of the ball relative to the target line.</td><td>SkyTrak ST MAX (side angle); Square Golf Home (direction)</td></tr>
-<tr><td>Backspin and sidespin</td><td>Backspin is spin about a horizontal axis that helps the ball stay in the air; sidespin is spin that curves the flight. Some indoor camera units need marked or RCT-type balls to read spin. Square Golf's official FAQ says the HOME Edition needs specially marked balls for spin.</td><td>SkyTrak ST MAX; Square Golf Home (spin rates); Rapsodo indoor spin notes on our radar-vs-camera page</td></tr>
+<tr><td>Backspin and sidespin</td><td>Backspin is spin about a horizontal axis that helps the ball stay in the air; sidespin is spin that curves the flight. Official ball notes differ by model: Rapsodo's MLM2PRO FAQ requires an RPT ball to show spin numbers; Titleist lists RCT balls as validated with the Garmin Approach R10 indoors; Square Golf's official FAQ allows white or light-coloured commercial balls with predicted spin, and uses a dedicated ball or club sticker for spin data. See the golf balls guide.</td><td>SkyTrak ST MAX; Square Golf Home (spin rates); Rapsodo indoor spin notes on our radar-vs-camera page</td></tr>
 <tr><td>Spin axis</td><td>SkyTrak's official ST PRO technology page describes spin axis as the tilt of the ball's rotation, which determines the direction and amount the ball curves in flight. A tilt causes the ball to curve left or right; an axis closer to neutral produces a straighter flight. The same official page groups this with side spin.</td><td>SkyTrak official ST PRO technology page (Side Spin / Spin Axis)</td></tr>
 <tr><td>Carry</td><td>Air distance to the first landing, before roll.</td><td>SkyTrak ST MAX; Square Golf Home; Shot Scope LM1 (carry and total)</td></tr>
 <tr><td>Run (roll) and total distance</td><td>Run is the roll after landing. Total distance is carry plus run.</td><td>Square Golf Home (run and total); SkyTrak ST MAX (total distance)</td></tr>
@@ -674,6 +674,8 @@ GOLF_FAQ_PAGE = dict(
         ("Do you need a registered electrician for a garage golf simulator?", "If you only plug into an existing, sound socket, you may not need new wiring. If you need more sockets, a new circuit, or a supply to a garage or garden room, Electrical Safety First recommends a registered electrician who works to BS 7671 and can issue a safety certificate. Do not daisy-chain extension leads."),
         ("What safety checks does a home bay need?", "Leave the maker's stated gap behind the net or impact screen (we also flag at least 30 cm), pad enclosure frames as Garmin's manuals ask, and keep cars, windows and anything fragile out of the hitting area. Camera units often need little or no direct sunlight. We have not measured noise."),
         ("How do you work out projector distance from an impact screen?", "Multiply the image width by the official throw ratio. For a 2.4 m wide 16:9 image, BenQ TH671ST and AH700ST (0.69 to 0.83) sit about 1.66 to 1.99 m from the screen, and the Optoma GT1080HDR (0.49:1 fixed) sits around 1.18 m away."),
+        ("Which golf balls do you need indoors?", "It depends on the monitor. Official Rapsodo MLM2PRO wording is that any golf ball works for speed, launch and carry, but a Titleist or Callaway RPT ball is required to show spin numbers. Garmin and Titleist describe Titleist RCT balls for the Approach R10 indoors. Official SkyTrak ST MAX guidance is a clean, white ball with a logo or marking facing the lens. See the golf balls guide."),
+        ("Can you put a golf simulator in a UK flat?", "Only if the official space figures fit and your lease or building rules allow it. We have not measured noise. See the UK flat guide, the measuring checklist, and the noise and neighbours page."),
     ],
     related=[
         ("/golf/planning-a-home-golf-simulator/", "Planning order", "The full measure-then-buy sequence."),
@@ -687,6 +689,7 @@ GOLF_FAQ_PAGE = dict(
 <li>[[link:/golf/square-golf-vs-skytrak-st-max/|Square Golf vs SkyTrak ST MAX]] and the [[link:/golf/launch-monitor-glossary/|launch monitor glossary]].</li>
 <li>[[link:/golf/putting-at-home/|Putting at home]], [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]], and [[link:/golf/garage-electrics-for-a-golf-simulator/|UK garage electrics]].</li>
 <li>[[link:/golf/golf-simulator-projector-placement/|Projector placement]] and [[link:/golf/golf-simulator-software/|software terms]].</li>
+<li>[[link:/golf/golf-balls-for-a-simulator/|Golf balls]], [[link:/golf/how-to-measure-a-golf-simulator-room/|how to measure a room]], and [[link:/golf/golf-simulator-in-a-uk-flat/|a UK flat]].</li>
 </ul>
 <p>A list of every golf page is on the [[link:/sitemap/|HTML sitemap]].</p>
 '''
@@ -708,7 +711,8 @@ RACING_FAQ_PAGE = dict(
         ("How much floor space does a home sim racing set-up need?", "A wheel stand takes roughly 57 x 48 cm, a folding Playseat Challenge ActiFit unfolds to 136 x 54 cm (9 kg), and a Next Level Racing F-GT cockpit measures 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode, from makers' and listing dimensions."),
         ("What size screens does the Next Level Racing Elite triple stand take?", "Next Level Racing's official support page for the Elite Freestanding Triple Monitor Stand (NLR-E036) states three monitors from 21 to 43 inches, with VESA mounts from 75 x 75 mm to 200 x 200 mm. The Amazon UK listing we checked on 24 Nov 2026 was £349.99. The stand does not include the screens."),
         ("Do you list VR headsets?", "Yes. On 30 Nov 2026 we fetched a PlayStation VR2 Horizon Call of the Mountain bundle at £543.99. Official PlayStation pages require a PS5, and the headset is not for children under 12. See the monitors, triples and VR page."),
-        ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. The Fanatec CSL Elite Pedals V2 listing we recorded on 24 Nov 2026 describes a load cell brake with up to 90 kg measured foot force on the pedal plate."),
+        ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. Official Fanatec wording for the CSL Elite Pedals V2 is up to 90 kg measured foot force on the pedal plate. Official Logitech wording for the G PRO Racing Pedals is force recognition up to 100 kg, with a G HUB default of 30 kg to reach full input. See the load-cell pedals guide."),
+        ("In what order should you plan a sim racing set-up?", "Confirm the platform first, then a wheel that officially supports it, then pedals, then a mount, then a display, then measure the floor and plan power. See the planning guide."),
     ],
     related=[
         ("/racing/direct-drive-vs-belt/", "Direct drive vs belt", "Official drive-type wording."),
@@ -721,7 +725,8 @@ RACING_FAQ_PAGE = dict(
 <li>[[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC, PS5 and Xbox compatibility]].</li>
 <li>[[link:/racing/budget-sim-racing-rigs/|Budget rig baskets]] and the [[link:/racing/room-and-setup-guide/|room and set-up guide]].</li>
 <li>[[link:/racing/monitors-triple-screens-vr/|Monitors, triples and VR]] and the [[link:/racing/sim-racing-glossary/|racing glossary]].</li>
-<li>[[link:/racing/pedals/|Pedals]] and [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]].</li>
+<li>[[link:/racing/pedals/|Pedals]], [[link:/racing/load-cell-vs-potentiometer-pedals/|load-cell pedals explained]] and [[link:/racing/wheel-stands-vs-cockpits/|stands vs cockpits]].</li>
+<li>[[link:/racing/planning-a-sim-racing-setup/|Planning order]], [[link:/racing/desk-setup-vs-cockpit/|desk vs cockpit]] and [[link:/racing/folding-sim-racing-rigs/|folding rigs]].</li>
 </ul>
 <p>A list of every racing page is on the [[link:/sitemap/|HTML sitemap]].</p>
 '''
@@ -749,6 +754,7 @@ FAQ_INDEX_PAGE = dict(
 <div class="cards two">
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Home golf FAQ</h3><p>Planning order, ceiling height, launch monitor types, putting, safety and garage electrics.</p></div><span class="tile-cta">Read golf questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/faq/"><div><h3>Sim racing FAQ</h3><p>Direct drive vs belt, PS5 and PC compatibility, dated prices, floor space and screens.</p></div><span class="tile-cta">Read racing questions &rarr;</span></a>
+<a class="card tile" href="[[BP]]/glossary/"><div><h3>Glossary</h3><p>Official launch monitor and sim racing terms, including smash factor, spin axis and load cell.</p></div><span class="tile-cta">Open the glossary &rarr;</span></a>
 </div>
 <p>Or browse [[link:/golf/|home golf]], [[link:/racing/|sim racing]], the [[link:/compare/|brand comparisons]], and the [[link:/sitemap/|HTML sitemap]].</p>
 '''

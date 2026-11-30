@@ -58,6 +58,11 @@ _mod_r7 = importlib.util.module_from_spec(_spec_r7)
 _spec_r7.loader.exec_module(_mod_r7)
 ROUND7_PAGES = _mod_r7.ROUND7_PAGES
 
+_spec_r7b = importlib.util.spec_from_file_location("pages_round7_more", os.path.join(_dir, "pages_round7_more.py"))
+_mod_r7b = importlib.util.module_from_spec(_spec_r7b)
+_spec_r7b.loader.exec_module(_mod_r7b)
+ROUND7_MORE_PAGES = _mod_r7b.ROUND7_MORE_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -278,6 +283,11 @@ dict(
 <a class="card tile" href="[[BP]]/golf/winter-golf-practice-at-home/"><div><h3>Winter practice at home</h3><p>Indoor nets, putting mats and a January planning path for UK winter evenings.</p></div><span class="tile-cta">Read the guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/glossary/"><div><h3>Glossary hub</h3><p>Golf launch monitor terms and sim racing terms in one place.</p></div><span class="tile-cta">Open the hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-projector-placement/"><div><h3>Projector placement</h3><p>Throw-ratio distances and what to check before a ceiling or shelf mount.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/how-to-measure-a-golf-simulator-room/"><div><h3>How to measure a room</h3><p>Ceiling, width and depth from the hitting mat, then a slow driver swing test.</p></div><span class="tile-cta">Read the how-to &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-balls-for-a-simulator/"><div><h3>Golf balls for a simulator</h3><p>Official RPT, RCT, ST MAX and Square Golf ball notes. No ball prices or tests.</p></div><span class="tile-cta">Read ball notes &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-in-a-uk-flat/"><div><h3>Golf simulator in a UK flat</h3><p>The same official space figures, plus lease, neighbours and safety notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/damp-garage-golf-simulator/"><div><h3>Damp UK garages</h3><p>Official keep-dry and screen-care notes, with no invented humidity figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/used-golf-launch-monitors/"><div><h3>Used launch monitors</h3><p>A checklist for model, accounts, firmware and accessories. No used prices.</p></div><span class="tile-cta">Read checklist &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-for-beginners/"><div><h3>Golf simulator for beginners</h3><p>Measure first, then start with a monitor, mat and net. Add a projected bay later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-gifts/"><div><h3>Christmas gift ideas</h3><p>Checked nets, mats and launch monitors, with dated Amazon UK prices for Christmas 2026.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
@@ -513,7 +523,12 @@ dict(
 <div class="callout">The quickest check, which SkyTrak suggests: stand where you'd hit, take a slow practice swing with your driver, and see whether you clear the ceiling, walls and lights.</div>
 <div class="room-tool" id="room-checker">
 <h2>Check your room against makers' published figures</h2>
-<p class="small">Enter your room dimensions in metres, measured from the top of the hitting mat to the lowest beam, light or door track. The results use only the SkyTrak, Rapsodo and Garmin figures already cited in the table below. Nothing is sent off this page.</p>
+<p class="small">Enter your room dimensions in metres or in feet and inches, measured from the top of the hitting mat to the lowest beam, light or door track. The results use only the SkyTrak, Rapsodo and Garmin figures already cited in the table below. Conversions use 1 m = 3.28084 ft and are ours, not the maker's. Nothing is sent off this page.</p>
+<fieldset class="room-units">
+  <legend>Units</legend>
+  <label><input type="radio" name="rm-units" value="m" checked> Metres</label>
+  <label><input type="radio" name="rm-units" value="ft"> Feet and inches</label>
+</fieldset>
 <div class="preset-row">
   <button type="button" class="preset-btn" data-room-preset="2.40,2.80,5.00">Example 2.4 × 2.8 × 5.0 m</button>
   <button type="button" class="preset-btn" data-room-preset="2.80,5.00,5.40">Example 2.8 × 5.0 × 5.4 m</button>
@@ -521,10 +536,30 @@ dict(
   <button type="button" class="preset-btn" data-room-preset="3.10,3.80,5.20">Example 3.1 × 3.8 × 5.2 m</button>
 </div>
 <p class="small">The preset buttons fill example numbers only. They are not official UK garage or spare-room standards.</p>
-<div class="room-inputs">
+<div class="room-inputs" data-unit-panel="m">
   <div class="room-field"><label for="rm-h">Ceiling height (m)</label><input id="rm-h" type="number" step="0.05" min="1.5" max="6" value="2.80" inputmode="decimal"></div>
   <div class="room-field"><label for="rm-w">Room width (m)</label><input id="rm-w" type="number" step="0.1" min="1.5" max="10" value="3.50" inputmode="decimal"></div>
   <div class="room-field"><label for="rm-d">Room depth (m)</label><input id="rm-d" type="number" step="0.1" min="1.5" max="12" value="4.90" inputmode="decimal"></div>
+</div>
+<div class="room-inputs" data-unit-panel="ft" hidden>
+  <div class="room-field"><span>Ceiling height</span>
+    <div class="room-ft-pair">
+      <label for="rm-h-ft">ft</label><input id="rm-h-ft" type="number" step="1" min="0" max="20" value="9" inputmode="numeric">
+      <label for="rm-h-in">in</label><input id="rm-h-in" type="number" step="1" min="0" max="11" value="2" inputmode="numeric">
+    </div>
+  </div>
+  <div class="room-field"><span>Room width</span>
+    <div class="room-ft-pair">
+      <label for="rm-w-ft">ft</label><input id="rm-w-ft" type="number" step="1" min="0" max="40" value="11" inputmode="numeric">
+      <label for="rm-w-in">in</label><input id="rm-w-in" type="number" step="1" min="0" max="11" value="6" inputmode="numeric">
+    </div>
+  </div>
+  <div class="room-field"><span>Room depth</span>
+    <div class="room-ft-pair">
+      <label for="rm-d-ft">ft</label><input id="rm-d-ft" type="number" step="1" min="0" max="40" value="16" inputmode="numeric">
+      <label for="rm-d-in">in</label><input id="rm-d-in" type="number" step="1" min="0" max="11" value="1" inputmode="numeric">
+    </div>
+  </div>
 </div>
 <div class="room-choices">
   <fieldset>
@@ -848,6 +883,10 @@ dict(
 <a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-cable-management-and-power/"><div><h3>Cables and power</h3><p>General planning for cable routing and sockets around a rig.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-seating-position/"><div><h3>Seating position</h3><p>A checklist for pedals, wheel and screen positions.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/planning-a-sim-racing-setup/"><div><h3>Planning a sim racing setup</h3><p>Platform first, then wheel, pedals, mount, display, then floor space and power.</p></div><span class="tile-cta">Read the order &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/desk-setup-vs-cockpit/"><div><h3>Desk setup vs cockpit</h3><p>Official footprints and a Logitech note on floor-mounted load-cell pedals.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/folding-sim-racing-rigs/"><div><h3>Folding sim racing rigs</h3><p>Official Playseat Challenge size, plus the listed GTLite Pro, with no invented packed figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/load-cell-vs-potentiometer-pedals/"><div><h3>Load-cell pedals explained</h3><p>Official Fanatec and Logitech force figures for the two standalone sets we list.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-budget-tiers/"><div><h3>Budget tiers</h3><p>Dated rig-and-wheel baskets, plus later monitor and VR add-ons.</p></div><span class="tile-cta">See tiers &rarr;</span></a>
 
 </div>
@@ -989,8 +1028,13 @@ dict(
     related=[
         ("/racing/direct-drive-wheels/", "Wheels and pedals", "Check direct drive torque vs cockpit support."),
         ("/racing/room-and-setup-guide/", "Sim racing room guide", "Dimensions and clearance checks."),
+        ("/racing/desk-setup-vs-cockpit/", "Desk setup vs cockpit", "When a stand at a desk may be enough."),
+        ("/racing/folding-sim-racing-rigs/", "Folding sim racing rigs", "Official Challenge size and other foldable options."),
+        ("/racing/planning-a-sim-racing-setup/", "Planning order", "Platform and wheel before you pick a frame."),
     ],
-    body='''<p class="lede">From a folding seat that stores against a wall to an aluminium profile rig, these are the cockpit options listed on Amazon UK when we checked.</p>
+    body='''<p class="lede">From a folding seat that stores against a wall to an aluminium profile rig, these are the cockpit options listed on Amazon UK when we checked. Official footprints and a desk-versus-frame comparison are on the newer guides linked below; the table here is the dated catalogue.</p>
+<h2>Choosing a format</h2>
+<p>If you want to keep your own chair, start with a wheel stand or a desk clamp. If the rig has to disappear between sessions, the official Playseat Challenge ActiFit figure we can cite is 136 x 54 x 96 cm and 9 kg; the listed Next Level Racing GTLite Pro is also foldable, but we have not quoted a packed size for it. A fixed cockpit such as the official F-GT is 140 x 60 x 125 cm in GT mode or 170 x 60 x 100 cm in Formula mode, with a 130 kg maximum. Walk through that choice on [[link:/racing/desk-setup-vs-cockpit/|desk setup vs cockpit]] and [[link:/racing/folding-sim-racing-rigs/|folding sim racing rigs]], and measure the floor with the [[link:/racing/sim-racing-room-size/|room size]] guide. Plan the platform first with [[link:/racing/planning-a-sim-racing-setup/|planning a sim racing setup]].</p>
 <div class="tbl"><table><thead><tr><th>Product</th><th>Type</th><th>Price checked</th></tr></thead><tbody>
 <tr><td>Grefinity wheel stand</td><td>Height-adjustable stand, no seat</td><td>[[price:grefinity-wheel-stand]]</td></tr>
 <tr><td>Playseat Challenge ActiFit</td><td>Foldable seat cockpit</td><td>[[price:playseat-challenge]]</td></tr>
@@ -1019,6 +1063,7 @@ dict(
 *ROUND5_MORE_PAGES,
 *ROUND6_PAGES,
 *ROUND7_PAGES,
+*ROUND7_MORE_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

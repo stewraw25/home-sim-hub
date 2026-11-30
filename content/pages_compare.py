@@ -409,7 +409,7 @@ RADAR_VS_CAMERA_PAGE = dict(
 <tr><td>Unit placement</td><td>1.4 m to 2.7 m (5 to 9 ft) behind the ball</td><td>~0.4 m to 0.5 m to the side of the tee</td></tr>
 <tr><td>Total indoor depth</td><td>Needs behind-tee space plus 2.4 m+ ball flight (often 4.3 m+ total)</td><td>Saves behind-golfer depth; still needs swing + ball-to-screen room</td></tr>
 <tr><td>Left &amp; right-handed play</td><td>Unit stays put behind the hitting line</td><td>Unit must be moved across the mat unless using an overhead rig</td></tr>
-<tr><td>Indoor spin measurement</td><td>FlightScope Mevo+ and Rapsodo MLM2PRO note dot/RCT/RPT balls indoors for spin</td><td>Reads standard golf balls directly via high-speed cameras</td></tr>
+<tr><td>Indoor spin measurement</td><td>Official Rapsodo MLM2PRO FAQ requires a Titleist or Callaway RPT ball to show spin numbers. FlightScope Mevo+ notes already cited on this site mention metallic dot stickers or Titleist RCT balls for indoor spin. RPT and RCT are different products.</td><td>Camera units such as SkyTrak ST MAX read a clean, white ball from official guidance; some have their own marked-ball or sticker notes, collected on the golf balls guide.</td></tr>
 </tbody>
 </table></div>
 <h2>Checked Amazon UK models</h2>
