@@ -482,8 +482,11 @@ STANDS_PAGE = dict(
         ("/racing/cockpits-and-rigs/", "Cockpits, seats and stands", "Full product cards for every checked mount."),
         ("/racing/room-and-setup-guide/", "Room and set-up guide", "How much floor space each format uses."),
         ("/racing/budget-sim-racing-rigs/", "Budget racing baskets", "Example stand and cockpit totals."),
+        ("/racing/sim-racing-budget-tiers/", "Budget tiers", "The same baskets grouped into dated bands."),
+        ("/racing/sim-racing-room-size/", "Sim racing room size", "Doorway checks and official footprints."),
     ],
     body='''<p class="lede">The mount decides how much of the room the rig occupies when you play and when you pack it away. The footprints below come from Amazon UK listings checked on [[checked]] and from Playseat and Next Level Racing support pages.</p>
+<p>If you want to keep your own chair and the smallest listed floor footprint, start with a wheel stand. If the rig has to fold away, look at the official Challenge ActiFit packed-away seat or a foldable cockpit such as the GTLite Pro. A fixed cockpit such as the F-GT needs a dedicated patch of floor; official GT mode is 140 x 60 x 125 cm, Formula mode 170 x 60 x 100 cm, with a 130 kg maximum. Dated hardware totals for each format are on [[link:/racing/sim-racing-budget-tiers/|sim racing budget tiers]] and [[link:/racing/budget-sim-racing-rigs/|budget rigs]]. Measure the doorway and the floor with the [[link:/racing/sim-racing-room-size/|room size]] guide before you order.</p>
 <h2>Three formats compared</h2>
 <div class="tbl"><table>
 <thead><tr><th>Format</th><th>Checked example</th><th>Listed or maker footprint</th><th>Price checked</th></tr></thead>

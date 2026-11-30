@@ -348,6 +348,105 @@ def build_search_index():
     return {"base": BASE_PATH, "pages": pages}
 
 
+
+def page_short_title(path):
+    for pg in PAGES:
+        if pg["path"] == path:
+            return sub_brand(pg.get("short") or pg["title"])
+    return path
+
+
+def body_link_targets(body):
+    targets = set(re.findall(r"\[\[link:([^|\]]+)\|", body))
+    targets |= set(re.findall(r'href="\[\[BP\]\]([^"]+)"', body))
+    return targets
+
+
+def section_link_fallbacks(path):
+    if path.startswith("/racing/"):
+        return [
+            "/racing/sim-racing-room-size/",
+            "/racing/sim-racing-for-beginners/",
+            "/racing/wheel-stands-vs-cockpits/",
+            "/racing/sim-racing-budget-tiers/",
+            "/compare/",
+        ]
+    if path.startswith("/compare/"):
+        return [
+            "/compare/",
+            "/compare/launch-monitors-and-wheels/",
+            "/golf/room-size-guide/",
+            "/racing/sim-racing-budget-tiers/",
+        ]
+    if path.startswith("/golf/"):
+        return [
+            "/golf/room-size-guide/",
+            "/golf/planning-a-home-golf-simulator/",
+            "/golf/golf-simulator-for-beginners/",
+            "/golf/golf-simulators-under-1000/",
+        ]
+    return [
+        "/about/",
+        "/sitemap/",
+        "/affiliate-disclosure/",
+        "/privacy/",
+        "/contact/",
+        "/faq/",
+        "/golf/",
+        "/racing/",
+    ]
+
+
+def related_candidates(pg):
+    items = []
+    for row in pg.get("related") or []:
+        items.append((row[0], row[1], row[2] if len(row) > 2 else "A related guide on this site."))
+    for href in section_link_fallbacks(pg["path"]):
+        if href == pg["path"]:
+            continue
+        items.append((href, page_short_title(href), "A related guide on this site."))
+    return items
+
+
+def ensure_related(pg):
+    have = {pg["path"]}
+    out = []
+    for href, title, blurb in related_candidates(pg):
+        if href in have:
+            continue
+        out.append((href, title, blurb))
+        have.add(href)
+        if len(out) >= 3:
+            break
+    return out
+
+
+def ensure_contextual_links(pg, body):
+    path = pg["path"]
+    if path in ("/", "/404.html"):
+        return body
+    targets = body_link_targets(body)
+    targets.discard(path)
+    extras = []
+    for href, title, _blurb in related_candidates(pg):
+        if href in targets or href == path:
+            continue
+        extras.append((href, title))
+        targets.add(href)
+        if len(targets) >= 3:
+            break
+    if not extras:
+        return body
+    links = [f"[[link:{href}|{title}]]" for href, title in extras]
+    if len(links) == 1:
+        sentence = f"See also {links[0]}."
+    elif len(links) == 2:
+        sentence = f"See also {links[0]} and {links[1]}."
+    else:
+        sentence = f"See also {', '.join(links[:-1])} and {links[-1]}."
+    return body.rstrip() + f"\n<p>{sentence}</p>\n"
+
+
 def render(body):
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = body.replace("[[BUDGET_JSON]]", budget_json())
@@ -568,7 +667,7 @@ def layout(pg, body):
         h1_block = ""
 
     faq_html = build_faq_html(pg.get("faq"))
-    rel_html = build_related_html(pg.get("related"))
+    rel_html = build_related_html(ensure_related(pg))
     foot_nav = "".join(
         f'<a href="{u(p)}">{n}</a>'
         for n, p in [
@@ -635,7 +734,7 @@ def main():
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     urls = []
     for pg in PAGES:
-        body = render(pg["body"])
+        body = render(ensure_contextual_links(pg, pg["body"]))
         da = pg.get("direct_answer")
         da_text = (da[0] + " " + da[1]) if da else ""
         faq_text = " ".join(q + " " + a for q, a in pg.get("faq", [])) + " " + da_text

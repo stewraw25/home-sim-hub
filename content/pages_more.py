@@ -567,8 +567,11 @@ SCREENS_PAGE = dict(
         ("/racing/cockpits-and-rigs/", "Cockpits and stands", "Frames, seats and the two checked monitor stands."),
         ("/racing/room-and-setup-guide/", "Room and set-up guide", "Floor space for the cockpit before you add screens."),
         ("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Whether your mount can also take a monitor stand."),
+        ("/racing/sim-racing-budget-tiers/", "Budget tiers", "Dated display add-on prices, labelled separately from rig baskets."),
+        ("/racing/sim-racing-room-size/", "Sim racing room size", "Floor space, triples and VR without invented play areas."),
     ],
     body='''<p class="lede">The wheel and pedals still need a picture in front of them. That can be one screen, three screens on a dedicated stand, or a VR headset. We list two Next Level Racing stands (prices checked 24 Nov 2026) and, as of 30 Nov 2026, three 27 inch monitors and one PlayStation VR2 bundle. We have not tested field of view, brightness or frame rates.</p>
+<p>A single monitor or TV is the usual starting point and needs only a desk, a wall or a cockpit stand such as the listed F-GT monitor stand (114.3 cm high in that listing). Triple screens add a dedicated stand: official Next Level Racing pages for the Elite freestanding stand list three monitors from 21 to 43 inches. VR is a headset instead of, or as well as, a monitor; official PlayStation UK pages say PlayStation VR2 needs a PS5, is not compatible with PS4, and is not for children under 12. Dated add-on prices are grouped on [[link:/racing/sim-racing-budget-tiers/|sim racing budget tiers]]. Check floor space, including triples, on [[link:/racing/sim-racing-room-size/|sim racing room size]], and pick a mount first with [[link:/racing/wheel-stands-vs-cockpits/|wheel stands vs cockpits]].</p>
 <h2>One TV or monitor</h2>
 <p>A single screen on a desk, a wall, or a cockpit-mounted stand is the simplest layout. The [[buy:nlr-f-gt-monitor-stand|Next Level Racing F-GT monitor stand]] is listed as compatible with the Next Level Racing F-GT cockpit (Amazon UK price [[price:nlr-f-gt-monitor-stand]] on [[checked]]). We have not recorded a maximum screen size for that stand on an official page, so check Next Level Racing's current support notes for the screen you want to fit.</p>
 <h2>27 inch monitors fetched on 30 Nov 2026</h2>
