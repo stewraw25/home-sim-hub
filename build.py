@@ -92,7 +92,7 @@ def product_card(slug):
     )
 
 SVGS = {
-    "bay-hero": '''<svg viewBox="0 0 420 280" role="img" aria-label="Illustration of an indoor home golf simulator bay with impact screen, ball flight arc and floor mat">
+    "bay-hero": '''<svg viewBox="0 0 420 280" role="img" aria-label="Illustrative drawing of an indoor home golf simulator bay with an impact screen, a hitting mat and a ball-flight arc, not to scale">
 <defs>
   <linearGradient id="bhScreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0f4c35"/><stop offset="100%" stop-color="#062218"/></linearGradient>
   <linearGradient id="bhArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#4ade80"/></linearGradient>
@@ -124,7 +124,7 @@ SVGS = {
 <text x="96" y="83" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">2.7m – 3.0m+ H</text>
 </svg>''',
 
-    "compare-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustration of launch monitor brand comparison across radar and camera placement">
+    "compare-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustrative drawing comparing radar launch-monitor placement behind the tee with camera placement beside the ball, not to scale">
 <rect width="420" height="260" rx="14" fill="#071e16"/>
 <rect x="22" y="24" width="180" height="212" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(147,197,253,0.4)"/>
 <text x="38" y="50" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#93c5fd">RADAR (BEHIND)</text>
@@ -144,7 +144,7 @@ SVGS = {
 <text x="242" y="192" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#bbf7d0">~0.4m – 0.5m beside tee</text>
 </svg>''',
 
-    "racing-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustration of a sim racing cockpit footprint and triple-screen field of view">
+    "racing-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustrative diagram of a sim racing cockpit footprint, using official Playseat and Next Level Racing sizes already cited on this site, not to scale">
 <rect width="420" height="260" rx="14" fill="#0f172a"/>
 <path d="M24 216H396" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
 <!-- Triple screens -->
@@ -159,10 +159,10 @@ SVGS = {
 <!-- Bucket seat -->
 <path d="M134 188L120 112C120 105 128 104 134 110L152 172H186V188H134Z" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
 <text x="36" y="42" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fca5a5">TYPICAL COCKPIT FOOTPRINT</text>
-<text x="36" y="60" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">~136–170 cm L × 54–60 cm W</text>
+<text x="36" y="60" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#ffffff">Official: Playseat 136x54x96 cm; F-GT 140-170 cm L</text>
 </svg>''',
 
-    "radar-vs-camera": '''<figure class="diagram-box"><svg viewBox="0 0 760 240" role="img" aria-label="Top-down room layout comparing radar launch monitor placement behind the tee versus camera launch monitor placement beside the tee">
+    "radar-vs-camera": '''<figure class="diagram-box"><svg viewBox="0 0 760 240" role="img" aria-label="Illustrative top-down diagram comparing official radar placement behind the tee with official camera placement beside the tee, not to scale">
 <rect width="760" height="240" rx="10" fill="#f8fafc"/>
 <line x1="380" y1="16" x2="380" y2="224" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
 <!-- Left: Radar -->
@@ -177,10 +177,10 @@ SVGS = {
 <line x1="180" y1="142" x2="280" y2="142" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4 3"/>
 <text x="190" y="132" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e40af">1.8–2.4 m</text>
 <line x1="38" y1="142" x2="160" y2="142" stroke="#15803d" stroke-width="2"/>
-<text x="64" y="132" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">2.4–3.0 m+ flight</text>
+<text x="50" y="132" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">At least 2.4 m flight (R10)</text>
 <!-- Right: Camera -->
 <text x="404" y="34" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#0f172a">Photometric camera (sits beside the ball)</text>
-<text x="404" y="52" font-family="system-ui,sans-serif" font-size="12" fill="#475569">Saves depth behind you; sits ~0.4–0.5 m to the side</text>
+<text x="404" y="52" font-family="system-ui,sans-serif" font-size="12" fill="#475569">Saves depth behind you; official R50 side placement is about 0.5 m</text>
 <rect x="404" y="88" width="12" height="106" rx="3" fill="#0f4c35"/>
 <text x="422" y="102" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0f4c35">Net / Screen</text>
 <circle cx="566" cy="142" r="7" fill="#15803d"/>
@@ -188,16 +188,16 @@ SVGS = {
 <rect x="554" y="180" width="24" height="22" rx="4" fill="#15803d"/>
 <text x="586" y="195" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#166534">Camera unit (~0.5 m side)</text>
 <line x1="566" y1="150" x2="566" y2="178" stroke="#15803d" stroke-width="2" stroke-dasharray="4 3"/>
-</svg><figcaption>Placement differences from makers' manuals: radar monitors (Garmin R10, Rapsodo MLM2PRO, Shot Scope LM1, FlightScope Mevo+) sit behind the tee; camera units (Garmin R50, SkyTrak ST MAX, Square Golf, Bushnell, Uneekor) sit beside the tee.</figcaption></figure>''',
+</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Radar placement shown uses official Garmin R10 figures (1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight). Official Rapsodo MLM2PRO FAQ figures, read 30 Nov 2026, are 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft total. Camera side placement shown is official Garmin R50 wording of about 0.5 m beside the tee.</figcaption></figure>''',
 
-    "bay-dimensions": '''<figure class="diagram-box"><svg viewBox="0 0 760 240" role="img" aria-label="Side-view diagram of an indoor golf simulator bay showing ceiling height, net buffer and short-throw projector zone">
+    "bay-dimensions": '''<figure class="diagram-box"><svg viewBox="0 0 760 240" role="img" aria-label="Illustrative side-view diagram of a golf bay showing official SkyTrak ceiling figures and the official SimSpace wall gap, not to scale">
 <rect width="760" height="240" rx="10" fill="#f8fafc"/>
 <!-- Room outline -->
 <rect x="30" y="28" width="700" height="184" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
 <!-- Wall behind screen buffer -->
 <rect x="30" y="28" width="54" height="184" fill="#fef3c7"/>
 <text x="36" y="118" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#92400e">Buffer</text>
-<text x="35" y="133" font-family="system-ui,sans-serif" font-size="10" fill="#92400e">30cm+</text>
+<text x="33" y="133" font-family="system-ui,sans-serif" font-size="9" fill="#92400e">12-16 in</text>
 <!-- Impact screen -->
 <line x1="90" y1="42" x2="90" y2="210" stroke="#0f4c35" stroke-width="5"/>
 <text x="98" y="60" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#0f4c35">Impact screen &amp; padded enclosure</text>
@@ -211,9 +211,96 @@ SVGS = {
 <text x="342" y="192" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Hitting mat</text>
 <!-- Height callout -->
 <line x1="650" y1="30" x2="650" y2="210" stroke="#d97706" stroke-width="2"/>
-<text x="536" y="122" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#92400e">2.7m – 3.0m+ ceiling</text>
-<text x="536" y="139" font-family="system-ui,sans-serif" font-size="11" fill="#78350f">(check full driver swing)</text>
-</svg><figcaption>Typical indoor bay layout based on SkyTrak, Rapsodo and Garmin room-space guidance. Always check driver swing clearance before buying an enclosure.</figcaption></figure>''',
+<text x="536" y="122" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#92400e">9 or 10 ft ceiling</text>
+<text x="536" y="139" font-family="system-ui,sans-serif" font-size="11" fill="#78350f">Official SkyTrak figures</text>
+</svg><figcaption>Illustrative side-view diagram drawn for this site, not to scale and not a survey of a real room. The wall gap shown is official SimSpace wording of 12 to 16 inches (care guide, 6 August 2024). The ceiling labels are official SkyTrak figures of 9 or 10 ft. Measure from the hitting mat under lights and door tracks.</figcaption></figure>''',
+    "bay-layout-top": '''<figure class="diagram-box"><svg viewBox="0 0 800 430" role="img" aria-label="Illustrative top-down golf bay layout showing the official SimSpace wall gap and standing distance, official SkyTrak enclosure depth, and a hitting zone, not to scale">
+<rect width="800" height="430" rx="10" fill="#f8fafc"/>
+<rect x="36" y="48" width="728" height="300" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="36" y="48" width="48" height="300" fill="#fef3c7"/>
+<text x="42" y="190" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#92400e" transform="rotate(-90 48 200)">12 to 16 in gap</text>
+<rect x="84" y="58" width="10" height="280" fill="#0f4c35"/>
+<text x="102" y="76" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f4c35">Impact screen</text>
+<line x1="94" y1="200" x2="430" y2="200" stroke="#15803d" stroke-width="2"/>
+<text x="160" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#166534">10 to 12 ft standing (SimSpace official, 6 Aug 2024)</text>
+<rect x="390" y="168" width="90" height="64" rx="4" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<text x="402" y="196" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#fff">Hitting zone</text>
+<text x="408" y="212" font-family="system-ui,sans-serif" font-size="10" fill="#ecfccb">Mat / tee</text>
+<line x1="740" y1="58" x2="740" y2="338" stroke="#d97706" stroke-width="2"/>
+<text x="620" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">10 x 10 ft min</text>
+<text x="608" y="216" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">Official SkyTrak, plus</text>
+<text x="608" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if both hands</text>
+<line x1="36" y1="368" x2="620" y2="368" stroke="#1d4ed8" stroke-width="2"/>
+<text x="180" y="392" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e40af">Official SkyTrak comfortable enclosure: 16 to 17 ft</text>
+<rect x="500" y="188" width="22" height="18" rx="3" fill="#15803d"/>
+<text x="528" y="202" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#166534">Camera about 0.5 m beside (official R50)</text>
+<rect x="620" y="188" width="26" height="18" rx="3" fill="#1d4ed8"/>
+<text x="80" y="250" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">If you use a radar unit, leave official depth behind the tee: Garmin R10 1.8 to 2.4 m, or Rapsodo 7.5 ft (FAQ 30 Nov 2026), plus official flight to the net.</text>
+<text x="36" y="32" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Top-down bay (illustrative, not to scale)</text>
+</svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak: 10 x 10 ft minimum, plus 1 to 2 ft of width if you play both hands, and 16 to 17 ft as a comfortable enclosure. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
+    "projector-throw": '''<figure class="diagram-box"><svg viewBox="0 0 800 340" role="img" aria-label="Illustrative projector throw diagram for a 2.4 metre wide image, using official BenQ 0.69 to 0.83 and official Optoma 0.49 to 1 throw ratios, not to scale">
+<rect width="800" height="340" rx="10" fill="#f8fafc"/>
+<text x="24" y="28" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Throw geometry for a 2.4 m wide 16:9 image (illustrative)</text>
+<line x1="80" y1="50" x2="80" y2="250" stroke="#0f4c35" stroke-width="6"/>
+<text x="24" y="156" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#0f4c35" transform="rotate(-90 28 160)">Screen</text>
+<line x1="40" y1="50" x2="40" y2="250" stroke="#d97706" stroke-width="2"/>
+<text x="16" y="270" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#92400e">2.4 m image</text>
+<line x1="80" y1="50" x2="430" y2="140" stroke="rgba(21,128,61,0.35)" stroke-width="1.5"/>
+<line x1="80" y1="250" x2="430" y2="160" stroke="rgba(21,128,61,0.35)" stroke-width="1.5"/>
+<line x1="80" y1="50" x2="316" y2="140" stroke="rgba(29,78,216,0.35)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="80" y1="250" x2="316" y2="160" stroke="rgba(29,78,216,0.35)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="300" y="142" width="32" height="16" rx="3" fill="#1d4ed8"/>
+<text x="300" y="128" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e40af">Optoma GT1080HDR</text>
+<text x="300" y="178" font-family="system-ui,sans-serif" font-size="11" fill="#1e40af">Official 0.49:1, about 1.18 m</text>
+<rect x="396" y="142" width="44" height="16" rx="3" fill="#0f4c35"/>
+<text x="396" y="128" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#14532d">BenQ TH671ST / AH700ST</text>
+<text x="396" y="178" font-family="system-ui,sans-serif" font-size="11" fill="#14532d">Official 0.69 to 0.83, about 1.66 to 1.99 m</text>
+<text x="24" y="300" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Planning rule already used on this site: throw distance equals official throw ratio times image width. These are planning figures, not a survey of your room.</text>
+</svg><figcaption>Illustrative throw diagram drawn for this site, not to scale. Official BenQ TH671ST and AH700ST throw ratio: 0.69 to 0.83. Official Optoma GT1080HDR throw: 0.49:1 fixed. Worked distances for a 2.4 m wide 16:9 image are already published on the throw-ratio page: about 1.66 to 1.99 m (BenQ) and about 1.18 m (Optoma).</figcaption></figure>''',
+    "ceiling-swing": '''<figure class="diagram-box"><svg viewBox="0 0 800 340" role="img" aria-label="Illustrative side view of official SkyTrak nine foot and ten foot ceiling figures with a hitting mat, and an illustrative driver swing arc that is not a measured swing height">
+<rect width="800" height="340" rx="10" fill="#f8fafc"/>
+<text x="24" y="28" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Ceiling height at the tee (illustrative, not a measured swing)</text>
+<rect x="60" y="50" width="680" height="240" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="60" y1="50" x2="740" y2="50" stroke="#d97706" stroke-width="2"/>
+<text x="560" y="44" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">10 ft official SkyTrak</text>
+<line x1="60" y1="74" x2="740" y2="74" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="90" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">9 ft official SkyTrak</text>
+<rect x="330" y="278" width="140" height="12" rx="2" fill="#16a34a"/>
+<text x="360" y="274" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#14532d">Hitting mat</text>
+<circle cx="400" cy="210" r="12" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="222" x2="400" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="232" x2="370" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="260" x2="382" y2="278" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="260" x2="418" y2="278" stroke="#334155" stroke-width="2"/>
+<path d="M370 250 C 300 160, 400 100, 520 150" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="84" y="150" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#b45309">Illustrative driver arc only</text>
+<text x="84" y="168" font-family="system-ui,sans-serif" font-size="11" fill="#78350f">We have not measured a swing height.</text>
+<text x="84" y="186" font-family="system-ui,sans-serif" font-size="11" fill="#78350f">Measure from the mat, under lights and door tracks.</text>
+</svg><figcaption>Illustrative side view drawn for this site, not to scale. The two horizontal lines are official SkyTrak ceiling figures of 9 ft and 10 ft. The swing path is an illustration only; we have not measured a driver arc. Measure ceiling height from the hitting mat to the lowest obstruction, as the ceiling-height guide says.</figcaption></figure>''',
+    "racing-ergo": '''<figure class="diagram-box"><svg viewBox="0 0 800 360" role="img" aria-label="Illustrative side view of a sim racing seat and frame, labelled with official Playseat Challenge and Next Level Racing F-GT footprints, not to scale and with no invented seating angles">
+<rect width="800" height="360" rx="10" fill="#f8fafc"/>
+<text x="24" y="28" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Seating and official footprints (illustrative, no invented angles)</text>
+<line x1="40" y1="300" x2="760" y2="300" stroke="#94a3b8" stroke-width="2"/>
+<rect x="80" y="100" width="224" height="200" fill="rgba(29,78,216,0.08)" stroke="#1d4ed8" stroke-width="2"/>
+<text x="88" y="118" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#1e40af">NLR F-GT, GT layout</text>
+<text x="88" y="134" font-family="system-ui,sans-serif" font-size="11" fill="#1e40af">Official 140 x 60 x 125 cm</text>
+<rect x="80" y="140" width="272" height="160" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="200" y="156" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e40af">Formula layout 170 x 60 x 100 cm</text>
+<rect x="430" y="146" width="218" height="154" fill="rgba(22,163,74,0.10)" stroke="#15803d" stroke-width="2"/>
+<text x="438" y="164" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#166534">Playseat Challenge ActiFit</text>
+<text x="438" y="180" font-family="system-ui,sans-serif" font-size="11" fill="#166534">Official 136 x 54 x 96 cm, 9 kg</text>
+<circle cx="200" cy="170" r="10" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="180" x2="200" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="198" x2="250" y2="190" stroke="#334155" stroke-width="2"/>
+<rect x="248" y="182" width="28" height="14" rx="3" fill="#1e293b"/>
+<text x="248" y="176" font-family="system-ui,sans-serif" font-size="10" fill="#334155">Wheel</text>
+<line x1="200" y1="230" x2="230" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="230" x2="170" y2="270" stroke="#334155" stroke-width="2"/>
+<rect x="155" y="270" width="30" height="10" rx="2" fill="#1e293b"/>
+<text x="88" y="322" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e40af">Official F-GT maximum: 130 kg</text>
+<text x="430" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Set a position you can hold. We do not publish a maker seating angle or medical advice.</text>
+</svg><figcaption>Illustrative seating diagram drawn for this site, not to scale. Official Playseat Challenge ActiFit size: 136 x 54 x 96 cm, 9 kg. Official Next Level Racing F-GT: 140 x 60 x 125 cm in GT layout, or 170 x 60 x 100 cm in Formula layout, with a 130 kg maximum. The seated figure is an illustration only; we do not invent a joint angle. Official Logitech G PRO floor-mounted pedal guidance, already cited on the seating page, is that 30 kg is likely the maximum unless the pedals are secured.</figcaption></figure>'''
+
 }
 
 def html_sitemap_markup():
@@ -273,8 +360,28 @@ def budget_json():
             "cat": p["cat"],
             "cat_label": cats.get(p["cat"], p["cat"]),
             "price": raw,
+            "currency": "GBP",
+            "checked": checked_on(p),
+            "source": f"{STORE_LABEL} listing snapshot",
         })
+    items.extend(software_budget_items())
     return json.dumps(items, ensure_ascii=True)
+
+
+def software_budget_items():
+    """Dated official software or credit prices already cited on this site. Not Amazon snapshots."""
+    return [
+        {"slug": "gspro-annual", "name": "GSPro annual subscription", "cat": "software", "cat_label": "Software and credits", "price": "250.00", "currency": "USD", "checked": "30 Nov 2026", "source": "Official GSPro page", "period": "per year", "note": "US dollars as published. We have not converted this figure to sterling."},
+        {"slug": "skytrak-essential", "name": "SkyTrak membership, Essential", "cat": "software", "cat_label": "Software and credits", "price": "99.99", "currency": "USD", "checked": "30 Nov 2026", "source": "Official SkyTrak membership page", "period": "per year", "note": "US dollars as published. We have not converted this figure to sterling. The ST MAX Amazon listing included one year of software when checked on 24 Nov 2026."},
+        {"slug": "skytrak-core-foresight", "name": "SkyTrak membership, Core Foresight", "cat": "software", "cat_label": "Software and credits", "price": "299.99", "currency": "USD", "checked": "30 Nov 2026", "source": "Official SkyTrak membership page", "period": "per year", "note": "US dollars as published. We have not converted this figure to sterling."},
+        {"slug": "skytrak-core-trackman", "name": "SkyTrak membership, Core Trackman", "cat": "software", "cat_label": "Software and credits", "price": "349.99", "currency": "USD", "checked": "30 Nov 2026", "source": "Official SkyTrak membership page", "period": "per year", "note": "US dollars as published. We have not converted this figure to sterling."},
+        {"slug": "skytrak-elite", "name": "SkyTrak membership, Elite", "cat": "software", "cat_label": "Software and credits", "price": "599.99", "currency": "USD", "checked": "30 Nov 2026", "source": "Official SkyTrak membership page", "period": "per year", "note": "US dollars as published. We have not converted this figure to sterling."},
+        {"slug": "square-credits-100", "name": "Square Golf course-play credits, 100", "cat": "software", "cat_label": "Software and credits", "price": "2.99", "currency": "GBP", "checked": "30 Nov 2026", "source": "Official Square Golf UK pricing page", "period": "100 credits (1 credit = 1 hole for 1 player)", "note": "Official Square UK pricing has no monthly subscription. A purchase includes 1,000 welcome credits. Practice modes are included."},
+        {"slug": "square-credits-1000", "name": "Square Golf course-play credits, 1,000", "cat": "software", "cat_label": "Software and credits", "price": "19.99", "currency": "GBP", "checked": "30 Nov 2026", "source": "Official Square Golf UK pricing page", "period": "1,000 credits", "note": "Official Square UK pricing has no monthly subscription. A purchase includes 1,000 welcome credits."},
+        {"slug": "shot-scope-lm1-app", "name": "Shot Scope LM1 mobile app", "cat": "software", "cat_label": "Software and credits", "price": "0.00", "currency": "GBP", "checked": "24 Nov 2026", "source": "Official Shot Scope UK LM1 page, recorded with the 24 Nov 2026 hardware check", "period": "no subscription for range and net data", "note": "Official wording is that the app is free with no subscription for range and net data, not virtual course play."},
+    ]
+
+
 
 
 SETTING_LABELS = {

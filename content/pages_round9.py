@@ -371,6 +371,7 @@ GOLF_START = _page(
     ("/golf/golf-simulator-safety-and-neighbours/", "Safety and neighbours", "Rebound, glass and shared spaces."),
     ("/golf/winter-golf-practice-at-home/", "Winter practice at home", "Official keep-dry and lighting notes."),
     ("/golf/january-golf-simulator-setup/", "January golf simulator setup", "A longer winter plan."),
+    ("/golf/new-year-practice-plan/", "New year practice plan", "January practice using official placement and dated putting mats."),
 ]) + """
 <h2>2. Choose a launch monitor</h2>
 """ + _links([
@@ -414,6 +415,9 @@ GOLF_START = _page(
     ("/golf/impact-screen-care/", "Impact screen care", "Official cleaning and replacement notes."),
     ("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "Official 16 to 17 ft comfortable enclosure depth."),
     ("/golf/golf-simulator-enclosures/", "Enclosures", "Dated enclosure listings."),
+    ("/golf/side-netting-and-enclosure-padding/", "Side netting and padding", "Official Garmin padding notes and dated SimSpace listings."),
+    ("/golf/alignment-sticks/", "Alignment sticks", "Official SKLZ guides and listed COSTWAY pack sticks."),
+    ("/golf/hitting-strip-replacements/", "Hitting strip replacements", "Dated strike and stance mats, no invented wear figure."),
 ]) + """
 <h2>4. Projectors</h2>
 """ + _links([
@@ -439,6 +443,8 @@ GOLF_START = _page(
     ("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Dated net-and-monitor baskets."),
     ("/golf/golf-simulators-under-2500/", "Simulators under £2,500", "Dated baskets that can include a screen or projector."),
     ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Worked hardware totals from dated cards."),
+    ("/golf/budget-builder/", "Budget builder", "Add up dated hardware and official software prices."),
+    ("/compare/christmas-gifts-2026/", "Christmas gifts 2026", "Dated golf and sim racing gift indexes."),
     ("/golf/golf-simulator-gifts/", "Golf simulator gifts", "Match the gift to a measured room."),
     ("/golf/faq/", "Golf FAQ", "Short answers with the same official sources."),
     ("/golf/", "Home golf section", "The golf section home, with every tile."),
@@ -493,6 +499,7 @@ RACE_START = _page(
     ("/racing/pedals/", "Pedals", "Official Fanatec and Logitech force figures."),
     ("/racing/load-cell-vs-potentiometer-pedals/", "Load-cell pedals explained", "How those official force figures are described."),
     ("/racing/shifters-and-handbrakes/", "Shifters and handbrakes", "Official add-on notes, with no accessory prices."),
+    ("/racing/cockpit-accessories/", "Cockpit accessories", "A hub for official add-on notes and dated pedals."),
     ("/racing/wheel-quick-release/", "Wheel quick release", "Official Fanatec QR2 and Logitech RS QR notes."),
     ("/racing/used-sim-racing-kit/", "Used sim racing kit", "A checklist, with no used prices."),
     ("/racing/fanatec/", "Fanatec", "CSL DD, GT DD Pro and CSL Elite Pedals V2."),
@@ -507,6 +514,8 @@ RACE_START = _page(
     ("/racing/monitors-triple-screens-vr/", "Monitors, triples and VR", "Including official PlayStation VR2 notes already cited."),
     ("/racing/sim-racing-budget-tiers/", "Budget tiers", "Dated hardware baskets."),
     ("/racing/budget-sim-racing-rigs/", "Budget sim racing rigs", "Worked hardware totals from dated cards."),
+    ("/racing/sim-racing-gifts/", "Sim racing gifts", "Dated wheels, stands and cockpits for Christmas 2026."),
+    ("/compare/christmas-gifts-2026/", "Christmas gifts 2026", "Golf and sim racing gifts in one list."),
     ("/racing/sim-racing-glossary/", "Sim racing glossary", "Direct drive, load cell and other terms."),
     ("/racing/faq/", "Sim racing FAQ", "Short answers with the same official sources."),
     ("/compare/launch-monitors-and-wheels/", "Launch monitors and wheels", "Sortable tables across both sides of the site."),

@@ -624,3 +624,135 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+
+function escapeHtml(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function moneyIn(amount, currency) {
+  var n = Number(amount);
+  if (isNaN(n)) n = 0;
+  var symbol = currency === "USD" ? "$" : "£";
+  return symbol + n.toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function renderBayBudget() {
+  var root = document.getElementById("bay-budget");
+  var dataEl = document.getElementById("budget-data");
+  var grid = document.getElementById("bay-budget-grid");
+  var out = document.getElementById("bay-budget-total");
+  if (!root || !dataEl || !grid || !out) return;
+  var items;
+  try {
+    items = JSON.parse(dataEl.textContent || "[]");
+  } catch (err) {
+    out.textContent = "The price list could not be read. Refresh the page or use the dated baskets on the budget builds guide.";
+    return;
+  }
+  var groups = [
+    { key: "monitor", label: "Launch monitor", cats: ["launch-monitor"] },
+    { key: "stop", label: "Net, screen or enclosure", cats: ["net", "screen", "enclosure"] },
+    { key: "mat", label: "Hitting mat", cats: ["mat"] },
+    { key: "projector", label: "Projector", cats: ["projector"] },
+    { key: "software", label: "Software or credits", cats: ["software"] }
+  ];
+  function optionsFor(cats) {
+    var html = '<option value="">None — skip this part</option>';
+    items.forEach(function (item) {
+      if (cats.indexOf(item.cat) === -1) return;
+      html +=
+        '<option value="' +
+        escapeHtml(item.slug) +
+        '">' +
+        escapeHtml(item.name) +
+        " (" +
+        moneyIn(item.price, item.currency || "GBP") +
+        (item.currency === "USD" ? " USD" : "") +
+        ")</option>";
+    });
+    return html;
+  }
+  var html = [];
+  groups.forEach(function (g) {
+    html.push(
+      '<div><label for="bb-' +
+        g.key +
+        '">' +
+        escapeHtml(g.label) +
+        '</label><select id="bb-' +
+        g.key +
+        '" data-bb-group="' +
+        g.key +
+        '">' +
+        optionsFor(g.cats) +
+        "</select></div>"
+    );
+  });
+  grid.innerHTML = html.join("");
+  function bySlug(slug) {
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].slug === slug) return items[i];
+    }
+    return null;
+  }
+  function update() {
+    var chosen = [];
+    groups.forEach(function (g) {
+      var sel = document.getElementById("bb-" + g.key);
+      if (!sel || !sel.value) return;
+      var item = bySlug(sel.value);
+      if (item) chosen.push(item);
+    });
+    if (!chosen.length) {
+      out.innerHTML =
+        "<p><strong>No items selected.</strong> Choose parts to add them up. Each figure is a dated snapshot or an official price we have recorded, not a live quote. Software in US dollars is not converted to sterling. Delivery and a computer or tablet are not included.</p>";
+      return;
+    }
+    var gbp = 0;
+    var usd = 0;
+    var lines = '<ul class="bay-budget-lines">';
+    chosen.forEach(function (item) {
+      var cur = item.currency || "GBP";
+      var price = parseFloat(item.price) || 0;
+      if (cur === "USD") usd += price;
+      else gbp += price;
+      lines +=
+        "<li><span class=\"bb-name\">" +
+        escapeHtml(item.name) +
+        '</span><span class="bb-price">' +
+        moneyIn(price, cur) +
+        (cur === "USD" ? " USD" : "") +
+        (item.period ? " (" + escapeHtml(item.period) + ")" : "") +
+        '</span><span class="bb-src">Checked ' +
+        escapeHtml(item.checked || "on the date recorded on this site") +
+        ". Source: " +
+        escapeHtml(item.source || "Dated record on this site") +
+        "." +
+        (item.note ? " " + escapeHtml(item.note) : "") +
+        "</span></li>";
+    });
+    lines += "</ul>";
+    var summary = "<p><strong>Hardware and sterling software: " + moneyIn(gbp, "GBP") + "</strong>";
+    if (usd > 0) {
+      summary +=
+        " plus <strong>" +
+        moneyIn(usd, "USD") +
+        " USD</strong> of official software prices we have not converted to sterling.";
+    }
+    summary +=
+      " Figures are dated snapshots, not live quotes. They exclude delivery and a computer or tablet. Nothing is sent off this page.</p>";
+    out.innerHTML = summary + lines;
+  }
+  grid.querySelectorAll("select").forEach(function (sel) {
+    sel.addEventListener("change", update);
+  });
+  update();
+}
+
+if (document.getElementById("bay-budget")) renderBayBudget();
+

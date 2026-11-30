@@ -14,6 +14,10 @@ DYNAMIC_CLASSES = {
     "fit-ok",
     "fit-warn",
     "fit-no",
+    "bay-budget-lines",
+    "bb-name",
+    "bb-price",
+    "bb-src",
 }
 DYNAMIC_IDS = {
     "room-fit-results",
@@ -28,6 +32,9 @@ DYNAMIC_IDS = {
     "budget-data",
     "budget-calculator",
     "budget-total",
+    "bay-budget",
+    "bay-budget-grid",
+    "bay-budget-total",
 }
 DYNAMIC_ATTRS = {
     "hidden",
@@ -43,6 +50,7 @@ DYNAMIC_ATTRS = {
     "data-quiz-pane",
     "data-unit-panel",
     "data-budget-cats",
+    "data-bb-group",
     "data-sort",
 }
 

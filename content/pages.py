@@ -78,6 +78,12 @@ _mod_r9 = importlib.util.module_from_spec(_spec_r9)
 _spec_r9.loader.exec_module(_mod_r9)
 ROUND9_PAGES = _mod_r9.ROUND9_PAGES
 
+_spec_r10 = importlib.util.spec_from_file_location("pages_round10", os.path.join(_dir, "pages_round10.py"))
+_mod_r10 = importlib.util.module_from_spec(_spec_r10)
+_spec_r10.loader.exec_module(_mod_r10)
+ROUND10_PAGES = _mod_r10.ROUND10_PAGES
+
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -278,6 +284,7 @@ dict(
 <a class="card tile" href="[[BP]]/golf/benq-ah700st/"><div><h3>BenQ AH700ST</h3><p>The laser short-throw model, official 0.69 to 0.83 throw, and the dated price.</p></div><span class="tile-cta">Open the AH700ST hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/optoma-gt1080hdr/"><div><h3>Optoma GT1080HDR</h3><p>Official 0.49:1 throw and the dated Amazon UK price.</p></div><span class="tile-cta">Open the GT1080HDR hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-projectors/"><div><h3>Golf simulator projectors</h3><p>BenQ TH671ST, AH700ST and Optoma GT1080HDR throw ratios and lumens compared.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/side-netting-and-enclosure-padding/"><div><h3>Side netting and padding</h3><p>Official Garmin padding notes and dated SimSpace net and enclosure listings.</p></div><span class="tile-cta">Read the notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-enclosures/"><div><h3>Golf simulator enclosures</h3><p>How a framed bay differs from a practice net, plus the SimSpace frame size.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-impact-screens/"><div><h3>Impact screens</h3><p>Checked screen sizes and how width changes projector distance.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-golf-simulator-builds/"><div><h3>Budget builds by price band</h3><p>Example hardware baskets from a garden net to a full garage bay, using dated prices.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -300,7 +307,9 @@ dict(
 <a class="card tile" href="[[BP]]/golf/garage-vs-spare-room-vs-loft/"><div><h3>Garage, spare room or loft</h3><p>The same official space figures, and what else to measure in each room type.</p></div><span class="tile-cta">Compare rooms &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/enclosure-vs-open-bay/"><div><h3>Enclosure vs open bay</h3><p>A framed enclosure compared with a net or cage, using dated prices.</p></div><span class="tile-cta">Compare layouts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-net-vs-impact-screen/"><div><h3>Net vs impact screen</h3><p>Where a beginner might start, and what a projected picture adds.</p></div><span class="tile-cta">Compare surfaces &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/hitting-strip-replacements/"><div><h3>Hitting strip replacements</h3><p>Dated strike and stance mats, plus official Garmin mat-height wording.</p></div><span class="tile-cta">Read replacements &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-mats-compared/"><div><h3>Hitting mats compared</h3><p>Strike strip versus stance mats, at prices checked 24 Nov 2026.</p></div><span class="tile-cta">Compare mats &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/alignment-sticks/"><div><h3>Alignment sticks</h3><p>Official SKLZ putting guides and listed COSTWAY pack sticks. No invented standalone price.</p></div><span class="tile-cta">Read the notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/putting-green-sizes/"><div><h3>Putting green sizes</h3><p>Official and listed mat lengths of 9 ft, 11 ft and 4 m, dated 30 Nov 2026.</p></div><span class="tile-cta">See sizes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-garden-room/"><div><h3>Garden rooms and sheds</h3><p>Garden nets versus a dry enclosed bay, and indoor-only launch monitors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -329,7 +338,9 @@ dict(
 <a class="card tile" href="[[BP]]/golf/skytrak-st-max-vs-rapsodo-mlm2pro/"><div><h3>ST MAX vs MLM2PRO</h3><p>Camera versus behind-the-ball, official specs and dated prices side by side.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/faq/"><div><h3>Golf FAQ</h3><p>Short answers on planning, rooms, monitors, putting, safety and electrics.</p></div><span class="tile-cta">Read questions &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-for-beginners/"><div><h3>Golf simulator for beginners</h3><p>Measure first, then start with a monitor, mat and net. Add a projected bay later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/budget-builder/"><div><h3>Budget builder</h3><p>Add up a dated monitor, net or screen, mat, projector and official software prices.</p></div><span class="tile-cta">Open the builder &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-gifts/"><div><h3>Christmas gift ideas</h3><p>Checked nets, mats and launch monitors, with dated Amazon UK prices for Christmas 2026.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/new-year-practice-plan/"><div><h3>New year practice plan</h3><p>A January practice order using official placement and dated putting mats, not a coaching programme.</p></div><span class="tile-cta">Read the plan &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/january-golf-simulator-setup/"><div><h3>January set-up plan</h3><p>A four-week planning order for starting a UK bay in January.</p></div><span class="tile-cta">Read the plan &rarr;</span></a>
 
 </div>'''),
@@ -909,6 +920,7 @@ dict(
 <h2>Explore sim racing</h2>
 <div class="cards two">
 <a class="card tile" href="[[BP]]/racing/start-here/"><div><h3>Start here</h3><p>Every sim racing guide in a logical reading order, from platform to dated budgets.</p></div><span class="tile-cta">Start here &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-gifts/"><div><h3>Sim racing gifts</h3><p>Dated wheels, stands and cockpits for Christmas 2026, with official footprints.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Room and set-up guide</h3><p>Floor space for desk, stand and cockpit set-ups, using makers' dimensions.</p></div><span class="tile-cta">Check footprints &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-room-size/"><div><h3>Sim racing room size</h3><p>Clearance, doorway checks, monitor-stand height and triples, from official footprints.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/direct-drive-wheels/"><div><h3>Wheels and pedals</h3><p>Direct drive and geared wheels on Amazon UK, plus pedal sets.</p></div><span class="tile-cta">See wheels &amp; pedals &rarr;</span></a>
@@ -931,6 +943,7 @@ dict(
 <a class="card tile" href="[[BP]]/racing/desk-setup-vs-cockpit/"><div><h3>Desk setup vs cockpit</h3><p>Official footprints and a Logitech note on floor-mounted load-cell pedals.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/folding-sim-racing-rigs/"><div><h3>Folding sim racing rigs</h3><p>Official Playseat Challenge size, plus the listed GTLite Pro, with no invented packed figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/load-cell-vs-potentiometer-pedals/"><div><h3>Load-cell pedals explained</h3><p>Official Fanatec and Logitech force figures for the two standalone sets we list.</p></div><span class="tile-cta">Read the difference &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/cockpit-accessories/"><div><h3>Cockpit accessories</h3><p>Official shifter, handbrake and quick-release notes, with dated pedals where we have them.</p></div><span class="tile-cta">Open the accessories hub &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/shifters-and-handbrakes/"><div><h3>Shifters and handbrakes</h3><p>Official Fanatec, Logitech, MOZA and Thrustmaster notes. No accessory prices.</p></div><span class="tile-cta">Read official notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/wheel-quick-release/"><div><h3>Wheel quick release</h3><p>Official Fanatec QR2 and Logitech RS QR notes. Both sides have to match.</p></div><span class="tile-cta">Read QR notes &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-games-and-platforms/"><div><h3>Games and platforms</h3><p>Official iRacing, F1 25, GT7, Forza and ACC notes, plus wheel-platform checks.</p></div><span class="tile-cta">Read game notes &rarr;</span></a>
@@ -1122,6 +1135,7 @@ dict(
 *ROUND8_PAGES,
 *ROUND8_MORE_PAGES,
 *ROUND9_PAGES,
+*ROUND10_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1216,3 +1230,4 @@ _spec_r9d = importlib.util.spec_from_file_location("round9_deepen", os.path.join
 _mod_r9d = importlib.util.module_from_spec(_spec_r9d)
 _spec_r9d.loader.exec_module(_mod_r9d)
 _mod_r9d.apply_deepen(PAGES)
+_mod_r10.apply_diagrams(PAGES)
