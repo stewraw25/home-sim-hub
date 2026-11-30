@@ -1,0 +1,148 @@
+{
+  "launch_monitors": [
+    {
+      "slug": "shot-scope-lm1",
+      "placement": "Behind the ball, about 1.4 to 1.5 m (55 in)",
+      "placement_key": "behind",
+      "setting": "Home net or range use, as described on the Shot Scope UK page",
+      "setting_key": "both",
+      "platform": "Shot Scope mobile app (no subscription on the terms we recorded)",
+      "source": "Shot Scope UK specification; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "garmin-approach-r10",
+      "placement": "Behind the tee, 1.8 to 2.4 m, with the ball at least 2.4 m from the net",
+      "placement_key": "behind",
+      "setting": "Indoors or driving range (Amazon UK listing); listing also notes IPX7",
+      "setting_key": "both",
+      "platform": "Garmin Golf app; virtual rounds need an active membership (listing)",
+      "source": "Garmin Approach R10 official manual; Amazon UK listing 24 Nov 2026"
+    },
+    {
+      "slug": "rapsodo-mlm2pro",
+      "placement": "Behind the ball, 6.5 to 8.5 ft; a little more than 14 ft total indoor depth",
+      "placement_key": "behind",
+      "setting": "Indoor and outdoor use is discussed on official Rapsodo pages; indoor spin notes apply",
+      "setting_key": "both",
+      "platform": "Rapsodo app; membership required for full simulation tiers (as recorded)",
+      "source": "Rapsodo official FAQ and ceiling-height guidance; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "square-golf-indoor",
+      "placement": "Beside the ball; official Square UK Home page gives placement figures",
+      "placement_key": "beside",
+      "setting": "Indoor only (official Square UK Home page)",
+      "setting_key": "indoor",
+      "platform": "Square Golf software; official UK pricing page says no monthly subscription, course play uses credits",
+      "source": "Square Golf UK official pages; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "bushnell-lpi",
+      "placement": "Indoor camera unit; official page lists a 7 x 10 inch hitting zone, not a side-distance figure",
+      "placement_key": "beside",
+      "setting": "Indoor only (official Bushnell LPi page)",
+      "setting_key": "indoor",
+      "platform": "Foresight Premier software; official pages say ball and club data need a software subscription",
+      "source": "Official Bushnell LPi page; Amazon UK price 30 Nov 2026"
+    },
+    {
+      "slug": "square-golf-omni",
+      "placement": "Beside the golfer; a retailer page we labelled separately suggests about 14 to 20 in from the tee",
+      "placement_key": "beside",
+      "setting": "Indoor and outdoor (official Square Golf UK comparison)",
+      "setting_key": "both",
+      "platform": "Square Golf software; official UK pricing page says no monthly subscription, course play uses credits",
+      "source": "Official Square Golf UK pages; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "skytrak-st-max",
+      "placement": "Beside the ball (official SkyTrak ST MAX guidance)",
+      "placement_key": "beside",
+      "setting": "See official SkyTrak ST MAX placement and lighting notes for indoor and outdoor use",
+      "setting_key": "check",
+      "platform": "SkyTrak app and membership plans (official prices published in US dollars)",
+      "source": "Official SkyTrak ST MAX and membership pages; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "garmin-approach-r50",
+      "placement": "About 0.5 m (1.5 ft) to the side of the tee, facing it",
+      "placement_key": "beside",
+      "setting": "Cite Garmin's current official pages for indoor and outdoor use",
+      "setting_key": "check",
+      "platform": "Built-in 10 inch touchscreen (listing); virtual rounds need a Garmin Golf membership (listing)",
+      "source": "Garmin Approach R50 official manual; Amazon UK price 24 Nov 2026"
+    }
+  ],
+  "wheels": [
+    {
+      "slug": "logitech-g923",
+      "placement": "Geared wheel-and-pedal kit",
+      "placement_key": "kit",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PS5, PC (listing title)",
+      "platform_keys": ["ps5", "pc"],
+      "source": "Amazon UK listing 24 Nov 2026; official G923 range notes"
+    },
+    {
+      "slug": "thrustmaster-t300-rs-gt",
+      "placement": "Belt-driven wheel and 3-pedal set",
+      "placement_key": "kit",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PS5, PS4, PC (listing title); official T300RS page lists PC, PS3 and PS4, with a Sony-endorsement note on PS5 games",
+      "platform_keys": ["ps5", "ps4", "pc"],
+      "source": "Amazon UK listing 24 Nov 2026; official Thrustmaster T300RS page"
+    },
+    {
+      "slug": "fanatec-csl-dd",
+      "placement": "Direct drive wheel base only",
+      "placement_key": "base",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PC with a Fanatec wheel; Xbox only with a licensed Xbox wheel (not listed); not PlayStation and cannot be upgraded for it",
+      "platform_keys": ["pc"],
+      "source": "Official Fanatec EU CSL DD QR2 page; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "moza-r5-bundle",
+      "placement": "Direct drive bundle with wheel and pedals",
+      "placement_key": "bundle",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PC (official R5 specifications)",
+      "platform_keys": ["pc"],
+      "source": "Official MOZA R5 page; Amazon UK price 24 Nov 2026"
+    },
+    {
+      "slug": "logitech-rs50",
+      "placement": "Direct drive base and wheel (official up to 8 Nm peak)",
+      "placement_key": "kit",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PS5, PC (Amazon UK title we recorded)",
+      "platform_keys": ["ps5", "pc"],
+      "source": "Official Logitech G RS50 System page; Amazon UK listing 24 Nov 2026"
+    },
+    {
+      "slug": "fanatec-gt-dd-pro",
+      "placement": "Direct drive bundle (listing: officially licensed PlayStation)",
+      "placement_key": "bundle",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PC, PS5, PS4 (listing title)",
+      "platform_keys": ["pc", "ps5", "ps4"],
+      "source": "Amazon UK listing 24 Nov 2026; confirm the current official Fanatec bundle page"
+    },
+    {
+      "slug": "logitech-g-pro-wheel",
+      "placement": "Direct drive base and wheel kit; official pages say pedals are sold separately",
+      "placement_key": "kit",
+      "setting": "n/a",
+      "setting_key": "n/a",
+      "platform": "PS5, PC (listing also mentions PS4); do not assume this SKU covers Xbox",
+      "platform_keys": ["ps5", "ps4", "pc"],
+      "source": "Official Logitech G PRO page; Amazon UK listing 30 Nov 2026 (usually 3 to 7 months dispatch)"
+    }
+  ]
+}

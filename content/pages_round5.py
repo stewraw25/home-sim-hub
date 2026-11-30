@@ -43,26 +43,44 @@ LIGHT["related"] = [
 LH = _page(
     "/golf/left-handed-golf-simulator-setup/",
     "What changes in a home golf bay for a left-handed golfer?",
-    "The bay itself is mostly the same, but you should check that your launch monitor, software and room layout all support left-handed play, because placement and settings are mirrored. Confirm support in the maker's official documentation before you buy.",
+    "Camera units that sit beside the ball need to move to the other side of the tee for a left-handed golfer. SkyTrak's official space guidance also asks for an extra 1 to 2 ft of width if left- and right-handed golfers share a bay. Behind-the-ball radar units stay on the target line, subject to each maker's official placement. Check the official guide for your model and software before you buy.",
     "Left-Handed Golf Simulator Setup",
     "Left-handed setup", GOLF,
-    "A planning checklist for left-handed golfers building a home golf bay, covering unit placement, software settings and shared bays.",
-    [("Do all launch monitors support left-handed golfers?", "We do not assume so. Check the official documentation for your model and the software you plan to use."),
-     ("Can a right and a left-handed golfer share a bay?", "Often yes, but check that the unit position, the mat and the screen work for both, and note any setting change needed between players.")],
+    "Left-handed home golf bay layout from official SkyTrak width notes and beside-the-ball camera placement, plus a checklist for shared bays.",
+    [("Where does a camera launch monitor sit for a left-handed golfer?", "Beside-the-ball camera units move to the other side of the tee. Garmin's official R50 manual places that unit about 0.5 m (1.5 ft) to the side of the tee, facing it, so the side follows the player. Official Bushnell LPi pages list a 7 x 10 inch hitting zone but no side-distance figure, so use Bushnell's current guide."),
+     ("How much extra width does a shared left- and right-handed bay need?", "SkyTrak's official plan-your-space guidance suggests an extra 1 to 2 ft of width if both left- and right-handed golfers will use the bay. That is a SkyTrak figure, not a universal standard."),
+     ("Do behind-the-ball radar units move for a left-hander?", "They sit behind the tee on the target line. Garmin's R10 official manual places that unit 1.8 to 2.4 m behind the tee; Shot Scope's UK specification places the LM1 about 1.4 to 1.5 m behind the ball. Check the official guide for any offset.")],
     [("/golf/planning-a-home-golf-simulator/", "Planning a home golf simulator", "The full planning checklist."),
-     ("/golf/room-size-guide/", "Room size guide", "Width and depth for a comfortable swing."),
+     ("/golf/room-size-guide/", "Room size guide", "Width and depth, including SkyTrak's both-handed width note."),
      ("/golf/launch-monitors/", "Launch monitors on Amazon UK", "The units we have listed.")],
-    '''<p class="lede">Most guides assume a right-handed golfer. This page is a short checklist for left-handed players and shared bays. We have not tested any product for left-handed use, so verify each point with the maker.</p>
-<h2>Checklist</h2>
+    '''<p class="lede">Most published set-ups assume a right-handed golfer. The changes that we can cite are official placement and width notes, not tests from us. Confirm the current official guide for the exact model you buy.</p>
+<h2>Beside-the-ball camera units</h2>
+<p>Camera units sit beside the ball, so they have to move when a left-handed golfer tees up. The [[link:/golf/room-size-guide/|room size guide]] already notes this. Official figures we have:</p>
 <ul>
-<li><strong>Launch monitor placement:</strong> beside-the-ball and behind-the-ball units sit in different places, and the side can change with handedness. Follow the official setup guide for your handedness.</li>
-<li><strong>Software setting:</strong> confirm that your chosen software has a left-handed option. See [[link:/golf/golf-simulator-software/|software and subscriptions]].</li>
-<li><strong>Room layout:</strong> allow swing space on both sides. See the [[link:/golf/room-size-guide/|room size guide]].</li>
-<li><strong>Mat and net:</strong> check the mat is not directional in a way that matters to you. See [[link:/golf/golf-hitting-mats/|hitting mats]].</li>
+<li>Garmin's Approach R50 official manual: about 0.5 m (1.5 ft) to the side of the tee, facing it.</li>
+<li>Official Bushnell LPi pages list a 7 x 10 inch hitting zone and do not, on that page, give a side-of-ball distance, so do not invent one.</li>
+<li>Square Golf's official UK Home page publishes a right-of-ball placement figure. We have not quoted a left-of-ball distance from that page, so follow Square's current official guide for a left-handed set-up.</li>
+<li>SkyTrak official ST MAX guidance places the unit beside the ball. Use the current official quick-start or user guide for the handedness you need.</li>
 </ul>
-<h2>Sharing a bay</h2>
-<p>If a right-handed and a left-handed golfer share the bay, decide where the unit lives and whether it moves between players, and write down the steps so nobody has to guess.</p>
-<h2>Sources</h2><ul class="sources"><li>Official documentation for the launch monitor and software you choose.</li></ul>''')
+<h2>Behind-the-ball radar units</h2>
+<p>Radar units sit on the floor behind the tee, on or near the target line. Official examples already cited on this site: Garmin Approach R10, 1.8 to 2.4 m behind the tee with the ball at least 2.4 m from the net; Rapsodo MLM2PRO, 6.5 to 8.5 ft behind the ball; Shot Scope LM1, about 1.4 to 1.5 m (55 in) behind the ball. Check each official guide for any left-handed offset before you mark the floor.</p>
+<h2>Shared left- and right-handed bays</h2>
+<p>SkyTrak's official plan-your-space page suggests a 12 ft room width for a more spacious feel, plus an extra 1 to 2 ft if both left- and right-handed golfers will use the bay. If two players share a camera unit, plan how the unit moves between shots and keep the hitting zone clear. See the [[link:/golf/room-size-guide/|room size checker]] and [[link:/golf/planning-a-home-golf-simulator/|planning order]].</p>
+<h2>Software, mats and nets</h2>
+<ul>
+<li>Confirm that the simulator software has a left-handed player option. See [[link:/golf/golf-simulator-software/|software and subscriptions]].</li>
+<li>A hitting mat should give stance room on the side you stand. See [[link:/golf/golf-hitting-mats/|hitting mats]].</li>
+<li>Leave the maker's stated space behind a net or impact screen, as on the [[link:/golf/golf-simulator-safety-and-neighbours/|safety]] page. Handedness does not reduce that gap.</li>
+</ul>
+<h2>Sources</h2><ul class="sources">
+<li>SkyTrak, plan your space (width and extra 1 to 2 ft for both-handed use): https://www.skytrakgolf.com/pages/plan-your-space</li>
+<li>Garmin Approach R50 owner's manual (PDF): https://www8.garmin.com/manuals/webhelp/GUID-D31AA1A2-C026-46EB-9699-FA94F1E8AF0B/EN-US/Approach_R50_OM_EN-US.pdf</li>
+<li>Garmin Approach R10 owner's manual, "Preparing for a Shot": https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/GUID-88F65277-47D4-403D-8F79-719CAA256D6B.html</li>
+<li>Rapsodo golf FAQ (MLM2PRO set-up): https://rapsodo.com/pages/frequently-asked-golf-questions-faq</li>
+<li>Shot Scope LM1 UK product page: https://shotscope.com/uk/shop/products/golf-launch-monitors/lm1-launch-monitor/</li>
+<li>Bushnell Launch Pro Indoor official page (hitting zone): https://www.bushnellgolf.com/products/lpi-personal-launch-monitor</li>
+<li>Square Golf UK, Home Launch Monitor: https://squaregolf.co.uk/products/square-golf-home-launch-monitor</li>
+</ul>''')
 
 CABLE = _page(
     "/racing/sim-racing-cable-management-and-power/",

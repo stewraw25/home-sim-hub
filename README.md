@@ -45,3 +45,11 @@ Rebuild the site after applying prices (`python3 build.py && python3 check_links
 - `static/og-racing.png` — pages under `/racing/`
 - `static/og-compare.png` — pages under `/compare/`
 
+
+## Site search
+
+`build.py` writes `docs/search-index.json` (title, short name, description and a short excerpt for every page). The header search form goes to `/search/?q=`, and `static/app.js` filters the index in the browser. No query is sent to a third-party search engine by that page.
+
+## Sortable comparison tables
+
+`data/compare-attrs.json` holds placement, indoor/outdoor and platform notes for listed launch monitors and wheels. `build.py` merges those with dated prices from `data/products.json` into `/compare/launch-monitors-and-wheels/`. Sorting and filtering run in the browser.

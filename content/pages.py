@@ -43,6 +43,11 @@ _mod_r5 = importlib.util.module_from_spec(_spec_r5)
 _spec_r5.loader.exec_module(_mod_r5)
 ROUND5_PAGES = _mod_r5.ROUND5_PAGES
 
+_spec_r5b = importlib.util.spec_from_file_location("pages_round5_more", os.path.join(_dir, "pages_round5_more.py"))
+_mod_r5b = importlib.util.module_from_spec(_spec_r5b)
+_spec_r5b.loader.exec_module(_mod_r5b)
+ROUND5_MORE_PAGES = _mod_r5b.ROUND5_MORE_PAGES
+
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
@@ -179,7 +184,11 @@ dict(
 <a class="card tile" href="[[BP]]/golf/square-golf-vs-skytrak-st-max/"><div><h3>Square Golf vs SkyTrak ST MAX</h3><p>Two beside-the-ball indoor units compared from official placement and software notes.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-small-rooms/"><div><h3>Small rooms and spare rooms</h3><p>When ceiling height rules out a driver, and which monitor type fits a short room.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-lighting-and-glare/"><div><h3>Lighting and glare</h3><p>Keeping light off the screen and the swing area visible.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
-<a class="card tile" href="[[BP]]/golf/left-handed-golf-simulator-setup/"><div><h3>Left-handed setup</h3><p>A checklist for left-handed golfers and shared bays.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/left-handed-golf-simulator-setup/"><div><h3>Left-handed setup</h3><p>Official width notes and camera placement for a left-handed or shared bay.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulators-under-1000/"><div><h3>Simulators under £1,000</h3><p>Dated net-and-monitor hardware baskets under £1,000. Projected bays sat above this band.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulators-under-2500/"><div><h3>Simulators under £2,500</h3><p>The next band, including some projected set-ups from dated Amazon UK prices.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-running-costs/"><div><h3>Running and upkeep costs</h3><p>Official software and credit prices only. Electricity is not estimated.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/impact-screen-care/"><div><h3>Impact screen care</h3><p>Unpacking, wall gap, cleaning and replacement from SimSpace's official guide.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-garden-room/"><div><h3>Garden rooms and sheds</h3><p>Garden nets versus a dry enclosed bay, and indoor-only launch monitors.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/putting-at-home/"><div><h3>Putting at home</h3><p>Official SkyTrak putting modes and Square Golf full-swing-and-putting notes.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-safety-and-neighbours/"><div><h3>Safety and neighbours</h3><p>Ball rebound, padded frames, lighting for camera units, and courtesy to neighbours.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -733,6 +742,7 @@ dict(
 <h2>Explore sim racing</h2>
 <div class="cards two">
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Room and set-up guide</h3><p>Floor space for desk, stand and cockpit set-ups, using makers' dimensions.</p></div><span class="tile-cta">Check footprints &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-room-size/"><div><h3>Sim racing room size</h3><p>Clearance, doorway checks, monitor-stand height and triples, from official footprints.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/direct-drive-wheels/"><div><h3>Wheels and pedals</h3><p>Direct drive and geared wheels on Amazon UK, plus pedal sets.</p></div><span class="tile-cta">See wheels &amp; pedals &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/cockpits-and-rigs/"><div><h3>Cockpits, seats and stands</h3><p>Foldable seats, full cockpits, wheel stands and monitor stands.</p></div><span class="tile-cta">See cockpits &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/pedals/"><div><h3>Pedals</h3><p>Standalone Fanatec and Logitech sets, plus bundles that already include pedals.</p></div><span class="tile-cta">See pedals &rarr;</span></a>
@@ -807,6 +817,7 @@ dict(
 <li>Check the cockpit's weight limit and recommended driver height.</li>
 <li>Check console or PC compatibility for the wheel and pedals.</li>
 </ol>
+<p>For doorway checks, monitor-stand height and triples, see the companion [[link:/racing/sim-racing-room-size/|sim racing room size]] page.</p>
 <h2>Sources</h2><ul class="sources">
 <li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
 <li>Next Level Racing F-GT Cockpit (NLR-S010) support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
@@ -915,6 +926,7 @@ dict(
 *ROUND3_PAGES,
 *ROUND4_PAGES,
 *ROUND5_PAGES,
+*ROUND5_MORE_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

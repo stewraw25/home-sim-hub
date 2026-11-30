@@ -12,6 +12,7 @@ OUT = os.path.join(ROOT, "docs")
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 SECTIONS = json.load(open(os.path.join(ROOT, "sections.json")))
 PRODUCTS = {p["slug"]: p for p in json.load(open(os.path.join(ROOT, "data", "products.json")))}
+COMPARE_ATTRS = json.load(open(os.path.join(ROOT, "data", "compare-attrs.json")))
 
 spec = importlib.util.spec_from_file_location("pages", os.path.join(ROOT, "content", "pages.py"))
 pages_mod = importlib.util.module_from_spec(spec)
@@ -25,6 +26,8 @@ NAME = CFG["site_name"]
 PARTS = CFG.get("brand_wordmark") or [NAME, ""]
 P1 = PARTS[0]
 P2 = PARTS[1] if len(PARTS) > 1 else ""
+# Closed compounds such as Simgarth + ["Sim","garth"] should not insert a space.
+WM_GAP = "" if (P2 and (P1 + P2) == NAME) else (" " if P2 else "")
 
 BLOCK = re.compile(
     r"(?i)\b(best|perfect|ultimate|unbeatable|unrivall?ed|ideal|revolutionary|world.?class|unmatched|incredible|amazing|top.?notch|must.?have|superior|finest|greatest|guarantee\w*|premium|no.?compromise|precision accuracy|excellent|rock.?solid|spares no expense|complete confidence|elite sim racer|exceptional|top.?tier|top choice|high.?quality|effortless|transformative)\b"
@@ -264,9 +267,92 @@ def budget_json():
         })
     return json.dumps(items, ensure_ascii=True)
 
+
+SETTING_LABELS = {
+    "both": "Indoor and outdoor",
+    "indoor": "Indoor only",
+    "outdoor": "Outdoor only",
+    "check": "Check official page",
+    "n/a": "n/a",
+}
+
+def compare_rows(kind):
+    key = "launch_monitors" if kind == "lm" else "wheels"
+    rows = []
+    for item in COMPARE_ATTRS[key]:
+        slug = item["slug"]
+        p = PRODUCTS[slug]
+        price_raw = str(p["price"]).replace(",", "")
+        checked = checked_on(p)
+        setting_key = item.get("setting_key", "")
+        setting_label = SETTING_LABELS.get(setting_key, item.get("setting", ""))
+        platforms = " ".join(item.get("platform_keys") or [])
+        href = amz(p["asin"])
+        name = p["name"]
+        if kind == "lm":
+            rows.append(
+                "<tr "
+                f'data-name="{esc(name)}" data-price="{esc(price_raw)}" '
+                f'data-checked="{esc(checked)}" data-placement="{esc(item["placement_key"])}" '
+                f'data-setting="{esc(setting_key)}">'
+                f'<td><a href="{href}" rel="sponsored nofollow noopener" target="_blank">{esc(name)}</a></td>'
+                f"<td>£{esc(p['price'])}</td>"
+                f"<td>{esc(checked)}</td>"
+                f"<td>{esc(item['placement'])}</td>"
+                f"<td>{esc(setting_label)}</td>"
+                f"<td>{esc(item.get('platform', ''))}</td>"
+                "</tr>"
+            )
+        else:
+            rows.append(
+                "<tr "
+                f'data-name="{esc(name)}" data-price="{esc(price_raw)}" '
+                f'data-checked="{esc(checked)}" data-platform="{esc(platforms)}" '
+                f'data-placement="{esc(item.get("placement_key", ""))}">'
+                f'<td><a href="{href}" rel="sponsored nofollow noopener" target="_blank">{esc(name)}</a></td>'
+                f"<td>£{esc(p['price'])}</td>"
+                f"<td>{esc(checked)}</td>"
+                f"<td>{esc(item.get('placement', ''))}</td>"
+                f"<td>{esc(item.get('platform', ''))}</td>"
+                "</tr>"
+            )
+    return "\n".join(rows)
+
+
+def page_excerpt(text, limit=180):
+    text = re.sub(r"\[\[[^\]]*\]\]|<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[: limit + 1]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(" ,.;:") + "…"
+
+
+def build_search_index():
+    pages = []
+    for pg in PAGES:
+        if pg["path"] in ("/404.html",):
+            continue
+        title = sub_brand(pg["title"])
+        desc = sub_brand(pg.get("description") or "")
+        excerpt = page_excerpt(sub_brand(pg.get("body") or ""))
+        pages.append({
+            "title": title,
+            "url": pg["path"],
+            "description": desc,
+            "excerpt": excerpt,
+            "short": sub_brand(pg.get("short") or title),
+        })
+    return {"base": BASE_PATH, "pages": pages}
+
+
 def render(body):
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = body.replace("[[BUDGET_JSON]]", budget_json())
+    body = body.replace("[[LM_COMPARE_ROWS]]", compare_rows("lm"))
+    body = body.replace("[[WH_COMPARE_ROWS]]", compare_rows("wh"))
     body = sub_brand(body)
     body = re.sub(r"\[\[p:([\w-]+)\]\]", lambda m: product_card(m.group(1)), body)
     body = re.sub(
@@ -493,11 +579,15 @@ def layout(pg, body):
             ("Affiliate disclosure", "/affiliate-disclosure/"),
             ("Privacy", "/privacy/"),
             ("Sitemap", "/sitemap/"),
+            ("Search", "/search/"),
             ("Contact", "/contact/"),
         ]
     )
-    wordmark_html = f'<span>{esc(P1)}</span> <span class="brand-accent">{esc(P2)}</span>' if P2 else f'<span>{esc(P1)}</span>'
-    js_tag = f'<script src="{u("/app.js")}" defer></script>' if pg.get("js") else ""
+    wordmark_html = (
+        f'<span>{esc(P1)}</span>{WM_GAP}<span class="brand-accent">{esc(P2)}</span>'
+        if P2 else f'<span>{esc(P1)}</span>'
+    )
+    js_tag = f'<script src="{u("/app.js")}" defer></script>'
 
     return f'''<!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -511,7 +601,12 @@ def layout(pg, body):
 <link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}"><link rel="stylesheet" href="{u("/style.css")}">
 {ldjson}</head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site"><div class="wrap"><a class="logo" href="{u("/")}">{LOGO_ICON}<span>{wordmark_html}</span></a><nav class="main" aria-label="Main">{nav}</nav></div></header>
+<header class="site"><div class="wrap"><a class="logo" href="{u("/")}">{LOGO_ICON}<span>{wordmark_html}</span></a><nav class="main" aria-label="Main">{nav}</nav>
+<form class="site-search" role="search" action="{u("/search/")}" method="get">
+<label class="visually-hidden" for="site-q">Search guides</label>
+<input type="search" id="site-q" name="q" maxlength="120" autocomplete="off" placeholder="Search guides">
+<button type="submit">Search</button>
+</form></div></header>
 {disc}{hero_html}
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
@@ -598,7 +693,9 @@ def main():
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(llms_lines) + "\n")
     if CFG.get("custom_domain") and not CFG["noindex"]:
         open(os.path.join(OUT, "CNAME"), "w").write(CFG["custom_domain"] + "\n")
-    print(f"Built {len(urls)} pages into docs/ (noindex={CFG['noindex']}, base={BASE_URL}, name={NAME})")
+    index = build_search_index()
+    open(os.path.join(OUT, "search-index.json"), "w").write(json.dumps(index, ensure_ascii=True, indent=2) + "\n")
+    print(f"Built {len(urls)} pages into docs/ (noindex={CFG['noindex']}, base={BASE_URL}, name={NAME}, search={len(index['pages'])})")
 
 if __name__ == "__main__":
     main()

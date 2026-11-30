@@ -6,7 +6,7 @@
   --hero:#061f16;
   --hero2:#0d3b29;
   --fg:#0f172a;
-  --muted:#475569;
+  --muted:#334155;
   --line:#dbe2da;
   --accent:#136f36;
   --accent2:#0f5a2b;
@@ -285,7 +285,7 @@ tbody tr:last-child td{border-bottom:none}
 }
 .filter-btn:hover{border-color:var(--accent);color:var(--accent2)}
 .filter-btn.is-active{background:var(--hero2);border-color:var(--hero2);color:#fff}
-.brand-card.is-hidden,[data-cat].is-hidden{display:none}
+.brand-card.is-hidden,[data-cat].is-hidden,tr.is-hidden{display:none}
 
 /* Brand Grid on Compare Hub */
 .brand-grid{display:grid;grid-template-columns:1fr;gap:16px;margin:18px 0}
@@ -331,7 +331,7 @@ footer.site strong{color:#fff}
 footer.site a{color:#86efac}
 footer.site a:hover{color:#fff}
 footer.site nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 16px}
-footer.site p{margin:8px 0;line-height:1.55;color:#94a3b8}
+footer.site p{margin:8px 0;line-height:1.55;color:#cbd5e1}
 @media(max-width:639px){.hero{padding:28px 0 32px}.hero-art{padding:10px}}
 
 /* Room Fit Checker Widget */
@@ -390,3 +390,60 @@ footer.site p{margin:8px 0;line-height:1.55;color:#94a3b8}
 .budget-item span:first-of-type{flex:1}
 .budget-price{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .budget-total{margin:8px 0 0;padding:12px 14px;border-radius:11px;background:#ecfdf5;border:1px solid #a7f3d0;font-size:15px}
+
+/* Accessibility: visible keyboard focus, search, sortable tables */
+.visually-hidden{
+  position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.skip-link:focus-visible{outline-color:#86efac;outline-offset:2px}
+nav.main a:focus-visible,nav.main a.nav-hi:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+
+.site-search{
+  display:flex;align-items:center;gap:6px;
+  margin-left:auto;
+}
+.site-search input[type="search"]{
+  width:min(220px,42vw);padding:7px 10px;border:1px solid var(--line);border-radius:9px;
+  font:15px/1.3 inherit;background:#fff;color:var(--fg);
+}
+.site-search button{
+  appearance:none;cursor:pointer;background:var(--hero2);color:#fff;border:0;
+  border-radius:9px;padding:7px 12px;font:600 13.5px/1.2 inherit;
+}
+.site-search button:hover{background:var(--accent)}
+
+.search-page-form{margin:16px 0 20px}
+.search-page-form label{display:block;font-weight:700;margin-bottom:6px}
+.search-page-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.search-page-row input[type="search"]{
+  flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;
+  font:16px/1.3 inherit;
+}
+.search-results{list-style:none;padding:0;margin:0 0 24px}
+.search-results li{border-bottom:1px solid var(--line);padding:14px 0}
+.search-results a{font-weight:700;font-size:18px;text-decoration:none}
+.search-results a:hover{text-decoration:underline}
+.search-results p{margin:6px 0 0;color:var(--muted)}
+
+.table-tools{margin:8px 0 4px}
+.table-tools .filter-bar{margin:8px 0}
+.sort-btn{
+  appearance:none;background:transparent;border:0;padding:0;margin:0;
+  font:inherit;font-weight:700;color:inherit;cursor:pointer;text-align:inherit;
+}
+.sort-btn::after{content:" \2195";opacity:.45;font-weight:400}
+th[aria-sort="ascending"] .sort-btn::after{content:" \2191";opacity:1}
+th[aria-sort="descending"] .sort-btn::after{content:" \2193";opacity:1}
+
+@media(max-width:700px){
+  .site-search{width:100%;margin-left:0}
+  .site-search input[type="search"]{flex:1;width:auto}
+}

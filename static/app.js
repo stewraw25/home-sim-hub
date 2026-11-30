@@ -9,13 +9,7 @@ document.addEventListener("click", function (e) {
       btn.classList.toggle("is-active", btn === b);
       btn.setAttribute("aria-pressed", btn === b ? "true" : "false");
     });
-    var scope = document.querySelector(g.getAttribute("data-target") || "main");
-    if (!scope) return;
-    scope.querySelectorAll("[" + attr + "]").forEach(function (el) {
-      var vals = (el.getAttribute(attr) || "").split(/\s+/);
-      var show = target === "all" || vals.indexOf(target) !== -1;
-      el.classList.toggle("is-hidden", !show);
-    });
+    applyFilterGroups(g);
   }
   var p = e.target.closest("[data-room-preset]");
   if (p) {
@@ -244,3 +238,143 @@ function updateBudget() {
 }
 
 if (document.getElementById("budget-groups")) renderBudget();
+
+function applyFilterGroups(group) {
+  var targetSel = group.getAttribute("data-target") || "main";
+  var scope = document.querySelector(targetSel);
+  if (!scope) return;
+  var groups = document.querySelectorAll('[data-filter-group][data-target="' + targetSel + '"]');
+  if (!groups.length) groups = [group];
+  var filters = [];
+  groups.forEach(function (g) {
+    var active = g.querySelector("[data-filter].is-active");
+    filters.push({
+      attr: g.getAttribute("data-attr") || "data-cat",
+      val: active ? active.getAttribute("data-filter") : "all",
+    });
+  });
+  var selector = [];
+  filters.forEach(function (f) {
+    selector.push("[" + f.attr + "]");
+  });
+  scope.querySelectorAll(selector.join(",")).forEach(function (el) {
+    var show = filters.every(function (f) {
+      if (f.val === "all") return true;
+      var vals = (el.getAttribute(f.attr) || "").split(/\s+/);
+      return vals.indexOf(f.val) !== -1;
+    });
+    el.classList.toggle("is-hidden", !show);
+  });
+}
+
+document.addEventListener("click", function (e) {
+  var sortBtn = e.target.closest(".sort-btn");
+  if (!sortBtn) return;
+  var table = sortBtn.closest("table");
+  var th = sortBtn.closest("th");
+  if (!table || !th) return;
+  var key = sortBtn.getAttribute("data-sort");
+  var type = sortBtn.getAttribute("data-type") || "text";
+  var tbody = table.tBodies[0];
+  if (!tbody || !key) return;
+  var current = th.getAttribute("aria-sort");
+  var dir = current === "ascending" ? "desc" : "asc";
+  table.querySelectorAll("th[aria-sort]").forEach(function (h) {
+    h.removeAttribute("aria-sort");
+  });
+  th.setAttribute("aria-sort", dir === "asc" ? "ascending" : "descending");
+  var rows = Array.prototype.slice.call(tbody.rows);
+  rows.sort(function (a, b) {
+    var av = a.getAttribute("data-" + key) || "";
+    var bv = b.getAttribute("data-" + key) || "";
+    var cmp;
+    if (type === "number") {
+      cmp = (parseFloat(av) || 0) - (parseFloat(bv) || 0);
+    } else {
+      cmp = av.toString().toLowerCase().localeCompare(bv.toString().toLowerCase(), "en-GB");
+    }
+    return dir === "asc" ? cmp : -cmp;
+  });
+  rows.forEach(function (row) {
+    tbody.appendChild(row);
+  });
+});
+
+function searchBase() {
+  var scripts = document.getElementsByTagName("script");
+  for (var i = 0; i < scripts.length; i++) {
+    var src = scripts[i].getAttribute("src") || "";
+    if (src.indexOf("app.js") !== -1) {
+      return src.replace(/\/app\.js(\?.*)?$/, "");
+    }
+  }
+  return "";
+}
+
+function normaliseQuery(q) {
+  return (q || "").replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function pageMatches(page, q) {
+  if (!q) return false;
+  var hay = [page.title, page.short, page.description, page.excerpt]
+    .join(" ")
+    .toLowerCase();
+  return hay.indexOf(q) !== -1;
+}
+
+function runSiteSearch() {
+  var status = document.getElementById("search-status");
+  var list = document.getElementById("search-results");
+  if (!status || !list) return;
+  var input = document.getElementById("search-q") || document.getElementById("site-q");
+  var params = new URLSearchParams(window.location.search);
+  var q = normaliseQuery(input && input.value ? input.value : params.get("q") || "");
+  if (input && params.get("q") && !input.value) input.value = params.get("q");
+  var header = document.getElementById("site-q");
+  if (header && q && !header.value) header.value = input ? input.value : params.get("q");
+  if (!q) {
+    status.textContent = "Enter a search to see matching pages.";
+    list.innerHTML = "";
+    return;
+  }
+  var base = searchBase();
+  fetch(base + "/search-index.json")
+    .then(function (res) {
+      if (!res.ok) throw new Error("index missing");
+      return res.json();
+    })
+    .then(function (data) {
+      var pages = (data && data.pages) || [];
+      var hits = pages.filter(function (p) {
+        return pageMatches(p, q);
+      });
+      status.textContent =
+        hits.length === 1
+          ? "1 matching page."
+          : hits.length + " matching pages.";
+      list.innerHTML = hits
+        .map(function (p) {
+          var href = (data.base || base) + p.url;
+          var desc = p.description || p.excerpt || "";
+          return (
+            "<li><a href=\"" +
+            href +
+            "\">" +
+            p.title.replace(/</g, "&lt;") +
+            "</a><p>" +
+            desc.replace(/</g, "&lt;") +
+            "</p></li>"
+          );
+        })
+        .join("");
+    })
+    .catch(function () {
+      status.textContent = "The search index could not be loaded. Use the sitemap to browse.";
+      list.innerHTML = "";
+    });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  if (document.getElementById("search-results")) runSiteSearch();
+});

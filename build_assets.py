@@ -11,8 +11,11 @@ os.makedirs(STATIC, exist_ok=True)
 
 SITE_NAME = CFG["site_name"]
 PARTS = CFG.get("brand_wordmark") or [SITE_NAME, ""]
-P1 = html.escape(PARTS[0])
-P2 = html.escape(PARTS[1]) if len(PARTS) > 1 else ""
+RAW1 = PARTS[0]
+RAW2 = PARTS[1] if len(PARTS) > 1 else ""
+P1 = html.escape(RAW1)
+P2 = html.escape(RAW2)
+WM_GAP = "" if (RAW2 and (RAW1 + RAW2) == SITE_NAME) else (" " if RAW2 else "")
 TAGLINE = html.escape(CFG["tagline"])
 
 MARK_INNER = '''<defs>
@@ -45,7 +48,7 @@ FAVICON_SVG = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" ro
 # Editable SVG wordmark lockup
 WORDMARK_SVG = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 60" role="img" aria-label="{html.escape(SITE_NAME)} logo">
   <g transform="translate(4,6)">{MARK_INNER}</g>
-  <text x="64" y="34" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#0f172a">{P1}<tspan fill="#15803d"> {P2}</tspan></text>
+  <text x="64" y="34" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#0f172a">{P1}<tspan fill="#15803d">{WM_GAP}{P2}</tspan></text>
   <text x="65" y="50" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#475569">UK HOME GOLF &amp; SIMULATOR GUIDES</text>
 </svg>\n'''
 
@@ -77,7 +80,7 @@ og_html = f'''<!DOCTYPE html><html><body style="margin:0;width:1200px;height:630
     <div style="display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);padding:10px 18px;border-radius:999px;font-size:20px;font-weight:700;letter-spacing:0.4px;color:#86efac;margin-bottom:28px;">
       <span>UK BUYING &amp; ROOM SIZE GUIDES</span>
     </div>
-    <div style="font-size:74px;font-weight:800;line-height:1.05;letter-spacing:-1.8px;margin:0 0 22px;">{P1} <span style="color:#4ade80;">{P2}</span></div>
+    <div style="font-size:74px;font-weight:800;line-height:1.05;letter-spacing:-1.8px;margin:0 0 22px;">{P1}{WM_GAP}<span style="color:#4ade80;">{P2}</span></div>
     <div style="font-size:30px;line-height:1.38;color:#d1fae5;font-weight:500;max-width:680px;">{TAGLINE}</div>
     <div style="margin-top:34px;display:flex;gap:14px;font-size:19px;font-weight:600;color:#e2e8f0;">
       <span style="background:rgba(245,158,11,0.18);border:1px solid rgba(245,158,11,0.45);color:#fde68a;padding:8px 16px;border-radius:10px;">Compare Launch Monitor Brands</span>
@@ -135,7 +138,7 @@ COMPARE_ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" wi
 section_og(
     "og-golf.png",
     "HOME GOLF GUIDES",
-    f"{P1} <span style='color:#4ade80;'>{P2}</span>",
+    f"{P1}{WM_GAP}<span style='color:#4ade80;'>{P2}</span>",
     "Launch monitors, nets, mats, projectors and room sizes from makers' manuals.",
     "#15803d",
     GOLF_ICON,
@@ -143,7 +146,7 @@ section_og(
 section_og(
     "og-racing.png",
     "SIM RACING GUIDES",
-    f"{P1} <span style='color:#67e8f9;'>{P2}</span>",
+    f"{P1}{WM_GAP}<span style='color:#67e8f9;'>{P2}</span>",
     "Wheels, pedals, cockpits and displays compared from official specs and dated UK prices.",
     "#0e7490",
     RACE_ICON,
@@ -151,7 +154,7 @@ section_og(
 section_og(
     "og-compare.png",
     "SIDE-BY-SIDE COMPARISONS",
-    f"{P1} <span style='color:#fbbf24;'>{P2}</span>",
+    f"{P1}{WM_GAP}<span style='color:#fbbf24;'>{P2}</span>",
     "Brand and model comparisons using official specifications and Amazon UK snapshots.",
     "#a16207",
     COMPARE_ICON,
