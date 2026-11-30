@@ -1,11 +1,18 @@
 {
   "items": [
     {
+      "id": "2026-11-30-r16",
+      "url": "/updated/",
+      "title": "30 Nov 2026 UK setup-gap guides",
+      "date_published": "2026-11-30T23:45:00+00:00",
+      "content_text": "Six new official-source UK setup guides were added: planning permission for a garden room or shed in England, TV or projector as the display, internet and online play, impact-screen distance and bounce-back, Ethernet or Wi-Fi for a launch monitor, and official indoor-only versus outdoor-use wording. The figures are from official Planning Portal, GOV.UK, legislation.gov.uk, Awesome Golf, GSPro, Square Golf, SimSpace, Uneekor and Rapsodo pages read on 30 Nov 2026, plus official Garmin and Bushnell wording already cited on this site. The preview remains noindex, and no domain was bought."
+    },
+    {
       "id": "2026-11-30-r14-factcheck",
       "url": "/updated/",
       "title": "30 Nov 2026 software and wheel fact-check",
       "date_published": "2026-11-30T23:10:00+00:00",
-      "content_text": "Software and wheel pages were re-read against makers' own pages. Awesome Golf now has its official launch-monitor list, official UK prices (£14.99 a month, £149.99 a year, £349.99 lifetime at normal prices) and official computer requirements, replacing the old note that no list or price had been recorded. Foresight GC3 now uses the official GC3 specification table and the official Foresight+ tiers (Free, Silver $199, Gold $599 a year, updated 22 Oct 2026), replacing the older wording that FSX Play came with no recurring fee. MOZA R5 now cites MOZA's own bundle page and support article (5.5 Nm, PC, base size, 50 mm desk-clamp limit). The Thrustmaster T300 RS GT now cites the official user manual (PS5, PS4 and PC, USB switch, 10 cm vent gap, M6 screw-length limits). TGC 2019 gained ProTee's official computer requirements; E6 CONNECT gained official E6 Golf store prices in US dollars; Uneekor gained official UK store prices and specifications dated 30 Nov 2026; the BenQ AH700ST gained its official 3.3 kg net weight, which differs from the Amazon listing. Product-card dates now flow into the sentences next to each price, and one dead Rapsodo FAQ link was replaced."
+      "content_text": "Software and wheel pages were re-read against makers' own pages. Awesome Golf now has its official launch-monitor list, official UK prices (\u00a314.99 a month, \u00a3149.99 a year, \u00a3349.99 lifetime at normal prices) and official computer requirements, replacing the old note that no list or price had been recorded. Foresight GC3 now uses the official GC3 specification table and the official Foresight+ tiers (Free, Silver $199, Gold $599 a year, updated 22 Oct 2026), replacing the older wording that FSX Play came with no recurring fee. MOZA R5 now cites MOZA's own bundle page and support article (5.5 Nm, PC, base size, 50 mm desk-clamp limit). The Thrustmaster T300 RS GT now cites the official user manual (PS5, PS4 and PC, USB switch, 10 cm vent gap, M6 screw-length limits). TGC 2019 gained ProTee's official computer requirements; E6 CONNECT gained official E6 Golf store prices in US dollars; Uneekor gained official UK store prices and specifications dated 30 Nov 2026; the BenQ AH700ST gained its official 3.3 kg net weight, which differs from the Amazon listing. Product-card dates now flow into the sentences next to each price, and one dead Rapsodo FAQ link was replaced."
     },
     {
       "id": "2026-11-30-r15",

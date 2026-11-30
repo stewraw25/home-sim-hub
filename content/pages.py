@@ -116,6 +116,11 @@ _spec_r14f = importlib.util.spec_from_file_location("pages_round14_factcheck", o
 _mod_r14f = importlib.util.module_from_spec(_spec_r14f)
 _spec_r14f.loader.exec_module(_mod_r14f)
 
+_spec_r16 = importlib.util.spec_from_file_location("pages_round16", os.path.join(_dir, "pages_round16.py"))
+_mod_r16 = importlib.util.module_from_spec(_spec_r16)
+_spec_r16.loader.exec_module(_mod_r16)
+ROUND16_PAGES = _mod_r16.ROUND16_PAGES
+
 
 
 
@@ -1187,6 +1192,7 @@ dict(
 *ROUND12_DEPTH_PAGES,
     *ROUND13_PAGES,
     *ROUND13_QUALITY_PAGES,
+    *ROUND16_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1288,3 +1294,4 @@ _mod_r13.apply_round13_links(PAGES)
 _mod_r13q.apply_round13_quality(PAGES)
 _mod_r14.apply_round14_depth(PAGES)
 _mod_r14f.apply_round14_factcheck(PAGES)
+_mod_r16.apply_round16_links(PAGES)
