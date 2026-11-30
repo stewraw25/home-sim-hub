@@ -362,8 +362,14 @@ def layout(pg, body):
     ldjson = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     has_links = "amazon.co.uk/dp/" in body or pg.get("disclosure", True)
     disc = f'<div class="disc-bar"><div class="wrap">{DISC_SHORT.format(name=esc(NAME), dl=u("/affiliate-disclosure/"))}</div></div>' if has_links else ""
+    try:
+        updated_display = __import__("datetime").datetime.strptime(CFG["updated"], "%Y-%m-%d").strftime("%-d %b %Y")
+    except ValueError:
+        updated_display = CFG["updated"]
     dated = (
-        f'<p class="meta">Last updated <time datetime="{CFG["updated"]}">{CFG["price_checked"]}</time>. Researched from makers\' published documents and Amazon UK listings. We have not tested these products.</p>'
+        f'<p class="meta">Last updated <time datetime="{CFG["updated"]}">{updated_display}</time>. '
+        f'Amazon UK prices were checked on {CFG["price_checked"]} and can change. '
+        f"Researched from makers' published documents and Amazon UK listings. We have not tested these products.</p>"
         if path != "/404.html"
         else ""
     )
@@ -439,11 +445,23 @@ def layout(pg, body):
 {js_tag}</body></html>'''
 
 def main():
+    preserved = []
     if os.path.exists(OUT):
+        for name in os.listdir(OUT):
+            if name.startswith("google") and name.endswith(".html"):
+                preserved.append((name, open(os.path.join(OUT, name), "rb").read()))
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     for f in os.listdir(os.path.join(ROOT, "static")):
         shutil.copy(os.path.join(ROOT, "static", f), OUT)
+    for src_dir in (os.path.join(ROOT, "static"), ROOT):
+        for name in os.listdir(src_dir) if os.path.isdir(src_dir) else []:
+            if name.startswith("google") and name.endswith(".html"):
+                shutil.copy(os.path.join(src_dir, name), os.path.join(OUT, name))
+    for name, data in preserved:
+        dest = os.path.join(OUT, name)
+        if not os.path.exists(dest):
+            open(dest, "wb").write(data)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     urls = []
     for pg in PAGES:

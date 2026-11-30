@@ -57,6 +57,8 @@ COMPARE_PAGE = dict(
         ("/compare/radar-vs-camera-launch-monitors/", "Radar vs camera launch monitors", "How placement, room depth and left/right-handed bays differ by brand."),
         ("/compare/launch-monitor-subscriptions/", "Launch monitor subscriptions compared", "Free apps vs annual software memberships across 8 brands."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Compare Shot Scope LM1, Garmin R10, Rapsodo MLM2PRO and Square Golf indoor."),
+        ("/golf/budget-golf-simulator-builds/", "Budget golf simulator builds", "Example dated hardware baskets by price band."),
+        ("/golf/golf-simulator-software/", "Software and subscriptions", "What is included, gated, or sold as a third-party licence."),
     ],
     body='''<p class="lede">Start by filtering the category you are pricing up. Launch monitor brands differ mostly on where the unit sits (behind the ball vs beside it), whether simulator play needs an annual subscription, and whether you need a gaming PC.</p>
 <h2>Quick brand comparisons</h2>
@@ -64,6 +66,9 @@ COMPARE_PAGE = dict(
   <a class="card tile" href="[[BP]]/compare/radar-vs-camera-launch-monitors/"><div><span class="card-tag">Deep dive</span><h3>Radar vs camera brands</h3><p>Behind-the-ball depth vs beside-the-ball side clearance, plus dual-handed play.</p></div><span class="tile-cta">Compare placement &rarr;</span></a>
   <a class="card tile" href="[[BP]]/compare/launch-monitor-subscriptions/"><div><span class="card-tag gold">Running costs</span><h3>Subscriptions &amp; software</h3><p>Which brands include free software vs annual fees for courses and GSPro.</p></div><span class="tile-cta">Compare software terms &rarr;</span></a>
   <a class="card tile" href="[[BP]]/compare/sim-racing-brands/"><div><span class="card-tag slate">Motorsport</span><h3>Sim racing brands</h3><p>Logitech, Thrustmaster, Fanatec, MOZA, Playseat, NLR and GT Omega compared.</p></div><span class="tile-cta">Compare racing brands &rarr;</span></a>
+  <a class="card tile" href="[[BP]]/compare/nets-and-mats-brands/"><div><span class="card-tag">Nets and mats</span><h3>Net, enclosure and mat brands</h3><p>SimSpace, Hillman, FORZA, GoSports and stance mats compared by listed size.</p></div><span class="tile-cta">Compare nets and mats &rarr;</span></a>
+  <a class="card tile" href="[[BP]]/golf/budget-golf-simulator-builds/"><div><span class="card-tag gold">Price bands</span><h3>Budget golf builds</h3><p>Example hardware baskets from a garden net to a garage bay, using dated Amazon prices.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
+  <a class="card tile" href="[[BP]]/golf/garmin-r10-vs-rapsodo-mlm2pro/"><div><span class="card-tag">Head to head</span><h3>Garmin R10 vs Rapsodo MLM2PRO</h3><p>Two behind-the-ball units under £400 compared on placement, depth and software.</p></div><span class="tile-cta">Compare the two &rarr;</span></a>
 </div>
 <div class="filter-bar" role="group" aria-label="Filter brand categories" data-filter-group data-target="#brand-sections">
   <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All brands</button>
@@ -427,6 +432,7 @@ SUBSCRIPTIONS_PAGE = dict(
         ("/compare/", "Compare all 8 brands", "Full hardware, placement and UK price matrix."),
         ("/compare/radar-vs-camera-launch-monitors/", "Radar vs camera brands", "Compare room depth and dual-handed setup."),
         ("/golf/launch-monitors-under-1000/", "Launch monitors under £1,000", "Compare budget units and what software comes included."),
+        ("/golf/golf-simulator-software/", "Software and subscriptions guide", "How maker apps, memberships and GSPro or E6 fit together."),
     ],
     body='''<p class="lede">Upfront hardware price is only part of the cost of a home golf simulator. Several brands gate virtual courses, club data or third-party simulator access behind annual subscriptions.</p>
 <h2>Software &amp; subscription rules by brand</h2>
@@ -469,6 +475,9 @@ SIM_RACING_COMPARE_PAGE = dict(
         ("/compare/", "Main brand comparison hub", "Compare golf launch monitors, enclosures, mats, projectors and racing gear."),
         ("/racing/direct-drive-wheels/", "Wheels and pedals guide", "Full Amazon UK product cards for every checked wheel base and pedal set."),
         ("/racing/cockpits-and-rigs/", "Cockpits and rigs guide", "Full specs for foldable seats, tubular frames, profile rigs and monitor stands."),
+        ("/racing/pedals/", "Pedals guide", "Standalone sets and bundles that already include pedals."),
+        ("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "Footprints for a stand, a folding seat and a fixed cockpit."),
+        ("/racing/budget-sim-racing-rigs/", "Budget sim racing baskets", "Example dated hardware totals by price band."),
     ],
     body='''<p class="lede">Sim racing hardware splits into wheel bases &amp; pedals (Logitech G, Thrustmaster, Fanatec, MOZA) and mounting frames or cockpits (Grefinity, Playseat, Next Level Racing, GT Omega). Every price and platform note below comes from Amazon UK listings checked on [[checked]] and the makers' support pages.</p>
 <h2>Wheel base &amp; pedal brands</h2>
