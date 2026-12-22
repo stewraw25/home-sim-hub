@@ -498,3 +498,8 @@ ul.checklist li::before{content:"\2610";position:absolute;left:0;top:6px;color:v
 .bay-budget-lines .bb-name{flex:1 1 160px}
 .bay-budget-lines .bb-price{font-variant-numeric:tabular-nums;font-weight:700}
 .bay-budget-lines .bb-src{flex:1 1 100%;font-size:12px;color:var(--muted)}
+
+/* Tap targets (WCAG 2.2 minimum 24x24): footer links, table sort buttons and compare filter buttons. */
+footer.site nav a { display:inline-flex;align-items:center;min-height:24px;padding:2px 0 }
+.sort-btn { display:inline-flex;align-items:center;min-height:24px;padding:3px 2px }
+.filter-bar button { min-height:28px }
