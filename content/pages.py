@@ -1203,7 +1203,7 @@ dict(
     faq=[
         ("Have you tested the products?", "No. We use makers' manuals and official pages, and Amazon UK listings. Every figure names its source. We do not give star ratings or scores."),
         ("How are prices shown?", "As checked on a stated date, because they change often. The price on Amazon at the time of purchase applies."),
-        ("How are Amazon links marked?", "Amazon UK links still use an Associates tag and are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The wording we use is on the [[link:/affiliate-disclosure/|affiliate disclosure]]."),
+        ("How are Amazon links marked?", "Amazon UK links go straight to Amazon UK with no affiliate tag and are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The wording we use is on the [[link:/affiliate-disclosure/|affiliate disclosure]]."),
     ],
     body='''<p>[[SITE_NAME]] is a UK website about setting up home simulators, starting with golf and sim racing.</p>
 <h2>How we research</h2>
@@ -1214,7 +1214,7 @@ dict(
 <li>Prices are shown as checked on a stated date, because they change often.</li>
 </ul>
 <h2>How the site is paid for</h2>
-<p>Amazon UK links still use an Associates tag so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same. See the [[link:/affiliate-disclosure/|affiliate disclosure]].</p>
+<p>Amazon UK links go straight to Amazon UK with no affiliate tag. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same. See the [[link:/affiliate-disclosure/|affiliate disclosure]].</p>
 <p>Spotted something out of date? See the [[link:/contact/|contact page]]. Every page is listed on the [[link:/sitemap/|HTML sitemap]]. Common questions are on the [[link:/faq/|FAQ]].</p>'''),
 
 # ---------------- DISCLOSURE ----------------
@@ -1222,15 +1222,15 @@ dict(
     path="/affiliate-disclosure/",
     title="Affiliate disclosure",
     short="Affiliate disclosure",
-    description="Amazon UK links on [[SITE_NAME]] still use an Associates tag. The UK account closed on 30 Nov 2026, so they do not currently earn a commission.",
+    description="Amazon UK links on [[SITE_NAME]] carry no affiliate tag. The UK account closed on 30 Nov 2026, so they do not currently earn a commission.",
     faq=[
-        ("Are Amazon links on this site affiliate links?", "They are written as Amazon Associates links for Amazon.co.uk and marked as sponsored in the page code, so the URLs still work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same."),
+        ("Are Amazon links on this site affiliate links?", "No. They are direct Amazon.co.uk links with no affiliate tag, and they are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same."),
         ("Do the dates on prices still matter?", "Yes. Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies."),
         ("Does a commission change which products are listed?", "No. A commission does not currently apply. We list products that are relevant to the guide and that we can source from an official page or a dated public listing."),
     ],
-    body='''<p>Amazon UK links on [[SITE_NAME]] still use an Associates tag so the URLs work, and they are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same.</p>
+    body='''<p>Amazon UK links on [[SITE_NAME]] go straight to Amazon UK with no affiliate tag, and they are marked as sponsored in the page code. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same.</p>
 <ul>
-<li>An Amazon Associates tag is still used on Amazon UK links so they continue to resolve. That is a leftover of the closed UK account, not a claim that a commission is being paid.</li>
+<li>No Amazon Associates tag is used on Amazon UK links. The earlier tag belonged to the UK account that closed on 30 Nov 2026, and it was removed.</li>
 <li>Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies.</li>
 <li>A commission does not currently apply, and it does not change what we include. We list products that are relevant to the guide and that we can source from an official page or a dated public listing.</li>
 <li>Official store prices, when we can date them, are kept separate from Amazon snapshots and stay in the currency the official page published. The method is on [[link:/how-we-research/|how we research]].</li>

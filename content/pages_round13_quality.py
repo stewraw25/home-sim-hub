@@ -34,7 +34,7 @@ RESEARCH = _page(
     [
         ("Do you test the products you list?", "No. We have not tested, reviewed hands-on or owned them. Official maker wording and dated public listings are the sources we use."),
         ("What happens if an official page changes?", "We re-read cited sources when we fact-check a page. If a figure has moved or a source URL no longer exists, we update or remove the figure and record the change on the updates page."),
-        ("Do Amazon links currently earn a commission?", "The links still use an Associates tag so the URLs work, but the UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same."),
+        ("Do Amazon links currently earn a commission?", "The links go straight to Amazon UK with no affiliate tag, and the UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same."),
     ],
     [
         ("/editorial-policy/", "Editorial policy", "What we will and will not publish, including no testing claims."),
@@ -64,7 +64,7 @@ RESEARCH = _page(
 <p>When we convert metres to feet, or inches to metres, we use 1 m = 3.28084 ft, and we label that conversion as ours. Official pages are quoted in the units they print. If two official pages print the same object with different unit labels, as with the official Logitech Flight Yoke throttle clamp, we quote both and we do not use the disputed figure for planning.</p>
 <p>If an official page later drops a figure we had cited, we remove or replace that figure and say the page was re-read. A fact-check of this kind, including a SkyTrak plan-your-space change and a Rapsodo FAQ URL that had started to 404, was recorded on 30 Nov 2026.</p>
 <h2>How the site is paid for</h2>
-<p>Amazon UK links still use an Associates tag so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same. The full wording is on the [[link:/affiliate-disclosure/|affiliate disclosure]]. The [[link:/editorial-policy/|editorial policy]] says how we choose what to include.</p>
+<p>Amazon UK links go straight to Amazon UK with no affiliate tag. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The price you pay is the same. The full wording is on the [[link:/affiliate-disclosure/|affiliate disclosure]]. The [[link:/editorial-policy/|editorial policy]] says how we choose what to include.</p>
 <p>If a figure looks wrong, use the [[link:/contact/|contact page]]. Dated changes are listed on [[link:/updated/|what we updated]].</p>
 """,
 )
@@ -73,7 +73,7 @@ RESEARCH = _page(
 POLICY = _page(
     "/editorial-policy/",
     "What will this site publish, and what will it not claim?",
-    "This site publishes UK buying and room-sizing guides for home golf bays, sim racing rigs and home flight simulators, using official sources and dated public listings. It will not claim that we have tested a product. It will not publish star ratings, ranked verdicts, invented prices, invented room layouts, or coaching or medical advice. It will correct a cited figure when an official source changes, and it will record the change on the updates page. Amazon UK links still use an Associates tag so they work, but the UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission.",
+    "This site publishes UK buying and room-sizing guides for home golf bays, sim racing rigs and home flight simulators, using official sources and dated public listings. It will not claim that we have tested a product. It will not publish star ratings, ranked verdicts, invented prices, invented room layouts, or coaching or medical advice. It will correct a cited figure when an official source changes, and it will record the change on the updates page. Amazon UK links go straight to Amazon UK with no affiliate tag, but the UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission.",
     "Editorial policy for this site",
     "Editorial policy",
     ABOUT,
@@ -99,7 +99,7 @@ POLICY = _page(
 <p>We do not publish star ratings, scores, or Review or AggregateRating schema. Comparison tables are decision tables: official placement, official size, official software terms, and dated prices. They are not a ranking. Words that over-claim a result are blocked at build time.</p>
 <h2>Sources, prices and commissions</h2>
 <p>Official manuals and official store pages come first. Amazon UK prices are snapshots with a date. Official store prices, when we can date them, stay in the printed currency and are not used to overwrite an unverified Amazon snapshot. The method is on [[link:/how-we-research/|how we research]].</p>
-<p>Amazon UK links still use an Associates tag so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. That fact is also on the [[link:/affiliate-disclosure/|affiliate disclosure]]. It does not change which official figures we cite.</p>
+<p>Amazon UK links go straight to Amazon UK with no affiliate tag. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. That fact is also on the [[link:/affiliate-disclosure/|affiliate disclosure]]. It does not change which official figures we cite.</p>
 <h2>What we will not publish</h2>
 <ul>
 <li>Invented prices, invented footprints, or a combined “one room, three sims” layout presented as official.</li>
