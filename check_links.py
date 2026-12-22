@@ -56,7 +56,10 @@ for dp, _, fs in os.walk(ROOT):
             if 'name="robots" content="index, follow"' not in s:
                 errs.append(("no index meta", p))
 
-        if "As an Amazon Associate" not in s:
+        # With a live tag the footer must carry the Amazon Associate statement.
+        # With no tag (account closed) it must instead say the links carry no affiliate tag.
+        disc = "As an Amazon Associate" if TAG else "carry no affiliate tag"
+        if disc not in s:
             errs.append(("no disclosure", p))
 
         # H1 count & sequential heading order
@@ -113,8 +116,12 @@ for dp, _, fs in os.walk(ROOT):
             if 'target="_blank"' in tag and "noopener" not in tag:
                 errs.append(("missing noopener", p, href))
             if f"{STORE}/dp/" in href:
-                if f"tag={TAG}" not in href:
-                    errs.append(("bad tag", p, href))
+                if TAG:
+                    if f"tag={TAG}" not in href:
+                        errs.append(("bad tag", p, href))
+                elif "tag=" in href:
+                    # No Associates tag is configured, so Amazon links must be direct.
+                    errs.append(("unexpected affiliate tag", p, href))
                 if 'rel="sponsored nofollow' not in tag:
                     errs.append(("no rel", p, href))
                 ext.add(href)

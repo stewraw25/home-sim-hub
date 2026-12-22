@@ -16,6 +16,12 @@ All brand identity, wordmark, domain and preview-noindex settings live in `confi
 
 When `noindex` is `false` and `custom_domain` is set, `build.py` removes `noindex` tags, switches `docs/robots.txt` to allow crawling with the sitemap URL, and writes `docs/CNAME`.
 
+## Amazon links (no affiliate tag)
+
+The Amazon Associates UK account and its tag were closed on 30 Nov 2026 and cannot be reactivated, so `amazon_tag` in `config.json` is now empty (`""`). While it is empty, `build.py` writes plain Amazon UK product links (`https://www.amazon.co.uk/dp/ASIN`) with no `?tag=` parameter, and `check_links.py` fails the build if any Amazon product link carries a `tag=`.
+
+If a new Amazon Associates account is approved later, put the new tag in `amazon_tag`, rebuild, and update the disclosure wording (disclosure bar, footer, About and the affiliate disclosure page) so it says the links are affiliate links again.
+
 ## Price snapshots
 
 Amazon UK prices in `data/products.json` are dated snapshots, not live quotes. The original site-wide check was 24 Nov 2026 (`price_checked` in `config.json`). Products added or re-checked later have their own `checked` field (for example 30 Nov 2026). Product cards use that per-item date when it is present.
