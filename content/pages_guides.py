@@ -15,7 +15,7 @@ SRC_GOLF = '''<h2>Sources</h2><ul class="sources">
 <li>SkyTrak, plan your space: https://www.skytrakgolf.com/pages/plan-your-space</li>
 <li>Shop Indoor Golf (retailer) Square Golf Omni specs: https://shopindoorgolf.com/products/square-omni-launch-monitor</li>
 <li>Shot Scope LM1 UK product page and specifications: https://shotscope.com/uk/shop/products/golf-launch-monitors/lm1-launch-monitor/</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>'''
 
 SRC_SOFT = '''<h2>Sources</h2><ul class="sources">
@@ -31,7 +31,7 @@ SRC_SOFT = '''<h2>Sources</h2><ul class="sources">
 SRC_RACE = '''<h2>Sources</h2><ul class="sources">
 <li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
 <li>Next Level Racing F-GT support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>'''
 
 CEILING_PAGE = dict(

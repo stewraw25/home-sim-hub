@@ -52,7 +52,11 @@ def full(path):
     return BASE_URL + path
 
 def amz(asin):
-    return f"https://{STORE}/dp/{asin}?tag={TAG}"
+    # amazon_tag is empty while there is no approved Amazon Associates account,
+    # so links go straight to the product page. Add ?tag= only when a live tag is set.
+    if TAG:
+        return f"https://{STORE}/dp/{asin}?tag={TAG}"
+    return f"https://{STORE}/dp/{asin}"
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -876,7 +880,7 @@ def render(body):
 LOGO_ICON = '''<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07261a"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#hdrBg)"/><path d="M10 34V16.5C10 14.6 11.4 13 13.3 13H34.7C36.6 13 38 14.6 38 16.5V34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 34.5H40.5" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/><path d="M16 31.5C18.5 23.5 23.5 19.5 30.5 18.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/><circle cx="31.5" cy="18.3" r="4.6" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="31.5" cy="18.3" r="2.6" fill="#fff"/></svg>'''
 
 DISC_SHORT = (
-    'Amazon UK links on this page still use an Associates tag so the URLs work. '
+    'Amazon UK links on this page go straight to Amazon and carry no affiliate tag. '
     'The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. '
     '<a href="{dl}">How this works</a>.'
 )
@@ -1192,7 +1196,7 @@ def layout(pg, body):
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
 {locale_switch_html()}
-<p>As an Amazon Associate, a programme tag is still used on Amazon UK links so the URLs work. The UK Associates account was closed on 30 Nov 2026, so those links do not currently earn a commission. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Official store prices, when dated, are shown separately and stay in the currency the official page published. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves. See also <a href="{u("/how-we-research/")}">how we research</a> and the <a href="{u("/editorial-policy/")}">editorial policy</a>.</p>
+<p>Amazon UK links on this site go straight to Amazon and carry no affiliate tag. The UK Associates account was closed on 30 Nov 2026, so those links do not earn a commission. The original site-wide {esc(STORE_LABEL)} price check was {esc(CFG["price_checked"])}. Products added or re-checked later show their own date on the product card. Official store prices, when dated, are shown separately and stay in the currency the official page published. Prices and availability can change at any time; the price on Amazon at the time of purchase applies. We research products from makers' published documents and {esc(STORE_LABEL)} listings and have not tested them ourselves. See also <a href="{u("/how-we-research/")}">how we research</a> and the <a href="{u("/editorial-policy/")}">editorial policy</a>.</p>
 <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p></div></footer>
 {js_tag}</body></html>'''
 

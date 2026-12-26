@@ -15,7 +15,7 @@ SRC_COMPARE = '''<h2>Sources</h2><ul class="sources">
 <li>FlightScope Mevo and Mevo+ FAQ: https://flightscope.com/pages/faq</li>
 <li>BenQ AH700ST &amp; TH671ST specs: https://www.benq.com/en-us/projector/golf/ah700st/spec.html</li>
 <li>Optoma GT1080HDR specs: https://www.optomausa.com/product/gt1080hdr</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>'''
 
 COMPARE_PAGE = dict(
@@ -534,7 +534,7 @@ SIM_RACING_COMPARE_PAGE = dict(
 <h2>Sources</h2><ul class="sources">
 <li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
 <li>Next Level Racing F-GT support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>''',
 )
 
@@ -602,7 +602,7 @@ NETS_MATS_COMPARE_PAGE = dict(
 </ul>
 <h2>Sources</h2><ul class="sources">
 <li>Garmin Approach R10 owner's manual: https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/GUID-88F65277-47D4-403D-8F79-719CAA256D6B.html</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>''',
 )
 

@@ -6,12 +6,12 @@ GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
 
 SRC_CHECKED = '''<h2>Sources</h2><ul class="sources">
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21). The totals and prices on this page are those dated snapshots, not live quotes.</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag). The totals and prices on this page are those dated snapshots, not live quotes.</li>
 <li>[[SITE_NAME]] planning and room figures already cited from Garmin, Rapsodo, SkyTrak and Square Golf official pages: see [[link:/golf/planning-a-home-golf-simulator/|planning order]] and the [[link:/golf/room-size-guide/|room size guide]].</li>
 </ul>'''
 
 SRC_RACE = '''<h2>Sources</h2><ul class="sources">
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 <li>Official platform and drive-type notes already cited on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|PC vs console wheels]] and [[link:/racing/direct-drive-vs-belt/|direct drive vs belt]].</li>
 </ul>'''
 

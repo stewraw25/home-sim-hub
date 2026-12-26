@@ -54,7 +54,7 @@ SRC_PROJ = '''<h2>Sources</h2><ul class="sources">
 SRC_RACE = '''<h2>Sources</h2><ul class="sources">
 <li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
 <li>Next Level Racing F-GT support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
-<li>Amazon UK listings checked on [[checked]] (links tagged stewraw25-21).</li>
+<li>Amazon UK listings checked on [[checked]] (direct Amazon UK links with no affiliate tag).</li>
 </ul>'''
 
 PLANNING_PAGE = dict(
