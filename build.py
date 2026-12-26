@@ -1183,6 +1183,7 @@ def layout(pg, body):
 <meta name="theme-color" content="#07261a">
 <meta property="og:url" content="{full(path)}"><meta property="og:image" content="{full(og_path(path))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="{esc(LOCALE.replace("-", "_"))}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(raw_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{full(og_path(path))}">
 <link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}">{hreflang_tags(path)}[[CSS_TAGS]]
 {ldjson}</head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
