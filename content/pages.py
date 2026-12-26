@@ -121,6 +121,11 @@ _mod_r16 = importlib.util.module_from_spec(_spec_r16)
 _spec_r16.loader.exec_module(_mod_r16)
 ROUND16_PAGES = _mod_r16.ROUND16_PAGES
 
+_spec_d23 = importlib.util.spec_from_file_location("pages_dec23", os.path.join(_dir, "pages_dec23.py"))
+_mod_d23 = importlib.util.module_from_spec(_spec_d23)
+_spec_d23.loader.exec_module(_mod_d23)
+DEC23_PAGES = _mod_d23.DEC23_PAGES
+
 
 
 
@@ -1193,6 +1198,7 @@ dict(
     *ROUND13_PAGES,
     *ROUND13_QUALITY_PAGES,
     *ROUND16_PAGES,
+    *DEC23_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1295,3 +1301,4 @@ _mod_r13q.apply_round13_quality(PAGES)
 _mod_r14.apply_round14_depth(PAGES)
 _mod_r14f.apply_round14_factcheck(PAGES)
 _mod_r16.apply_round16_links(PAGES)
+_mod_d23.apply_dec23_links(PAGES)
