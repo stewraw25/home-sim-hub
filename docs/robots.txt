@@ -1,4 +1,4 @@
 # Preview build: keep search and AI crawlers out until the real domain is live.
-# At go-live (noindex=false), GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended and Bingbot are explicitly allowed.
+# At go-live (noindex=false), Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, ClaudeBot, Claude-SearchBot, Applebot and Google-Extended are explicitly allowed (see robots.launch.txt).
 User-agent: *
 Disallow: /

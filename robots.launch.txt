@@ -1,0 +1,40 @@
+# Launch-day robots.txt for Home Sim Hub. NOT served: GitHub Pages publishes docs/ only.
+# This is exactly what build.py writes to docs/robots.txt once config.json has "noindex": false
+# (python3 scripts/flip_noindex.py --apply && python3 build.py), after Stewart picks the name and domain
+# and approves go-live. Until then docs/robots.txt stays "User-agent: * / Disallow: /".
+# If a custom domain is set at launch, the Sitemap line uses that domain instead.
+# Do not submit to IndexNow before launch: scripts/indexnow_prepare.py refuses while noindex is true.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://stewraw25.github.io/home-sim-hub/sitemap.xml

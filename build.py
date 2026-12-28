@@ -1429,11 +1429,11 @@ def main():
     if CFG["noindex"]:
         robots = (
             "# Preview build: keep search and AI crawlers out until the real domain is live.\n"
-            "# At go-live (noindex=false), GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended and Bingbot are explicitly allowed.\n"
+            "# At go-live (noindex=false), Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, ClaudeBot, Claude-SearchBot, Applebot and Google-Extended are explicitly allowed (see robots.launch.txt).\n"
             "User-agent: *\nDisallow: /\n"
         )
     else:
-        ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Google-Extended", "Bingbot"]
+        ai_bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Applebot", "Google-Extended"]
         bot_rules = "\n".join(f"User-agent: {b}\nAllow: /\n" for b in ai_bots)
         robots = f"{bot_rules}\nUser-agent: *\nAllow: /\n\nSitemap: {full('/sitemap.xml')}\n"
     open(os.path.join(OUT, "robots.txt"), "w").write(robots)
@@ -1446,14 +1446,49 @@ def main():
         f"Every measurement and specification is cited from manufacturers' manuals, official product pages, and {STORE_LABEL} listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
         "We do not test products hands-on and do not publish star ratings or review scores.",
         "",
-        "## Key Pages",
     ]
+    # Group the directory so AI search tools can find comparisons, tools and each topic quickly.
+    llms_groups = [
+        ("Home and comparison hubs", []),
+        ("Interactive tools", []),
+        ("Golf simulator guides", []),
+        ("Sim racing guides", []),
+        ("Flight simulator guides", []),
+        ("Site information", []),
+    ]
+    llms_tools = {"/golf/golf-bay-calculator/", "/golf/budget-build-configurator/", "/golf/budget-builder/", "/search/"}
+    llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
+                 "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}
     for pg in PAGES:
-        if pg["path"] == "/404.html":
+        path = pg["path"]
+        if path == "/404.html":
             continue
         p_title = sub_brand(pg["title"])
         p_desc = sub_brand(pg["description"])
-        llms_lines.append(f"- [{p_title}]({full(pg['path'])}): {p_desc}")
+        line = f"- [{p_title}]({full(path)}): {p_desc}"
+        if path in llms_tools:
+            idx = 1
+        elif path in llms_info:
+            idx = 5
+        elif path == "/" or path.startswith("/compare/"):
+            idx = 0
+        elif path.startswith("/golf/"):
+            idx = 2
+        elif path.startswith("/racing/"):
+            idx = 3
+        elif path.startswith("/flight/"):
+            idx = 4
+        else:
+            idx = 5
+        llms_groups[idx][1].append(line)
+    for g_title, g_lines in llms_groups:
+        if not g_lines:
+            continue
+        if llms_lines[-1] != "":
+            llms_lines.append("")
+        llms_lines.append(f"## {g_title}")
+        llms_lines.extend(g_lines)
+    llms_lines.extend(["", "## Sitemap", "", f"- [sitemap.xml]({full('/sitemap.xml')})"])
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(llms_lines) + "\n")
     if CFG.get("custom_domain") and not CFG["noindex"]:
         open(os.path.join(OUT, "CNAME"), "w").write(CFG["custom_domain"] + "\n")
