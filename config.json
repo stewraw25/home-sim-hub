@@ -1,17 +1,17 @@
 {
-  "site_name": "Home Sim Hub",
+  "site_name": "Home Sim Pro",
   "brand_wordmark": [
     "Home",
-    "Sim Hub"
+    "Sim Pro"
   ],
   "tagline": "UK guides to home golf bays, launch monitor brands and sim racing rigs",
-  "base_url": "https://stewraw25.github.io/home-sim-hub",
-  "custom_domain": "",
+  "base_url": "https://homesimpro.co.uk",
+  "custom_domain": "homesimpro.co.uk",
   "amazon_tag": "",
-  "noindex": true,
+  "noindex": false,
   "price_checked": "24 Nov 2026",
   "published": "2026-11-24",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "locale": "en-GB",
   "amazon_store": "www.amazon.co.uk",
   "store_label": "Amazon UK",

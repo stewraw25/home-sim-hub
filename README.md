@@ -1,4 +1,6 @@
-# Home Sim Hub
+# Home Sim Pro
+
+Live brand: **Home Sim Pro** at https://homesimpro.co.uk (chosen by Stewart on 28 Dec 2026). Prepared for launch on branch feat/home-sim-pro-launch; merge to main only once the domain purchase completes.
 
 Static UK guide site for home golf simulator bays, brand comparisons and sim racing rigs.
 

@@ -1,4 +1,4 @@
-# Page content for Home Sim Hub. Markers:
+# Page content for Home Sim Pro. Markers:
 #   [[SITE_NAME]] -> config.json site_name
 #   [[p:slug]] -> Amazon UK product card
 #   [[buy:slug|text]] -> inline Amazon UK affiliate link

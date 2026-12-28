@@ -88,7 +88,7 @@ POLICY = _page(
         ("/affiliate-disclosure/", "Affiliate disclosure", "How Amazon links on this site work now."),
         ("/updated/", "Updates", "The dated record of corrections and additions."),
     ],
-    """<p class="lede">This policy sets out what [[SITE_NAME]] will publish, and what it will not claim. It applies to every public page on this preview site.</p>
+    """<p class="lede">This policy sets out what [[SITE_NAME]] will publish, and what it will not claim. It applies to every public page on this site.</p>
 <p class="last-reviewed">This page was last reviewed on 30 Nov 2026 (Europe/London). It will be reviewed again if an official source or the Associates position changes.</p>
 
 <h2>Purpose</h2>
@@ -109,7 +109,7 @@ POLICY = _page(
 </ul>
 <h2>Corrections</h2>
 <p>If an official source changes, or if a cited URL starts to 404, we update or remove the figure and record it on the [[link:/updated/|updates]] page. If you spot a problem, use the [[link:/contact/|contact page]].</p>
-<p>This preview remains hidden from search engines until a public domain is approved. Nothing on this policy changes that.</p>
+<p>Opening the site to search engines does not change anything in this policy.</p>
 """,
 )
 

@@ -52,6 +52,10 @@ for dp, _, fs in os.walk(ROOT):
         if CFG["noindex"]:
             if 'name="robots" content="noindex, nofollow"' not in s:
                 errs.append(("no noindex", p))
+        elif os.path.relpath(p, ROOT) == "404.html":
+            # The 404 page stays noindex after go-live.
+            if 'name="robots" content="noindex, nofollow"' not in s:
+                errs.append(("404 not noindex", p))
         else:
             if 'name="robots" content="index, follow"' not in s:
                 errs.append(("no index meta", p))

@@ -21,7 +21,7 @@ FLIGHT_HUB = _page(
     [
         ("Do you sell flight controls on this site?", "No. This section cites official maker and store pages. We have not recorded Amazon UK snapshots for flight yokes, sticks or pedals yet, so those pages do not show a dated Amazon price."),
         ("Which simulator should you buy first?", "That depends on the computer or console you already have. Microsoft Flight Simulator 2024 official requirements are for Windows 10 (with a store page also listing Xbox Series X|S and cloud play). X-Plane 12 official requirements include Windows, macOS and Linux. Compare the official tables, then confirm the live store page."),
-        ("Is this section still a preview?", "Yes. Like the rest of this site, these pages are noindex until a public domain is approved."),
+        ("Is this section open to search engines?", "Yes. Like the rest of this site, these pages can be indexed by search engines."),
     ],
     [
         ("/flight/start-here/", "Start here", "A reading order for every flight guide on this site."),
@@ -417,7 +417,7 @@ CHANGELOG = _page(
     [
         ("Is the date on this page the same as every product price?", "No. The site-wide hardware check is 24 Nov 2026. Some cards and tables were checked again later, including 30 Nov 2026. Each product card and each priced table caption shows the date that applies to those figures."),
         ("Does an update mean you re-tested the product?", "No. We do not test products hands-on. An update may add a guide, correct a cited official figure, or refresh a snapshot after a public Amazon UK page was fetched."),
-        ("Will this page say when the preview is opened to search engines?", "Yes. The site remains noindex until a public domain is approved. A later entry will record it if that changes."),
+        ("Does this page record when the site was opened to search engines?", "Yes. The site was renamed Home Sim Pro and prepared for launch on homesimpro.co.uk on 28 Dec 2026, and that change is recorded below."),
     ],
     [
         ("/about/", "About", "How we research and how dates on prices work."),
@@ -432,6 +432,11 @@ CHANGELOG = _page(
 <li>Tables that include a dated sterling price have a visible last-checked caption, and some comparison tables also have a date column.</li>
 <li>Official maker or platform store prices (for example X-Plane 12 in US dollars, or Microsoft Flight Simulator 2024 on the Xbox UK store) are labelled with the official source and the day we read it.</li>
 <li>The footer and this changelog also show the site updated date from the site configuration.</li>
+</ul>
+<h2>28 Dec 2026</h2>
+<ul>
+<li>Renamed the site from Home Sim Hub to Home Sim Pro and moved it to homesimpro.co.uk, keeping the Precision Dial logo. The site is now open to search engines and AI search crawlers. Research wording is unchanged: we still do not claim hands-on testing, and Amazon UK links still carry no affiliate tag.</li>
+<li>Added a golf bay calculator and a budget build configurator, and grouped llms.txt by section for AI search.</li>
 </ul>
 <h2>30 Nov 2026</h2>
 <ul>

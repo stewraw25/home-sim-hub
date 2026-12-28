@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site builder for Home Sim Hub (single-config rebrandable).
+"""Static site builder for Home Sim Pro (single-config rebrandable).
 To swap brand name, wordmark or go-live domain: edit config.json then run:
   python3 build_assets.py && python3 build.py && python3 check_links.py
 """
@@ -359,7 +359,7 @@ def html_sitemap_markup():
     ]
     by_path = {pg["path"]: pg for pg in PAGES if pg["path"] != "/404.html"}
     parts = [
-        '<p class="lede">Every page on [[SITE_NAME]], grouped by section. The site is still in preview (noindex) until a public domain is approved.</p>'
+        '<p class="lede">Every page on [[SITE_NAME]], grouped by section.</p>'
     ]
     for heading, match in groups:
         items = [pg for path, pg in by_path.items() if match(path)]
@@ -1019,7 +1019,8 @@ def layout(pg, body):
         title = raw_title
     desc = sub_brand(pg["description"])
     h1_text = sub_brand(pg["h1"] if "h1" in pg else pg["title"])
-    robots = '<meta name="robots" content="noindex, nofollow">' if CFG["noindex"] else '<meta name="robots" content="index, follow">'
+    # 404 stays noindex even after go-live; every other page follows config.json.
+    robots = '<meta name="robots" content="noindex, nofollow">' if (CFG["noindex"] or path == "/404.html") else '<meta name="robots" content="index, follow">'
     live = [s for s in SECTIONS if s["live"]]
 
     def cur(p):
