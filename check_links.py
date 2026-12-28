@@ -165,6 +165,26 @@ for dp, _, fs in os.walk(ROOT):
         if re.search(r'(?i)"@type": ?"(Review|AggregateRating)"', s):
             errs.append(("review schema", p))
 
+# 28 Dec 2026: the closed Amazon UK tag must not appear anywhere in the built site,
+# and every Amazon product link must carry rel="sponsored ... noopener".
+import glob as _glob
+for _f in _glob.glob(os.path.join(ROOT, "**", "*"), recursive=True):
+    if os.path.isfile(_f) and _f.endswith((".html", ".txt", ".xml", ".js", ".json", ".css")):
+        _t = open(_f, encoding="utf-8", errors="ignore").read()
+        if ("stewraw25" + "-21") in _t:
+            errs.append(("closed amazon tag", _f))
+for _f in _glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True):
+    _t = open(_f, encoding="utf-8").read()
+    for _m in re.finditer(r'<a [^>]*href="https://(?:www\.)?amazon\.[^"]*"[^>]*>', _t):
+        _tag = _m.group(0)
+        if "/dp/" in _tag and ("sponsored" not in _tag or "noopener" not in _tag):
+            errs.append(("amazon link missing sponsored/noopener", _f, _tag[:120]))
+try:
+    import affiliate_links as _al
+    _al.load(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "products.json"))) and {p_["slug"]: p_ for p_ in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "products.json")))}, TAG, STORE)
+except Exception as _exc:
+    errs.append(("affiliate link manager", str(_exc)))
+
 print(f"Checked {pages} HTML pages, {len(ext)} unique external links, {len(titles)} unique titles")
 print("\n".join(map(str, errs)) or "NO ERRORS")
 raise SystemExit(1 if errs else 0)

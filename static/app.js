@@ -753,3 +753,110 @@ function renderBayBudget() {
 
 if (document.getElementById("bay-budget")) renderBayBudget();
 
+
+/* 28 Dec 2026: golf bay calculator recommendation (only on pages with #bay-reco). */
+function updateBayReco() {
+  var out = document.getElementById("bay-reco");
+  if (!out || !document.getElementById("room-checker")) return;
+  var h = roomDimMetres("h");
+  var w = roomDimMetres("w");
+  var d = roomDimMetres("d");
+  var swing = roomChoice("rm-swing", "driver");
+  var golfer = roomChoice("rm-golfer", "unknown");
+  var hands = roomChoice("rm-hands", "one");
+  var needW = 3.66 + (hands === "both" ? 0.3 : 0);
+  var radarDepth = 4.57; // Rapsodo official MLM2PRO FAQ: a little more than 15 ft total indoors (30 Nov 2026)
+  var garminDepth = 4.2; // Garmin R10: 1.8 m behind the tee + at least 2.4 m ball flight
+  var cls, title, text;
+  var widthOk = w >= needW;
+  if (d >= radarDepth) {
+    cls = "fit-ok";
+    title = "Either type can fit on depth";
+    text = "Your depth of " + fmtEntered(d) + " meets Rapsodo's official total of a little more than 15 ft (about 4.57 m) for a behind-the-ball radar unit, so a radar unit behind the ball or a camera unit beside the ball can both fit on depth.";
+  } else if (d >= garminDepth) {
+    cls = "fit-warn";
+    title = "Radar only at the shorter official layout; camera side-mounted is safer on depth";
+    text = "Your depth of " + fmtEntered(d) + " meets the Garmin R10 layout of 1.8 m behind the tee plus at least 2.4 m of ball flight, but not Rapsodo's official total of a little more than 15 ft (about 4.57 m). A beside-the-ball camera unit does not need that space behind the golfer.";
+  } else {
+    cls = widthOk ? "fit-warn" : "fit-no";
+    title = "Camera side-mounted launch monitor suits this depth better";
+    text = "Your depth of " + fmtEntered(d) + " is less than the official radar layouts (Garmin R10 about 4.2 m at its shortest, Rapsodo a little more than 15 ft, about 4.57 m). A beside-the-ball camera unit, such as the Garmin R50 at about 0.5 m to the side of the tee, does not need room behind the golfer.";
+  }
+  if (!widthOk) {
+    text += " Width of " + fmtEntered(w) + " is under SkyTrak's generally suggested " + (hands === "both" ? "12 ft plus 1 ft for left- and right-handed golfers" : "12 ft (3.66 m)") + ", which matters most for a side-mounted unit.";
+  }
+  var swingText = "";
+  if (swing === "driver") {
+    if (h < 2.74) {
+      swingText = "Ceiling " + fmtEntered(h) + " is under 9 ft (2.74 m), so a full driver swing may hit the ceiling, a beam or a door track.";
+    } else if (golfer === "taller" && h < 3.05) {
+      swingText = "Ceiling " + fmtEntered(h) + " is between 9 and 10 ft. Rapsodo says taller golfers than about 5 ft 8 in may need 10 or 11 ft, so do a slow driver swing test.";
+    } else if (h < 3.05) {
+      swingText = "Ceiling " + fmtEntered(h) + " meets the 9 ft (2.74 m) figure many golfers say is enough. Do a slow driver swing test from the mat.";
+    } else {
+      swingText = "Ceiling " + fmtEntered(h) + " meets SkyTrak's 10 ft (3.05 m) figure for typically ample clearance.";
+    }
+  } else {
+    swingText = "For irons and wedges only, the driver ceiling figures are a cautious guide. Still check the ceiling with a slow swing from the mat.";
+  }
+  out.innerHTML = '<div class="fit-card ' + cls + '"><strong>Suggested launch monitor type: ' + title + "</strong> " + text + "</div>" +
+    '<div class="fit-card ' + (swing === "driver" && h < 2.74 ? "fit-no" : "fit-ok") + '"><strong>Swing clearance</strong> ' + swingText + "</div>";
+}
+
+/* 28 Dec 2026: budget build configurator. */
+var bcState = { hobby: "golf", tier: null };
+function bcData() {
+  var el = document.getElementById("bc-data");
+  try { return el ? JSON.parse(el.textContent) : null; } catch (e) { return null; }
+}
+function bcRenderTiers() {
+  var data = bcData();
+  var wrap = document.getElementById("bc-tiers");
+  if (!data || !wrap) return;
+  var tiers = data[bcState.hobby] || [];
+  if (!bcState.tier || !tiers.some(function (t) { return t.id === bcState.tier; })) bcState.tier = tiers.length ? tiers[0].id : null;
+  wrap.innerHTML = tiers.map(function (t) {
+    var on = t.id === bcState.tier;
+    return '<button type="button" class="preset-btn bc-tier' + (on ? " is-active" : "") + '" data-bc-tier="' + t.id + '" aria-pressed="' + (on ? "true" : "false") + '"><span>' + t.band + '</span><small>' + t.name + "</small></button>";
+  }).join("");
+  bcRenderResult();
+}
+function bcRenderResult() {
+  var data = bcData();
+  var out = document.getElementById("bc-result");
+  if (!data || !out) return;
+  var tier = (data[bcState.hobby] || []).filter(function (t) { return t.id === bcState.tier; })[0];
+  if (!tier) return;
+  var rows = tier.items.map(function (it) {
+    return '<li><span class="bc-name"><a href="' + it.href + '" rel="sponsored nofollow noopener" target="_blank">' + it.name + "</a></span> <span>" + money(it.price) + '</span> <small>checked ' + it.checked + "</small></li>";
+  }).join("");
+  var alt = tier.alt ? '<p class="small">Alternative basket: ' + tier.alt.items.join(" + ") + " (" + money(tier.alt.total) + ").</p>" : "";
+  out.innerHTML = "<h3>" + tier.band + ": " + tier.name + "</h3><p>" + tier.note + '</p><ul class="bc-lines">' + rows + '</ul><p class="bc-total">Dated hardware total: <strong>' + money(tier.total) + "</strong></p>" + alt +
+    '<p class="small">Amazon UK snapshots. Excludes delivery, software, a computer or console, and installation.</p>';
+}
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-bc-tier]");
+  if (b) {
+    bcState.tier = b.getAttribute("data-bc-tier");
+    bcRenderTiers();
+  }
+});
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "bc-hobby") {
+    bcState.hobby = e.target.value;
+    bcState.tier = null;
+    bcRenderTiers();
+  }
+  if (e.target.name === "rm-golfer") updateBayReco();
+});
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("rm-") === 0 || (e.target.name || "").indexOf("rm-") === 0) updateBayReco();
+});
+document.addEventListener("click", function (e) {
+  if (e.target.closest && e.target.closest("[data-room-preset]")) setTimeout(updateBayReco, 0);
+});
+if (document.getElementById("bay-reco")) updateBayReco();
+if (document.getElementById("build-config")) bcRenderTiers();

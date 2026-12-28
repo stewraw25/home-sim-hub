@@ -19,6 +19,8 @@ SECTIONS = json.load(open(os.path.join(ROOT, "sections.json")))
 PRODUCTS = {p["slug"]: p for p in json.load(open(os.path.join(ROOT, "data", "products.json")))}
 COMPARE_ATTRS = json.load(open(os.path.join(ROOT, "data", "compare-attrs.json")))
 
+import affiliate_links  # central affiliate link manager (data/affiliate-links.json)
+
 spec = importlib.util.spec_from_file_location("pages", os.path.join(ROOT, "content", "pages.py"))
 pages_mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pages_mod)
@@ -50,6 +52,14 @@ def u(path):
 
 def full(path):
     return BASE_URL + path
+
+LINKS = affiliate_links.load(PRODUCTS, CFG.get("amazon_tag", ""), CFG.get("amazon_store") or "www.amazon.co.uk")
+
+
+def buy_href(slug):
+    """Outbound product URL from the central affiliate link manager."""
+    return LINKS.href(slug)
+
 
 def amz(asin):
     # amazon_tag is empty while there is no approved Amazon Associates account,
@@ -95,7 +105,7 @@ def product_card(slug):
         + (f'<p class="small">What the Amazon listing says:</p><ul>{lis}</ul>' if lis else "")
         + (f'<p class="facts">Listing details: {facts}</p>' if facts else "")
         + notes
-        + f'<a class="btn" href="{amz(p["asin"])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon &rarr;</a></div>'
+        + f'<a class="btn" href="{buy_href(slug)}" rel="sponsored nofollow noopener" target="_blank">{esc(LINKS.button_text(slug))} &rarr;</a></div>'
     )
 
 SVGS = {
@@ -436,7 +446,7 @@ def compare_rows(kind):
         setting_key = item.get("setting_key", "")
         setting_label = SETTING_LABELS.get(setting_key, item.get("setting", ""))
         platforms = " ".join(item.get("platform_keys") or [])
-        href = amz(p["asin"])
+        href = buy_href(slug)
         name = p["name"]
         if kind == "lm":
             rows.append(
@@ -849,20 +859,23 @@ def render(body):
 
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = body.replace("[[BUDGET_JSON]]", budget_json())
+    if "[[BUILD_TIERS_JSON]]" in body:
+        body = body.replace("[[BUILD_TIERS_JSON]]", pages_mod._mod_d28.build_tiers_json())
     body = body.replace("[[LM_COMPARE_ROWS]]", compare_rows("lm"))
     body = body.replace("[[WH_COMPARE_ROWS]]", compare_rows("wh"))
     body = sub_brand(body)
     body = re.sub(r"\[\[p:([\w-]+)\]\]", lambda m: product_card(m.group(1)), body)
     body = re.sub(
         r"\[\[btn:([\w-]+)\|([^\]]+)\]\]",
-        lambda m: f'<a class="btn" href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))} &rarr;</a>',
+        lambda m: f'<a class="btn" href="{buy_href(m.group(1))}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))} &rarr;</a>',
         body,
     )
     body = re.sub(
         r"\[\[buy:([\w-]+)\|([^\]]+)\]\]",
-        lambda m: f'<a href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
+        lambda m: f'<a href="{buy_href(m.group(1))}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
         body,
     )
+    body = re.sub(r"\[\[aff:([\w-]+)\]\]", lambda m: html.escape(buy_href(m.group(1)), quote=True), body)
     body = annotate_priced_tables(body)
     body = resolve_checked_dates(body)
     body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"{CUR_SYM}{PRODUCTS[m.group(1)]['price']}", body)

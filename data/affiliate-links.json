@@ -1,0 +1,847 @@
+{
+  "_comment": "Central affiliate link manager. Every product button, product card and comparison-table link is resolved from this file by affiliate_links.py at build time. To switch a merchant from clean links to live affiliate links: set its programme_status to 'joined' and paste the tracked URL into affiliate_url for each offer (or set affiliate_template on the merchant). Nothing here is live today.",
+  "updated": "2026-12-28",
+  "default_region": "UK",
+  "rel": "sponsored nofollow noopener",
+  "merchants": {
+    "amazon-uk": {
+      "name": "Amazon UK",
+      "network": "Amazon Associates UK",
+      "regions": [
+        "UK"
+      ],
+      "programme_status": "closed",
+      "programme_url": "",
+      "note": "Amazon Associates UK account and its tag closed on 30 Nov 2026. Links stay clean (no tag) and earn nothing."
+    },
+    "amazon-us": {
+      "name": "Amazon US",
+      "network": "Amazon Associates US",
+      "regions": [
+        "US"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "",
+      "note": "US edition is not live."
+    },
+    "simspace-uk": {
+      "name": "SimSpace Golf UK",
+      "network": "Awin",
+      "regions": [
+        "UK"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://ui.awin.com/merchant-profile/131770"
+    },
+    "scottsdale-golf": {
+      "name": "Scottsdale Golf",
+      "network": "Awin",
+      "regions": [
+        "UK"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://ui.awin.com/merchant-profile/813"
+    },
+    "playseat": {
+      "name": "Playseat",
+      "network": "direct",
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": ""
+    },
+    "gt-omega-uk": {
+      "name": "GT Omega UK",
+      "network": "Refersion (direct)",
+      "regions": [
+        "UK"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://gtomega.refersion.com/"
+    },
+    "bushnell-golf": {
+      "name": "Bushnell Golf",
+      "network": "direct (network not stated on programme page)",
+      "regions": [
+        "US"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://www.bushnellgolf.com/pages/affiliate-program"
+    },
+    "skytrak": {
+      "name": "SkyTrak",
+      "network": "direct",
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://www.skytrakgolf.com/pages/affiliates"
+    },
+    "rapsodo": {
+      "name": "Rapsodo",
+      "network": "direct (brand ambassador programme)",
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://rapsodo.com/pages/rapsodo-golf-brand-ambassador-program"
+    },
+    "moza": {
+      "name": "MOZA Racing",
+      "network": "direct (MOZA affiliate portal)",
+      "regions": [
+        "global"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://affiliate.mozaracing.com/"
+    },
+    "next-level-racing": {
+      "name": "Next Level Racing",
+      "network": "direct",
+      "regions": [
+        "global"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://nextlevelracing.com/affiliates/"
+    },
+    "logitech": {
+      "name": "Logitech",
+      "network": "Impact",
+      "regions": [
+        "global"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://www.logitech.com/en-us/programs/affiliate-program"
+    },
+    "thrustmaster": {
+      "name": "Thrustmaster",
+      "network": "direct",
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "programme_status": "not-joined",
+      "programme_url": "https://www.thrustmaster.com/affiliate/"
+    }
+  },
+  "products": {
+    "garmin-approach-r10": {
+      "name": "Garmin Approach R10",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B095QX1FSR",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "rapsodo-mlm2pro": {
+      "name": "Rapsodo MLM2PRO",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0BTPZMCSF",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "garmin-approach-r50": {
+      "name": "Garmin Approach R50",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0DM6NYRYN",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "skytrak-st-max": {
+      "name": "SkyTrak ST MAX",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FXNBJFG3",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "square-golf-omni": {
+      "name": "Square Golf Omni",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0HLDR2FBB",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "square-golf-indoor": {
+      "name": "Square Golf indoor launch monitor",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0DD83PR5L",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "shot-scope-lm1": {
+      "name": "Shot Scope LM1",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0GP22ZYY5",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "hillman-pgm-3m-cage": {
+      "name": "Hillman PGM 3m practice cage and net",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B09DCNB7XV",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "simspace-deluxe-net": {
+      "name": "SimSpace Deluxe Home Driving Net",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0CGM9WTDF",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "forza-7ft-net": {
+      "name": "FORZA 7ft x 7ft pop-up net",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B09S6HFTT7",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "amazon-basics-golf-net": {
+      "name": "Amazon Basics portable golf net",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07C8P5M3L",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "costway-hitting-mat": {
+      "name": "COSTWAY golf hitting mat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0CNPY8TXY",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "giraffyco-hitting-mat": {
+      "name": "GIRAFFYCO 1.5 x 1.2 m hitting mat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0G12FBTVJ",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "spurk-winter-strike-mat": {
+      "name": "Spurk Winter Strike Mat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07WNXPJLS",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "simspace-enclosure": {
+      "name": "SimSpace golf simulator enclosure",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0CTHXFMYD",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        },
+        {
+          "merchant": "simspace-uk",
+          "region": "UK",
+          "url": "https://www.simspacegolf.co.uk/collections/enclosures",
+          "affiliate_url": "",
+          "priority": 20,
+          "label": "SimSpace Golf UK"
+        }
+      ]
+    },
+    "simspace-impact-screen": {
+      "name": "SimSpace Deluxe impact screen 2.4 x 2.5 m",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0DK97M9D3",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "gosports-impact-screen": {
+      "name": "GoSports golf simulator impact screen",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0B8MBDNBN",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "benq-ah700st": {
+      "name": "BenQ AH700ST projector",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0DPJK5LKF",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "benq-th671st": {
+      "name": "BenQ TH671ST projector",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B075JH2J42",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "optoma-gt1080hdr": {
+      "name": "Optoma GT1080HDR projector",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07W62S2SJ",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "logitech-g923": {
+      "name": "Logitech G923 wheel and pedals (PS5/PC)",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07W6JB7N7",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "thrustmaster-t300-rs-gt": {
+      "name": "Thrustmaster T300 RS GT",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B01N8QDFRE",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "fanatec-gt-dd-pro": {
+      "name": "Fanatec Gran Turismo DD Pro",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0F94B7PTB",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "moza-r5-bundle": {
+      "name": "MOZA R5 direct drive bundle",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FGNHX1C7",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "logitech-rs50": {
+      "name": "Logitech G RS50 base and wheel",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FKGWNDJQ",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "fanatec-csl-dd": {
+      "name": "Fanatec CSL DD wheel base (PC)",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FJFMNP4M",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "fanatec-csl-elite-pedals-v2": {
+      "name": "Fanatec CSL Elite Pedals V2",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0F94F27XV",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "logitech-g-pro-pedals": {
+      "name": "Logitech G PRO Racing Pedals",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07W5JKTTH",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "playseat-challenge": {
+      "name": "Playseat Challenge ActiFit",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B092RKQKFT",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        },
+        {
+          "merchant": "playseat",
+          "region": "UK",
+          "url": "https://www.playseat.com/en-gb/products/playseat-challenge-actifit",
+          "affiliate_url": "",
+          "priority": 20,
+          "label": "Playseat"
+        }
+      ]
+    },
+    "playseat-trophy": {
+      "name": "Playseat Trophy Logitech G Edition",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0BSTFS6W5",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        },
+        {
+          "merchant": "playseat",
+          "region": "UK",
+          "url": "https://www.playseat.com/en-gb/products/playseat-trophy-logitech",
+          "affiliate_url": "",
+          "priority": 20,
+          "label": "Playseat"
+        }
+      ]
+    },
+    "nlr-f-gt": {
+      "name": "Next Level Racing F-GT",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07FY342LV",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "nlr-gtlite-pro": {
+      "name": "Next Level Racing GTLite Pro",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0C8LX9QX4",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "gt-omega-prime-lite": {
+      "name": "GT Omega PRIME Lite (no seat)",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0BT53LYJR",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "grefinity-wheel-stand": {
+      "name": "Grefinity height-adjustable wheel stand",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0CZNLCTRH",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "nlr-elite-triple-stand": {
+      "name": "Next Level Racing Elite triple monitor stand",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0BWXKWBXV",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "nlr-f-gt-monitor-stand": {
+      "name": "Next Level Racing F-GT monitor stand",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07FYB385J",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "gt-omega-inertia-seat": {
+      "name": "GT Omega INERTIA bucket seat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FKD51WD2",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        },
+        {
+          "merchant": "gt-omega-uk",
+          "region": "UK",
+          "url": "https://www.gtomega.co.uk/products/inertia-bucket-seat",
+          "affiliate_url": "",
+          "priority": 20,
+          "label": "GT Omega UK"
+        }
+      ]
+    },
+    "sklz-accelerator-pro": {
+      "name": "SKLZ Accelerator Pro putting mat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B013BYCKDQ",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "wellputt-4m": {
+      "name": "Wellputt 4 m / 13 ft putting mat",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0789LW4WW",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "me-and-my-golf-breaking-ball": {
+      "name": "Me and My Golf Breaking Ball putting mat (11 ft)",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0B75FDK6V",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "philips-27m2n3200nf": {
+      "name": "Philips 27M2N3200NF 27 inch FHD 144 Hz monitor",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0F9YNCCH8",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "asus-vg279qe5a": {
+      "name": "ASUS TUF Gaming VG279QE5A 27 inch FHD monitor",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0F8NQZ4B4",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "asus-vg27aqml5a": {
+      "name": "ASUS TUF Gaming VG27AQML5A 27 inch QHD 300 Hz monitor",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0F9Z1D5S3",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "psvr2-horizon-bundle": {
+      "name": "PlayStation VR2 Horizon Call of the Mountain bundle",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0C2Q2V5ZR",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "logitech-g-pro-wheel": {
+      "name": "Logitech G PRO Racing Wheel (PS5/PC kit)",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0DCBQ2BJ4",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "bushnell-lpi": {
+      "name": "Bushnell Golf LPi Circle B Edition",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0FYR5FMFF",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "thrustmaster-tca-sidestick": {
+      "name": "Thrustmaster TCA Sidestick Airbus Edition",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B086J5Y814",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "logitech-flight-yoke": {
+      "name": "Logitech G Saitek PRO Flight Yoke System",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B01MCXJWD1",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "honeycomb-alpha": {
+      "name": "Honeycomb Aeronautical Alpha Flight Controls",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B07SH2SFLW",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "honeycomb-charlie": {
+      "name": "Honeycomb Charlie Rudder Pedals",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0B2KFVYPR",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "turtle-beach-velocityone-flight": {
+      "name": "Turtle Beach VelocityOne Flight",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B09JM8SX8G",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    },
+    "turtle-beach-velocityone-flightstick": {
+      "name": "Turtle Beach VelocityOne Flightstick",
+      "offers": [
+        {
+          "merchant": "amazon-uk",
+          "region": "UK",
+          "url": "https://www.amazon.co.uk/dp/B0BHTPP71M",
+          "affiliate_url": "",
+          "priority": 10,
+          "label": "Amazon UK"
+        }
+      ]
+    }
+  },
+  "closed_amazon_tag_parts": [
+    [
+      "stewraw25",
+      "-21"
+    ]
+  ]
+}
