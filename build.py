@@ -890,7 +890,20 @@ def render(body):
     body = body.replace("<th>", '<th scope="col">')
     return fix_table_headers(body)
 
-LOGO_ICON = '''<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07261a"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#hdrBg)"/><path d="M10 34V16.5C10 14.6 11.4 13 13.3 13H34.7C36.6 13 38 14.6 38 16.5V34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 34.5H40.5" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/><path d="M16 31.5C18.5 23.5 23.5 19.5 30.5 18.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/><circle cx="31.5" cy="18.3" r="4.6" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="31.5" cy="18.3" r="2.6" fill="#fff"/></svg>'''
+LOGO_ICON = '''<svg viewBox="0 0 64 64" aria-hidden="true"><defs>
+<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c3f2d"/><stop offset="1" stop-color="#03170f"/></linearGradient>
+<linearGradient id="aArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5d98b"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
+<linearGradient id="aScreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/></linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#aBg)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="none" stroke="#d4a437" stroke-opacity="0.5" stroke-width="1.4"/>
+<rect x="13" y="15" width="34" height="29" rx="2.5" fill="url(#aScreen)"/>
+<path d="M13 45V19.5C13 17 15 15 17.5 15H42.5C45 15 47 17 47 19.5V30" fill="none" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 40v5" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M8.5 48.5H55.5" stroke="#34d399" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M18 45C23 29 34 19 56 13.5" fill="none" stroke="url(#aArc)" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="18" cy="45" r="2.8" fill="#f8fafc"/>
+<circle cx="56" cy="13.5" r="3.3" fill="#f5d98b" stroke="#03170f" stroke-width="1.4"/></svg>'''
 
 DISC_SHORT = (
     'Amazon UK links on this page go straight to Amazon and carry no affiliate tag. '
