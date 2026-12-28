@@ -1223,43 +1223,78 @@
       "title": "UK Garage & Room Size Fit Checker for Golf Simulators",
       "url": "/golf/garage-room-fit-checker/",
       "description": "Check if your UK garage or room fits a golf simulator. Enter dimensions and get a fit verdict with launch monitor advice.",
-      "excerpt": "Check whether your UK garage, spare room or garden room fits a home golf simulator. Enter your room dimensions, your handedness and golfer height, and see a clear fit verdict with\u2026",
+      "excerpt": "Check whether your UK garage, spare room or garden room fits a home golf simulator. Enter your room dimensions, your handedness and golfer height, and see a fit verdict with a\u2026",
       "short": "Garage fit checker"
     },
     {
-      "title": "Home Golf Simulator UK Budget Builder",
+      "title": "UK golf simulator dated hardware costs",
       "url": "/golf/budget-builder-uk/",
-      "description": "Build a realistic UK budget for a home golf simulator. Select launch monitor, enclosure, mat, projector, PC and flooring to see a price range and shopping checklist.",
-      "excerpt": "Build a realistic UK budget for your home golf simulator. Select components in each category to see a total price range and a shopping checklist. All prices are dated Amazon UK\u2026",
-      "short": "UK budget builder"
+      "description": "Dated Amazon UK hardware prices for a home golf simulator, with links to the budget builder and first-year cost planner.",
+      "excerpt": "This page lists dated Amazon UK hardware already recorded on this site. It is a price table, not a live quote and not a second budget calculator. Add the lines on the or the\u2026",
+      "short": "UK dated costs"
     },
     {
-      "title": "Garage Golf Simulator Setups UK: Single vs Double Garage Guide",
+      "title": "Garage golf simulator setups UK: measure the garage you have",
       "url": "/golf/garage-golf-simulator-setups-uk/",
-      "description": "Plan a golf simulator in a UK single or double garage. Compare space requirements, launch monitor options and realistic budget tiers for garage bays.",
-      "excerpt": "Planning a golf simulator in your UK garage? This guide compares single and double garages, explains space requirements using official figures, and suggests realistic setups for\u2026",
+      "description": "Plan a UK garage golf simulator from measured ceiling, width and depth, using official SkyTrak, Rapsodo and Garmin figures.",
+      "excerpt": "A garage bay is planned from the garage you have, not from a typical UK size. This site does not publish a standard single or double garage measurement. Use the tape, then compare\u2026",
       "short": "Garage setups UK"
     },
     {
-      "title": "Radar vs Camera Launch Monitors for Small UK Rooms",
+      "title": "Radar vs camera launch monitors for smaller UK rooms",
       "url": "/compare/radar-vs-camera-small-uk-rooms/",
-      "description": "Compare radar and camera golf launch monitors for small UK rooms. See official space requirements and which type fits garages, spare rooms and garden rooms.",
-      "excerpt": "Choosing between a radar and camera launch monitor for a small UK room? This guide compares official space requirements to help you decide which type fits your garage, spare room\u2026",
-      "short": "Radar vs camera (small rooms)"
+      "description": "Compare official radar and camera launch monitor space figures for a measured UK room, without assuming a typical garage size.",
+      "excerpt": "Radar and camera units need different official space. This page compares those published figures with the room you measured. It does not assume a typical UK garage, spare-room or\u2026",
+      "short": "Radar vs camera (smaller rooms)"
     },
     {
-      "title": "Golf Simulator Projectors UK: Short-Throw & Brightness Guide",
+      "title": "Golf simulator projectors UK: throw, lumens and dated prices",
       "url": "/compare/golf-simulator-projectors-uk/",
-      "description": "Compare short-throw golf simulator projectors for UK home bays. Official throw ratios, brightness, lamp vs laser, and Amazon UK prices for BenQ, Optoma and alternatives.",
-      "excerpt": "Choosing a projector for your UK home golf simulator? This guide compares short-throw projectors with official specifications, throw distance calculations and dated Amazon UK\u2026",
+      "description": "Compare the three short-throw golf projectors listed on this site: official throw, cited lumens, lamp or laser, and dated Amazon UK prices.",
+      "excerpt": "This page compares the three short-throw projectors already listed on this site. Official throw, cited lumens, lamp or laser life, and dated Amazon UK prices only. It is not a test\u2026",
       "short": "Projectors UK"
     },
     {
-      "title": "Garden Room Golf Simulator Planning & Build Guide UK",
+      "title": "Garden room golf simulator planning UK",
       "url": "/golf/garden-room-golf-simulator-uk/",
-      "description": "Plan and build a golf simulator in a UK garden room. Covers size requirements, planning permission, electrical installation, insulation and year-round use.",
-      "excerpt": "Planning a dedicated golf simulator in a UK garden room? This guide covers size requirements, planning rules, electrical installation, insulation and what you need for year-round\u2026",
-      "short": "Garden room guide UK"
+      "description": "Plan a UK garden-room golf bay from official space figures, England outbuilding limits and registered-electrician notes. Not legal advice.",
+      "excerpt": "A dry, enclosed garden room can be planned like any other indoor bay once it exists. This page uses official space figures, official England outbuilding limits already cited on\u2026",
+      "short": "Garden room planning UK"
+    },
+    {
+      "title": "Interactive planning tools (UK)",
+      "url": "/tools/",
+      "description": "UK planning tools for a home golf bay or sim racing rig: room fit, screen throw, dated costs and a beginner checklist.",
+      "excerpt": "These tools help you plan a UK home golf bay or sim racing rig from figures already cited on this site. They run in your browser. They are planning checks, not measurements of your\u2026",
+      "short": "Planning tools"
+    },
+    {
+      "title": "Screen size and projector throw calculator (UK)",
+      "url": "/golf/screen-and-throw-calculator/",
+      "description": "Check listed golf impact-screen sizes against your room, then work official short-throw distances for BenQ and Optoma projectors.",
+      "excerpt": "A projected bay needs a screen that fits the room and a projector that can fill that screen from the depth you have. This calculator uses only listed screen sizes and official\u2026",
+      "short": "Screen and throw calculator"
+    },
+    {
+      "title": "First-year golf simulator cost planner (UK)",
+      "url": "/golf/first-year-cost-planner/",
+      "description": "Plan a first-year UK golf simulator cost from dated hardware snapshots and official software prices, without converting currencies.",
+      "excerpt": "A first-year total is hardware plus any official software you actually need. This planner uses only dated snapshots and official prices already recorded on this site. It keeps\u2026",
+      "short": "First-year cost planner"
+    },
+    {
+      "title": "Beginner golf simulator set-up checklist (UK)",
+      "url": "/golf/beginner-setup-checklist/",
+      "description": "A UK beginner checklist for a home golf simulator: measure the room, pick a monitor type, stop the ball, then add a picture only if you want one.",
+      "excerpt": "Use this as a first-bay tick list. Print it, or tick the boxes in this browser. The order matches the beginners guide: measure, then monitor type, then something to stand on and\u2026",
+      "short": "Beginner set-up checklist"
+    },
+    {
+      "title": "Sim racing room fit checker (UK)",
+      "url": "/racing/room-fit-checker/",
+      "description": "Compare a measured UK floor with official Playseat and Next Level Racing footprints, plus the listed Grefinity stand size.",
+      "excerpt": "A sim racing rig is smaller than a golf bay, but the official footprint is only the start. Enter the floor you can actually use. The checker compares that floor with footprints\u2026",
+      "short": "Racing room fit checker"
     },
     {
       "title": "About Home Sim Pro",
@@ -1278,15 +1313,15 @@
     {
       "title": "Privacy",
       "url": "/privacy/",
-      "description": "How Home Sim Pro handles privacy: no accounts, no analytics, no forms, and what happens when you click through to Amazon.",
-      "excerpt": "Last updated . What this site collects This site has no accounts, no comments and no forms, and it doesn't use analytics or advertising cookies of its own. Hosting The site is\u2026",
+      "description": "How Home Sim Pro handles privacy: no accounts, no analytics, no on-site forms, and what happens on Amazon or Jobber.",
+      "excerpt": "Last updated 28 Dec 2026. What this site collects This site has no accounts, no comments and no forms of its own, and it doesn't use analytics or advertising cookies of its own\u2026",
       "short": "Privacy"
     },
     {
       "title": "Contact",
       "url": "/contact/",
-      "description": "How to contact Home Sim Pro to report an out-of-date UK price, broken link or product update.",
-      "excerpt": "A contact form is coming soon. When it's ready, you'll be able to use it to tell us about an out-of-date price, a broken link or a product listing that has changed.",
+      "description": "Contact Home Sim Pro through the existing Jobber request form to report a price, link or product update.",
+      "excerpt": "Use the existing Jobber request form to report an out-of-date price, a broken link, a product listing that has changed, or a planning enquiry. Open the Jobber request form The form\u2026",
       "short": "Contact"
     }
   ]

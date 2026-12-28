@@ -136,6 +136,11 @@ _mod_exp = importlib.util.module_from_spec(_spec_exp)
 _spec_exp.loader.exec_module(_mod_exp)
 EXPANSION_PAGES = _mod_exp.EXPANSION_PAGES
 
+_spec_ovn = importlib.util.spec_from_file_location("pages_overnight", os.path.join(_dir, "pages_overnight.py"))
+_mod_ovn = importlib.util.module_from_spec(_spec_ovn)
+_spec_ovn.loader.exec_module(_mod_ovn)
+OVERNIGHT_PAGES = _mod_ovn.OVERNIGHT_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -312,6 +317,7 @@ dict(
 <h2>Explore home golf</h2>
 <div class="cards two">
 <a class="card tile" href="[[BP]]/golf/start-here/"><div><h3>Start here</h3><p>Every golf guide in a logical reading order, from measuring the room to software.</p></div><span class="tile-cta">Start here &rarr;</span></a>
+<a class="card tile" href="[[BP]]/tools/"><div><h3>Planning tools</h3><p>Room fit, screen throw, dated costs and a beginner checklist. The homepage stays a short starting point.</p></div><span class="tile-cta">Open the tools &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/launch-monitors/"><div><h3>Launch monitors</h3><p>The device that measures each shot. Radar units sit behind you; camera units sit beside the ball.</p></div><span class="tile-cta">See launch monitors &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/simulators/"><div><h3>Home simulator bays</h3><p>Enclosures, impact screens and projectors that turn a launch monitor into a simulator.</p></div><span class="tile-cta">See simulator bays &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/nets-and-mats/"><div><h3>Nets and mats</h3><p>Practice nets for the garden or garage, and hitting mats.</p></div><span class="tile-cta">See nets and mats &rarr;</span></a>
@@ -832,7 +838,7 @@ dict(
     type="article",
     description="A step-by-step guide to fitting a home golf simulator into a UK garage: measuring, picking a launch monitor for the depth, screens, mats and projectors.",
     faq=[
-        ("Does a golf simulator fit in a standard UK single garage?", "A typical UK single garage is narrow (around 2.4 to 3 m wide) and often has low beams or an up-and-over door track. Always test a slow driver swing from your intended hitting spot before ordering an enclosure."),
+        ("Does a golf simulator fit in a UK single garage?", "This site does not publish a standard UK garage size. Measure ceiling height from the hitting mat to the lowest beam or door track, then width and depth, and compare those numbers with official SkyTrak, Rapsodo and Garmin figures. Always test a slow driver swing from your intended hitting spot before ordering an enclosure."),
         ("Why use a short-throw projector in a garage bay?", "Short-throw models like the BenQ AH700ST mount closer to the impact screen, reducing the chance of your body or club casting a shadow on the image."),
     ],
     related=[
@@ -979,6 +985,7 @@ dict(
 <h2>Explore sim racing</h2>
 <div class="cards two">
 <a class="card tile" href="[[BP]]/racing/start-here/"><div><h3>Start here</h3><p>Every sim racing guide in a logical reading order, from platform to dated budgets.</p></div><span class="tile-cta">Start here &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/room-fit-checker/"><div><h3>Room fit checker</h3><p>Compare a measured floor with official Playseat and Next Level Racing footprints.</p></div><span class="tile-cta">Open the checker &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-gifts/"><div><h3>Sim racing gifts</h3><p>Dated wheels, stands and cockpits for Christmas 2026, with official footprints.</p></div><span class="tile-cta">See gift ideas &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/room-and-setup-guide/"><div><h3>Room and set-up guide</h3><p>Floor space for desk, stand and cockpit set-ups, using makers' dimensions.</p></div><span class="tile-cta">Check footprints &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-room-size/"><div><h3>Sim racing room size</h3><p>Clearance, doorway checks, monitor-stand height and triples, from official footprints.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -1209,6 +1216,7 @@ dict(
     *DEC23_PAGES,
     *DEC28_PAGES,
     *EXPANSION_PAGES,
+    *OVERNIGHT_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1261,35 +1269,40 @@ dict(
     path="/privacy/",
     title="Privacy",
     short="Privacy",
-    description="How [[SITE_NAME]] handles privacy: no accounts, no analytics, no forms, and what happens when you click through to Amazon.",
+    description="How [[SITE_NAME]] handles privacy: no accounts, no analytics, no on-site forms, and what happens on Amazon or Jobber.",
     faq=[
-        ("Does this site use its own analytics or advertising cookies?", "No. This site has no accounts, no comments and no forms, and it does not use analytics or advertising cookies of its own."),
+        ("Does this site use its own analytics or advertising cookies?", "No. This site has no accounts, no comments and no forms of its own, and it does not use analytics or advertising cookies of its own."),
         ("What happens when I click an Amazon link?", "Amazon may set cookies to track the visit. That is covered by Amazon's own privacy notice, which is linked on this page."),
+        ("What happens if I use the Jobber request form?", "The contact page links to an existing Jobber request form. Details you type there are handled by Jobber, not stored on this site. Read Jobber's privacy notice on that form."),
         ("Who hosts the site?", "The site is hosted on GitHub Pages. GitHub may log technical information such as your IP address, as described in GitHub's privacy statement linked on this page."),
     ],
-    body='''<p>Last updated [[checked]].</p>
+    body='''<p>Last updated 28 Dec 2026.</p>
 <h2>What this site collects</h2>
-<p>This site has no accounts, no comments and no forms, and it doesn't use analytics or advertising cookies of its own.</p>
+<p>This site has no accounts, no comments and no forms of its own, and it doesn't use analytics or advertising cookies of its own. Planning tools run in your browser. Checklist ticks stay on your device.</p>
 <h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages. GitHub may log technical information such as your IP address when you visit, as described in GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</p>
 <h2>Amazon links</h2>
 <p>When you click a link to Amazon, Amazon may set cookies to track the visit so that a commission can be paid. That's covered by Amazon's own privacy notice: https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909010</p>
+<h2>Jobber request form</h2>
+<p>The [[link:/contact/|contact page]] links to an existing Jobber request form. If you submit that form, Jobber collects the details you type. That is covered by Jobber's own privacy notice on the form, not by this site.</p>
 <h2>Changes</h2>
-<p>If we add a contact form or any analytics, we'll update this page first.</p>'''),
+<p>If we add analytics, or a form that stores details on this site, we'll update this page first.</p>'''),
 
 # ---------------- CONTACT ----------------
 dict(
     path="/contact/",
     title="Contact",
     short="Contact",
-    description="How to contact [[SITE_NAME]] to report an out-of-date UK price, broken link or product update.",
+    description="Contact [[SITE_NAME]] through the existing Jobber request form to report a price, link or product update.",
     faq=[
-        ("Is there a contact form yet?", "Not yet. This page says a contact form is coming soon. When it is ready, you will be able to use it to report an out-of-date price, a broken link or a listing that has changed."),
+        ("How do I send a correction or enquiry?", "Use the Jobber request form linked on this page. It is the existing request form, not a form hosted on this site."),
         ("How are prices checked today?", "Prices on product pages are shown as checked on a stated date. If a listing looks wrong, check the date on that page and the live Amazon price before you buy."),
         ("Where is the list of every page?", "On the [[link:/sitemap/|HTML sitemap]]. Common questions are on the [[link:/faq/|FAQ hub]]."),
     ],
-    body='''<p>A contact form is coming soon.</p>
-<p>When it's ready, you'll be able to use it to tell us about an out-of-date price, a broken link or a product listing that has changed.</p>'''),
+    body='''<p>Use the existing Jobber request form to report an out-of-date price, a broken link, a product listing that has changed, or a planning enquiry.</p>
+<p><a class="btn" href="https://clienthub.getjobber.com/client_hubs/b164570b-b84b-408e-92ca-be370545104c/public/work_request/new" rel="noopener" target="_blank">Open the Jobber request form</a></p>
+<p>The form opens on Jobber. Details you type there are handled by Jobber, not stored on this site. See the [[link:/privacy/|privacy page]].</p>
+<p>See also [[link:/about/|About]], [[link:/sitemap/|Sitemap]] and [[link:/affiliate-disclosure/|Affiliate disclosure]].</p>'''),
 
 # ---------------- 404 ----------------
 dict(
@@ -1317,3 +1330,18 @@ _mod_r14f.apply_round14_factcheck(PAGES)
 _mod_r16.apply_round16_links(PAGES)
 _mod_d23.apply_dec23_links(PAGES)
 _mod_d28.apply_dec28(PAGES)
+
+_TOOL_PATHS = {
+    "/tools/",
+    "/golf/golf-bay-calculator/",
+    "/golf/budget-build-configurator/",
+    "/golf/budget-builder/",
+    "/golf/garage-room-fit-checker/",
+    "/golf/screen-and-throw-calculator/",
+    "/golf/first-year-cost-planner/",
+    "/golf/beginner-setup-checklist/",
+    "/racing/room-fit-checker/",
+}
+for _pg in PAGES:
+    if _pg["path"] in _TOOL_PATHS:
+        _pg["tool"] = True

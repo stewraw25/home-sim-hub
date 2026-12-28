@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-28-overnight-tools",
+      "url": "/updated/",
+      "title": "28 Dec 2026 planning tools and Jobber contact",
+      "date_published": "2026-12-28T22:00:00+00:00",
+      "content_text": "A tools hub, screen and throw calculator, first-year cost planner, beginner set-up checklist and sim racing room fit checker were added. Earlier expansion pages were rewritten so they use official maker figures and dated Amazon UK snapshots only, without typical garage sizes or invented prices. The contact page now links to the existing Jobber request form. Tool pages carry WebApplication structured data, and llms.txt lists the interactive tools for AI search."
+    },
+    {
       "id": "2026-12-28-home-sim-pro",
       "url": "/updated/",
       "title": "28 Dec 2026 renamed to Home Sim Pro",
