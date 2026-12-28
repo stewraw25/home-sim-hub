@@ -1111,6 +1111,20 @@ def layout(pg, body):
             }
         )
 
+    if pg.get("tool"):
+        ld.append(
+            {
+                "@context": "https://schema.org",
+                "@type": "WebApplication",
+                "name": raw_title,
+                "description": desc,
+                "url": full(path),
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Any",
+                "inLanguage": "en-GB",
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
+            }
+        )
     if pg.get("howto"):
         ht = pg["howto"]
         ld.append(
@@ -1191,6 +1205,7 @@ def layout(pg, body):
             ("Privacy", "/privacy/"),
             ("Sitemap", "/sitemap/"),
             ("Search", "/search/"),
+            ("Tools", "/tools/"),
             ("Contact", "/contact/"),
         ]
     )
@@ -1457,7 +1472,23 @@ def main():
         ("Flight simulator guides", []),
         ("Site information", []),
     ]
-    llms_tools = {"/golf/golf-bay-calculator/", "/golf/budget-build-configurator/", "/golf/budget-builder/", "/search/"}
+    llms_tools = {
+        "/tools/",
+        "/search/",
+        "/golf/golf-bay-calculator/",
+        "/golf/budget-build-configurator/",
+        "/golf/budget-builder/",
+        "/golf/garage-room-fit-checker/",
+        "/golf/screen-and-throw-calculator/",
+        "/golf/first-year-cost-planner/",
+        "/golf/beginner-setup-checklist/",
+        "/racing/room-fit-checker/",
+        "/golf/viewing-distance-planner/",
+        "/golf/room-darkness-planner/",
+        "/racing/seating-and-pedal-planner/",
+        "/golf/golf-simulator-acoustics/",
+        "/flight/room-fit-checker/",
+    }
     llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
                  "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}
     for pg in PAGES:

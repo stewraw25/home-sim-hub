@@ -350,6 +350,7 @@ footer.site p{margin:8px 0;line-height:1.55;color:#cbd5e1}
 .preset-btn:hover{border-color:var(--accent);color:var(--accent2)}
 .room-inputs{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:16px}
 @media(min-width:640px){.room-inputs{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:640px){.room-inputs-two{grid-template-columns:repeat(2,1fr)}}
 .room-field label{display:block;font-size:13px;font-weight:700;color:var(--fg);margin-bottom:4px}
 .room-field input{
   width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:9px;
@@ -484,7 +485,8 @@ ul.checklist li::before{content:"\2610";position:absolute;left:0;top:6px;color:v
 .printable-checklist{margin:8px 0}
 .room-units{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 14px}
 .room-units legend{font-weight:700;padding:0 6px}
-.room-ft-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.room-ft-pair{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:8px;align-items:center}
+.room-ft-pair label{margin:0;font-size:13px;font-weight:700}
 .room-measure-note{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
 
 .diagram-box svg{display:block;width:100%;height:auto;max-width:100%}
@@ -527,3 +529,32 @@ footer.site nav a { display:inline-flex;align-items:center;min-height:24px;paddi
 .bay-reco .fit-card strong,.room-results .fit-card strong{display:block}
 .bc-lines li a{flex:none}
 .bc-name{flex:1 1 55%}
+
+/* Overnight tools: mobile tap targets, checklist ticks, stacked results */
+.preset-btn,.btn,.btn-outline{min-height:44px}
+.room-field input,.bay-budget select,.budget-select-group select{
+  min-height:44px;font-size:16px;
+}
+.budget-select-group{margin:0 0 12px}
+.budget-select-group label{display:block;font-weight:700;margin:0 0 6px}
+.budget-select-group select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.tick-list{list-style:none;padding:0;margin:8px 0 12px}
+.tick-list li{margin:0 0 10px}
+.tick-list label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.tick-list input[type="checkbox"]{width:24px;height:24px;margin-top:3px;flex-shrink:0}
+.room-choices label,.room-units label{min-height:44px;display:flex;align-items:center;gap:8px}
+@media(max-width:700px){
+  .room-tool{padding:16px 14px}
+  .tbl{margin-left:-4px;margin-right:-4px}
+  .cards.two,.cards.three{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+  .wrap{padding-left:14px;padding-right:14px}
+  header.site .wrap{gap:8px 10px}
+  nav.main{gap:4px 6px}
+  nav.main a{padding:8px 9px}
+  .room-tool{padding:14px 12px}
+  .room-ft-pair{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);gap:6px}
+  .room-field input{min-width:0}
+  h1{font-size:1.55rem}
+}

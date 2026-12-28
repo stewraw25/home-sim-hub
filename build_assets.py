@@ -2,7 +2,7 @@
 """Generate brand SVG & PNG assets from config.json.
 Swap site_name / brand_wordmark / tagline in config.json and re-run to rebrand all assets.
 """
-import html, json, os, subprocess, tempfile
+import html, json, os, shutil, subprocess, tempfile, time
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.environ.get("HSH_CONFIG", os.path.join(ROOT, "config.json"))))
@@ -48,14 +48,45 @@ def chrome_render(html_str, out_path, w, h):
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as tf:
         tf.write(html_str)
         tmp_html = tf.name
+    profile = tempfile.mkdtemp(prefix="hsp-chrome-")
+    chrome_bin = "/usr/bin/google-chrome-stable" if os.path.exists("/usr/bin/google-chrome-stable") else "google-chrome"
+    if os.path.exists(out_path):
+        os.unlink(out_path)
+    proc = subprocess.Popen([
+        chrome_bin, "--headless=new", "--disable-gpu", "--no-sandbox",
+        "--disable-dev-shm-usage", "--hide-scrollbars",
+        f"--user-data-dir={profile}", f"--window-size={w},{h}",
+        f"--screenshot={out_path}", f"file://{tmp_html}",
+    ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
-        subprocess.run([
-            "google-chrome", "--headless=new", "--disable-gpu", "--no-sandbox",
-            "--hide-scrollbars", f"--window-size={w},{h}",
-            f"--screenshot={out_path}", f"file://{tmp_html}"
-        ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        deadline = time.time() + 45
+        last_size = -1
+        stable = 0
+        while time.time() < deadline:
+            if os.path.exists(out_path):
+                size = os.path.getsize(out_path)
+                if size > 0 and size == last_size:
+                    stable += 1
+                    if stable >= 3:
+                        break
+                else:
+                    stable = 0
+                    last_size = size
+            if proc.poll() is not None:
+                break
+            time.sleep(0.2)
+        if not os.path.exists(out_path) or os.path.getsize(out_path) == 0:
+            raise RuntimeError(f"Chrome did not write {out_path}")
     finally:
+        if proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait(timeout=5)
         os.unlink(tmp_html)
+        shutil.rmtree(profile, ignore_errors=True)
 
 logo_html = f'''<!DOCTYPE html><html><body style="margin:0;background:#07261a;display:flex;align-items:center;justify-content:center;width:512px;height:512px;">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="440" height="440">{MARK_INNER}</svg>

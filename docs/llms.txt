@@ -15,12 +15,25 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Christmas 2026 home golf and sim racing gifts (UK)](https://homesimpro.co.uk/compare/christmas-gifts-2026/): A Christmas 2026 index of dated UK gift ideas for home golf practice and sim racing, pointing to the full gift guides and official room checks.
 - [Golf, racing and flight sims in one UK room](https://homesimpro.co.uk/compare/one-room-three-sims/): Official golf placement, official racing and flight footprints, and official PC requirements for a shared room. No invented combined layout or combined computer spec.
 - [Golf simulator projectors compared (official specs, UK)](https://homesimpro.co.uk/compare/golf-simulator-projectors/): Official BenQ and Optoma specs, worked throw distances already on this site, and dated Amazon UK prices for the three short-throw models. Not a review or a test.
+- [Radar vs camera launch monitors for smaller UK rooms](https://homesimpro.co.uk/compare/radar-vs-camera-small-uk-rooms/): Compare official radar and camera launch monitor space figures for a measured UK room, without assuming a typical garage size.
+- [Golf simulator projectors UK: throw, lumens and dated prices](https://homesimpro.co.uk/compare/golf-simulator-projectors-uk/): Compare the three short-throw golf projectors listed on this site: official throw, cited lumens, lamp or laser, and dated Amazon UK prices.
 
 ## Interactive tools
 - [Search Home Sim Pro](https://homesimpro.co.uk/search/): Search the UK home golf and sim racing guides on this site. Results are filtered in your browser from a small built-in index.
 - [Home golf simulator budget builder (UK dated prices)](https://homesimpro.co.uk/golf/budget-builder/): Add up a launch monitor, net or screen, hitting mat, projector and official software prices already dated on this site. Snapshots, not live quotes.
 - [Golf bay calculator: room size, ceiling height and launch monitor type](https://homesimpro.co.uk/golf/golf-bay-calculator/): Room size and ceiling height calculator for a home golf bay. Enter metres or feet, check swing clearance, and see whether a radar or camera launch monitor suits.
 - [Budget build configurator: golf and sim racing tiers (UK)](https://homesimpro.co.uk/golf/budget-build-configurator/): Pick a budget band for a home golf simulator or sim racing rig and see a dated UK parts basket, from a £1,000 net to a studio bay, plus sim racing tiers.
+- [UK Garage & Room Size Fit Checker for Golf Simulators](https://homesimpro.co.uk/golf/garage-room-fit-checker/): Check if your UK garage or room fits a golf simulator. Enter dimensions and get a fit verdict with launch monitor advice.
+- [Interactive planning tools (UK)](https://homesimpro.co.uk/tools/): UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, viewing distance and seating.
+- [Screen size and projector throw calculator (UK)](https://homesimpro.co.uk/golf/screen-and-throw-calculator/): Check listed golf impact-screen sizes against your room, then work official short-throw distances for BenQ and Optoma projectors.
+- [First-year golf simulator cost planner (UK)](https://homesimpro.co.uk/golf/first-year-cost-planner/): Plan a first-year UK golf simulator cost from dated hardware snapshots and official software prices, without converting currencies.
+- [Beginner golf simulator set-up checklist (UK)](https://homesimpro.co.uk/golf/beginner-setup-checklist/): A UK beginner checklist for a home golf simulator: measure the room, pick a monitor type, stop the ball, then add a picture only if you want one.
+- [Sim racing room fit checker (UK)](https://homesimpro.co.uk/racing/room-fit-checker/): Compare a measured UK floor with official Playseat and Next Level Racing footprints, plus the listed Grefinity stand size.
+- [Golf simulator viewing distance planner (UK)](https://homesimpro.co.uk/golf/viewing-distance-planner/): Plan golfer standing distance and leftover spectator depth from official SimSpace, Garmin and Rapsodo figures, without repeating projector throw.
+- [Golf simulator room darkness planner (UK)](https://homesimpro.co.uk/golf/room-darkness-planner/): Plan golf-bay light from official Square Golf sunlight notes and cited projector lumens, without inventing a lux or blackout rating.
+- [Sim racing seating and pedal planner (UK)](https://homesimpro.co.uk/racing/seating-and-pedal-planner/): Plan a UK sim racing seat and pedal layout from official footprints and official Logitech and Fanatec pedal-force notes.
+- [Golf simulator acoustics and projector noise (UK)](https://homesimpro.co.uk/golf/golf-simulator-acoustics/): Official BenQ and Optoma projector noise figures for a UK golf bay, with no invented club, mat or legal noise rating.
+- [Flight sim room fit checker (UK)](https://homesimpro.co.uk/flight/room-fit-checker/): Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.
 
 ## Golf simulator guides
 - [Home golf simulators and practice set-ups (UK)](https://homesimpro.co.uk/golf/): Everything that goes into a home golf bay in the UK: launch monitors, nets and impact screens, hitting mats, enclosures, projectors and room sizes.
@@ -119,6 +132,9 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Indoor or outdoor golf launch monitors (official maker wording, UK)](https://homesimpro.co.uk/golf/indoor-or-outdoor-launch-monitors/): Official Square, Uneekor, Rapsodo, Garmin and Bushnell wording on indoor-only and outdoor use for a UK garden or garage bay. Not a weather test.
 - [Cold garage golf simulator: winter heater safety](https://homesimpro.co.uk/golf/golf-simulator-in-a-cold-garage/): Using a golf simulator or sim racing rig in a cold UK garage: official equipment temperature notes, damp checks, and Electrical Safety First portable heater safety.
 - [Golf simulator maintenance checklist (UK)](https://homesimpro.co.uk/golf/golf-simulator-maintenance-checklist/): A home golf simulator maintenance checklist from official maker care notes: impact screen, launch monitor lens, mats, hitting strips, balls and cables.
+- [UK golf simulator dated hardware costs](https://homesimpro.co.uk/golf/budget-builder-uk/): Dated Amazon UK hardware prices for a home golf simulator, with links to the budget builder and first-year cost planner.
+- [Garage golf simulator setups UK: measure the garage you have](https://homesimpro.co.uk/golf/garage-golf-simulator-setups-uk/): Plan a UK garage golf simulator from measured ceiling, width and depth, using official SkyTrak, Rapsodo and Garmin figures.
+- [Garden room golf simulator planning UK](https://homesimpro.co.uk/golf/garden-room-golf-simulator-uk/): Plan a UK garden-room golf bay from official space figures, England outbuilding limits and registered-electrician notes. Not legal advice.
 
 ## Sim racing guides
 - [Sim racing at home: wheels, pedals, cockpits and stands (UK)](https://homesimpro.co.uk/racing/): UK guides to a home sim racing set-up: wheel bases, pedals, cockpits and rigs, seats and monitor stands, with Amazon UK prices checked 24 Nov 2026.
@@ -166,9 +182,10 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Golf bay and sim racing rig in one UK room](https://homesimpro.co.uk/racing/golf-and-sim-racing-in-one-room/): Official golf placement and official racing footprints for a shared UK room. Separate measurements, no invented combined layout or test.
 - [Sim racing in a UK loft or attic (official sizes)](https://homesimpro.co.uk/racing/sim-racing-in-a-loft/): Official F-GT and Playseat Challenge sizes, official Logitech 10°C to 40°C range, and gaps where hatch figures are unpublished. Not a survey.
 - [VR motion sickness in sim racing: official advice (UK)](https://homesimpro.co.uk/racing/vr-motion-sickness-sim-racing/): VR motion sickness in sim racing and flight sims: what Sony's official PlayStation health warning and the NHS say about stopping, breaks and when to ask a doctor.
+- [Sim racing noise and neighbours (UK)](https://homesimpro.co.uk/racing/sim-racing-noise-and-neighbours/): Courtesy notes for a UK sim racing rig in a flat, spare room or garage, without invented wheel or pedal decibel figures.
 
 ## Flight simulator guides
-- [Home flight simulators (UK)](https://homesimpro.co.uk/flight/): UK home flight sim guides: official control sizes, MSFS 2024 and X-Plane 12 requirements, and a dated cockpit footprint.
+- [Home flight simulators (UK)](https://homesimpro.co.uk/flight/): UK home flight sim guides: official control sizes, a desk and cockpit fit checker, and MSFS 2024 requirements.
 - [Home flight simulator: start here (UK)](https://homesimpro.co.uk/flight/start-here/): A start-here order for every home flight simulator guide on this site, from desk or cockpit space to official MSFS 2024 and X-Plane 12 requirements.
 - [Home flight simulator room and desk setup (UK)](https://homesimpro.co.uk/flight/room-and-desk-setup/): Plan a flight sim desk with official Logitech, Honeycomb and Thrustmaster sizes, plus official software requirements.
 - [Flight sim yokes vs sticks vs HOTAS (UK)](https://homesimpro.co.uk/flight/yokes-vs-sticks-vs-hotas/): Yokes, sidesticks and HOTAS compared from official Logitech, Honeycomb, Thrustmaster and NLR pages. No ranking.
@@ -190,8 +207,8 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Editorial policy for this site](https://homesimpro.co.uk/editorial-policy/): The editorial policy for this UK home-simulator site: official sources, dated prices, no testing claims, no ratings, and how corrections are recorded.
 - [About Home Sim Pro](https://homesimpro.co.uk/about/): Who runs Home Sim Pro, how we research products, and how Amazon links on the site work now.
 - [Affiliate disclosure](https://homesimpro.co.uk/affiliate-disclosure/): Amazon UK links on Home Sim Pro carry no affiliate tag. The UK account closed on 30 Nov 2026, so they do not currently earn a commission.
-- [Privacy](https://homesimpro.co.uk/privacy/): How Home Sim Pro handles privacy: no accounts, no analytics, no forms, and what happens when you click through to Amazon.
-- [Contact](https://homesimpro.co.uk/contact/): How to contact Home Sim Pro to report an out-of-date UK price, broken link or product update.
+- [Privacy](https://homesimpro.co.uk/privacy/): How Home Sim Pro handles privacy: no accounts, no analytics, no on-site forms, and what happens on Amazon or Jobber.
+- [Contact](https://homesimpro.co.uk/contact/): Contact Home Sim Pro through the existing Jobber request form to report a price, link or product update.
 
 ## Sitemap
 

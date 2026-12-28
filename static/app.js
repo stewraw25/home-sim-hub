@@ -530,10 +530,13 @@ function runGuideQuiz() {
     var catcher = quizVal("qz-catch");
     var budget = quizVal("qz-budget");
     items.push(quizItem("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room first, then the monitor type, then a net or enclosure."));
+    items.push(quizItem("/golf/beginner-setup-checklist/", "Beginner set-up checklist", "A first-bay order you can tick off in this browser."));
     items.push(quizItem("/golf/room-size-guide/", "Room size guide", "Official ceiling, width and depth figures, plus the room-size checker."));
+    items.push(quizItem("/golf/golf-bay-calculator/", "Golf bay calculator", "Enter ceiling, width and depth against official maker figures."));
     if (room === "garage") {
+      items.push(quizItem("/golf/garage-room-fit-checker/", "Garage fit checker", "Enter your garage dimensions and get a fit verdict."));
+      items.push(quizItem("/golf/garage-golf-simulator-setups-uk/", "Garage setups UK", "Single vs double garage planning guide."));
       items.push(quizItem("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, opening the door, and garage-bay baskets."));
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "How the same official figures apply in each setting."));
     } else if (room === "spare") {
       items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near official 9 to 10 ft ceiling figures and the generally suggested 12 ft of width."));
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "A side-by-side of the three room types."));
@@ -541,7 +544,8 @@ function runGuideQuiz() {
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "What to measure in a loft, without invented hatch or loading figures."));
       items.push(quizItem("/golf/golf-simulator-ceiling-height/", "Ceiling height", "Measure from the mat to the lowest point on the slope."));
     } else if (room === "garden") {
-      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room or shed", "A separate setting from a garage or a spare room."));
+      items.push(quizItem("/golf/garden-room-golf-simulator-uk/", "Garden room planning UK", "Size, planning permission, electrics and insulation."));
+      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room basics", "A separate setting from a garage or a spare room."));
     } else {
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "Compare the three indoor settings before you measure."));
     }
@@ -551,9 +555,13 @@ function runGuideQuiz() {
     } else if (catcher === "screen") {
       items.push(quizItem("/golf/golf-net-vs-impact-screen/", "Net vs impact screen", "What an impact screen adds, and the projector it needs."));
       items.push(quizItem("/golf/projector-throw-ratio-and-room-depth/", "Throw ratio and room depth", "Official short-throw distances for listed screen widths."));
+      items.push(quizItem("/golf/screen-and-throw-calculator/", "Screen and throw calculator", "Listed screen sizes and official BenQ and Optoma throw ratios."));
+      items.push(quizItem("/golf/viewing-distance-planner/", "Viewing distance planner", "Official standing distance from the screen, not projector throw."));
     } else {
       items.push(quizItem("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "A framed enclosure compared with a net or cage."));
     }
+    items.push(quizItem("/golf/budget-builder/", "Dated budget builder", "Add up dated hardware and official software prices."));
+    items.push(quizItem("/golf/first-year-cost-planner/", "First-year cost planner", "Hardware in pounds, official software in the published currency."));
     if (budget === "1000") {
       items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Four dated net-and-monitor baskets. Projected bays sat above this band."));
     } else if (budget === "2500") {
@@ -567,6 +575,8 @@ function runGuideQuiz() {
     var display = quizVal("qz-display");
     items.push(quizItem("/racing/sim-racing-for-beginners/", "Sim racing for beginners", "A first-rig order of work."));
     items.push(quizItem("/racing/sim-racing-room-size/", "Sim racing room size", "Official footprints, doorway checks and monitor-stand height."));
+    items.push(quizItem("/racing/room-fit-checker/", "Racing room fit checker", "Compare a measured floor with official Playseat and Next Level Racing footprints."));
+    items.push(quizItem("/racing/seating-and-pedal-planner/", "Seating and pedal planner", "Official footprints and pedal-force notes, with no invented seating angle."));
     if (rig === "stand") {
       items.push(quizItem("/racing/wheel-stands-vs-cockpits/", "Wheel stands vs cockpits", "A stand uses your own chair and a smaller floor footprint."));
     } else if (rig === "fold") {
@@ -860,3 +870,976 @@ document.addEventListener("click", function (e) {
 });
 if (document.getElementById("bay-reco")) updateBayReco();
 if (document.getElementById("build-config")) bcRenderTiers();
+
+/* Garage Fit Checker - new tool (28 Dec 2026) */
+var gfcPresets = {
+  single: { h: 2.40, w: 2.40, d: 4.90 },
+  double: { h: 2.70, w: 5.50, d: 5.50 },
+  spare:  { h: 2.40, w: 3.00, d: 4.00 },
+  garden: { h: 2.50, w: 4.00, d: 5.00 }
+};
+
+function gfcUnits() {
+  var el = document.querySelector('input[name="gfc-units"]:checked');
+  return el ? el.value : "m";
+}
+
+function gfcVal(id) {
+  return parseFloat((document.getElementById(id) || {}).value) || 0;
+}
+
+function gfcChoice(name, fallback) {
+  var el = document.querySelector('input[name="' + name + '"]:checked');
+  return el ? el.value : fallback;
+}
+
+function gfcMetresFromFtIn(ftId, inId) {
+  var ft = gfcVal(ftId);
+  var inch = gfcVal(inId);
+  return (ft + inch / 12) / M_TO_FT;
+}
+
+function gfcDimMetres(dim) {
+  if (gfcUnits() === "ft") return gfcMetresFromFtIn("gfc-" + dim + "-ft", "gfc-" + dim + "-in");
+  return gfcVal("gfc-" + dim);
+}
+
+function gfcSyncFromMetres() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("gfc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("gfc-" + dim));
+    var ftEl = document.getElementById("gfc-" + dim + "-ft");
+    var inEl = document.getElementById("gfc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+
+function gfcSyncFromImperial() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("gfc-" + dim);
+    if (!el) return;
+    var m = gfcMetresFromFtIn("gfc-" + dim + "-ft", "gfc-" + dim + "-in");
+    el.value = (Math.round(m * 100) / 100).toFixed(2);
+  });
+}
+
+function gfcApplyPanels() {
+  var unit = gfcUnits();
+  document.querySelectorAll("[data-gfc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-gfc-panel") !== unit;
+  });
+}
+
+function gfcFmtEntered(metres) {
+  return fmtMeasure(metres, gfcUnits() === "ft" ? "ft" : "m");
+}
+
+function updateGarageFit() {
+  var box = document.getElementById("gfc-results");
+  if (!box) return;
+  
+  var h = gfcDimMetres("h");
+  var w = gfcDimMetres("w");
+  var d = gfcDimMetres("d");
+  var hand = gfcChoice("gfc-hand", "right");
+  var height = gfcChoice("gfc-height", "over");
+  var monitor = gfcChoice("gfc-monitor", "either");
+  
+  var needW = hand === "both" ? 3.96 : 3.66;
+  var radarDepth = 4.57;
+  var cameraWidth = 0.5;
+  
+  var cards = [];
+  
+  // Ceiling verdict
+  var ceilCls, ceilText;
+  if (h >= 3.05) {
+    ceilCls = "fit-ok";
+    ceilText = "Meets SkyTrak's 10 ft (3.05 m) figure for typically ample clearance. Good for full driver swings.";
+  } else if (h >= 2.74) {
+    ceilCls = "fit-warn";
+    if (height === "under") {
+      ceilText = "Meets 9 ft (2.74 m). Rapsodo says this may suit golfers about 5 ft 8 in and under. Do a slow swing test.";
+    } else {
+      ceilText = "Between 9 ft (2.74 m) and 10 ft (3.05 m). Rapsodo says taller golfers may need 10 or 11 ft. Do a slow swing test.";
+    }
+  } else {
+    ceilCls = "fit-no";
+    ceilText = "Under 9 ft (2.74 m). A full driver swing is likely to hit the ceiling. Consider irons-only practice or a taller room.";
+  }
+  cards.push('<div class="fit-card ' + ceilCls + '"><strong>Ceiling: ' + gfcFmtEntered(h) + '</strong> ' + ceilText + '</div>');
+  
+  // Width verdict
+  var widthCls, widthText;
+  if (w >= needW) {
+    widthCls = "fit-ok";
+    widthText = "Meets SkyTrak's suggested 12 ft (3.66 m)" + (hand === "both" ? " plus extra for left- and right-handed golfers" : "") + ". Room for enclosure and swing.";
+  } else if (w >= 3.0) {
+    widthCls = "fit-warn";
+    widthText = "Under 12 ft (3.66 m). May work with a narrower screen, but check swing clearance carefully.";
+  } else {
+    widthCls = "fit-no";
+    widthText = "Under 3 m (10 ft). Very tight for safe swings. Consider whether a golf bay is practical here.";
+  }
+  cards.push('<div class="fit-card ' + widthCls + '"><strong>Width: ' + gfcFmtEntered(w) + '</strong> ' + widthText + '</div>');
+  
+  // Launch monitor recommendation
+  var monCls, monTitle, monText;
+  if (d >= radarDepth && w >= needW) {
+    monCls = "fit-ok";
+    monTitle = "Either radar or camera suits this room";
+    monText = "Depth of " + gfcFmtEntered(d) + " meets Rapsodo's 15 ft+ (4.57 m) indoor total. Both behind-the-ball radar (Garmin R10, Rapsodo) and beside-the-ball camera (SkyTrak, Garmin R50) can work.";
+  } else if (d >= 3.5 && w >= 3.0) {
+    monCls = "fit-warn";
+    monTitle = "Camera (beside ball) recommended";
+    monText = "Depth of " + gfcFmtEntered(d) + " is tight for radar units. A camera launch monitor beside the ball (SkyTrak, Garmin R50, Square Golf) does not need room behind the golfer.";
+  } else {
+    monCls = "fit-no";
+    monTitle = "Space is tight for a full simulator";
+    monText = "Consider a practice net for the garden, or measure a larger room. Indoor simulators typically need more space than this.";
+  }
+  cards.push('<div class="fit-card ' + monCls + '"><strong>' + monTitle + '</strong> ' + monText + '</div>');
+  
+  // Screen size suggestion
+  var simW = 2.4;
+  var goW = 2.9;
+  var screenCls = w >= goW ? "fit-ok" : (w >= simW ? "fit-warn" : "fit-no");
+  var screenText;
+  if (w >= goW) {
+    screenText = "Room width " + gfcFmtEntered(w) + " is at least the GoSports listing width of 2.9 m and the SimSpace Deluxe listing width of 2.4 m. You still need side clearance for a swing. Use the screen and throw calculator for official throw distances.";
+  } else if (w >= simW) {
+    screenText = "Room width " + gfcFmtEntered(w) + " is at least the SimSpace Deluxe listing width of 2.4 m, and under the GoSports listing width of 2.9 m. Confirm the size on the current listing.";
+  } else {
+    screenText = "Room width " + gfcFmtEntered(w) + " is under the SimSpace Deluxe listing width of 2.4 m. Neither listed impact screen on this site fits wall to wall.";
+  }
+  cards.push('<div class="fit-card ' + screenCls + '"><strong>Listed impact-screen widths</strong> ' + screenText + '</div>');
+  
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">These results use official figures from SkyTrak, Rapsodo and Garmin manuals. Always do a slow swing test before installing equipment.</p>';
+}
+
+document.addEventListener("click", function (e) {
+  var preset = e.target.closest && e.target.closest("[data-gfc-preset]");
+  if (preset) {
+    var key = preset.getAttribute("data-gfc-preset");
+    var vals = gfcPresets[key];
+    if (vals) {
+      document.getElementById("gfc-h").value = vals.h.toFixed(2);
+      document.getElementById("gfc-w").value = vals.w.toFixed(2);
+      document.getElementById("gfc-d").value = vals.d.toFixed(2);
+      gfcSyncFromMetres();
+      updateGarageFit();
+    }
+  }
+});
+
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("gfc-") === 0) {
+    if (/-ft$|-in$/.test(id)) gfcSyncFromImperial();
+    else gfcSyncFromMetres();
+    updateGarageFit();
+  }
+});
+
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "gfc-units") {
+    if (e.target.value === "ft") gfcSyncFromMetres();
+    else gfcSyncFromImperial();
+    gfcApplyPanels();
+    updateGarageFit();
+  }
+  if (e.target.name && e.target.name.indexOf("gfc-") === 0) updateGarageFit();
+});
+
+if (document.getElementById("garage-fit-checker")) {
+  gfcSyncFromMetres();
+  gfcApplyPanels();
+  updateGarageFit();
+}
+
+/* UK Budget Builder - new tool (28 Dec 2026) */
+function ukbbData() {
+  var el = document.getElementById("ukbb-data");
+  try { return el ? JSON.parse(el.textContent) : null; } catch (e) { return null; }
+}
+
+function renderUKBudgetBuilder() {
+  var data = ukbbData();
+  var grid = document.getElementById("ukbb-grid");
+  var results = document.getElementById("ukbb-results");
+  if (!data || !grid || !results) return;
+  
+  var cats = data.categories || [];
+  var html = [];
+  
+  cats.forEach(function (cat) {
+    html.push('<div class="budget-select-group">');
+    html.push('<label for="ukbb-' + cat.id + '">' + escapeHtml(cat.label) + (cat.required ? ' *' : ' (optional)') + '</label>');
+    html.push('<select id="ukbb-' + cat.id + '" data-ukbb-cat="' + cat.id + '">');
+    if (!cat.required) {
+      html.push('<option value="">Skip this category</option>');
+    }
+    cat.options.forEach(function (opt, idx) {
+      var selected = cat.required && idx === 0 ? ' selected' : '';
+      html.push('<option value="' + idx + '"' + selected + '>' + escapeHtml(opt.name) + ' (£' + opt.price_low + '–£' + opt.price_high + ')</option>');
+    });
+    html.push('</select>');
+    html.push('</div>');
+  });
+  
+  grid.innerHTML = html.join("");
+  updateUKBudgetBuilder();
+}
+
+function updateUKBudgetBuilder() {
+  var data = ukbbData();
+  var results = document.getElementById("ukbb-results");
+  if (!data || !results) return;
+  
+  var cats = data.categories || [];
+  var totalLow = 0;
+  var totalHigh = 0;
+  var items = [];
+  
+  cats.forEach(function (cat) {
+    var sel = document.getElementById("ukbb-" + cat.id);
+    if (!sel || sel.value === "") return;
+    var idx = parseInt(sel.value, 10);
+    var opt = cat.options[idx];
+    if (opt) {
+      totalLow += opt.price_low;
+      totalHigh += opt.price_high;
+      items.push({
+        name: opt.name,
+        low: opt.price_low,
+        high: opt.price_high,
+        note: opt.note,
+        checked: opt.checked
+      });
+    }
+  });
+  
+  if (items.length === 0) {
+    results.innerHTML = '<p><strong>No items selected.</strong> Choose components above to build your budget.</p>';
+    return;
+  }
+  
+  var html = [];
+  html.push('<h3>Your estimated UK budget</h3>');
+  html.push('<div class="fit-card fit-ok"><strong>Total: £' + totalLow.toLocaleString() + ' – £' + totalHigh.toLocaleString() + '</strong></div>');
+  
+  html.push('<h4>Shopping checklist</h4>');
+  html.push('<ul class="budget-checklist">');
+  items.forEach(function (item) {
+    html.push('<li><strong>' + escapeHtml(item.name) + '</strong>: £' + item.low + '–£' + item.high);
+    if (item.note) html.push(' <span class="small">(' + escapeHtml(item.note) + ')</span>');
+    if (item.checked && item.checked !== "N/A" && item.checked !== "Est.") html.push(' <span class="small">Checked ' + escapeHtml(item.checked) + '</span>');
+    html.push('</li>');
+  });
+  html.push('</ul>');
+  
+  html.push('<p class="small">Prices are ranges based on dated Amazon UK snapshots and estimates. Actual prices vary by seller and change over time. Excludes delivery, installation and software subscriptions.</p>');
+  
+  results.innerHTML = html.join("");
+}
+
+document.addEventListener("change", function (e) {
+  if (e.target && e.target.hasAttribute && e.target.hasAttribute("data-ukbb-cat")) {
+    updateUKBudgetBuilder();
+  }
+});
+
+if (document.getElementById("uk-budget-builder")) {
+  renderUKBudgetBuilder();
+}
+
+/* Overnight tools, 28 Dec 2026 */
+function stcUnits() {
+  var el = document.querySelector('input[name="stc-units"]:checked');
+  return el ? el.value : "m";
+}
+function stcMetresFromFtIn(ftId, inId) {
+  return (gfcVal(ftId) + gfcVal(inId) / 12) / M_TO_FT;
+}
+function stcDim(dim) {
+  if (stcUnits() === "ft") return stcMetresFromFtIn("stc-" + dim + "-ft", "stc-" + dim + "-in");
+  return gfcVal("stc-" + dim);
+}
+function stcSyncFromMetres() {
+  ["w", "h", "d"].forEach(function (dim) {
+    var el = document.getElementById("stc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("stc-" + dim));
+    var ftEl = document.getElementById("stc-" + dim + "-ft");
+    var inEl = document.getElementById("stc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+function stcSyncFromImperial() {
+  ["w", "h", "d"].forEach(function (dim) {
+    var el = document.getElementById("stc-" + dim);
+    if (!el) return;
+    el.value = (Math.round(stcMetresFromFtIn("stc-" + dim + "-ft", "stc-" + dim + "-in") * 100) / 100).toFixed(2);
+  });
+}
+function stcApplyPanels() {
+  var unit = stcUnits();
+  document.querySelectorAll("[data-stc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-stc-panel") !== unit;
+  });
+}
+function updateScreenThrow() {
+  var box = document.getElementById("stc-results");
+  if (!box) return;
+  var w = stcDim("w");
+  var h = stcDim("h");
+  var d = stcDim("d");
+  var screen = gfcChoice("stc-screen", "simspace");
+  var listed = screen === "gosports"
+    ? { name: "GoSports listing facts", width: 2.9, height: 2.29, simspace: false }
+    : { name: "SimSpace Deluxe listing", width: 2.4, height: 2.5, simspace: true };
+  var cards = [];
+  var widthNeed = listed.width;
+  var widthCls = w >= widthNeed ? "fit-ok" : "fit-no";
+  var widthText = w >= widthNeed
+    ? "Room width " + fmtMeasure(w, stcUnits() === "ft" ? "ft" : "m") + " is at least the listed screen width of " + listed.width.toFixed(2) + " m. You still need side clearance for a swing and any side netting."
+    : "Room width " + fmtMeasure(w, stcUnits() === "ft" ? "ft" : "m") + " is under the listed screen width of " + listed.width.toFixed(2) + " m. This listed screen does not fit wall to wall.";
+  cards.push('<div class="fit-card ' + widthCls + '"><strong>Width against ' + listed.name + '</strong> ' + widthText + "</div>");
+  var heightCls = h >= listed.height ? "fit-warn" : "fit-no";
+  var heightText = h >= listed.height
+    ? "Ceiling from the mat is " + fmtMeasure(h, stcUnits() === "ft" ? "ft" : "m") + ". The listed screen height is " + listed.height.toFixed(2) + " m. That comparison is height only. You still need a slow swing test against official ceiling figures."
+    : "Ceiling from the mat is " + fmtMeasure(h, stcUnits() === "ft" ? "ft" : "m") + ", under the listed screen height of " + listed.height.toFixed(2) + " m. This listed screen is taller than the measured ceiling.";
+  cards.push('<div class="fit-card ' + heightCls + '"><strong>Listed screen height</strong> ' + heightText + "</div>");
+  if (listed.simspace) {
+    var gapMin = 12 * 0.0254;
+    var gapMax = 16 * 0.0254;
+    cards.push('<div class="fit-card fit-warn"><strong>Official SimSpace wall gap</strong> Official SimSpace care guidance is 12 to 16 inches (' + gapMin.toFixed(2) + " to " + gapMax.toFixed(2) + " m) from any wall. That gap uses depth behind the fabric, not the throw distance.</div>");
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>Wall gap</strong> Follow the maker of the screen you buy. The official 12 to 16 inch figure already cited on this site is for SimSpace screens.</div>');
+  }
+  var throws = [
+    { name: "BenQ TH671ST or AH700ST, official 0.69", ratio: 0.69 },
+    { name: "BenQ TH671ST or AH700ST, official 0.83", ratio: 0.83 },
+    { name: "Optoma GT1080HDR, official 0.49:1", ratio: 0.49 }
+  ];
+  throws.forEach(function (row) {
+    var dist = listed.width * row.ratio;
+    var cls = d >= dist ? "fit-ok" : "fit-no";
+    var text = "Throw distance is listed width " + listed.width.toFixed(2) + " m times " + row.ratio + " = " + fmtMeasure(dist, stcUnits() === "ft" ? "ft" : "m") + ". Measured depth from the screen wall is " + fmtMeasure(d, stcUnits() === "ft" ? "ft" : "m") + ". Throw is lens to image only.";
+    cards.push('<div class="fit-card ' + cls + '"><strong>' + row.name + "</strong> " + text + "</div>");
+  });
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Listed sizes and official throw ratios only. Confirm the current listing and the maker\'s mount notes before you drill.</p>';
+}
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("stc-") === 0) {
+    if (/-ft$|-in$/.test(id)) stcSyncFromImperial();
+    else stcSyncFromMetres();
+    updateScreenThrow();
+  }
+  if (id.indexOf("rfc-") === 0) {
+    if (/-ft$|-in$/.test(id)) rfcSyncFromImperial();
+    else rfcSyncFromMetres();
+    updateRaceFit();
+  }
+});
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "stc-units") {
+    if (e.target.value === "ft") stcSyncFromMetres();
+    else stcSyncFromImperial();
+    stcApplyPanels();
+    updateScreenThrow();
+  }
+  if (e.target.name === "stc-screen") updateScreenThrow();
+  if (e.target.name === "rfc-units") {
+    if (e.target.value === "ft") rfcSyncFromMetres();
+    else rfcSyncFromImperial();
+    rfcApplyPanels();
+    updateRaceFit();
+  }
+  if (e.target.hasAttribute && e.target.hasAttribute("data-ycp-cat")) updateYearCost();
+  if (e.target.hasAttribute && e.target.hasAttribute("data-bsc")) updateBeginnerChecklist();
+});
+if (document.getElementById("screen-throw-calc")) {
+  stcSyncFromMetres();
+  stcApplyPanels();
+  updateScreenThrow();
+}
+
+function ycpData() {
+  var el = document.getElementById("ycp-data");
+  try { return el ? JSON.parse(el.textContent || "[]") : []; } catch (err) { return []; }
+}
+function renderYearCost() {
+  var grid = document.getElementById("ycp-grid");
+  var items = ycpData();
+  if (!grid || !items.length) return;
+  var cats = [
+    ["launch-monitor", "Launch monitor"],
+    ["net", "Net or cage"],
+    ["enclosure", "Enclosure"],
+    ["screen", "Impact screen"],
+    ["mat", "Hitting mat"],
+    ["projector", "Projector"],
+    ["software", "Official software or credits"]
+  ];
+  var html = [];
+  cats.forEach(function (pair) {
+    var rows = items.filter(function (it) { return it.cat === pair[0]; });
+    if (!rows.length) return;
+    html.push('<div class="budget-select-group"><label for="ycp-' + pair[0] + '">' + pair[1] + "</label>");
+    html.push('<select id="ycp-' + pair[0] + '" data-ycp-cat="' + pair[0] + '">');
+    html.push('<option value="">Skip this row</option>');
+    rows.forEach(function (it, idx) {
+      html.push('<option value="' + idx + '">' + escapeHtml(it.name) + " (" + moneyIn(it.price, it.currency) + ")</option>");
+    });
+    html.push("</select></div>");
+    grid.setAttribute("data-ycp-ready", "1");
+  });
+  grid.innerHTML = html.join("");
+  grid._ycpItems = items;
+  updateYearCost();
+}
+function updateYearCost() {
+  var grid = document.getElementById("ycp-grid");
+  var box = document.getElementById("ycp-results");
+  if (!grid || !box) return;
+  var items = grid._ycpItems || ycpData();
+  var gbp = 0;
+  var usd = 0;
+  var lines = [];
+  grid.querySelectorAll("[data-ycp-cat]").forEach(function (sel) {
+    if (sel.value === "") return;
+    var cat = sel.getAttribute("data-ycp-cat");
+    var rows = items.filter(function (it) { return it.cat === cat; });
+    var it = rows[parseInt(sel.value, 10)];
+    if (!it) return;
+    if (it.currency === "USD") usd += Number(it.price) || 0;
+    else gbp += Number(it.price) || 0;
+    lines.push("<li><strong>" + escapeHtml(it.name) + "</strong> " + moneyIn(it.price, it.currency) + ' <span class="small">(' + escapeHtml(it.checked) + "; " + escapeHtml(it.source) + ")</span></li>");
+  });
+  if (!lines.length) {
+    box.innerHTML = "<p>Skip or pick a row. Hardware stays in pounds. Official GSPro and SkyTrak figures stay in US dollars.</p>";
+    return;
+  }
+  var html = "<h3>Dated first-year lines</h3><ul class=\"budget-checklist\">" + lines.join("") + "</ul>";
+  html += '<div class="fit-card fit-ok"><strong>Hardware and sterling software: ' + moneyIn(gbp, "GBP") + "</strong> Amazon UK snapshots and official sterling software only.</div>";
+  if (usd) {
+    html += '<div class="fit-card fit-warn"><strong>Official software in US dollars: ' + moneyIn(usd, "USD") + "</strong> Quoted as published. Not converted to sterling, and not added to the pound total.</div>";
+  }
+  html += '<p class="small">Excluded: delivery, a computer or tablet, electrical work, electricity, Garmin Golf membership (no sterling price read on 30 Nov 2026), and any fee we have not dated.</p>';
+  box.innerHTML = html;
+}
+if (document.getElementById("year-cost-planner")) renderYearCost();
+
+function beginnerKey() { return "hsp-beginner-checklist"; }
+function updateBeginnerChecklist() {
+  var root = document.getElementById("beginner-setup-checklist");
+  if (!root) return;
+  var boxes = root.querySelectorAll("[data-bsc]");
+  var state = {};
+  var n = 0;
+  boxes.forEach(function (box) {
+    state[box.getAttribute("data-bsc")] = !!box.checked;
+    if (box.checked) n += 1;
+  });
+  try { localStorage.setItem(beginnerKey(), JSON.stringify(state)); } catch (err) {}
+  var prog = document.getElementById("bsc-progress");
+  if (prog) prog.textContent = n + " of " + boxes.length + " steps ticked on this device.";
+}
+function loadBeginnerChecklist() {
+  var root = document.getElementById("beginner-setup-checklist");
+  if (!root) return;
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(beginnerKey()) || "{}"); } catch (err) { state = {}; }
+  root.querySelectorAll("[data-bsc]").forEach(function (box) {
+    box.checked = !!state[box.getAttribute("data-bsc")];
+  });
+  updateBeginnerChecklist();
+}
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "print-beginner-checklist") window.print();
+  if (e.target && e.target.id === "reset-beginner-checklist") {
+    try { localStorage.removeItem(beginnerKey()); } catch (err) {}
+    document.querySelectorAll("[data-bsc]").forEach(function (box) { box.checked = false; });
+    updateBeginnerChecklist();
+  }
+});
+if (document.getElementById("beginner-setup-checklist")) loadBeginnerChecklist();
+
+function rfcUnits() {
+  var el = document.querySelector('input[name="rfc-units"]:checked');
+  return el ? el.value : "m";
+}
+function rfcMetresFromFtIn(ftId, inId) {
+  return (gfcVal(ftId) + gfcVal(inId) / 12) / M_TO_FT;
+}
+function rfcDim(dim) {
+  if (rfcUnits() === "ft") return rfcMetresFromFtIn("rfc-" + dim + "-ft", "rfc-" + dim + "-in");
+  return gfcVal("rfc-" + dim);
+}
+function rfcSyncFromMetres() {
+  ["l", "w"].forEach(function (dim) {
+    var el = document.getElementById("rfc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("rfc-" + dim));
+    var ftEl = document.getElementById("rfc-" + dim + "-ft");
+    var inEl = document.getElementById("rfc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+function rfcSyncFromImperial() {
+  ["l", "w"].forEach(function (dim) {
+    var el = document.getElementById("rfc-" + dim);
+    if (!el) return;
+    el.value = (Math.round(rfcMetresFromFtIn("rfc-" + dim + "-ft", "rfc-" + dim + "-in") * 100) / 100).toFixed(2);
+  });
+}
+function rfcApplyPanels() {
+  var unit = rfcUnits();
+  document.querySelectorAll("[data-rfc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-rfc-panel") !== unit;
+  });
+}
+function updateRaceFit() {
+  var box = document.getElementById("rfc-results");
+  if (!box) return;
+  var len = rfcDim("l");
+  var wid = rfcDim("w");
+  var rigs = [
+    { name: "Grefinity wheel stand, listed 57.4 x 48 cm", l: 0.574, w: 0.48 },
+    { name: "Playseat Challenge ActiFit, official 136 x 54 cm", l: 1.36, w: 0.54 },
+    { name: "Next Level Racing F-GT, official GT 140 x 60 cm", l: 1.40, w: 0.60 },
+    { name: "Next Level Racing F-GT, official Formula 170 x 60 cm", l: 1.70, w: 0.60 }
+  ];
+  var cards = rigs.map(function (rig) {
+    var fits = len >= rig.l && wid >= rig.w;
+    var cls = fits ? "fit-ok" : "fit-no";
+    var text = fits
+      ? "Your clear floor covers this footprint. Add space to get in and out, and depth for a screen. Those extras are not in the official figure."
+      : "Your clear floor is under this footprint. Measure again, or compare a smaller format on the room size guide.";
+    return '<div class="fit-card ' + cls + '"><strong>' + rig.name + "</strong> " + text + "</div>";
+  });
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Official or listed footprints only. No invented doorway width or ceiling height.</p>';
+}
+if (document.getElementById("race-fit-checker")) {
+  rfcSyncFromMetres();
+  rfcApplyPanels();
+  updateRaceFit();
+}
+
+function vdpUnits() {
+  var el = document.querySelector('input[name="vdp-units"]:checked');
+  return el ? el.value : "m";
+}
+function vdpMetresFromFtIn(ftId, inId) {
+  return (gfcVal(ftId) + gfcVal(inId) / 12) / M_TO_FT;
+}
+function vdpDim(dim) {
+  if (vdpUnits() === "ft") return vdpMetresFromFtIn("vdp-" + dim + "-ft", "vdp-" + dim + "-in");
+  return gfcVal("vdp-" + dim);
+}
+function vdpSyncFromMetres() {
+  ["d", "s"].forEach(function (dim) {
+    var parts = splitFtIn(gfcVal("vdp-" + dim));
+    var ftEl = document.getElementById("vdp-" + dim + "-ft");
+    var inEl = document.getElementById("vdp-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+function vdpSyncFromImperial() {
+  ["d", "s"].forEach(function (dim) {
+    var el = document.getElementById("vdp-" + dim);
+    if (!el) return;
+    el.value = (Math.round(vdpMetresFromFtIn("vdp-" + dim + "-ft", "vdp-" + dim + "-in") * 100) / 100).toFixed(2);
+  });
+}
+function vdpApplyPanels() {
+  var unit = vdpUnits();
+  document.querySelectorAll("[data-vdp-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-vdp-panel") !== unit;
+  });
+}
+function updateViewingDistance() {
+  var box = document.getElementById("vdp-results");
+  if (!box) return;
+  var depth = vdpDim("d");
+  var stand = vdpDim("s");
+  var catcher = gfcChoice("vdp-catch", "simspace");
+  var unit = vdpUnits() === "ft" ? "ft" : "m";
+  var cards = [];
+  var simMin = 10 / M_TO_FT;
+  var simMax = 12 / M_TO_FT;
+  var eightFt = 8 / M_TO_FT;
+  if (stand > depth) {
+    cards.push('<div class="fit-card fit-no"><strong>Standing distance against clear depth</strong> Planned standing distance ' + fmtMeasure(stand, unit) + " is deeper than the clear depth " + fmtMeasure(depth, unit) + ". The hitting position would sit behind the usable floor.</div>");
+  } else {
+    cards.push('<div class="fit-card fit-ok"><strong>Standing distance against clear depth</strong> Planned standing distance ' + fmtMeasure(stand, unit) + " sits inside the clear depth " + fmtMeasure(depth, unit) + ".</div>");
+  }
+  if (catcher === "simspace") {
+    var simCls = stand + 1e-9 >= simMin ? "fit-ok" : "fit-no";
+    var simText = stand + 1e-9 >= simMin
+      ? "Official SimSpace care guidance is to stand at least 10 to 12 feet (" + fmtMeasure(simMin, "ft") + " to " + fmtMeasure(simMax, "ft") + ") from the screen. Your planned distance meets the 10 ft minimum."
+      : "Official SimSpace care guidance is to stand at least 10 to 12 feet from the screen. Your planned distance is under that official 10 ft minimum.";
+    if (stand + 1e-9 >= simMin && stand < simMax) {
+      simCls = "fit-warn";
+      simText = "Official SimSpace care guidance is to stand at least 10 to 12 feet from the screen. Your planned distance meets 10 ft and is still under 12 ft. The official wording is at least 10 to 12 feet.";
+    }
+    cards.push('<div class="fit-card ' + simCls + '"><strong>Official SimSpace standing distance</strong> ' + simText + "</div>");
+  } else if (catcher === "other-screen") {
+    cards.push('<div class="fit-card fit-warn"><strong>Screen maker figure</strong> Follow the maker of the screen you buy. The official 10 to 12 feet figure already cited on this site is for SimSpace screens.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>Practice net</strong> A net is a different path. Official Rapsodo wording already cited on this site asks for at least 8 ft from the ball to the net.</div>');
+  }
+  var garminCls = stand + 1e-9 >= 2.4 ? "fit-ok" : "fit-no";
+  cards.push('<div class="fit-card ' + garminCls + '"><strong>Garmin Approach R10 ball flight</strong> Official wording already cited on this site asks for at least 2.4 m (8 ft) of ball flight indoors. Planned standing distance is ' + fmtMeasure(stand, unit) + ".</div>");
+  var rapCls = stand + 1e-9 >= eightFt ? "fit-ok" : "fit-no";
+  cards.push('<div class="fit-card ' + rapCls + '"><strong>Rapsodo ball to net</strong> Official FAQ wording already cited on this site asks for at least 8 ft from the ball to the net. Radar units also need official depth behind the ball.</div>');
+  var sky = 17 / M_TO_FT;
+  var skyCls = depth + 1e-9 >= sky ? "fit-ok" : "fit-warn";
+  cards.push('<div class="fit-card ' + skyCls + '"><strong>SkyTrak comfortable room depth</strong> Official SkyTrak wording already cited on this site is 17 ft of comfortable room depth. Clear depth entered is ' + fmtMeasure(depth, unit) + ". That is a maker comfort figure, not a UK room standard.</div>");
+  var leftover = depth - stand;
+  if (leftover > 0.05) {
+    cards.push('<div class="fit-card fit-ok"><strong>Depth left behind the hitting position</strong> About ' + fmtMeasure(leftover, unit) + " remains behind the planned standing distance. A spectator should sit behind the swing and out of the ball line. This planner does not invent a chair size or a cinema viewing angle.</div>");
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>Depth left behind the hitting position</strong> Little or no depth remains behind the planned standing distance. There is no spare floor for a spectator in that layout.</div>');
+  }
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Official standing and ball-flight figures only. Projector throw stays on the screen and throw calculator.</p>';
+}
+function rdpChoice(name, fallback) {
+  return gfcChoice(name, fallback);
+}
+function updateRoomDarkness() {
+  var box = document.getElementById("rdp-results");
+  if (!box) return;
+  var glass = rdpChoice("rdp-glass", "none");
+  var door = rdpChoice("rdp-door", "na");
+  var lm = rdpChoice("rdp-lm", "square");
+  var pic = rdpChoice("rdp-pic", "projector");
+  var cards = [];
+  if (glass === "none" && door !== "open") {
+    cards.push('<div class="fit-card fit-ok"><strong>Windows and doors</strong> No window facing the hitting area, and the garage door stays shut or does not apply. Still check the room at the time you will practise.</div>');
+  }
+  if (glass === "window") {
+    cards.push('<div class="fit-card fit-warn"><strong>Window light</strong> A window can light the ball or the screen. Keep bright patches off the catch face, and follow the official lighting note for the launch monitor you own.</div>');
+  }
+  if (glass === "glass") {
+    cards.push('<div class="fit-card fit-warn"><strong>Glass room</strong> A conservatory is a glass room. Official sunlight notes for that setting are collected on the conservatory page. We do not invent a lux figure.</div>');
+  }
+  if (door === "open") {
+    cards.push('<div class="fit-card fit-warn"><strong>Open garage door</strong> An open door can put daylight on the ball and the screen. Close it while you practise if the official lighting note for your unit asks for controlled light.</div>');
+  }
+  if (lm === "square") {
+    var sqCls = glass === "none" && door !== "open" ? "fit-ok" : "fit-no";
+    cards.push('<div class="fit-card ' + sqCls + '"><strong>Square Golf Home</strong> Official UK Home wording, re-read 28 Dec 2026, is indoor use only, keep out of direct sunlight, a room with little or no sunlight, and the front of the monitor should not directly face sunlight. Official help wording says bright sunlight or infrared from windows can interfere with readings.</div>');
+  } else if (lm === "camera") {
+    cards.push('<div class="fit-card fit-warn"><strong>Other camera unit</strong> Read the official manual for the model you own. Official Square Golf Home sunlight wording must not be copied onto Square Golf Omni or onto SkyTrak ST MAX.</div>');
+  } else if (lm === "radar") {
+    cards.push('<div class="fit-card fit-warn"><strong>Radar unit</strong> Official SkyTrak Launch Monitor wording already cited on the conservatory page says direct sun into the optic lens can create problems for consistent shot capture. That Launch Monitor wording is not treated here as an official ST MAX specification.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>Launch monitor not chosen</strong> Camera and radar units publish different official lighting notes. Choose the type after you measure the room.</div>');
+  }
+  if (pic === "projector") {
+    cards.push('<div class="fit-card fit-warn"><strong>Cited projector brightness</strong> Figures already cited on this site are 3,000 ANSI lumens for the TH671ST, 4,000 ANSI lumens for the AH700ST, and 3,800 lumens for the GT1080HDR. Dim lights that fall on the screen face, but keep the mat and your feet visible. We have not measured contrast.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-ok"><strong>No projector</strong> A net or numbers-only set-up does not need a projected picture. Camera lighting notes still apply if you use a camera unit.</div>');
+  }
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Official sunlight notes and cited lumen figures only. No invented lux or blackout rating.</p>';
+}
+function updateSeatingPlanner() {
+  var box = document.getElementById("spp-results");
+  if (!box) return;
+  var mount = gfcChoice("spp-mount", "stand");
+  var loc = gfcChoice("spp-pedal-loc", "floor");
+  var pedal = gfcChoice("spp-pedal", "logitech");
+  var mounts = {
+    stand: "Grefinity wheel stand, listed 57.4 x 48 cm. You still need your own chair.",
+    playseat: "Playseat Challenge ActiFit, official 136 x 54 cm unfolded, 9 kg.",
+    "fgt-gt": "Next Level Racing F-GT, official GT layout 140 x 60 x 125 cm, 130 kg maximum.",
+    "fgt-f": "Next Level Racing F-GT, official Formula layout 170 x 60 x 100 cm, 130 kg maximum.",
+    desk: "Desk clamp: no extra cockpit footprint. Pedal reach and wheel height are harder to lock in."
+  };
+  var cards = [];
+  cards.push('<div class="fit-card fit-ok"><strong>Mount footprint</strong> ' + mounts[mount] + " Add space to get in and out. Check the floor with the racing room fit checker.</div>");
+  if (loc === "floor") {
+    cards.push('<div class="fit-card fit-warn"><strong>Floor pedals</strong> Official Logitech G PRO wording already cited on this site is that 30 kg is likely the maximum unless the pedals are secured, and that lower values may be needed to stop them sliding.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-ok"><strong>Cockpit or stand plate</strong> Pedals on a plate still need a position you can hold. Official kilogram figures remain maker input ranges, not a target for your legs.</div>');
+  }
+  if (pedal === "logitech") {
+    cards.push('<div class="fit-card fit-warn"><strong>Logitech G PRO Racing Pedals</strong> Already cited figures: up to 100 kg; G HUB default 30 kg; official floor-mount note that 30 kg is likely the maximum unless secured.</div>');
+  } else if (pedal === "fanatec") {
+    cards.push('<div class="fit-card fit-warn"><strong>Fanatec CSL Elite Pedals V2</strong> Official wording already cited on this site is up to 90 kg measured foot force at the plate; the sensor is rated above 200 kg. That is a maker input range, not a target for your legs.</div>');
+  } else if (pedal === "bundled") {
+    cards.push('<div class="fit-card fit-warn"><strong>Bundled pedals</strong> Use the official force figure for the set that came with the wheel. This site has not recorded a force figure for every bundled set.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>Pedal set not chosen</strong> Read the official force figure for the set you buy. Do not treat a maker maximum as a target.</div>');
+  }
+  cards.push('<div class="fit-card fit-ok"><strong>Planning order</strong> Pedals first, then wheel, then screen. Sit so you can press each pedal fully with a slight bend left in the knee. Stop if anything hurts. This is not medical advice, and we do not invent a seating angle.</div>');
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Official footprints and official pedal-force notes only.</p>';
+}
+function seatingKey() { return "hsp-seating-planner"; }
+function updateSeatingTicks() {
+  var root = document.getElementById("seating-pedal-planner");
+  if (!root) return;
+  var boxes = root.querySelectorAll("[data-spp]");
+  var state = {};
+  var n = 0;
+  boxes.forEach(function (box) {
+    state[box.getAttribute("data-spp")] = !!box.checked;
+    if (box.checked) n += 1;
+  });
+  try { localStorage.setItem(seatingKey(), JSON.stringify(state)); } catch (err) {}
+  var prog = document.getElementById("spp-progress");
+  if (prog) prog.textContent = n + " of " + boxes.length + " steps ticked on this device.";
+}
+function loadSeatingTicks() {
+  var root = document.getElementById("seating-pedal-planner");
+  if (!root) return;
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(seatingKey()) || "{}"); } catch (err) { state = {}; }
+  root.querySelectorAll("[data-spp]").forEach(function (box) {
+    box.checked = !!state[box.getAttribute("data-spp")];
+  });
+  updateSeatingTicks();
+}
+function updateAcoustics() {
+  var box = document.getElementById("acp-results");
+  if (!box) return;
+  var proj = gfcChoice("acp-proj", "th671st");
+  var cards = [];
+  if (proj === "th671st") {
+    cards.push('<div class="fit-card fit-ok"><strong>BenQ TH671ST</strong> Official specifications, read 28 Dec 2026, list Acoustic Noise (Typ./Eco.) of 33/29 dB. That is a maker fan rating, not a measurement of a club, a mat or a ball.</div>');
+  } else if (proj === "ah700st") {
+    cards.push('<div class="fit-card fit-ok"><strong>BenQ AH700ST</strong> Official specifications, read 28 Dec 2026, list Acoustic Noise (Typ./Eco.) of 32/29 dB. That is a maker fan rating, not a measurement of impact noise.</div>');
+  } else if (proj === "optoma") {
+    cards.push('<div class="fit-card fit-ok"><strong>Optoma GT1080HDR</strong> Official specifications, read 28 Dec 2026, list Noise level (min) 26 dB and (max) 28 dB. That is a maker fan rating, not a measurement of impact noise.</div>');
+  } else {
+    cards.push('<div class="fit-card fit-warn"><strong>No projector yet</strong> A net or numbers-only set-up has no projector fan. Club, mat and ball sounds still have no measured figure on this site.</div>');
+  }
+  cards.push('<div class="fit-card fit-warn"><strong>Impact noise</strong> We have not measured a club, a mat or a ball into a net or screen, and we will not invent a decibel figure. Neighbour courtesy stays on the noise and neighbours page.</div>');
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">Official projector fan ratings only. No invented impact, treatment or legal figure.</p>';
+}
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("vdp-") === 0) {
+    if (/-ft$|-in$/.test(id)) vdpSyncFromImperial();
+    else vdpSyncFromMetres();
+    updateViewingDistance();
+  }
+});
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "vdp-units") {
+    if (e.target.value === "ft") vdpSyncFromMetres();
+    else vdpSyncFromImperial();
+    vdpApplyPanels();
+    updateViewingDistance();
+  }
+  if (e.target.name === "vdp-catch") updateViewingDistance();
+  if (e.target.name && e.target.name.indexOf("rdp-") === 0) updateRoomDarkness();
+  if (e.target.name && e.target.name.indexOf("spp-") === 0) updateSeatingPlanner();
+  if (e.target.hasAttribute && e.target.hasAttribute("data-spp")) updateSeatingTicks();
+  if (e.target.name === "acp-proj") updateAcoustics();
+});
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "print-seating-planner") window.print();
+  if (e.target && e.target.id === "reset-seating-planner") {
+    try { localStorage.removeItem(seatingKey()); } catch (err) {}
+    document.querySelectorAll("[data-spp]").forEach(function (box) { box.checked = false; });
+    updateSeatingTicks();
+  }
+});
+if (document.getElementById("viewing-distance-planner")) {
+  vdpSyncFromMetres();
+  vdpApplyPanels();
+  updateViewingDistance();
+}
+if (document.getElementById("room-darkness-planner")) updateRoomDarkness();
+if (document.getElementById("seating-pedal-planner")) {
+  updateSeatingPlanner();
+  loadSeatingTicks();
+}
+if (document.getElementById("acoustics-planner")) updateAcoustics();
+
+function ffcUnits() {
+  var el = document.querySelector('input[name="ffc-units"]:checked');
+  return el ? el.value : "m";
+}
+function ffcLayout() {
+  var el = document.querySelector('input[name="ffc-layout"]:checked');
+  return el ? el.value : "desk";
+}
+function ffcMetresFromFtIn(ftId, inId) {
+  return (gfcVal(ftId) + gfcVal(inId) / 12) / M_TO_FT;
+}
+function ffcDim(dim) {
+  if (ffcUnits() === "ft" && document.getElementById("ffc-" + dim + "-ft")) {
+    return ffcMetresFromFtIn("ffc-" + dim + "-ft", "ffc-" + dim + "-in");
+  }
+  return gfcVal("ffc-" + dim);
+}
+function ffcSyncFromMetres() {
+  ["dw", "dd", "cl", "cw"].forEach(function (dim) {
+    var el = document.getElementById("ffc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("ffc-" + dim));
+    var ftEl = document.getElementById("ffc-" + dim + "-ft");
+    var inEl = document.getElementById("ffc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+var ffcImperialDirty = {};
+function ffcSyncFromImperial() {
+  ["dw", "dd", "cl", "cw"].forEach(function (dim) {
+    if (!ffcImperialDirty[dim]) return;
+    var el = document.getElementById("ffc-" + dim);
+    if (!el) return;
+    el.value = (Math.round(ffcMetresFromFtIn("ffc-" + dim + "-ft", "ffc-" + dim + "-in") * 100) / 100).toFixed(2);
+    ffcImperialDirty[dim] = false;
+  });
+}
+function ffcApplyPanels() {
+  var unit = ffcUnits();
+  var layout = ffcLayout();
+  document.querySelectorAll("[data-ffc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-ffc-panel") !== unit;
+  });
+  document.querySelectorAll("[data-ffc-layout]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-ffc-layout") !== layout;
+  });
+  var pedals = document.getElementById("ffc-pedals");
+  var pedalBox = document.querySelector("[data-ffc-pedals]");
+  if (pedalBox) pedalBox.hidden = !(pedals && pedals.checked && layout === "desk");
+  var door = document.getElementById("ffc-door");
+  var doorBox = document.querySelector("[data-ffc-door]");
+  if (doorBox) doorBox.hidden = !(door && door.checked && layout === "cockpit");
+}
+function ffcCovers(a, b, x, y) {
+  return (a + 1e-9 >= x && b + 1e-9 >= y) || (a + 1e-9 >= y && b + 1e-9 >= x);
+}
+function ffcCard(ok, title, text, warn) {
+  var cls = warn ? "fit-warn" : (ok ? "fit-ok" : "fit-no");
+  return '<div class="fit-card ' + cls + '"><strong>' + title + "</strong> " + text + "</div>";
+}
+function updateFlightFit() {
+  var box = document.getElementById("ffc-results");
+  if (!box) return;
+  var cards = [];
+  if (ffcLayout() === "desk") {
+    var w = ffcDim("dw");
+    var d = ffcDim("dd");
+    var yoke = ffcCovers(w, d, 0.464, 0.31);
+    cards.push(ffcCard(yoke, "Logitech Flight Yoke, official plan edges 46.4 cm and 31 cm", yoke
+      ? "Your desk covers both published plan edges, either way round. Official Logitech pages disagree on which edge is width, so this check does not pick a desk-front width. The yoke clamp is listed separately and is not added here."
+      : "Your desk is under the two published yoke plan edges, 46.4 cm and 31 cm. Measure again before you clamp the yoke."));
+    var throttle = ffcCovers(w, d, 0.175, 0.175);
+    cards.push(ffcCard(throttle, "Logitech throttle quadrant, official 17.5 x 17.5 cm", throttle
+      ? "Your desk covers the published throttle size. This check is for the throttle on its own, not for the yoke and throttle side by side."
+      : "Your desk is under the published 17.5 x 17.5 cm throttle size."));
+    var alpha = ffcCovers(w, d, 0.41, 0.273);
+    cards.push(ffcCard(alpha, "Honeycomb Alpha, official 410 mm by 273 mm", alpha
+      ? "Your desk covers the published Alpha size. The dimension block re-read on 28 Dec 2026 did not print a clamp size, so leave extra room for the mount."
+      : "Your desk is under the published Alpha size of 410 mm by 273 mm."));
+    var bravo = ffcCovers(w, d, 0.382, 0.273);
+    cards.push(ffcCard(bravo, "Honeycomb Bravo, official 382 mm by 273 mm", bravo
+      ? "Your desk covers the published Bravo size. The dimension block re-read on 28 Dec 2026 did not print a clamp size, so leave extra room for the mount."
+      : "Your desk is under the published Bravo size of 382 mm by 273 mm."));
+    var stick = ffcCovers(w, d, 0.195, 0.195);
+    cards.push(ffcCard(stick, "Thrustmaster TCA Sidestick, official 195 x 195 mm", stick
+      ? "Your desk covers the published sidestick size."
+      : "Your desk is under the published 195 x 195 mm sidestick size."));
+    if (w + 1e-9 >= 0.255 && d + 1e-9 >= 0.255) {
+      cards.push(ffcCard(true, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Your desk covers 255 mm both ways, so it covers every published edge whichever official label is correct."));
+    } else if (w + 1e-9 < 0.085 && d + 1e-9 < 0.085) {
+      cards.push(ffcCard(false, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Your desk is under the smallest published edge, 85 mm."));
+    } else {
+      cards.push(ffcCard(false, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Official Thrustmaster pages disagree on which edge is width, depth or height. This desk does not cover 255 mm both ways, so the checker cannot confirm a fit from the labels alone.", true));
+    }
+    var pedals = document.getElementById("ffc-pedals");
+    if (pedals && pedals.checked) {
+      var fw = gfcVal("ffc-fw");
+      var fd = gfcVal("ffc-fd");
+      var charlie = ffcCovers(fw, fd, 0.498, 0.457);
+      cards.push(ffcCard(charlie, "Honeycomb Charlie pedals, official 498 x 457 mm", charlie
+        ? "The floor you entered covers the published pedal size. Chair legs and a desk pedestal can still block that floor."
+        : "The floor you entered is under the published Charlie size of 498 x 457 mm."));
+    }
+    cards.push('<p class="room-measure-note">Each control is checked on its own. No minimum desk size is published here.</p>');
+  } else {
+    var len = ffcDim("cl");
+    var wid = ffcDim("cw");
+    var fits = ffcCovers(len, wid, 1.53, 0.99);
+    cards.push(ffcCard(fits, "Next Level Racing NLR-S018, official 153 x 99 cm", fits
+      ? "Your clear floor covers the official cockpit length and width, either way round. The official figure does not include a monitor stand, or space to get in and out."
+      : "Your clear floor is under the official NLR-S018 size of 153 cm by 99 cm."));
+    var heightEl = document.getElementById("ffc-ch");
+    if (heightEl && heightEl.value !== "") {
+      var height = gfcVal("ffc-ch");
+      var tall = height + 1e-9 >= 1.22;
+      cards.push(ffcCard(tall, "NLR-S018 official height 122 cm", tall
+        ? "The clear height you entered covers the official 122 cm product height. Seat adjustment and a headset are not in that figure."
+        : "The clear height you entered is under the official 122 cm product height."));
+    }
+    var userEl = document.getElementById("ffc-uh");
+    if (userEl && userEl.value !== "") {
+      var user = gfcVal("ffc-uh");
+      var inRange = user + 1e-9 >= 1.2 && user - 1e-9 <= 2.1;
+      cards.push(ffcCard(inRange, "NLR-S018 supported user height 120 to 210 cm", inRange
+        ? "The user height you entered is inside the official supported range. This is the maker's range, not a comfort test."
+        : "The user height you entered is outside the official supported range of 120 to 210 cm."));
+    }
+    var door = document.getElementById("ffc-door");
+    if (door && door.checked) {
+      var dw = gfcVal("ffc-door-w");
+      var dh = gfcVal("ffc-door-h");
+      var packed = ffcCovers(dw, dh, 1.0, 0.54) && dh + 1e-9 >= 0.48 && dw + 1e-9 >= 0.48;
+      cards.push(ffcCard(packed, "NLR-S018 packed box, official 100 x 54 x 48 cm", packed
+        ? "The doorway opening you entered can cover the packed box in one orientation. This is the box size, not the assembled cockpit."
+        : "The doorway opening you entered does not cover the official packed box of 100 x 54 x 48 cm in a simple orientation check. We do not publish a standard UK door width."));
+    }
+    cards.push('<p class="room-measure-note">Official NLR-S018 figures only. Boeing editions are separate variants and are not sized here.</p>');
+  }
+  box.innerHTML = cards.join("");
+}
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("ffc-") === 0) {
+    if (/-ft$|-in$/.test(id)) {
+      var dim = id.replace(/^ffc-/, "").replace(/-ft$|-in$/, "");
+      ffcImperialDirty[dim] = true;
+      ffcSyncFromImperial();
+    } else if (id === "ffc-dw" || id === "ffc-dd" || id === "ffc-cl" || id === "ffc-cw") ffcSyncFromMetres();
+    updateFlightFit();
+  }
+});
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "ffc-units") {
+    if (e.target.value === "ft") ffcSyncFromMetres();
+    else ffcSyncFromImperial();
+    ffcApplyPanels();
+    updateFlightFit();
+  }
+  if (e.target.name === "ffc-layout" || e.target.id === "ffc-pedals" || e.target.id === "ffc-door") {
+    ffcApplyPanels();
+    updateFlightFit();
+  }
+});
+if (document.getElementById("flight-fit-checker")) {
+  ffcSyncFromMetres();
+  ffcApplyPanels();
+  updateFlightFit();
+}
