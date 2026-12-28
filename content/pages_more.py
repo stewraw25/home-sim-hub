@@ -784,7 +784,7 @@ SITEMAP_PAGE = dict(
     title="Sitemap",
     short="Sitemap",
     type="article",
-    description="An HTML sitemap of every [[SITE_NAME]] page, grouped into home golf, comparisons, sim racing and about, for the UK preview site.",
+    description="An HTML sitemap of every [[SITE_NAME]] page, grouped into home golf, comparisons, sim racing and about, for this UK site.",
     related=[
         ("/faq/", "Frequently asked questions", "Short answers with links to the full guides."),
         ("/golf/", "Home golf", "Launch monitors, rooms, nets and bays."),
