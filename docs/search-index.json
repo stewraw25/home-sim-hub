@@ -1264,7 +1264,7 @@
     {
       "title": "Interactive planning tools (UK)",
       "url": "/tools/",
-      "description": "UK planning tools for a home golf bay or sim racing rig: room fit, screen throw, dated costs and a beginner checklist.",
+      "description": "UK planning tools for a home golf bay or sim racing rig: room fit, throw, viewing distance, darkness, costs and seating.",
       "excerpt": "These tools help you plan a UK home golf bay or sim racing rig from figures already cited on this site. They run in your browser. They are planning checks, not measurements of your\u2026",
       "short": "Planning tools"
     },
@@ -1295,6 +1295,41 @@
       "description": "Compare a measured UK floor with official Playseat and Next Level Racing footprints, plus the listed Grefinity stand size.",
       "excerpt": "A sim racing rig is smaller than a golf bay, but the official footprint is only the start. Enter the floor you can actually use. The checker compares that floor with footprints\u2026",
       "short": "Racing room fit checker"
+    },
+    {
+      "title": "Golf simulator viewing distance planner (UK)",
+      "url": "/golf/viewing-distance-planner/",
+      "description": "Plan golfer standing distance and leftover spectator depth from official SimSpace, Garmin and Rapsodo figures, without repeating projector throw.",
+      "excerpt": "A projected bay has two different distances. Projector throw is lens to image. Viewing and standing distance is golfer to screen. This planner covers the second distance only\u2026",
+      "short": "Viewing distance planner"
+    },
+    {
+      "title": "Golf simulator room darkness planner (UK)",
+      "url": "/golf/room-darkness-planner/",
+      "description": "Plan golf-bay light from official Square Golf sunlight notes and cited projector lumens, without inventing a lux or blackout rating.",
+      "excerpt": "A camera launch monitor and a projector both care about stray light, but they care in different ways. This planner uses official sunlight notes and cited lumen figures. It does not\u2026",
+      "short": "Room darkness planner"
+    },
+    {
+      "title": "Sim racing seating and pedal planner (UK)",
+      "url": "/racing/seating-and-pedal-planner/",
+      "description": "Plan a UK sim racing seat and pedal layout from official footprints and official Logitech and Fanatec pedal-force notes.",
+      "excerpt": "Seat and pedal position starts with the mount you actually have. This planner uses official footprints and official pedal-force notes already cited on this site. It does not invent\u2026",
+      "short": "Seating and pedal planner"
+    },
+    {
+      "title": "Golf simulator acoustics and projector noise (UK)",
+      "url": "/golf/golf-simulator-acoustics/",
+      "description": "Official BenQ and Optoma projector noise figures for a UK golf bay, with no invented club, mat or legal noise rating.",
+      "excerpt": "A home bay makes more than one kind of sound. The only official noise figures we can cite today are projector fan ratings. Club, mat and ball sounds have not been measured here\u2026",
+      "short": "Acoustics and projector noise"
+    },
+    {
+      "title": "Sim racing noise and neighbours (UK)",
+      "url": "/racing/sim-racing-noise-and-neighbours/",
+      "description": "Courtesy notes for a UK sim racing rig in a flat, spare room or garage, without invented wheel or pedal decibel figures.",
+      "excerpt": "A sim racing rig is usually quieter to plan than a golf bay, but that is not a measurement. We have not recorded a wheel, pedal or seat sound level, and this page does not invent\u2026",
+      "short": "Racing noise and neighbours"
     },
     {
       "title": "About Home Sim Pro",

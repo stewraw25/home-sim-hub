@@ -141,6 +141,11 @@ _mod_ovn = importlib.util.module_from_spec(_spec_ovn)
 _spec_ovn.loader.exec_module(_mod_ovn)
 OVERNIGHT_PAGES = _mod_ovn.OVERNIGHT_PAGES
 
+_spec_ovn2 = importlib.util.spec_from_file_location("pages_overnight2", os.path.join(_dir, "pages_overnight2.py"))
+_mod_ovn2 = importlib.util.module_from_spec(_spec_ovn2)
+_spec_ovn2.loader.exec_module(_mod_ovn2)
+OVERNIGHT2_PAGES = _mod_ovn2.OVERNIGHT2_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -356,6 +361,9 @@ dict(
 <a class="card tile" href="[[BP]]/golf/square-golf-vs-skytrak-st-max/"><div><h3>Square Golf vs SkyTrak ST MAX</h3><p>Two beside-the-ball indoor units compared from official placement and software notes.</p></div><span class="tile-cta">Read comparison &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-small-rooms/"><div><h3>Small rooms and spare rooms</h3><p>When ceiling height rules out a driver, and which monitor type fits a short room.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulator-lighting-and-glare/"><div><h3>Lighting and glare</h3><p>Keeping light off the screen and the swing area visible.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/room-darkness-planner/"><div><h3>Room darkness planner</h3><p>Official sunlight notes and cited projector lumens, with no invented lux figure.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/viewing-distance-planner/"><div><h3>Viewing distance planner</h3><p>Official standing distance from the screen, and leftover spectator depth.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-acoustics/"><div><h3>Acoustics and projector noise</h3><p>Official projector fan ratings, with no invented impact figure.</p></div><span class="tile-cta">Open the acoustics tool &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/left-handed-golf-simulator-setup/"><div><h3>Left-handed setup</h3><p>Official width notes and camera placement for a left-handed or shared bay.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulators-under-1000/"><div><h3>Simulators under £1,000</h3><p>Dated net-and-monitor hardware baskets under £1,000. Projected bays sat above this band.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/golf-simulators-under-2500/"><div><h3>Simulators under £2,500</h3><p>The next band, including some projected set-ups from dated Amazon UK prices.</p></div><span class="tile-cta">See baskets &rarr;</span></a>
@@ -1005,6 +1013,8 @@ dict(
 <a class="card tile" href="[[BP]]/racing/sim-racing-for-beginners/"><div><h3>Sim racing for beginners</h3><p>Check the platform first, then a wheel kit and a mount. Add a stronger base later if you want one.</p></div><span class="tile-cta">Read the beginner path &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-cable-management-and-power/"><div><h3>Cables and power</h3><p>General planning for cable routing and sockets around a rig.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/sim-racing-seating-position/"><div><h3>Seating position</h3><p>A checklist for pedals, wheel and screen positions.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/seating-and-pedal-planner/"><div><h3>Seating and pedal planner</h3><p>Official footprints and pedal-force notes, with no invented seating angle.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/sim-racing-noise-and-neighbours/"><div><h3>Noise and neighbours</h3><p>Courtesy notes for a racing rig, without invented wheel or pedal decibels.</p></div><span class="tile-cta">Read the guide &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/planning-a-sim-racing-setup/"><div><h3>Planning a sim racing setup</h3><p>Platform first, then wheel, pedals, mount, display, then floor space and power.</p></div><span class="tile-cta">Read the order &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/desk-setup-vs-cockpit/"><div><h3>Desk setup vs cockpit</h3><p>Official footprints and a Logitech note on floor-mounted load-cell pedals.</p></div><span class="tile-cta">Compare mounts &rarr;</span></a>
 <a class="card tile" href="[[BP]]/racing/folding-sim-racing-rigs/"><div><h3>Folding sim racing rigs</h3><p>Official Playseat Challenge size, plus the listed GTLite Pro, with no invented packed figure.</p></div><span class="tile-cta">Read guide &rarr;</span></a>
@@ -1217,6 +1227,7 @@ dict(
     *DEC28_PAGES,
     *EXPANSION_PAGES,
     *OVERNIGHT_PAGES,
+    *OVERNIGHT2_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1341,6 +1352,10 @@ _TOOL_PATHS = {
     "/golf/first-year-cost-planner/",
     "/golf/beginner-setup-checklist/",
     "/racing/room-fit-checker/",
+    "/golf/viewing-distance-planner/",
+    "/golf/room-darkness-planner/",
+    "/racing/seating-and-pedal-planner/",
+    "/golf/golf-simulator-acoustics/",
 }
 for _pg in PAGES:
     if _pg["path"] in _TOOL_PATHS:

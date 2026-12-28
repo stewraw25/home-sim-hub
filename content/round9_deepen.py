@@ -83,6 +83,7 @@ _add("/golf/golf-simulator-lighting-and-glare/", '''
 <li>Do not hang a fitting where a club could hit it. Measure from the mat, as on the [[link:/golf/golf-simulator-ceiling-height/|ceiling height]] guide.</li>
 </ol>
 <p>New garage or loft lighting is electrical work. Ask a qualified electrician; see [[link:/golf/golf-simulator-power-and-ventilation/|power and ventilation]].</p>
+<p>Match windows, a garage door, the monitor type and a projector on the [[link:/golf/room-darkness-planner/|room darkness planner]].</p>
 ''', [
     ("Have you measured how dark a bay should be?", "No. We do not publish a lux or nits figure. Follow the official manual for your launch monitor and projector."),
 ])
@@ -176,6 +177,7 @@ _add("/racing/sim-racing-seating-position/", '''
 <li>Set the screen after the seat and wheel, so you are not leaning to see it. VESA and triple-stand notes are on [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</li>
 </ol>
 <p>Change one setting at a time. Stop if you feel pain or numbness, and seek professional advice if it persists.</p>
+<p>Match the mount, pedal location and listed pedal set on the [[link:/racing/seating-and-pedal-planner/|seating and pedal planner]].</p>
 ''')
 
 _add("/racing/pedals/", '''
@@ -344,7 +346,7 @@ _add("/golf/golf-simulator-noise-and-neighbours/", '''
 <p>We have not measured sound from a mat, a net or a club, and we do not publish a dB figure. The steps below are planning only.</p>
 <ol>
 <li>Note whether you share a wall, floor or garden fence, and what time you will practise. Evening sessions in a mid-terrace garage are a different question from a detached garden room.</li>
-<li>A hitting mat and a net reduce damage; they do not automatically make a shot quiet. Official product pages on this site do not give a noise rating we can cite.</li>
+<li>A hitting mat and a net reduce damage; they do not automatically make a shot quiet. Official projector fan ratings are on [[link:/golf/golf-simulator-acoustics/|acoustics and projector noise]]. Club, mat and ball sounds still have no measured figure on this site.</li>
 <li>If you rent, check the tenancy and any building rules before you install a bay. We are not giving legal advice.</li>
 <li>For rebound and broken glass, use [[link:/golf/golf-simulator-safety-and-neighbours/|safety and neighbours]]. For doors and floors in a flat, see [[link:/golf/golf-simulator-in-a-uk-flat/|UK flats]].</li>
 </ol>

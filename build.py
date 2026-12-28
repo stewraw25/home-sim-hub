@@ -1483,6 +1483,10 @@ def main():
         "/golf/first-year-cost-planner/",
         "/golf/beginner-setup-checklist/",
         "/racing/room-fit-checker/",
+        "/golf/viewing-distance-planner/",
+        "/golf/room-darkness-planner/",
+        "/racing/seating-and-pedal-planner/",
+        "/golf/golf-simulator-acoustics/",
     }
     llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
                  "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}

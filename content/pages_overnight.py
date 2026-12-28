@@ -49,11 +49,11 @@ def _page(path, q, a, title, short, crumbs, desc, faq, related, body, **extra):
 TOOLS_HUB = _page(
     "/tools/",
     "Which planning tools does this site provide?",
-    "This hub lists the interactive planning tools on [[SITE_NAME]]. Golf tools cover room fit, screen and projector throw, dated hardware baskets, first-year hardware plus official software, and a beginner set-up checklist. The racing tool compares a measured floor with official Playseat and Next Level Racing footprints. Each tool runs in the browser. Nothing is sent off the page. Figures are official maker numbers or dated snapshots, not tests.",
+    "This hub lists the interactive planning tools on [[SITE_NAME]]. Golf tools cover room fit, screen and projector throw, viewing distance, room darkness, dated costs, a beginner checklist and official projector fan ratings. Racing tools compare a measured floor with official footprints, and plan seat and pedal positions from official figures. Each tool runs in the browser. Nothing is sent off the page. Figures are official maker numbers or dated snapshots, not tests.",
     "Interactive planning tools (UK)",
     "Planning tools",
     [],
-    "UK planning tools for a home golf bay or sim racing rig: room fit, screen throw, dated costs and a beginner checklist.",
+    "UK planning tools for a home golf bay or sim racing rig: room fit, throw, viewing distance, darkness, costs and seating.",
     [
         ("Do these tools send my measurements anywhere?", "No. Each tool runs in your browser. Nothing is sent to this site or to a third party."),
         ("Are the results a product ranking?", "No. The tools compare your numbers with official maker figures or dated prices already on this site. They do not score or rank products."),
@@ -63,7 +63,11 @@ TOOLS_HUB = _page(
         ("/golf/golf-bay-calculator/", "Golf bay calculator", "Ceiling, width, depth and launch monitor type."),
         ("/golf/screen-and-throw-calculator/", "Screen and throw calculator", "Listed screen sizes and official throw ratios."),
         ("/golf/beginner-setup-checklist/", "Beginner set-up checklist", "A first-bay order you can tick off."),
+        ("/golf/viewing-distance-planner/", "Viewing distance planner", "Official standing distance and leftover spectator depth."),
+        ("/golf/room-darkness-planner/", "Room darkness planner", "Official sunlight notes and cited projector lumens."),
         ("/racing/room-fit-checker/", "Sim racing room fit checker", "Official footprints against a measured floor."),
+        ("/racing/seating-and-pedal-planner/", "Seating and pedal planner", "Official footprints and pedal-force notes."),
+        ("/golf/golf-simulator-acoustics/", "Acoustics and projector noise", "Official projector fan ratings, no invented impact figure."),
     ],
     """<p class="lede">These tools help you plan a UK home golf bay or sim racing rig from figures already cited on this site. They run in your browser. They are planning checks, not measurements of your swing and not product tests.</p>
 <h2>Golf bay tools</h2>
@@ -75,11 +79,15 @@ TOOLS_HUB = _page(
 <a class="card tile" href="[[BP]]/golf/first-year-cost-planner/"><div><h3>First-year cost planner</h3><p>Hardware snapshots plus official first-year software, kept in the currency each source published.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-build-configurator/"><div><h3>Budget build configurator</h3><p>Dated golf and sim racing baskets by budget band.</p></div><span class="tile-cta">Open the configurator &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/beginner-setup-checklist/"><div><h3>Beginner set-up checklist</h3><p>Measure, choose a monitor type, stop the ball, then add a picture only if you want one.</p></div><span class="tile-cta">Open the checklist &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/viewing-distance-planner/"><div><h3>Viewing distance planner</h3><p>Official standing distance from the screen, and leftover depth for a spectator. Not projector throw.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/room-darkness-planner/"><div><h3>Room darkness planner</h3><p>Official Square Golf sunlight notes and cited projector lumens, with no invented lux figure.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
+<a class="card tile" href="[[BP]]/golf/golf-simulator-acoustics/"><div><h3>Acoustics and projector noise</h3><p>Official BenQ and Optoma fan ratings. Club and mat sounds stay unmeasured.</p></div><span class="tile-cta">Open the acoustics tool &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/room-measuring-checklist/"><div><h3>Room measuring checklist</h3><p>A printable list against official SkyTrak, Garmin and Rapsodo figures.</p></div><span class="tile-cta">Open the measuring list &rarr;</span></a>
 </div>
 <h2>Sim racing tools</h2>
 <div class="cards two">
 <a class="card tile" href="[[BP]]/racing/room-fit-checker/"><div><h3>Sim racing room fit checker</h3><p>Compare a measured floor with official Playseat and Next Level Racing footprints already cited on this site.</p></div><span class="tile-cta">Open the racing checker &rarr;</span></a>
+<a class="card tile" href="[[BP]]/racing/seating-and-pedal-planner/"><div><h3>Seating and pedal planner</h3><p>Official footprints and official Logitech and Fanatec pedal-force notes, with no invented seating angle.</p></div><span class="tile-cta">Open the planner &rarr;</span></a>
 <a class="card tile" href="[[BP]]/golf/budget-build-configurator/"><div><h3>Budget build configurator</h3><p>Includes dated sim racing baskets as well as golf bands.</p></div><span class="tile-cta">Open the configurator &rarr;</span></a>
 </div>
 <p>The homepage stays a short starting point. Use this hub when you want a tool rather than a reading list. The golf reading order is on [[link:/golf/start-here/|home golf: start here]].</p>
@@ -92,8 +100,12 @@ TOOLS_HUB = _page(
         ("First-year cost planner", "/golf/first-year-cost-planner/"),
         ("Budget build configurator", "/golf/budget-build-configurator/"),
         ("Beginner set-up checklist", "/golf/beginner-setup-checklist/"),
+        ("Viewing distance planner", "/golf/viewing-distance-planner/"),
+        ("Room darkness planner", "/golf/room-darkness-planner/"),
+        ("Acoustics and projector noise", "/golf/golf-simulator-acoustics/"),
         ("Room measuring checklist", "/golf/room-measuring-checklist/"),
         ("Sim racing room fit checker", "/racing/room-fit-checker/"),
+        ("Seating and pedal planner", "/racing/seating-and-pedal-planner/"),
     ],
 )
 
@@ -116,6 +128,7 @@ SCREEN_CALC = _page(
         ("/golf/golf-simulator-impact-screens/", "Impact screens", "Listed sizes and official SimSpace wall gap."),
         ("/golf/projector-throw-ratio-and-room-depth/", "Throw ratio and room depth", "Worked distances for 2.0 m, 2.4 m and 2.9 m images."),
         ("/golf/golf-simulator-projectors/", "Golf simulator projectors", "The three short-throw models listed on this site."),
+        ("/golf/viewing-distance-planner/", "Viewing distance planner", "Standing distance from the screen, not projector throw."),
         ("/golf/golf-bay-calculator/", "Golf bay calculator", "Ceiling, width and depth against official maker figures."),
     ],
     """<p class="lede">A projected bay needs a screen that fits the room and a projector that can fill that screen from the depth you have. This calculator uses only listed screen sizes and official throw ratios already on this site.</p>
@@ -180,7 +193,7 @@ SCREEN_CALC = _page(
 <tr><td>[[buy:optoma-gt1080hdr|Optoma GT1080HDR]]</td><td>0.49:1 fixed</td><td>Lamp; 3,800 lm already cited on this site</td><td>[[price:optoma-gt1080hdr]]</td></tr>
 </tbody>
 </table></div>
-<p>Throw distance is lens to image. It does not replace the hitting depth, the official gap behind the screen, or a slow swing test. Official SimSpace standing-distance notes are on [[link:/golf/impact-screen-distance-and-bounce-back/|impact screen distance and bounce-back]].</p>
+<p>Throw distance is lens to image. It does not replace the hitting depth, the official gap behind the screen, or a slow swing test. Official SimSpace standing-distance notes are on [[link:/golf/impact-screen-distance-and-bounce-back/|impact screen distance and bounce-back]]. Plan golfer and spectator depth on the [[link:/golf/viewing-distance-planner/|viewing distance planner]].</p>
 """ + SRC_THROW,
     tool=True,
 )
@@ -269,9 +282,9 @@ CHECKLIST = _page(
 <li><label><input type="checkbox" data-bsc="monitor"> <span><strong>Choose radar or camera from the depth.</strong> Behind-the-ball radar needs official depth behind the tee. Beside-the-ball camera units do not. See [[link:/compare/radar-vs-camera-launch-monitors/|radar vs camera]].</span></label></li>
 <li><label><input type="checkbox" data-bsc="mat"> <span><strong>Add a hitting mat.</strong> Listed sizes and dated prices are on [[link:/golf/golf-hitting-mats/|hitting mats]]. A hitting mat is not a putting green.</span></label></li>
 <li><label><input type="checkbox" data-bsc="catch"> <span><strong>Stop the ball</strong> with a net or an impact screen. A net is enough for shot numbers. See [[link:/golf/golf-net-vs-impact-screen/|net vs impact screen]].</span></label></li>
-<li><label><input type="checkbox" data-bsc="picture"> <span><strong>Add a picture only if you want one.</strong> That means an impact screen, a short-throw projector and software. Check listed screen size and official throw on the [[link:/golf/screen-and-throw-calculator/|screen and throw calculator]].</span></label></li>
+<li><label><input type="checkbox" data-bsc="picture"> <span><strong>Add a picture only if you want one.</strong> That means an impact screen, a short-throw projector and software. Check listed screen size and official throw on the [[link:/golf/screen-and-throw-calculator/|screen and throw calculator]], then standing distance on the [[link:/golf/viewing-distance-planner/|viewing distance planner]].</span></label></li>
 <li><label><input type="checkbox" data-bsc="software"> <span><strong>Read the software terms</strong> for the unit you chose. Some apps are free for range data. Course play may need a membership or credits. See [[link:/golf/golf-simulator-software/|software]] and [[link:/golf/first-year-cost-planner/|first-year cost planner]].</span></label></li>
-<li><label><input type="checkbox" data-bsc="safety"> <span><strong>Check safety, neighbours and power.</strong> Leave the maker's gap behind the catch, pad frames, and use a registered electrician for any new circuit. See [[link:/golf/golf-simulator-safety-and-neighbours/|safety]] and [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics]].</span></label></li>
+<li><label><input type="checkbox" data-bsc="safety"> <span><strong>Check safety, neighbours, light and power.</strong> Leave the maker's gap behind the catch, pad frames, and use a registered electrician for any new circuit. See [[link:/golf/golf-simulator-safety-and-neighbours/|safety]], [[link:/golf/room-darkness-planner/|room darkness]] and [[link:/golf/garage-electrics-for-a-golf-simulator/|garage electrics]].</span></label></li>
 </ol>
 <p id="bsc-progress" class="room-measure-note" role="status" aria-live="polite">0 of 8 steps ticked on this device.</p>
 </div>
@@ -357,7 +370,7 @@ RACE_FIT = _page(
 <tr><td>[[buy:nlr-f-gt-monitor-stand|F-GT monitor stand]]</td><td>20.32 x 60.96 cm listed</td><td>Amazon UK listing, 30 Nov 2026</td></tr>
 </tbody>
 </table></div>
-<p>The Next Level Racing GTLite Pro is described as foldable. We have not quoted an official footprint for it beyond the listing, so it is not in this checker. Triple-screen stands need the current official footprint plus viewing distance; see [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</p>
+<p>The Next Level Racing GTLite Pro is described as foldable. We have not quoted an official footprint for it beyond the listing, so it is not in this checker. Triple-screen stands need the current official footprint plus viewing distance; see [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]]. After the floor fits, plan the seat and pedals on the [[link:/racing/seating-and-pedal-planner/|seating and pedal planner]].</p>
 """ + SRC_RACE,
     tool=True,
 )
