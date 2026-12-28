@@ -503,3 +503,27 @@ ul.checklist li::before{content:"\2610";position:absolute;left:0;top:6px;color:v
 footer.site nav a { display:inline-flex;align-items:center;min-height:24px;padding:2px 0 }
 .sort-btn { display:inline-flex;align-items:center;min-height:24px;padding:3px 2px }
 .filter-bar button { min-height:28px }
+
+/* 28 Dec 2026: bay calculator recommendation and budget configurator */
+.bay-reco{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 16px}
+@media(min-width:700px){.bay-reco{grid-template-columns:1fr 1fr}}
+.bay-reco .fit-card{font-size:14px}
+.bc-tiers{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 16px}
+@media(min-width:640px){.bc-tiers{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.bc-tiers{grid-template-columns:repeat(4,1fr)}}
+.bc-tier{border-radius:12px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:10px 12px;min-height:44px}
+.bc-tier small{font-weight:500;color:var(--muted,#475569)}
+.bc-tier.is-active{background:#0f4c35;border-color:#0f4c35;color:#fff}
+.bc-tier.is-active small{color:#d1fae5}
+.bc-result{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#f8fafc}
+.bc-result h3{margin:0 0 6px}
+.bc-lines{list-style:none;padding:0;margin:8px 0}
+.bc-lines li{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0}
+.bc-lines li a{flex:1 1 60%}
+.bc-lines small{color:var(--muted,#475569);flex-basis:100%}
+.bc-total{font-size:1.1rem;margin:10px 0 4px}
+
+[hidden]{display:none!important}
+.bay-reco .fit-card strong,.room-results .fit-card strong{display:block}
+.bc-lines li a{flex:none}
+.bc-name{flex:1 1 55%}

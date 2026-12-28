@@ -19,6 +19,8 @@ SECTIONS = json.load(open(os.path.join(ROOT, "sections.json")))
 PRODUCTS = {p["slug"]: p for p in json.load(open(os.path.join(ROOT, "data", "products.json")))}
 COMPARE_ATTRS = json.load(open(os.path.join(ROOT, "data", "compare-attrs.json")))
 
+import affiliate_links  # central affiliate link manager (data/affiliate-links.json)
+
 spec = importlib.util.spec_from_file_location("pages", os.path.join(ROOT, "content", "pages.py"))
 pages_mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pages_mod)
@@ -50,6 +52,14 @@ def u(path):
 
 def full(path):
     return BASE_URL + path
+
+LINKS = affiliate_links.load(PRODUCTS, CFG.get("amazon_tag", ""), CFG.get("amazon_store") or "www.amazon.co.uk")
+
+
+def buy_href(slug):
+    """Outbound product URL from the central affiliate link manager."""
+    return LINKS.href(slug)
+
 
 def amz(asin):
     # amazon_tag is empty while there is no approved Amazon Associates account,
@@ -95,7 +105,7 @@ def product_card(slug):
         + (f'<p class="small">What the Amazon listing says:</p><ul>{lis}</ul>' if lis else "")
         + (f'<p class="facts">Listing details: {facts}</p>' if facts else "")
         + notes
-        + f'<a class="btn" href="{amz(p["asin"])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon &rarr;</a></div>'
+        + f'<a class="btn" href="{buy_href(slug)}" rel="sponsored nofollow noopener" target="_blank">{esc(LINKS.button_text(slug))} &rarr;</a></div>'
     )
 
 SVGS = {
@@ -436,7 +446,7 @@ def compare_rows(kind):
         setting_key = item.get("setting_key", "")
         setting_label = SETTING_LABELS.get(setting_key, item.get("setting", ""))
         platforms = " ".join(item.get("platform_keys") or [])
-        href = amz(p["asin"])
+        href = buy_href(slug)
         name = p["name"]
         if kind == "lm":
             rows.append(
@@ -849,20 +859,23 @@ def render(body):
 
     body = body.replace("[[HTML_SITEMAP]]", html_sitemap_markup())
     body = body.replace("[[BUDGET_JSON]]", budget_json())
+    if "[[BUILD_TIERS_JSON]]" in body:
+        body = body.replace("[[BUILD_TIERS_JSON]]", pages_mod._mod_d28.build_tiers_json())
     body = body.replace("[[LM_COMPARE_ROWS]]", compare_rows("lm"))
     body = body.replace("[[WH_COMPARE_ROWS]]", compare_rows("wh"))
     body = sub_brand(body)
     body = re.sub(r"\[\[p:([\w-]+)\]\]", lambda m: product_card(m.group(1)), body)
     body = re.sub(
         r"\[\[btn:([\w-]+)\|([^\]]+)\]\]",
-        lambda m: f'<a class="btn" href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))} &rarr;</a>',
+        lambda m: f'<a class="btn" href="{buy_href(m.group(1))}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))} &rarr;</a>',
         body,
     )
     body = re.sub(
         r"\[\[buy:([\w-]+)\|([^\]]+)\]\]",
-        lambda m: f'<a href="{amz(PRODUCTS[m.group(1)]["asin"])}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
+        lambda m: f'<a href="{buy_href(m.group(1))}" rel="sponsored nofollow noopener" target="_blank">{esc(m.group(2))}</a>',
         body,
     )
+    body = re.sub(r"\[\[aff:([\w-]+)\]\]", lambda m: html.escape(buy_href(m.group(1)), quote=True), body)
     body = annotate_priced_tables(body)
     body = resolve_checked_dates(body)
     body = re.sub(r"\[\[price:([\w-]+)\]\]", lambda m: f"{CUR_SYM}{PRODUCTS[m.group(1)]['price']}", body)
@@ -877,7 +890,19 @@ def render(body):
     body = body.replace("<th>", '<th scope="col">')
     return fix_table_headers(body)
 
-LOGO_ICON = '''<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07261a"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#hdrBg)"/><path d="M10 34V16.5C10 14.6 11.4 13 13.3 13H34.7C36.6 13 38 14.6 38 16.5V34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 34.5H40.5" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/><path d="M16 31.5C18.5 23.5 23.5 19.5 30.5 18.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/><circle cx="31.5" cy="18.3" r="4.6" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="31.5" cy="18.3" r="2.6" fill="#fff"/></svg>'''
+LOGO_ICON = '''<svg viewBox="0 0 64 64" aria-hidden="true"><defs>
+<linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d4a33"/><stop offset="1" stop-color="#03150e"/></linearGradient>
+<linearGradient id="cArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f6e3a1"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#cBg)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="none" stroke="#d4a437" stroke-opacity="0.45" stroke-width="1.4"/>
+<circle cx="32" cy="32" r="21" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<path d="M32 11v4.5M32 48.5V53M11 32h4.5M48.5 32H53" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="32" cy="32" r="13.5" fill="none" stroke="#34d399" stroke-opacity="0.8" stroke-width="1.6" stroke-dasharray="2.4 3.4"/>
+<path d="M18.5 43C22 29 30.5 21.5 45 19" fill="none" stroke="url(#cArc)" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18.5" cy="43" r="3" fill="#ffffff"/>
+<circle cx="45.5" cy="18.8" r="3" fill="#f6e3a1"/>
+<circle cx="32" cy="32" r="2.6" fill="#34d399"/></svg>'''
 
 DISC_SHORT = (
     'Amazon UK links on this page go straight to Amazon and carry no affiliate tag. '
@@ -1404,11 +1429,11 @@ def main():
     if CFG["noindex"]:
         robots = (
             "# Preview build: keep search and AI crawlers out until the real domain is live.\n"
-            "# At go-live (noindex=false), GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended and Bingbot are explicitly allowed.\n"
+            "# At go-live (noindex=false), Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, ClaudeBot, Claude-SearchBot, Applebot and Google-Extended are explicitly allowed (see robots.launch.txt).\n"
             "User-agent: *\nDisallow: /\n"
         )
     else:
-        ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Google-Extended", "Bingbot"]
+        ai_bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Applebot", "Google-Extended"]
         bot_rules = "\n".join(f"User-agent: {b}\nAllow: /\n" for b in ai_bots)
         robots = f"{bot_rules}\nUser-agent: *\nAllow: /\n\nSitemap: {full('/sitemap.xml')}\n"
     open(os.path.join(OUT, "robots.txt"), "w").write(robots)
@@ -1421,14 +1446,49 @@ def main():
         f"Every measurement and specification is cited from manufacturers' manuals, official product pages, and {STORE_LABEL} listings. The site-wide price check was {CFG['price_checked']}; later snapshots are dated on the product card. "
         "We do not test products hands-on and do not publish star ratings or review scores.",
         "",
-        "## Key Pages",
     ]
+    # Group the directory so AI search tools can find comparisons, tools and each topic quickly.
+    llms_groups = [
+        ("Home and comparison hubs", []),
+        ("Interactive tools", []),
+        ("Golf simulator guides", []),
+        ("Sim racing guides", []),
+        ("Flight simulator guides", []),
+        ("Site information", []),
+    ]
+    llms_tools = {"/golf/golf-bay-calculator/", "/golf/budget-build-configurator/", "/golf/budget-builder/", "/search/"}
+    llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
+                 "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}
     for pg in PAGES:
-        if pg["path"] == "/404.html":
+        path = pg["path"]
+        if path == "/404.html":
             continue
         p_title = sub_brand(pg["title"])
         p_desc = sub_brand(pg["description"])
-        llms_lines.append(f"- [{p_title}]({full(pg['path'])}): {p_desc}")
+        line = f"- [{p_title}]({full(path)}): {p_desc}"
+        if path in llms_tools:
+            idx = 1
+        elif path in llms_info:
+            idx = 5
+        elif path == "/" or path.startswith("/compare/"):
+            idx = 0
+        elif path.startswith("/golf/"):
+            idx = 2
+        elif path.startswith("/racing/"):
+            idx = 3
+        elif path.startswith("/flight/"):
+            idx = 4
+        else:
+            idx = 5
+        llms_groups[idx][1].append(line)
+    for g_title, g_lines in llms_groups:
+        if not g_lines:
+            continue
+        if llms_lines[-1] != "":
+            llms_lines.append("")
+        llms_lines.append(f"## {g_title}")
+        llms_lines.extend(g_lines)
+    llms_lines.extend(["", "## Sitemap", "", f"- [sitemap.xml]({full('/sitemap.xml')})"])
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(llms_lines) + "\n")
     if CFG.get("custom_domain") and not CFG["noindex"]:
         open(os.path.join(OUT, "CNAME"), "w").write(CFG["custom_domain"] + "\n")

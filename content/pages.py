@@ -126,6 +126,11 @@ _mod_d23 = importlib.util.module_from_spec(_spec_d23)
 _spec_d23.loader.exec_module(_mod_d23)
 DEC23_PAGES = _mod_d23.DEC23_PAGES
 
+_spec_d28 = importlib.util.spec_from_file_location("pages_dec28", os.path.join(_dir, "pages_dec28.py"))
+_mod_d28 = importlib.util.module_from_spec(_spec_d28)
+_spec_d28.loader.exec_module(_mod_d28)
+DEC28_PAGES = _mod_d28.DEC28_PAGES
+
 
 
 
@@ -1199,6 +1204,7 @@ dict(
     *ROUND13_QUALITY_PAGES,
     *ROUND16_PAGES,
     *DEC23_PAGES,
+    *DEC28_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1240,7 +1246,11 @@ dict(
 <li>Prices and availability were checked on the date shown on each page and may have changed. The price on Amazon at the time of purchase applies.</li>
 <li>A commission does not currently apply, and it does not change what we include. We list products that are relevant to the guide and that we can source from an official page or a dated public listing.</li>
 <li>Official store prices, when we can date them, are kept separate from Amazon snapshots and stay in the currency the official page published. The method is on [[link:/how-we-research/|how we research]].</li>
-</ul>'''),
+</ul>
+<h2>UK and US disclosure</h2>
+<p><strong>UK:</strong> Product links on this site go straight to the retailer, currently Amazon UK, with no affiliate tag. If we join an affiliate programme later, we may earn a commission if you buy through those links, at no extra cost to you. Any paid link is marked <code>rel="sponsored"</code> in the page code, and this page will name the programmes.</p>
+<p><strong>US:</strong> A US edition is not live yet. If one is published, the same rule applies: we will say clearly when a link can earn a commission, and we will follow the US Federal Trade Commission guidance on disclosing affiliate relationships. Until then, no US affiliate links are used.</p>
+<p>Every product link is managed from one list, so a link only becomes an affiliate link when a programme is approved and switched on. A commission would not change which products we list or the order we list them in.</p>'''),
 
 # ---------------- PRIVACY ----------------
 dict(
@@ -1302,3 +1312,4 @@ _mod_r14.apply_round14_depth(PAGES)
 _mod_r14f.apply_round14_factcheck(PAGES)
 _mod_r16.apply_round16_links(PAGES)
 _mod_d23.apply_dec23_links(PAGES)
+_mod_d28.apply_dec28(PAGES)
