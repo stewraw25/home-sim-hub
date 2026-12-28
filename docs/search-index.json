@@ -914,7 +914,7 @@
     {
       "title": "Home flight simulators (UK)",
       "url": "/flight/",
-      "description": "UK home flight sim guides: official control sizes, MSFS 2024 and X-Plane 12 requirements, and a dated cockpit footprint.",
+      "description": "UK home flight sim guides: official control sizes, a desk and cockpit fit checker, and MSFS 2024 requirements.",
       "excerpt": "This is a first set of UK home flight simulator guides. Every size, system requirement and store price names the official page we read, and the date we read it. We have not flown\u2026",
       "short": "Flight sim"
     },
@@ -1264,8 +1264,8 @@
     {
       "title": "Interactive planning tools (UK)",
       "url": "/tools/",
-      "description": "UK planning tools for a home golf bay or sim racing rig: room fit, throw, viewing distance, darkness, costs and seating.",
-      "excerpt": "These tools help you plan a UK home golf bay or sim racing rig from figures already cited on this site. They run in your browser. They are planning checks, not measurements of your\u2026",
+      "description": "UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, viewing distance and seating.",
+      "excerpt": "These tools help you plan a UK home golf bay, sim racing rig or flight-sim desk from official figures. They run in your browser. They are planning checks, not measurements of your\u2026",
       "short": "Planning tools"
     },
     {
@@ -1330,6 +1330,13 @@
       "description": "Courtesy notes for a UK sim racing rig in a flat, spare room or garage, without invented wheel or pedal decibel figures.",
       "excerpt": "A sim racing rig is usually quieter to plan than a golf bay, but that is not a measurement. We have not recorded a wheel, pedal or seat sound level, and this page does not invent\u2026",
       "short": "Racing noise and neighbours"
+    },
+    {
+      "title": "Flight sim room fit checker (UK)",
+      "url": "/flight/room-fit-checker/",
+      "description": "Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.",
+      "excerpt": "Golf and sim racing already have room-fit checkers. This one is for a flight-sim desk or the official Next Level Racing flight cockpit. Enter the space you measured. The checker\u2026",
+      "short": "Flight room fit checker"
     },
     {
       "title": "About Home Sim Pro",

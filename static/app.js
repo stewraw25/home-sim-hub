@@ -1671,3 +1671,175 @@ if (document.getElementById("seating-pedal-planner")) {
   loadSeatingTicks();
 }
 if (document.getElementById("acoustics-planner")) updateAcoustics();
+
+function ffcUnits() {
+  var el = document.querySelector('input[name="ffc-units"]:checked');
+  return el ? el.value : "m";
+}
+function ffcLayout() {
+  var el = document.querySelector('input[name="ffc-layout"]:checked');
+  return el ? el.value : "desk";
+}
+function ffcMetresFromFtIn(ftId, inId) {
+  return (gfcVal(ftId) + gfcVal(inId) / 12) / M_TO_FT;
+}
+function ffcDim(dim) {
+  if (ffcUnits() === "ft" && document.getElementById("ffc-" + dim + "-ft")) {
+    return ffcMetresFromFtIn("ffc-" + dim + "-ft", "ffc-" + dim + "-in");
+  }
+  return gfcVal("ffc-" + dim);
+}
+function ffcSyncFromMetres() {
+  ["dw", "dd", "cl", "cw"].forEach(function (dim) {
+    var el = document.getElementById("ffc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("ffc-" + dim));
+    var ftEl = document.getElementById("ffc-" + dim + "-ft");
+    var inEl = document.getElementById("ffc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+var ffcImperialDirty = {};
+function ffcSyncFromImperial() {
+  ["dw", "dd", "cl", "cw"].forEach(function (dim) {
+    if (!ffcImperialDirty[dim]) return;
+    var el = document.getElementById("ffc-" + dim);
+    if (!el) return;
+    el.value = (Math.round(ffcMetresFromFtIn("ffc-" + dim + "-ft", "ffc-" + dim + "-in") * 100) / 100).toFixed(2);
+    ffcImperialDirty[dim] = false;
+  });
+}
+function ffcApplyPanels() {
+  var unit = ffcUnits();
+  var layout = ffcLayout();
+  document.querySelectorAll("[data-ffc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-ffc-panel") !== unit;
+  });
+  document.querySelectorAll("[data-ffc-layout]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-ffc-layout") !== layout;
+  });
+  var pedals = document.getElementById("ffc-pedals");
+  var pedalBox = document.querySelector("[data-ffc-pedals]");
+  if (pedalBox) pedalBox.hidden = !(pedals && pedals.checked && layout === "desk");
+  var door = document.getElementById("ffc-door");
+  var doorBox = document.querySelector("[data-ffc-door]");
+  if (doorBox) doorBox.hidden = !(door && door.checked && layout === "cockpit");
+}
+function ffcCovers(a, b, x, y) {
+  return (a + 1e-9 >= x && b + 1e-9 >= y) || (a + 1e-9 >= y && b + 1e-9 >= x);
+}
+function ffcCard(ok, title, text, warn) {
+  var cls = warn ? "fit-warn" : (ok ? "fit-ok" : "fit-no");
+  return '<div class="fit-card ' + cls + '"><strong>' + title + "</strong> " + text + "</div>";
+}
+function updateFlightFit() {
+  var box = document.getElementById("ffc-results");
+  if (!box) return;
+  var cards = [];
+  if (ffcLayout() === "desk") {
+    var w = ffcDim("dw");
+    var d = ffcDim("dd");
+    var yoke = ffcCovers(w, d, 0.464, 0.31);
+    cards.push(ffcCard(yoke, "Logitech Flight Yoke, official plan edges 46.4 cm and 31 cm", yoke
+      ? "Your desk covers both published plan edges, either way round. Official Logitech pages disagree on which edge is width, so this check does not pick a desk-front width. The yoke clamp is listed separately and is not added here."
+      : "Your desk is under the two published yoke plan edges, 46.4 cm and 31 cm. Measure again before you clamp the yoke."));
+    var throttle = ffcCovers(w, d, 0.175, 0.175);
+    cards.push(ffcCard(throttle, "Logitech throttle quadrant, official 17.5 x 17.5 cm", throttle
+      ? "Your desk covers the published throttle size. This check is for the throttle on its own, not for the yoke and throttle side by side."
+      : "Your desk is under the published 17.5 x 17.5 cm throttle size."));
+    var alpha = ffcCovers(w, d, 0.41, 0.273);
+    cards.push(ffcCard(alpha, "Honeycomb Alpha, official 410 mm by 273 mm", alpha
+      ? "Your desk covers the published Alpha size. The dimension block re-read on 28 Dec 2026 did not print a clamp size, so leave extra room for the mount."
+      : "Your desk is under the published Alpha size of 410 mm by 273 mm."));
+    var bravo = ffcCovers(w, d, 0.382, 0.273);
+    cards.push(ffcCard(bravo, "Honeycomb Bravo, official 382 mm by 273 mm", bravo
+      ? "Your desk covers the published Bravo size. The dimension block re-read on 28 Dec 2026 did not print a clamp size, so leave extra room for the mount."
+      : "Your desk is under the published Bravo size of 382 mm by 273 mm."));
+    var stick = ffcCovers(w, d, 0.195, 0.195);
+    cards.push(ffcCard(stick, "Thrustmaster TCA Sidestick, official 195 x 195 mm", stick
+      ? "Your desk covers the published sidestick size."
+      : "Your desk is under the published 195 x 195 mm sidestick size."));
+    if (w + 1e-9 >= 0.255 && d + 1e-9 >= 0.255) {
+      cards.push(ffcCard(true, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Your desk covers 255 mm both ways, so it covers every published edge whichever official label is correct."));
+    } else if (w + 1e-9 < 0.085 && d + 1e-9 < 0.085) {
+      cards.push(ffcCard(false, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Your desk is under the smallest published edge, 85 mm."));
+    } else {
+      cards.push(ffcCard(false, "Thrustmaster TCA Quadrant, published edges 85, 145 and 255 mm", "Official Thrustmaster pages disagree on which edge is width, depth or height. This desk does not cover 255 mm both ways, so the checker cannot confirm a fit from the labels alone.", true));
+    }
+    var pedals = document.getElementById("ffc-pedals");
+    if (pedals && pedals.checked) {
+      var fw = gfcVal("ffc-fw");
+      var fd = gfcVal("ffc-fd");
+      var charlie = ffcCovers(fw, fd, 0.498, 0.457);
+      cards.push(ffcCard(charlie, "Honeycomb Charlie pedals, official 498 x 457 mm", charlie
+        ? "The floor you entered covers the published pedal size. Chair legs and a desk pedestal can still block that floor."
+        : "The floor you entered is under the published Charlie size of 498 x 457 mm."));
+    }
+    cards.push('<p class="room-measure-note">Each control is checked on its own. No minimum desk size is published here.</p>');
+  } else {
+    var len = ffcDim("cl");
+    var wid = ffcDim("cw");
+    var fits = ffcCovers(len, wid, 1.53, 0.99);
+    cards.push(ffcCard(fits, "Next Level Racing NLR-S018, official 153 x 99 cm", fits
+      ? "Your clear floor covers the official cockpit length and width, either way round. The official figure does not include a monitor stand, or space to get in and out."
+      : "Your clear floor is under the official NLR-S018 size of 153 cm by 99 cm."));
+    var heightEl = document.getElementById("ffc-ch");
+    if (heightEl && heightEl.value !== "") {
+      var height = gfcVal("ffc-ch");
+      var tall = height + 1e-9 >= 1.22;
+      cards.push(ffcCard(tall, "NLR-S018 official height 122 cm", tall
+        ? "The clear height you entered covers the official 122 cm product height. Seat adjustment and a headset are not in that figure."
+        : "The clear height you entered is under the official 122 cm product height."));
+    }
+    var userEl = document.getElementById("ffc-uh");
+    if (userEl && userEl.value !== "") {
+      var user = gfcVal("ffc-uh");
+      var inRange = user + 1e-9 >= 1.2 && user - 1e-9 <= 2.1;
+      cards.push(ffcCard(inRange, "NLR-S018 supported user height 120 to 210 cm", inRange
+        ? "The user height you entered is inside the official supported range. This is the maker's range, not a comfort test."
+        : "The user height you entered is outside the official supported range of 120 to 210 cm."));
+    }
+    var door = document.getElementById("ffc-door");
+    if (door && door.checked) {
+      var dw = gfcVal("ffc-door-w");
+      var dh = gfcVal("ffc-door-h");
+      var packed = ffcCovers(dw, dh, 1.0, 0.54) && dh + 1e-9 >= 0.48 && dw + 1e-9 >= 0.48;
+      cards.push(ffcCard(packed, "NLR-S018 packed box, official 100 x 54 x 48 cm", packed
+        ? "The doorway opening you entered can cover the packed box in one orientation. This is the box size, not the assembled cockpit."
+        : "The doorway opening you entered does not cover the official packed box of 100 x 54 x 48 cm in a simple orientation check. We do not publish a standard UK door width."));
+    }
+    cards.push('<p class="room-measure-note">Official NLR-S018 figures only. Boeing editions are separate variants and are not sized here.</p>');
+  }
+  box.innerHTML = cards.join("");
+}
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("ffc-") === 0) {
+    if (/-ft$|-in$/.test(id)) {
+      var dim = id.replace(/^ffc-/, "").replace(/-ft$|-in$/, "");
+      ffcImperialDirty[dim] = true;
+      ffcSyncFromImperial();
+    } else if (id === "ffc-dw" || id === "ffc-dd" || id === "ffc-cl" || id === "ffc-cw") ffcSyncFromMetres();
+    updateFlightFit();
+  }
+});
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "ffc-units") {
+    if (e.target.value === "ft") ffcSyncFromMetres();
+    else ffcSyncFromImperial();
+    ffcApplyPanels();
+    updateFlightFit();
+  }
+  if (e.target.name === "ffc-layout" || e.target.id === "ffc-pedals" || e.target.id === "ffc-door") {
+    ffcApplyPanels();
+    updateFlightFit();
+  }
+});
+if (document.getElementById("flight-fit-checker")) {
+  ffcSyncFromMetres();
+  ffcApplyPanels();
+  updateFlightFit();
+}

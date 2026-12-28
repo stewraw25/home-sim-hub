@@ -548,3 +548,13 @@ footer.site nav a { display:inline-flex;align-items:center;min-height:24px;paddi
   .tbl{margin-left:-4px;margin-right:-4px}
   .cards.two,.cards.three{grid-template-columns:1fr}
 }
+@media(max-width:430px){
+  .wrap{padding-left:14px;padding-right:14px}
+  header.site .wrap{gap:8px 10px}
+  nav.main{gap:4px 6px}
+  nav.main a{padding:8px 9px}
+  .room-tool{padding:14px 12px}
+  .room-ft-pair{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);gap:6px}
+  .room-field input{min-width:0}
+  h1{font-size:1.55rem}
+}

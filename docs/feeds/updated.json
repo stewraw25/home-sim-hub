@@ -7,6 +7,13 @@
   "language": "en-GB",
   "items": [
     {
+      "id": "2026-12-28-overnight-flight-fit",
+      "url": "https://homesimpro.co.uk/flight/room-fit-checker/",
+      "title": "28 Dec 2026 flight sim room fit checker",
+      "content_text": "A flight-sim room fit checker was added for a measured desk or floor. It uses official Logitech, Honeycomb, Thrustmaster and Next Level Racing NLR-S018 sizes re-read on 28 Dec 2026. Logitech UK and support pages disagree on which yoke edge is width, so the checker uses both published plan edges and does not invent a minimum desk size. The tools hub and flight hub link to the checker. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-28T23:50:00+00:00"
+    },
+    {
       "id": "2026-12-28-overnight-room-planning",
       "url": "https://homesimpro.co.uk/updated/",
       "title": "28 Dec 2026 viewing, darkness, seating and acoustics tools",
