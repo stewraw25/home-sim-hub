@@ -131,7 +131,10 @@ _mod_d28 = importlib.util.module_from_spec(_spec_d28)
 _spec_d28.loader.exec_module(_mod_d28)
 DEC28_PAGES = _mod_d28.DEC28_PAGES
 
-
+_spec_exp = importlib.util.spec_from_file_location("pages_expansion", os.path.join(_dir, "pages_expansion.py"))
+_mod_exp = importlib.util.module_from_spec(_spec_exp)
+_spec_exp.loader.exec_module(_mod_exp)
+EXPANSION_PAGES = _mod_exp.EXPANSION_PAGES
 
 
 GOLF = [("Home golf", "/golf/")]
@@ -1205,6 +1208,7 @@ dict(
     *ROUND16_PAGES,
     *DEC23_PAGES,
     *DEC28_PAGES,
+    *EXPANSION_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(

@@ -532,8 +532,9 @@ function runGuideQuiz() {
     items.push(quizItem("/golf/planning-a-home-golf-simulator/", "Planning order", "Measure the room first, then the monitor type, then a net or enclosure."));
     items.push(quizItem("/golf/room-size-guide/", "Room size guide", "Official ceiling, width and depth figures, plus the room-size checker."));
     if (room === "garage") {
+      items.push(quizItem("/golf/garage-room-fit-checker/", "Garage fit checker", "Enter your garage dimensions and get a fit verdict."));
+      items.push(quizItem("/golf/garage-golf-simulator-setups-uk/", "Garage setups UK", "Single vs double garage planning guide."));
       items.push(quizItem("/golf/garage-golf-simulator/", "Garage golf simulator", "Door tracks, opening the door, and garage-bay baskets."));
-      items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "How the same official figures apply in each setting."));
     } else if (room === "spare") {
       items.push(quizItem("/golf/golf-simulator-small-rooms/", "Small rooms and spare rooms", "Working near official 9 to 10 ft ceiling figures and the generally suggested 12 ft of width."));
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "A side-by-side of the three room types."));
@@ -541,7 +542,8 @@ function runGuideQuiz() {
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "What to measure in a loft, without invented hatch or loading figures."));
       items.push(quizItem("/golf/golf-simulator-ceiling-height/", "Ceiling height", "Measure from the mat to the lowest point on the slope."));
     } else if (room === "garden") {
-      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room or shed", "A separate setting from a garage or a spare room."));
+      items.push(quizItem("/golf/garden-room-golf-simulator-uk/", "Garden room planning UK", "Size, planning permission, electrics and insulation."));
+      items.push(quizItem("/golf/golf-simulator-garden-room/", "Garden room basics", "A separate setting from a garage or a spare room."));
     } else {
       items.push(quizItem("/golf/garage-vs-spare-room-vs-loft/", "Garage, spare room or loft", "Compare the three indoor settings before you measure."));
     }
@@ -554,6 +556,7 @@ function runGuideQuiz() {
     } else {
       items.push(quizItem("/golf/enclosure-vs-open-bay/", "Enclosure vs open bay", "A framed enclosure compared with a net or cage."));
     }
+    items.push(quizItem("/golf/budget-builder-uk/", "UK budget builder", "Build your own budget with component selection."));
     if (budget === "1000") {
       items.push(quizItem("/golf/golf-simulators-under-1000/", "Simulators under £1,000", "Four dated net-and-monitor baskets. Projected bays sat above this band."));
     } else if (budget === "2500") {
@@ -860,3 +863,281 @@ document.addEventListener("click", function (e) {
 });
 if (document.getElementById("bay-reco")) updateBayReco();
 if (document.getElementById("build-config")) bcRenderTiers();
+
+/* Garage Fit Checker - new tool (28 Dec 2026) */
+var gfcPresets = {
+  single: { h: 2.40, w: 2.40, d: 4.90 },
+  double: { h: 2.70, w: 5.50, d: 5.50 },
+  spare:  { h: 2.40, w: 3.00, d: 4.00 },
+  garden: { h: 2.50, w: 4.00, d: 5.00 }
+};
+
+function gfcUnits() {
+  var el = document.querySelector('input[name="gfc-units"]:checked');
+  return el ? el.value : "m";
+}
+
+function gfcVal(id) {
+  return parseFloat((document.getElementById(id) || {}).value) || 0;
+}
+
+function gfcChoice(name, fallback) {
+  var el = document.querySelector('input[name="' + name + '"]:checked');
+  return el ? el.value : fallback;
+}
+
+function gfcMetresFromFtIn(ftId, inId) {
+  var ft = gfcVal(ftId);
+  var inch = gfcVal(inId);
+  return (ft + inch / 12) / M_TO_FT;
+}
+
+function gfcDimMetres(dim) {
+  if (gfcUnits() === "ft") return gfcMetresFromFtIn("gfc-" + dim + "-ft", "gfc-" + dim + "-in");
+  return gfcVal("gfc-" + dim);
+}
+
+function gfcSyncFromMetres() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("gfc-" + dim);
+    if (!el) return;
+    var parts = splitFtIn(gfcVal("gfc-" + dim));
+    var ftEl = document.getElementById("gfc-" + dim + "-ft");
+    var inEl = document.getElementById("gfc-" + dim + "-in");
+    if (ftEl) ftEl.value = parts.ft;
+    if (inEl) inEl.value = parts.inch;
+  });
+}
+
+function gfcSyncFromImperial() {
+  ["h", "w", "d"].forEach(function (dim) {
+    var el = document.getElementById("gfc-" + dim);
+    if (!el) return;
+    var m = gfcMetresFromFtIn("gfc-" + dim + "-ft", "gfc-" + dim + "-in");
+    el.value = (Math.round(m * 100) / 100).toFixed(2);
+  });
+}
+
+function gfcApplyPanels() {
+  var unit = gfcUnits();
+  document.querySelectorAll("[data-gfc-panel]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-gfc-panel") !== unit;
+  });
+}
+
+function gfcFmtEntered(metres) {
+  return fmtMeasure(metres, gfcUnits() === "ft" ? "ft" : "m");
+}
+
+function updateGarageFit() {
+  var box = document.getElementById("gfc-results");
+  if (!box) return;
+  
+  var h = gfcDimMetres("h");
+  var w = gfcDimMetres("w");
+  var d = gfcDimMetres("d");
+  var hand = gfcChoice("gfc-hand", "right");
+  var height = gfcChoice("gfc-height", "over");
+  var monitor = gfcChoice("gfc-monitor", "either");
+  
+  var needW = hand === "both" ? 3.96 : 3.66;
+  var radarDepth = 4.57;
+  var cameraWidth = 0.5;
+  
+  var cards = [];
+  
+  // Ceiling verdict
+  var ceilCls, ceilText;
+  if (h >= 3.05) {
+    ceilCls = "fit-ok";
+    ceilText = "Meets SkyTrak's 10 ft (3.05 m) figure for typically ample clearance. Good for full driver swings.";
+  } else if (h >= 2.74) {
+    ceilCls = "fit-warn";
+    if (height === "under") {
+      ceilText = "Meets 9 ft (2.74 m). Rapsodo says this may suit golfers about 5 ft 8 in and under. Do a slow swing test.";
+    } else {
+      ceilText = "Between 9 ft (2.74 m) and 10 ft (3.05 m). Rapsodo says taller golfers may need 10 or 11 ft. Do a slow swing test.";
+    }
+  } else {
+    ceilCls = "fit-no";
+    ceilText = "Under 9 ft (2.74 m). A full driver swing is likely to hit the ceiling. Consider irons-only practice or a taller room.";
+  }
+  cards.push('<div class="fit-card ' + ceilCls + '"><strong>Ceiling: ' + gfcFmtEntered(h) + '</strong> ' + ceilText + '</div>');
+  
+  // Width verdict
+  var widthCls, widthText;
+  if (w >= needW) {
+    widthCls = "fit-ok";
+    widthText = "Meets SkyTrak's suggested 12 ft (3.66 m)" + (hand === "both" ? " plus extra for left- and right-handed golfers" : "") + ". Room for enclosure and swing.";
+  } else if (w >= 3.0) {
+    widthCls = "fit-warn";
+    widthText = "Under 12 ft (3.66 m). May work with a narrower screen, but check swing clearance carefully.";
+  } else {
+    widthCls = "fit-no";
+    widthText = "Under 3 m (10 ft). Very tight for safe swings. Consider whether a golf bay is practical here.";
+  }
+  cards.push('<div class="fit-card ' + widthCls + '"><strong>Width: ' + gfcFmtEntered(w) + '</strong> ' + widthText + '</div>');
+  
+  // Launch monitor recommendation
+  var monCls, monTitle, monText;
+  if (d >= radarDepth && w >= needW) {
+    monCls = "fit-ok";
+    monTitle = "Either radar or camera suits this room";
+    monText = "Depth of " + gfcFmtEntered(d) + " meets Rapsodo's 15 ft+ (4.57 m) indoor total. Both behind-the-ball radar (Garmin R10, Rapsodo) and beside-the-ball camera (SkyTrak, Garmin R50) can work.";
+  } else if (d >= 3.5 && w >= 3.0) {
+    monCls = "fit-warn";
+    monTitle = "Camera (beside ball) recommended";
+    monText = "Depth of " + gfcFmtEntered(d) + " is tight for radar units. A camera launch monitor beside the ball (SkyTrak, Garmin R50, Square Golf) does not need room behind the golfer.";
+  } else {
+    monCls = "fit-no";
+    monTitle = "Space is tight for a full simulator";
+    monText = "Consider a practice net for the garden, or measure a larger room. Indoor simulators typically need more space than this.";
+  }
+  cards.push('<div class="fit-card ' + monCls + '"><strong>' + monTitle + '</strong> ' + monText + '</div>');
+  
+  // Screen size suggestion
+  var screenW = Math.max(1.5, Math.min(3.0, w - 0.6));
+  var screenCls = screenW >= 2.4 ? "fit-ok" : (screenW >= 2.0 ? "fit-warn" : "fit-no");
+  var screenText = "Based on width of " + gfcFmtEntered(w) + ", a screen around " + screenW.toFixed(1) + " m (" + Math.round(screenW * M_TO_FT) + " ft) wide allows room for side clearance. This is a suggestion, not an official requirement.";
+  cards.push('<div class="fit-card ' + screenCls + '"><strong>Suggested screen width: ~' + screenW.toFixed(1) + ' m</strong> ' + screenText + '</div>');
+  
+  box.innerHTML = cards.join("") + '<p class="room-measure-note">These results use official figures from SkyTrak, Rapsodo and Garmin manuals. Always do a slow swing test before installing equipment.</p>';
+}
+
+document.addEventListener("click", function (e) {
+  var preset = e.target.closest && e.target.closest("[data-gfc-preset]");
+  if (preset) {
+    var key = preset.getAttribute("data-gfc-preset");
+    var vals = gfcPresets[key];
+    if (vals) {
+      document.getElementById("gfc-h").value = vals.h.toFixed(2);
+      document.getElementById("gfc-w").value = vals.w.toFixed(2);
+      document.getElementById("gfc-d").value = vals.d.toFixed(2);
+      gfcSyncFromMetres();
+      updateGarageFit();
+    }
+  }
+});
+
+document.addEventListener("input", function (e) {
+  if (!e.target) return;
+  var id = e.target.id || "";
+  if (id.indexOf("gfc-") === 0) {
+    if (/-ft$|-in$/.test(id)) gfcSyncFromImperial();
+    else gfcSyncFromMetres();
+    updateGarageFit();
+  }
+});
+
+document.addEventListener("change", function (e) {
+  if (!e.target) return;
+  if (e.target.name === "gfc-units") {
+    if (e.target.value === "ft") gfcSyncFromMetres();
+    else gfcSyncFromImperial();
+    gfcApplyPanels();
+    updateGarageFit();
+  }
+  if (e.target.name && e.target.name.indexOf("gfc-") === 0) updateGarageFit();
+});
+
+if (document.getElementById("garage-fit-checker")) {
+  gfcSyncFromMetres();
+  gfcApplyPanels();
+  updateGarageFit();
+}
+
+/* UK Budget Builder - new tool (28 Dec 2026) */
+function ukbbData() {
+  var el = document.getElementById("ukbb-data");
+  try { return el ? JSON.parse(el.textContent) : null; } catch (e) { return null; }
+}
+
+function renderUKBudgetBuilder() {
+  var data = ukbbData();
+  var grid = document.getElementById("ukbb-grid");
+  var results = document.getElementById("ukbb-results");
+  if (!data || !grid || !results) return;
+  
+  var cats = data.categories || [];
+  var html = [];
+  
+  cats.forEach(function (cat) {
+    html.push('<div class="budget-select-group">');
+    html.push('<label for="ukbb-' + cat.id + '">' + escapeHtml(cat.label) + (cat.required ? ' *' : ' (optional)') + '</label>');
+    html.push('<select id="ukbb-' + cat.id + '" data-ukbb-cat="' + cat.id + '">');
+    if (!cat.required) {
+      html.push('<option value="">Skip this category</option>');
+    }
+    cat.options.forEach(function (opt, idx) {
+      var selected = cat.required && idx === 0 ? ' selected' : '';
+      html.push('<option value="' + idx + '"' + selected + '>' + escapeHtml(opt.name) + ' (£' + opt.price_low + '–£' + opt.price_high + ')</option>');
+    });
+    html.push('</select>');
+    html.push('</div>');
+  });
+  
+  grid.innerHTML = html.join("");
+  updateUKBudgetBuilder();
+}
+
+function updateUKBudgetBuilder() {
+  var data = ukbbData();
+  var results = document.getElementById("ukbb-results");
+  if (!data || !results) return;
+  
+  var cats = data.categories || [];
+  var totalLow = 0;
+  var totalHigh = 0;
+  var items = [];
+  
+  cats.forEach(function (cat) {
+    var sel = document.getElementById("ukbb-" + cat.id);
+    if (!sel || sel.value === "") return;
+    var idx = parseInt(sel.value, 10);
+    var opt = cat.options[idx];
+    if (opt) {
+      totalLow += opt.price_low;
+      totalHigh += opt.price_high;
+      items.push({
+        name: opt.name,
+        low: opt.price_low,
+        high: opt.price_high,
+        note: opt.note,
+        checked: opt.checked
+      });
+    }
+  });
+  
+  if (items.length === 0) {
+    results.innerHTML = '<p><strong>No items selected.</strong> Choose components above to build your budget.</p>';
+    return;
+  }
+  
+  var html = [];
+  html.push('<h3>Your estimated UK budget</h3>');
+  html.push('<div class="fit-card fit-ok"><strong>Total: £' + totalLow.toLocaleString() + ' – £' + totalHigh.toLocaleString() + '</strong></div>');
+  
+  html.push('<h4>Shopping checklist</h4>');
+  html.push('<ul class="budget-checklist">');
+  items.forEach(function (item) {
+    html.push('<li><strong>' + escapeHtml(item.name) + '</strong>: £' + item.low + '–£' + item.high);
+    if (item.note) html.push(' <span class="small">(' + escapeHtml(item.note) + ')</span>');
+    if (item.checked && item.checked !== "N/A" && item.checked !== "Est.") html.push(' <span class="small">Checked ' + escapeHtml(item.checked) + '</span>');
+    html.push('</li>');
+  });
+  html.push('</ul>');
+  
+  html.push('<p class="small">Prices are ranges based on dated Amazon UK snapshots and estimates. Actual prices vary by seller and change over time. Excludes delivery, installation and software subscriptions.</p>');
+  
+  results.innerHTML = html.join("");
+}
+
+document.addEventListener("change", function (e) {
+  if (e.target && e.target.hasAttribute && e.target.hasAttribute("data-ukbb-cat")) {
+    updateUKBudgetBuilder();
+  }
+});
+
+if (document.getElementById("uk-budget-builder")) {
+  renderUKBudgetBuilder();
+}
