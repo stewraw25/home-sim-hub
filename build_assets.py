@@ -19,19 +19,18 @@ WM_GAP = "" if (RAW2 and (RAW1 + RAW2) == SITE_NAME) else (" " if RAW2 else "")
 TAGLINE = html.escape(CFG["tagline"])
 
 MARK_INNER = '''<defs>
-<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c3f2d"/><stop offset="1" stop-color="#03170f"/></linearGradient>
-<linearGradient id="aArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5d98b"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
-<linearGradient id="aScreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/></linearGradient>
+<linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d4a33"/><stop offset="1" stop-color="#03150e"/></linearGradient>
+<linearGradient id="cArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f6e3a1"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
 </defs>
-<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#aBg)"/>
-<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="none" stroke="#d4a437" stroke-opacity="0.5" stroke-width="1.4"/>
-<rect x="13" y="15" width="34" height="29" rx="2.5" fill="url(#aScreen)"/>
-<path d="M13 45V19.5C13 17 15 15 17.5 15H42.5C45 15 47 17 47 19.5V30" fill="none" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M47 40v5" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round"/>
-<path d="M8.5 48.5H55.5" stroke="#34d399" stroke-width="2.8" stroke-linecap="round"/>
-<path d="M18 45C23 29 34 19 56 13.5" fill="none" stroke="url(#aArc)" stroke-width="3.4" stroke-linecap="round"/>
-<circle cx="18" cy="45" r="2.8" fill="#f8fafc"/>
-<circle cx="56" cy="13.5" r="3.3" fill="#f5d98b" stroke="#03170f" stroke-width="1.4"/>'''
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#cBg)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="none" stroke="#d4a437" stroke-opacity="0.45" stroke-width="1.4"/>
+<circle cx="32" cy="32" r="21" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<path d="M32 11v4.5M32 48.5V53M11 32h4.5M48.5 32H53" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="32" cy="32" r="13.5" fill="none" stroke="#34d399" stroke-opacity="0.8" stroke-width="1.6" stroke-dasharray="2.4 3.4"/>
+<path d="M18.5 43C22 29 30.5 21.5 45 19" fill="none" stroke="url(#cArc)" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18.5" cy="43" r="3" fill="#ffffff"/>
+<circle cx="45.5" cy="18.8" r="3" fill="#f6e3a1"/>
+<circle cx="32" cy="32" r="2.6" fill="#34d399"/>'''
 
 FAVICON_SVG = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="{html.escape(SITE_NAME)} icon">{MARK_INNER}</svg>\n'''
 
@@ -103,19 +102,18 @@ def section_og(filename, kicker, heading, sub, accent, icon_svg):
 
 # Geometric section marks only: no photographs and no people.
 GOLF_ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="240" height="240"><defs>
-<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c3f2d"/><stop offset="1" stop-color="#03170f"/></linearGradient>
-<linearGradient id="aArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5d98b"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
-<linearGradient id="aScreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/></linearGradient>
+<linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d4a33"/><stop offset="1" stop-color="#03150e"/></linearGradient>
+<linearGradient id="cArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f6e3a1"/><stop offset="1" stop-color="#d9a93a"/></linearGradient>
 </defs>
-<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#aBg)"/>
-<rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="none" stroke="#d4a437" stroke-opacity="0.5" stroke-width="1.4"/>
-<rect x="13" y="15" width="34" height="29" rx="2.5" fill="url(#aScreen)"/>
-<path d="M13 45V19.5C13 17 15 15 17.5 15H42.5C45 15 47 17 47 19.5V30" fill="none" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M47 40v5" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round"/>
-<path d="M8.5 48.5H55.5" stroke="#34d399" stroke-width="2.8" stroke-linecap="round"/>
-<path d="M18 45C23 29 34 19 56 13.5" fill="none" stroke="url(#aArc)" stroke-width="3.4" stroke-linecap="round"/>
-<circle cx="18" cy="45" r="2.8" fill="#f8fafc"/>
-<circle cx="56" cy="13.5" r="3.3" fill="#f5d98b" stroke="#03170f" stroke-width="1.4"/></svg>"""
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#cBg)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="none" stroke="#d4a437" stroke-opacity="0.45" stroke-width="1.4"/>
+<circle cx="32" cy="32" r="21" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<path d="M32 11v4.5M32 48.5V53M11 32h4.5M48.5 32H53" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="32" cy="32" r="13.5" fill="none" stroke="#34d399" stroke-opacity="0.8" stroke-width="1.6" stroke-dasharray="2.4 3.4"/>
+<path d="M18.5 43C22 29 30.5 21.5 45 19" fill="none" stroke="url(#cArc)" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18.5" cy="43" r="3" fill="#ffffff"/>
+<circle cx="45.5" cy="18.8" r="3" fill="#f6e3a1"/>
+<circle cx="32" cy="32" r="2.6" fill="#34d399"/></svg>"""
 RACE_ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="240" height="240">
   <rect width="48" height="48" rx="12" fill="#071a24"/>
   <circle cx="24" cy="24" r="14" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
