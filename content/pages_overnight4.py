@@ -6,15 +6,18 @@
 FLIGHT = [("Flight sim", "/flight/")]
 
 SRC_FLIGHT_BEGINNER = """<h2>Sources</h2><ul class="sources">
-<li>Next Level Racing Flight Simulator (NLR-S018) support article, re-read 28 Dec 2026: https://support.nextlevelracing.com/hc/en-us/articles/13705178363407-Next-Level-Racing-Flight-Simulator-NLR-S018</li>
-<li>Logitech G UK Flight Yoke System page, re-read 28 Dec 2026: https://www.logitechg.com/en-gb/shop/p/flight-simulator-yoke-system</li>
-<li>Logitech Flight Yoke System technical specifications, re-read 28 Dec 2026: https://support.logi.com/hc/en-gb/articles/360023462873-Flight-Yoke-System-Technical-Specifications</li>
-<li>Honeycomb Alpha Flight Controls, re-read 28 Dec 2026: https://flyhoneycomb.com/products/alpha-flight-controls</li>
-<li>Honeycomb Bravo Throttle Quadrant, re-read 28 Dec 2026: https://flyhoneycomb.com/products/bravo-throttle-quadrant</li>
-<li>Honeycomb Charlie Rudder Pedals, re-read 28 Dec 2026: https://flyhoneycomb.com/products/charlie-rudder-pedals</li>
-<li>Thrustmaster TCA Sidestick Airbus Edition, re-read 28 Dec 2026: https://www.thrustmaster.com/en-us/products/tca-sidestick-airbus-edition/</li>
-<li>Microsoft Flight Simulator 2024 FAQ, official PC table, still shown 30 Nov 2026: https://flightsimulator.zendesk.com/hc/en-us/articles/12702272798364-Microsoft-Flight-Simulator-2024-FAQ</li>
-<li>Official DCS World 2.9 download page, fetched 30 Nov 2026: https://www.digitalcombatsimulator.com/en/downloads/world/stable/</li>
+<li>Next Level Racing Flight Simulator (NLR-S018) support article, re-read 29 Dec 2026: https://support.nextlevelracing.com/hc/en-us/articles/13705178363407-Next-Level-Racing-Flight-Simulator-NLR-S018</li>
+<li>Logitech G UK Flight Yoke System page, re-read 29 Dec 2026: https://www.logitechg.com/en-gb/shop/p/flight-simulator-yoke-system</li>
+<li>Logitech Flight Yoke System technical specifications, re-read 29 Dec 2026: https://support.logi.com/hc/en-gb/articles/360023462873-Flight-Yoke-System-Technical-Specifications</li>
+<li>Honeycomb Alpha Flight Controls, re-read 29 Dec 2026: https://flyhoneycomb.com/products/alpha-flight-controls</li>
+<li>Honeycomb Bravo Throttle Quadrant: https://flyhoneycomb.com/products/bravo-throttle-quadrant</li>
+<li>Honeycomb Charlie Rudder Pedals, re-read 29 Dec 2026: https://flyhoneycomb.com/products/charlie-rudder-pedals</li>
+<li>Thrustmaster TCA Sidestick Airbus Edition, re-read 29 Dec 2026: https://www.thrustmaster.com/en-us/products/tca-sidestick-airbus-edition/</li>
+<li>Thrustmaster TCA Quadrant Airbus Edition official product page: https://www.thrustmaster.com/en-us/products/tca-quadrant-airbus-edition/</li>
+<li>Thrustmaster official eshop, TCA Quadrant Airbus Edition (same three millimetre figures, width and height labels swapped): https://eshop.thrustmaster.com/en_us/tca-quadrant-airbus-edition.html</li>
+<li>Microsoft Flight Simulator 2024 FAQ, official PC table, re-read 29 Dec 2026: https://flightsimulator.zendesk.com/hc/en-us/articles/12702272798364-Microsoft-Flight-Simulator-2024-FAQ</li>
+<li>X-Plane 12 system requirements, re-read 29 Dec 2026: https://www.x-plane.com/kb/x-plane-12-system-requirements/</li>
+<li>Official DCS World 2.9 download page, re-read 29 Dec 2026: https://www.digitalcombatsimulator.com/en/downloads/world/stable/</li>
 </ul>"""
 
 
@@ -47,7 +50,7 @@ FLIGHT_CHECKLIST = _page(
         ("Do I need a dedicated cockpit on day one?", "No. A desk layout uses the official control sizes on the room and desk setup page. A dedicated frame is a later choice. The official NLR-S018 size is 153 x 99 x 122 cm and does not include a monitor stand."),
         ("What should I measure first?", "The desk you will clamp or place the controls on, or the clear floor if you want a dedicated frame. Compare those figures on the flight sim room fit checker. Makers publish the size of each control. They do not, on the pages cited here, publish one minimum desk size."),
         ("Does ticking a box save to this site?", "No. Ticks stay in this browser only, so you can print the page or come back on the same device. Nothing is sent to us."),
-        ("Where is the longer flight reading order?", "The narrative path is on home flight sim: start here. This page is the tick-list version of that same order."),
+        ("Where is the longer flight reading order?", "The reading order is on home flight sim: start here. This page is the tick-list version of that same order."),
     ],
     [
         ("/flight/start-here/", "Flight: start here", "The same order written as a reading list."),
@@ -61,10 +64,10 @@ FLIGHT_CHECKLIST = _page(
 <div class="room-tool printable-checklist" id="flight-beginner-checklist">
 <h2>First flight-sim checklist</h2>
 <ol class="tick-list">
-<li><label><input type="checkbox" data-fbc="measure"> <span><strong>Measure the desk or the floor.</strong> A desk layout uses official control sizes. A dedicated frame uses the official NLR-S018 product size of 153 x 99 x 122 cm, which does not include a monitor stand. Compare a space you have already measured on the [[link:/flight/room-fit-checker/|room fit checker]].</span></label></li>
+<li><label><input type="checkbox" data-fbc="measure"> <span><strong>Measure the desk or the floor.</strong> A desk layout uses official control sizes. The official Logitech UK yoke page lists 31 cm wide and 46.4 cm long. The official Logitech support page lists 464 mm wide and 310 mm deep. Those labels disagree, so compare both plan edges. A dedicated frame uses the official NLR-S018 product size of 153 x 99 x 122 cm, which does not include a monitor stand. Compare a space you have already measured on the [[link:/flight/room-fit-checker/|room fit checker]].</span></label></li>
 <li><label><input type="checkbox" data-fbc="controls"> <span><strong>Choose a control type.</strong> A yoke, a sidestick, or a separate stick and throttle are different layouts. Official Logitech, Honeycomb and Thrustmaster notes are on [[link:/flight/yokes-vs-sticks-vs-hotas/|yokes, sticks and HOTAS]].</span></label></li>
 <li><label><input type="checkbox" data-fbc="throttle"> <span><strong>Check whether a throttle is included.</strong> Some sets include one. A separate quadrant has its own official size. See [[link:/flight/throttle-quadrants/|throttle quadrants]]. Official TCA Quadrant pages disagree on some dimension labels, so this list does not pick one label.</span></label></li>
-<li><label><input type="checkbox" data-fbc="pedals"> <span><strong>Decide on rudder pedals.</strong> Official Honeycomb Charlie pedals are 498 x 457 mm and need floor under the desk. The official Thrustmaster TCA Sidestick page lists twist rudder as an alternative on that stick. See [[link:/flight/rudder-pedals/|rudder pedals]].</span></label></li>
+<li><label><input type="checkbox" data-fbc="pedals"> <span><strong>Decide on rudder pedals.</strong> Official Honeycomb Charlie pedals are 498 x 457 mm. Plan floor space for them. The official Thrustmaster TCA Sidestick page lists a lockable twist rudder on that stick. See [[link:/flight/rudder-pedals/|rudder pedals]].</span></label></li>
 <li><label><input type="checkbox" data-fbc="software"> <span><strong>Read the official simulator requirements</strong> for the computer or console you already have. Microsoft Flight Simulator 2024, X-Plane 12 and DCS World publish separate tables. Compare them on [[link:/flight/msfs-2024-vs-x-plane-12/|MSFS 2024 vs X-Plane 12]] and [[link:/flight/dcs-world-system-requirements/|DCS World requirements]].</span></label></li>
 <li><label><input type="checkbox" data-fbc="display"> <span><strong>Choose a display from official wording.</strong> Multi-monitor, PC VR and PS VR2 notes are on [[link:/flight/monitors-vs-vr-vs-triple-screens/|monitors, VR and triple screens]]. This list does not invent a viewing distance or a screen spacing.</span></label></li>
 <li><label><input type="checkbox" data-fbc="prices"> <span><strong>Read dated official store prices</strong> in the currency each store published. US dollar figures are not converted to sterling. See [[link:/flight/budget-tiers/|budget tiers]]. Confirm the live store page before you buy.</span></label></li>

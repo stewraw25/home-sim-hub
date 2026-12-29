@@ -166,6 +166,11 @@ _mod_ovn6 = importlib.util.module_from_spec(_spec_ovn6)
 _spec_ovn6.loader.exec_module(_mod_ovn6)
 OVERNIGHT6_PAGES = _mod_ovn6.OVERNIGHT6_PAGES
 
+_spec_ovn7 = importlib.util.spec_from_file_location("pages_overnight7", os.path.join(_dir, "pages_overnight7.py"))
+_mod_ovn7 = importlib.util.module_from_spec(_spec_ovn7)
+_spec_ovn7.loader.exec_module(_mod_ovn7)
+OVERNIGHT7_PAGES = _mod_ovn7.OVERNIGHT7_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -1252,6 +1257,7 @@ dict(
     *OVERNIGHT4_PAGES,
     *OVERNIGHT5_PAGES,
     *OVERNIGHT6_PAGES,
+    *OVERNIGHT7_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1369,6 +1375,7 @@ _mod_ovn3.apply_overnight3(PAGES)
 _mod_ovn4.apply_overnight4(PAGES)
 _mod_ovn5.apply_overnight5(PAGES)
 _mod_ovn6.apply_overnight6(PAGES)
+_mod_ovn7.apply_overnight7(PAGES)
 
 _TOOL_PATHS = {
     "/tools/",

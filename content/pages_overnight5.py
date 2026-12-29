@@ -7,9 +7,10 @@
 RACING = [("Sim racing", "/racing/")]
 
 SRC_RACE_BEGINNER = """<h2>Sources</h2><ul class="sources">
-<li>Playseat Challenge ActiFit FAQ: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
-<li>Next Level Racing F-GT support page: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
-<li>Fanatec official EU CSL DD QR2 page, already cited on the wheel-platform guide: https://www.fanatec.com/eu/en/p/wheel-bases/csl_dd_qr2l_90_eu/csl-dd-qr2l-5-nm-eu</li>
+<li>Playseat Challenge ActiFit FAQ, re-read 29 Dec 2026: https://www.playseat.com/en-us/pages/faq-challenge-actifit</li>
+<li>Next Level Racing F-GT support page, re-read 29 Dec 2026: https://support.nextlevelracing.com/hc/en-us/articles/13018208861199-Next-Level-Racing-F-GT-Cockpit-NLR-S010</li>
+<li>Fanatec official EU CSL DD QR2 page, re-read 29 Dec 2026: https://www.fanatec.com/eu/en/p/wheel-bases/csl_dd_qr2l_90_eu/csl-dd-qr2l-5-nm-eu</li>
+<li>Logitech G UK PRO Racing Wheel page, re-read 29 Dec 2026. Listed box contents are the wheel rim, wheel base, table clamp, USB cable, power supply and user documentation: https://www.logitechg.com/en-gb/shop/p/pro-racing-wheel</li>
 <li>Grefinity wheel stand size from the Amazon UK listing checked 24 Nov 2026, already cited on the room size guide.</li>
 </ul>"""
 
@@ -41,7 +42,7 @@ RACE_CHECKLIST = _page(
     "A UK beginner checklist for a home sim racing rig: confirm the platform, choose a wheel and mount, then measure the floor.",
     [
         ("Should I buy the cockpit first?", "Usually not. Confirm the platform and the wheel SKU first, then choose a mount. Official Playseat and Next Level Racing footprints are on the room size guide."),
-        ("What floor sizes does this list use?", "The Grefinity wheel stand listing is 57.4 x 48 cm. The official Playseat Challenge ActiFit size is 136 x 54 cm. The official Next Level Racing F-GT size is 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode. You still need space to get in and out."),
+        ("What floor sizes does this list use?", "The Grefinity wheel stand listing is 57.4 x 48 cm. The official Playseat Challenge ActiFit size is 136 cm long and 54 cm wide. The official Next Level Racing F-GT size is 140 cm long and 60 cm wide in GT mode, or 170 cm long and 60 cm wide in Formula mode. You still need space to get in and out."),
         ("Does ticking a box save to this site?", "No. Ticks stay in this browser only, so you can print the page or come back on the same device. Nothing is sent to us."),
         ("Where is the longer racing reading order?", "The narrative path is on sim racing for beginners, and the full reading order is on sim racing: start here. This page is the tick-list version of that first order."),
     ],
@@ -59,9 +60,9 @@ RACE_CHECKLIST = _page(
 <ol class="tick-list">
 <li><label><input type="checkbox" data-rbc="platform"> <span><strong>Confirm the platform.</strong> PC, PS5 and Xbox are not interchangeable. Check the exact SKU on [[link:/racing/sim-racing-wheels-ps5-xbox-pc/|wheels for PS5, Xbox and PC]].</span></label></li>
 <li><label><input type="checkbox" data-rbc="wheel"> <span><strong>Choose a wheel that officially supports that SKU.</strong> Fanatec's official EU page says the CSL DD cannot be upgraded for PlayStation. Drive types are on [[link:/racing/direct-drive-vs-belt/|direct drive vs belt]].</span></label></li>
-<li><label><input type="checkbox" data-rbc="pedals"> <span><strong>Check whether pedals are in the box.</strong> Some listed kits include pedals. Official Logitech pages say the G PRO Racing Wheel is sold with pedals separately. See [[link:/racing/pedals/|pedals]].</span></label></li>
+<li><label><input type="checkbox" data-rbc="pedals"> <span><strong>Check whether pedals are in the box.</strong> Some listed kits include pedals. The official Logitech UK PRO Racing Wheel page, re-read 29 Dec 2026, lists the box as the wheel rim, wheel base, table clamp, USB cable, power supply and user documentation. Pedals are not in that list. See [[link:/racing/pedals/|pedals]].</span></label></li>
 <li><label><input type="checkbox" data-rbc="mount"> <span><strong>Choose a mount.</strong> A desk clamp, wheel stand, folding seat or fixed cockpit changes both comfort and floor space. Compare them on [[link:/racing/desk-setup-vs-cockpit/|desk setup vs cockpit]].</span></label></li>
-<li><label><input type="checkbox" data-rbc="floor"> <span><strong>Measure the floor.</strong> Listed Grefinity stand 57.4 x 48 cm. Official Challenge 136 x 54 cm. Official F-GT 140 x 60 cm in GT mode or 170 x 60 cm in Formula mode. Compare a floor you measured on the [[link:/racing/room-fit-checker/|room fit checker]].</span></label></li>
+<li><label><input type="checkbox" data-rbc="floor"> <span><strong>Measure the floor.</strong> Listed Grefinity stand 57.4 x 48 cm. Official Playseat Challenge ActiFit 136 cm long and 54 cm wide. Official F-GT 140 cm long and 60 cm wide in GT mode, or 170 cm long and 60 cm wide in Formula mode. Compare a floor you measured on the [[link:/racing/room-fit-checker/|room fit checker]].</span></label></li>
 <li><label><input type="checkbox" data-rbc="display"> <span><strong>Choose a display after the mount.</strong> A TV you already own is enough to start. Triple screens or VR change the footprint. See [[link:/racing/monitors-triple-screens-vr/|monitors, triples and VR]].</span></label></li>
 <li><label><input type="checkbox" data-rbc="seat"> <span><strong>Set the seat after the mount is decided.</strong> Sit so you can press each pedal fully. This list does not publish a seating angle. Use the [[link:/racing/seating-and-pedal-planner/|seating and pedal planner]].</span></label></li>
 <li><label><input type="checkbox" data-rbc="room"> <span><strong>Check the doorway, power and neighbours.</strong> Measure a doorway you actually have. We do not publish a standard UK door width. See [[link:/racing/sim-racing-room-size/|room size]], [[link:/racing/sim-racing-cable-management-and-power/|cables and power]] and [[link:/racing/sim-racing-noise-and-neighbours/|noise and neighbours]].</span></label></li>

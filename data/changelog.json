@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-flight-glossary",
+      "url": "/flight/glossary/",
+      "title": "29 Dec 2026 flight simulator glossary",
+      "date_published": "2026-12-29T02:10:00+00:00",
+      "content_text": "A flight simulator glossary was added after a quality review of the new checklist and FAQ pages. Golf and racing already had glossaries. The new page defines yoke, sidestick, HOTAS, twist rudder and official simulator names from maker pages re-read on 29 Dec 2026. It does not invent a size, a price or a review. The glossary hub now links to the flight glossary. Contact still links to the existing Jobber request form."
+    },
+    {
       "id": "2026-12-29-flight-faq",
       "url": "/flight/faq/",
       "title": "29 Dec 2026 flight simulator FAQ",

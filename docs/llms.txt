@@ -200,11 +200,12 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Set up MSFS 2024 with VR (official notes)](https://homesimpro.co.uk/flight/msfs-2024-vr/): Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.
 - [DCS World official system requirements (UK home flight sim)](https://homesimpro.co.uk/flight/dcs-world-system-requirements/): Official DCS World 2.9 minimum, recommended and VR system requirements, quoted from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.
 - [Home flight simulator FAQ (UK)](https://homesimpro.co.uk/flight/faq/): Answers to common UK home flight simulator questions: desk space, yokes and sticks, rudder pedals, official simulator requirements and dated store prices.
+- [Home flight simulator glossary (UK)](https://homesimpro.co.uk/flight/glossary/): Plain-English flight simulator terms: yoke, sidestick, HOTAS, twist rudder, rudder pedals and official simulator names, from maker pages.
 
 ## Site information
 - [Frequently asked questions](https://homesimpro.co.uk/faq/): UK home golf, sim racing and flight simulator FAQs from Home Sim Pro, with links to the full guides and official sources named there.
 - [Sitemap](https://homesimpro.co.uk/sitemap/): An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing and about, for this UK site.
-- [Glossary: golf launch monitors and sim racing (UK)](https://homesimpro.co.uk/glossary/): Official golf launch monitor and sim racing glossaries: smash factor, carry, spin axis, direct drive and load cell, from maker pages.
+- [Glossary: golf, sim racing and flight (UK)](https://homesimpro.co.uk/glossary/): Official golf, sim racing and flight glossaries: smash factor, load cell, yoke, sidestick and HOTAS, from maker pages.
 - [What we updated on this site](https://homesimpro.co.uk/updated/): A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what was added in each build.
 - [How we research products on this site](https://homesimpro.co.uk/how-we-research/): How this UK home-simulator site researches official manuals, official store pages and dated Amazon UK listings. We do not test products, and we do not publish ratings.
 - [Editorial policy for this site](https://homesimpro.co.uk/editorial-policy/): The editorial policy for this UK home-simulator site: official sources, dated prices, no testing claims, no ratings, and how corrections are recorded.
