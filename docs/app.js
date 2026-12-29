@@ -2186,8 +2186,8 @@ if (document.getElementById("setup-plan")) {
   });
   document.getElementById("sp-clear").addEventListener("click", function () {
     try { localStorage.removeItem("homesimpro-setup-plan"); } catch (err) {}
-    spFields().forEach(function (row) {
-      var el = document.getElementById(row[0]);
+    ["sp-golf-h", "sp-golf-w", "sp-golf-d", "sp-race-l", "sp-race-w", "sp-desk-w", "sp-desk-d", "sp-floor-l", "sp-floor-w"].forEach(function (id) {
+      var el = document.getElementById(id);
       if (el) el.value = "";
     });
     updateSetupPlan();

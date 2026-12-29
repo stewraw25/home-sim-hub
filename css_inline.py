@@ -27,6 +27,11 @@ DYNAMIC_CLASSES = {
     "bb-price",
     "bb-src",
     "table-price-note",
+    "budget-select-group",
+    "budget-checklist",
+    "budget-group",
+    "budget-item",
+    "room-measure-note",
 }
 DYNAMIC_IDS = {
     "room-fit-results",
