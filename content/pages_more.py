@@ -116,7 +116,7 @@ SQUARE_VS_STMAX_PAGE = dict(
     short="Square Golf vs ST MAX",
     crumbs=GOLF,
     type="article",
-    description="Square Golf Home (indoor) and SkyTrak ST MAX compared from official product pages: placement, hitting zone, software terms and Amazon UK prices checked 24 Nov 2026.",
+    description="Square Golf Home and SkyTrak ST MAX compared from official pages: placement, hitting zone, software terms and Amazon UK prices checked 24 Nov 2026.",
     faq=[
         ("Where does each unit sit relative to the ball?", "Both sit beside the ball, not behind the golfer. Square Golf's official UK Home page says the centre of the 15 x 15 cm hitting area should be 42 cm in front of the monitor and 23 cm to the right, on flat ground at the same height as the ball. SkyTrak's ST MAX page says it sits beside the ball, with a 4 x 4 in hitting zone, but that page does not give a side-distance in centimetres or inches."),
         ("Do they need a monthly subscription?", "Square Golf's official FAQ says there is no monthly or annual subscription for basic practice, including the driving range, and that course simulation uses a credit system with 1,000 welcome credits included. The SkyTrak ST MAX Amazon UK listing checked on [[checked]] included 1 year of software, with an annual renewal after year 1 for sim packages on the terms we recorded."),
@@ -614,7 +614,7 @@ RACE_GLOSS_PAGE = dict(
     short="Racing glossary",
     crumbs=RACE,
     type="article",
-    description="Plain-English sim racing terms: direct drive, belt drive, force feedback, load cell, Hall sensors, newton-metres, VESA and quick release, from official maker pages.",
+    description="Plain-English sim racing terms: direct drive, belt drive, force feedback, load cell, Hall sensors, newton-metres, VESA and quick release, from maker pages.",
     faq=[
         ("What is a load cell pedal?", "A load cell measures how hard you press, rather than only how far the pedal travels. Fanatec's Amazon listing for the CSL Elite Pedals V2, which we recorded on [[checked]], describes a load cell brake with up to 90 kg measured foot force on the pedal plate."),
         ("What does VESA mean on a monitor stand?", "VESA is the hole pattern on the back of a monitor, measured in millimetres. Next Level Racing's official Elite triple-stand page lists patterns from 75 x 75 mm to 200 x 200 mm. The stand and the monitor must share a listed pattern."),

@@ -19,7 +19,7 @@ VR_SICKNESS = _page(
     "VR motion sickness in sim racing: official advice (UK)",
     "VR motion sickness",
     RACING,
-    "VR motion sickness in sim racing and flight sims: what Sony's official PlayStation health warning and the NHS say about stopping, breaks and when to ask a doctor.",
+    "VR motion sickness in sim racing and flight sims: what Sony's PlayStation health warning and the NHS say about stopping, breaks and asking a doctor.",
     [
         ("Should I push through VR sickness to get used to it?", "No. Sony's official PlayStation UK health warning says to stop using the VR headset immediately and remove it if you experience motion sickness, nausea, disorientation, blurred vision or other discomfort. The PSVR2 manual adds that if you feel discomfort after use, you should rest and avoid activities that need unimpaired vision, balance or coordination until symptoms have completely gone."),
         ("How often should I take breaks in VR?", "Sony's official wording is that it generally recommends 15 minute breaks for every hour of play, and that when viewing virtual reality content the length and frequency of breaks may vary from person to person, so take breaks long enough for any discomfort to go away."),
@@ -83,7 +83,7 @@ COLD_GARAGE = _page(
     "Cold garage golf simulator: winter heater safety",
     "Cold garage in winter",
     GOLF,
-    "Using a golf simulator or sim racing rig in a cold UK garage: official equipment temperature notes, damp checks, and Electrical Safety First portable heater safety.",
+    "A golf simulator or sim racing rig in a cold UK garage: official temperature notes, damp checks, and Electrical Safety First portable heater safety.",
     [
         ("Is there an official minimum temperature for a launch monitor?", "Not in the notes we cite. Official SkyTrak ST MAX care notes say not to expose the unit to extreme temperatures, without giving a number. Official Logitech G support wording gives a 10°C to 40°C ambient range for its wheelbase. Check the manual for your own launch monitor, projector or PC."),
         ("Can I plug a heater into an extension lead in the garage?", "Electrical Safety First says to avoid powering a heater from an extension lead, as extension leads can easily be overloaded. Its portable heater advice also says all portable heaters must be fitted with a UK 3-pin plug."),

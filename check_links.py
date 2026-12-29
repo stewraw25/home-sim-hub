@@ -83,8 +83,8 @@ for dp, _, fs in os.walk(ROOT):
             errs.append(("missing title", p))
         else:
             t = html.unescape(tm.group(1))
-            if len(t) > 70:
-                errs.append(("title > 70", p, len(t), t))
+            if len(t) > 60:
+                errs.append(("title > 60", p, len(t), t))
             if t in titles:
                 errs.append(("duplicate title", p, titles[t]))
             titles[t] = p
@@ -95,7 +95,7 @@ for dp, _, fs in os.walk(ROOT):
             errs.append(("missing description", p))
         else:
             d = html.unescape(dm.group(1))
-            if not (40 <= len(d) <= 170):
+            if not (40 <= len(d) <= 160):
                 errs.append(("desc length", p, len(d)))
             if d in descs:
                 errs.append(("duplicate desc", p, descs[d]))

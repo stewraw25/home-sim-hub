@@ -13,7 +13,7 @@ GSPRO = _page(
     "/golf/gspro/",
     "Which launch monitors on this site does GSPro officially support?",
     "On the official GSPro supported-devices page, read on 30 Nov 2026, the list includes Garmin Approach R10 and R50, Rapsodo MLM2PRO, Square (Home) and Square Omni, Uneekor EYE MINI and EYE MINI LITE, Foresight GC3, Bushnell Launch Pro, and FlightScope Mevo+. SkyTrak is named on that page as an example of a unit that is not on the official list. Shot Scope LM1 is not on the list. GSPro official page states the subscription as $250 a year, for Windows 10 or Windows 11 only, not for Mac or iOS.",
-    "GSPro golf simulator software: official support and price (UK)",
+    "GSPro software: official support and price (UK)",
     "GSPro", GOLF,
     "Official GSPro launch-monitor support, Windows-only system notes, and the $250 a year price, all read from GSPro's own page on 30 Nov 2026.",
     [
@@ -100,9 +100,9 @@ AWESOME = _page(
     "/golf/awesome-golf/",
     "Which launch monitors does Awesome Golf officially support, and what does it cost in the UK?",
     "The official Awesome Golf launch-monitor page, read on 30 Nov 2026, lists connection guides for Garmin Approach R10 and R50, Rapsodo MLM2PRO and MLM2XPRO, Square Golf Home and Omni, Uneekor EYE MINI, Foresight GC3 (and other Foresight models), Bushnell Launch Pro and LPi, and FlightScope Mevo+ (and other FlightScope models). SkyTrak and Shot Scope are not on that list. Official UK pricing, read the same day, is £14.99 a month, £149.99 a year or £349.99 for a lifetime licence at normal prices, each with a 14-day free trial. Awesome Golf says Rapsodo, Foresight and Bushnell units also need the maker's own paid plan before they will connect.",
-    "Awesome Golf software: official device list and UK price (UK)",
+    "Awesome Golf: official device list and UK price",
     "Awesome Golf", GOLF,
-    "Official Awesome Golf launch-monitor list and UK prices, read 30 Nov 2026, plus the maker plans Awesome Golf says Rapsodo, Foresight and Bushnell units need. No ratings.",
+    "Official Awesome Golf launch-monitor list and UK prices, read 30 Nov 2026, plus the maker plans Rapsodo, Foresight and Bushnell units need. No ratings.",
     [
         ("Which monitors on this site officially work with Awesome Golf?", "On the official Awesome Golf launch-monitor page, read 30 Nov 2026: Garmin Approach R10 and R50, Rapsodo MLM2PRO, Square Golf Home, Uneekor EYE MINI, Foresight GC3, Bushnell Launch Pro and FlightScope Mevo+. SkyTrak ST MAX and Shot Scope LM1 are not on that list, and the EYE MINI LITE is not named separately."),
         ("How much does Awesome Golf cost in the UK?", "Official UK pricing, read 30 Nov 2026: £14.99 a month, £149.99 a year, or £349.99 one-off for a lifetime licence, at normal prices. A time-limited Cyber Monday offer, ending 3 Dec 2026, was also showing that day. Every plan starts with a 14-day free trial."),
@@ -344,9 +344,9 @@ GT1080 = _page(
     "/golf/optoma-gt1080hdr/",
     "What official throw figure applies to the Optoma GT1080HDR in a golf bay?",
     "Official Optoma GT1080HDR specifications list a fixed throw ratio of 0.49:1. The worked distances already published on our throw-ratio page, for a 16:9 image, are about 0.98 m for a 2.0 m image, 1.18 m for a 2.4 m image, and 1.42 m for a 2.9 m image. Official figures already cited on this site also include 3,800 lumens and lamp life up to 15,000 hours in Eco+ mode. The Amazon UK price was £795.99 when we checked on 24 Nov 2026.",
-    "Optoma GT1080HDR short-throw projector for a golf simulator (UK)",
+    "Optoma GT1080HDR short-throw golf projector (UK)",
     "Optoma GT1080HDR", GOLF,
-    "Official Optoma GT1080HDR 0.49:1 throw, worked distances for 2.0, 2.4 and 2.9 m images, 3,800 lumens, Eco+ lamp life, and the Amazon UK price checked on 24 Nov 2026.",
+    "Official Optoma GT1080HDR 0.49:1 throw, distances for 2.0, 2.4 and 2.9 m images, 3,800 lumens, Eco+ lamp life, and the Amazon UK price on 24 Nov 2026.",
     [
         ("How far should a GT1080HDR sit from a 2.4 m screen?", "Using the official 0.49:1 throw ratio, about 1.18 m from the screen for a 2.4 m wide 16:9 image. That is closer than the official 0.69 to 0.83 BenQ range for the same image."),
         ("What official brightness and lamp figures do you cite?", "Figures already cited on this site from official Optoma materials are 3,800 lumens and lamp life up to 15,000 hours in Eco+ mode. We have not measured either figure."),

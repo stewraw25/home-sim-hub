@@ -30,7 +30,7 @@ RESEARCH = _page(
     "How we research products on this site",
     "How we research",
     ABOUT,
-    "How this UK home-simulator site researches official manuals, official store pages and dated Amazon UK listings. We do not test products, and we do not publish ratings.",
+    "How this UK home-simulator site researches official manuals, store pages and dated Amazon UK listings. We do not test products or publish ratings.",
     [
         ("Do you test the products you list?", "No. We have not tested, reviewed hands-on or owned them. Official maker wording and dated public listings are the sources we use."),
         ("What happens if an official page changes?", "We re-read cited sources when we fact-check a page. If a figure has moved or a source URL no longer exists, we update or remove the figure and record the change on the updates page."),

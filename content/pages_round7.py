@@ -14,7 +14,7 @@ BALLS = dict(
     short="Golf balls for a simulator",
     crumbs=GOLF,
     type="article",
-    description="Official ball notes for SkyTrak ST MAX, Rapsodo MLM2PRO, Garmin Approach R10 and R50, and Square Golf, plus a SimSpace unmarked-ball care note. No ball prices or tests.",
+    description="Official ball notes for SkyTrak ST MAX, Rapsodo MLM2PRO, Garmin Approach R10 and R50, and Square Golf, plus a SimSpace unmarked-ball note. No prices or tests.",
     faq=[
         ("Do you always need a special marked ball indoors?", "No. It depends on the monitor. A camera unit such as the SkyTrak ST MAX official guide asks for a clean, white ball with a logo or marking facing the lens. Rapsodo's official MLM2PRO FAQ says any golf ball works for ball speed, launch and carry, but a Titleist or Callaway RPT ball is required to show spin numbers. Titleist lists the Approach R10 among devices validated with RCT balls indoors."),
         ("Can you use foam or plastic practice balls?", "Rapsodo's official MLM2PRO FAQ says the unit will not capture data with foam or plastic balls. For other brands, check the current official manual. We have not tested practice balls."),
@@ -358,7 +358,7 @@ FOLD = dict(
     short="Folding sim racing rigs",
     crumbs=RACE,
     type="article",
-    description="Folding sim racing seats and cockpits for UK rooms, with the official Playseat Challenge ActiFit size and dated Amazon UK prices. No invented packed dimensions or tests.",
+    description="Folding sim racing seats and cockpits for UK rooms, with the official Playseat Challenge ActiFit size and dated Amazon UK prices. No invented packed sizes.",
     faq=[
         ("What official packed size can you cite?", "Playseat's official Challenge ActiFit FAQ lists 136 x 54 x 96 cm and 9 kg, and says the seat folds away. That is the official figure we have. We have not quoted a GTLite Pro packed size."),
         ("Can any direct drive base go on a folding seat?", "Not automatically. Use the seat or cockpit maker's current mounting template and torque guidance. A folding frame can have different limits from a fixed cockpit."),

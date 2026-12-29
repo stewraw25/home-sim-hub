@@ -161,22 +161,22 @@ SVGS = {
 <text x="242" y="192" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#bbf7d0">~0.4m – 0.5m beside tee</text>
 </svg>''',
 
-    "racing-hero": '''<svg viewBox="0 0 420 260" role="img" aria-label="Illustrative diagram of a sim racing cockpit footprint, using official Playseat and Next Level Racing sizes already cited on this site, not to scale">
-<rect width="420" height="260" rx="14" fill="#0f172a"/>
-<path d="M24 216H396" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    "racing-hero": '''<svg viewBox="0 0 420 300" role="img" aria-label="Illustrative diagram of a sim racing cockpit footprint, using official Playseat and Next Level Racing sizes already cited on this site, not to scale">
+<rect width="420" height="300" rx="14" fill="#0f172a"/>
+<path d="M24 256H396" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
 <!-- Triple screens -->
-<path d="M124 64L168 54V116L124 106Z" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-<rect x="172" y="54" width="76" height="62" rx="3" fill="#1e293b" stroke="#f8fafc" stroke-width="2.2"/>
-<path d="M296 64L252 54V116L296 106Z" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<path d="M124 104L168 94V156L124 146Z" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<rect x="172" y="94" width="76" height="62" rx="3" fill="#1e293b" stroke="#f8fafc" stroke-width="2.2"/>
+<path d="M296 104L252 94V156L296 146Z" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
 <!-- Cockpit chassis -->
-<path d="M126 196H294L280 156H212L174 128L138 196Z" fill="#334155" stroke="#e2e8f0" stroke-width="2"/>
+<path d="M126 236H294L280 196H212L174 168L138 236Z" fill="#334155" stroke="#e2e8f0" stroke-width="2"/>
 <!-- Steering wheel + base -->
-<rect x="218" y="122" width="28" height="22" rx="4" fill="#dc2626"/>
-<circle cx="212" cy="133" r="14" fill="none" stroke="#f8fafc" stroke-width="3.5"/>
+<rect x="218" y="162" width="28" height="22" rx="4" fill="#dc2626"/>
+<circle cx="212" cy="173" r="14" fill="none" stroke="#f8fafc" stroke-width="3.5"/>
 <!-- Bucket seat -->
-<path d="M134 188L120 112C120 105 128 104 134 110L152 172H186V188H134Z" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
-<text x="36" y="42" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fca5a5">TYPICAL COCKPIT FOOTPRINT</text>
-<text x="36" y="60" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#ffffff">Official: Playseat 136x54x96 cm; F-GT 140-170 cm L</text>
+<path d="M134 228L120 152C120 145 128 144 134 150L152 212H186V228H134Z" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+<text x="36" y="36" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fca5a5">TYPICAL COCKPIT FOOTPRINT</text>
+<text x="36" y="54" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#ffffff">Official: Playseat 136x54x96 cm; F-GT 140-170 cm L</text>
 </svg>''',
 
     "radar-vs-camera": '''<figure class="diagram-box"><svg viewBox="0 0 760 240" role="img" aria-label="Illustrative top-down diagram comparing official radar placement behind the tee with official camera placement beside the tee, not to scale">
@@ -239,20 +239,20 @@ SVGS = {
 <rect x="84" y="58" width="10" height="280" fill="#0f4c35"/>
 <text x="102" y="76" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f4c35">Impact screen</text>
 <line x1="94" y1="200" x2="430" y2="200" stroke="#15803d" stroke-width="2"/>
-<text x="160" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#166534">10 to 12 ft standing (SimSpace official, 6 Aug 2024)</text>
+<text x="118" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#166534">10 to 12 ft standing (SimSpace)</text>
 <rect x="390" y="168" width="90" height="64" rx="4" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
 <text x="402" y="196" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#fff">Hitting zone</text>
 <text x="408" y="212" font-family="system-ui,sans-serif" font-size="10" fill="#ecfccb">Mat / tee</text>
 <line x1="740" y1="58" x2="740" y2="338" stroke="#d97706" stroke-width="2"/>
-<text x="620" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">12 ft width suggested</text>
-<text x="608" y="216" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">Official SkyTrak, plus</text>
-<text x="608" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if L and R share</text>
+<text x="548" y="118" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#92400e">12 ft width suggested</text>
+<text x="548" y="134" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">Official SkyTrak, plus</text>
+<text x="548" y="148" font-family="system-ui,sans-serif" font-size="10" fill="#78350f">1 to 2 ft if L and R share</text>
 <line x1="36" y1="368" x2="620" y2="368" stroke="#1d4ed8" stroke-width="2"/>
 <text x="180" y="392" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e40af">Official SkyTrak comfortable room depth: 17 ft</text>
 <rect x="500" y="188" width="22" height="18" rx="3" fill="#15803d"/>
-<text x="528" y="202" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#166534">Camera about 0.5 m beside (official R50)</text>
-<rect x="620" y="188" width="26" height="18" rx="3" fill="#1d4ed8"/>
-<text x="80" y="250" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">If you use a radar unit, leave official depth behind the tee: Garmin R10 1.8 to 2.4 m, or Rapsodo 7.5 ft (FAQ 30 Nov 2026), plus official flight to the net.</text>
+<text x="492" y="224" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#166534">Camera about 0.5 m beside (official R50)</text>
+<rect x="700" y="188" width="26" height="18" rx="3" fill="#1d4ed8"/>
+<text x="110" y="268" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">Radar depth behind the tee: Garmin R10 1.8 to 2.4 m, or Rapsodo 7.5 ft, plus official flight to the net.</text>
 <text x="36" y="32" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0f172a">Top-down bay (illustrative, not to scale)</text>
 </svg><figcaption>Illustrative top-down diagram drawn for this site, not to scale and not a survey of a real room. Official SimSpace care guide (6 August 2024): 12 to 16 inches from the screen to any wall, and 10 to 12 ft standing distance. Official SkyTrak, re-read 30 Nov 2026: 12 ft of width generally suggested, plus 1 to 2 ft of width if left- and right-handed golfers share the bay, and a 17 ft comfortable room depth from SkyTrak's experience. Official Garmin R50: about 0.5 m beside the tee. Official Garmin R10: 1.8 to 2.4 m behind the tee and at least 2.4 m of ball flight. Official Rapsodo MLM2PRO FAQ, read 30 Nov 2026: 7.5 ft behind the ball, at least 8 ft to the net, a little more than 15 ft total.</figcaption></figure>''',
     "projector-throw": '''<figure class="diagram-box"><svg viewBox="0 0 800 340" role="img" aria-label="Illustrative projector throw diagram for a 2.4 metre wide image, using official BenQ 0.69 to 0.83 and official Optoma 0.49 to 1 throw ratios, not to scale">
@@ -340,8 +340,8 @@ SVGS = {
 <text x="500" y="170" font-family="system-ui,sans-serif" font-size="12" fill="#1e3a8a">153 x 99 x 122 cm, 49.5 kg</text>
 <text x="500" y="188" font-family="system-ui,sans-serif" font-size="11" fill="#334155">User height 120 to 210 cm</text>
 <text x="500" y="204" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Supported maximum 150 kg</text>
-<text x="24" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Sidestick alternative: official Thrustmaster TCA 195 x 195 x 225 mm. Honeycomb Alpha: 273 x 410 mm, not including clamp.</text>
-</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Official sizes shown: Logitech UK Flight Yoke 31 cm wide x 46.4 cm long and included throttle quadrant 17.5 x 17.5 cm; Honeycomb Charlie rudder pedals 498 x 457 mm; Honeycomb Alpha 273 x 410 mm not including the mounting plate or clamp; Thrustmaster TCA Sidestick 195 x 195 x 225 mm; Next Level Racing Flight Simulator (NLR-S018) 153 x 99 x 122 cm, 49.5 kg, supported user height 120 to 210 cm, supported maximum 150 kg. All official figures were read on 30 Nov 2026. The drawing is not a room plan and does not include a monitor stand.</figcaption></figure>''',
+<text x="24" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Sidestick alternative: official Thrustmaster TCA 195 x 195 x 225 mm. Honeycomb Alpha: 273 x 410 mm.</text>
+</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Official sizes shown: Logitech UK Flight Yoke 31 cm wide x 46.4 cm long and included throttle quadrant 17.5 x 17.5 cm; Honeycomb Charlie rudder pedals 498 x 457 mm; Honeycomb Alpha 273 x 410 mm; Thrustmaster TCA Sidestick 195 x 195 x 225 mm; Next Level Racing Flight Simulator (NLR-S018) 153 x 99 x 122 cm, 49.5 kg, supported user height 120 to 210 cm, supported maximum 150 kg. All official figures were read on 30 Nov 2026. The drawing is not a room plan and does not include a monitor stand.</figcaption></figure>''',
 
 }
 
@@ -515,6 +515,15 @@ def page_short_title(path):
     return path
 
 
+def page_blurb(path):
+    for pg in PAGES:
+        if pg["path"] == path:
+            desc = sub_brand(pg.get("description") or "")
+            if desc:
+                return page_excerpt(desc, 140)
+    return "A guide on this site."
+
+
 def body_link_targets(body):
     targets = set(re.findall(r"\[\[link:([^|\]]+)\|", body))
     targets |= set(re.findall(r'href="\[\[BP\]\]([^"]+)"', body))
@@ -633,6 +642,8 @@ def ensure_cluster_links(pg, body):
 
 
 def section_link_fallbacks(path):
+    if path == "/404.html":
+        return ["/golf/", "/racing/", "/flight/", "/tools/", "/search/", "/sitemap/"]
     if path.startswith("/racing/"):
         return [
             "/racing/sim-racing-room-size/",
@@ -679,11 +690,11 @@ def section_link_fallbacks(path):
 def related_candidates(pg):
     items = []
     for row in pg.get("related") or []:
-        items.append((row[0], row[1], row[2] if len(row) > 2 else "A related guide on this site."))
+        items.append((row[0], row[1], row[2] if len(row) > 2 else page_blurb(row[0])))
     for href in section_link_fallbacks(pg["path"]):
         if href == pg["path"]:
             continue
-        items.append((href, page_short_title(href), "A related guide on this site."))
+        items.append((href, page_short_title(href), page_blurb(href)))
     return items
 
 
@@ -1015,7 +1026,7 @@ def layout(pg, body):
     path = pg["path"]
     raw_title = sub_brand(pg["title"])
     title = raw_title if (path == "/" or NAME in raw_title) else f"{raw_title} | {NAME}"
-    if len(title) > 70:
+    if len(title) > 60:
         title = raw_title
     desc = sub_brand(pg["description"])
     h1_text = sub_brand(pg["h1"] if "h1" in pg else pg["title"])
@@ -1213,7 +1224,27 @@ def layout(pg, body):
         f'<span>{esc(P1)}</span>{WM_GAP}<span class="brand-accent">{esc(P2)}</span>'
         if P2 else f'<span>{esc(P1)}</span>'
     )
-    js_tag = f'<script src="{u("/app.js")}" defer></script>'
+    needs_js = path == "/search/" or any(
+        marker in body
+        for marker in (
+            'class="room-tool',
+            "data-filter",
+            "data-sort",
+            'id="search-results"',
+            'id="print-checklist"',
+            "throw-tool",
+            "data-bsc",
+            "data-fbc",
+            "data-rbc",
+            "data-spp",
+            'id="guide-quiz"',
+            'id="budget-calculator"',
+            'id="bay-budget"',
+            'id="build-config"',
+            'id="setup-plan"',
+        )
+    )
+    js_tag = f'<script src="{u("/app.js")}" defer></script>' if needs_js else ""
 
     return f'''<!DOCTYPE html>
 <html lang="{esc(LOCALE)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1228,12 +1259,12 @@ def layout(pg, body):
 <link rel="icon" href="{u("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{u("/logo.png")}">{hreflang_tags(path)}[[CSS_TAGS]]
 {ldjson}</head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site"><div class="wrap"><a class="logo" href="{u("/")}">{LOGO_ICON}<span>{wordmark_html}</span></a><nav class="main" aria-label="Main">{nav}</nav>
+<header class="site"><div class="wrap"><a class="logo" href="{u("/")}">{LOGO_ICON}<span>{wordmark_html}</span></a><input class="nav-open" id="nav-open" type="checkbox"><label class="nav-toggle" for="nav-open">Menu</label><div class="nav-panel-body"><nav class="main" aria-label="Main">{nav}</nav>
 <form class="site-search" role="search" action="{u("/search/")}" method="get">
 <label class="visually-hidden" for="site-q">Search guides</label>
 <input type="search" id="site-q" name="q" maxlength="120" autocomplete="off" placeholder="Search guides">
 <button type="submit">Search</button>
-</form></div></header>
+</form></div></div></header>
 {disc}{hero_html}
 <main id="main-content"><div class="wrap">{crumb_html}<article>{h1_block}{dated}{da_html}{body}{faq_html}{rel_html}</article></div></main>
 <footer class="site"><div class="wrap"><strong>{esc(NAME)}</strong> &middot; {esc(sub_brand(CFG["tagline"]))}<nav aria-label="Footer">{foot_nav}</nav>
@@ -1488,6 +1519,9 @@ def main():
         "/racing/seating-and-pedal-planner/",
         "/golf/golf-simulator-acoustics/",
         "/flight/room-fit-checker/",
+        "/flight/beginner-setup-checklist/",
+        "/racing/beginner-setup-checklist/",
+        "/tools/setup-plan/",
     }
     llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
                  "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}

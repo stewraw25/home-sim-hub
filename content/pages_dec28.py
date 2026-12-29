@@ -102,10 +102,10 @@ CALCULATOR = _page(
     "/golf/golf-bay-calculator/",
     "Will a golf simulator fit my room, and should I use a radar or camera launch monitor?",
     "Enter the ceiling height, width and depth in metres or feet. The calculator compares them with the makers' published figures: SkyTrak says a 10 ft (3.05 m) ceiling typically offers ample clearance and many golfers say 9 ft (2.74 m) is enough, and generally suggests 12 ft (3.66 m) of width. For depth, Rapsodo's official MLM2PRO FAQ gives a little more than 15 ft (about 4.57 m) in total for a behind-the-ball radar unit, while a beside-the-ball camera unit does not need that space behind the golfer. The result suggests which launch monitor type suits the depth. It is a planning check, not a measurement of your swing.",
-    "Golf bay calculator: room size, ceiling height and launch monitor type",
+    "Golf bay calculator: room size and launch monitor type",
     "Golf bay calculator",
     GOLF,
-    "Room size and ceiling height calculator for a home golf bay. Enter metres or feet, check swing clearance, and see whether a radar or camera launch monitor suits.",
+    "Room size and ceiling height calculator for a home golf bay. Enter metres or feet, check swing clearance, and see whether radar or camera suits.",
     [
         ("What ceiling height does a golf simulator need?", "SkyTrak's official plan-your-space page says a 10 ft (3.05 m) ceiling typically offers ample clearance and that many golfers say 9 ft (2.74 m) is enough. Rapsodo says a 9 ft ceiling may suit golfers about 5 ft 8 in and under, and taller golfers may need 10 or 11 ft. Measure from the top of the hitting mat to the lowest thing overhead."),
         ("When does a behind-the-ball radar launch monitor fit?", "Only when the room is deep enough for the unit behind the golfer and the ball flight to the net. Garmin's R10 manual says 1.8 to 2.4 m behind the tee plus at least 2.4 m of ball flight. Rapsodo's official MLM2PRO FAQ says 7.5 ft behind the ball, at least 8 ft to the net, and a little more than 15 ft in total indoors."),

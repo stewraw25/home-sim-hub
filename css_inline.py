@@ -27,6 +27,11 @@ DYNAMIC_CLASSES = {
     "bb-price",
     "bb-src",
     "table-price-note",
+    "budget-select-group",
+    "budget-checklist",
+    "budget-group",
+    "budget-item",
+    "room-measure-note",
 }
 DYNAMIC_IDS = {
     "room-fit-results",
@@ -74,7 +79,7 @@ ALWAYS_KEEP_SELECTOR = re.compile(
 CRITICAL_SELECTOR = re.compile(
     r"(?x)"
     r":root|^html\b|^body\b|^\*|skip-link|visually-hidden"
-    r"|header\.site|\.logo|nav\.main|\.wrap|\.disc-bar"
+    r"|header\.site|\.logo|nav\.main|\.wrap|\.disc-bar|\.nav-open|\.nav-toggle|\.nav-panel-body"
     r"|\.hero|\.eyebrow|\.btn-hero|\.crumbs|^main\b|^article\b"
     r"|^h[1-6]\b|\.lede|\.meta|\.site-search|\.btn\b|\.btn-outline"
     r"|\.callout|\.aeo-|\.card|\.tile|\.cards|\.card-tag"

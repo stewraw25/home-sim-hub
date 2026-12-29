@@ -151,6 +151,41 @@ _mod_ovn3 = importlib.util.module_from_spec(_spec_ovn3)
 _spec_ovn3.loader.exec_module(_mod_ovn3)
 OVERNIGHT3_PAGES = _mod_ovn3.OVERNIGHT3_PAGES
 
+_spec_ovn4 = importlib.util.spec_from_file_location("pages_overnight4", os.path.join(_dir, "pages_overnight4.py"))
+_mod_ovn4 = importlib.util.module_from_spec(_spec_ovn4)
+_spec_ovn4.loader.exec_module(_mod_ovn4)
+OVERNIGHT4_PAGES = _mod_ovn4.OVERNIGHT4_PAGES
+
+_spec_ovn5 = importlib.util.spec_from_file_location("pages_overnight5", os.path.join(_dir, "pages_overnight5.py"))
+_mod_ovn5 = importlib.util.module_from_spec(_spec_ovn5)
+_spec_ovn5.loader.exec_module(_mod_ovn5)
+OVERNIGHT5_PAGES = _mod_ovn5.OVERNIGHT5_PAGES
+
+_spec_ovn6 = importlib.util.spec_from_file_location("pages_overnight6", os.path.join(_dir, "pages_overnight6.py"))
+_mod_ovn6 = importlib.util.module_from_spec(_spec_ovn6)
+_spec_ovn6.loader.exec_module(_mod_ovn6)
+OVERNIGHT6_PAGES = _mod_ovn6.OVERNIGHT6_PAGES
+
+_spec_ovn7 = importlib.util.spec_from_file_location("pages_overnight7", os.path.join(_dir, "pages_overnight7.py"))
+_mod_ovn7 = importlib.util.module_from_spec(_spec_ovn7)
+_spec_ovn7.loader.exec_module(_mod_ovn7)
+OVERNIGHT7_PAGES = _mod_ovn7.OVERNIGHT7_PAGES
+
+_spec_ovn8 = importlib.util.spec_from_file_location("pages_overnight8", os.path.join(_dir, "pages_overnight8.py"))
+_mod_ovn8 = importlib.util.module_from_spec(_spec_ovn8)
+_spec_ovn8.loader.exec_module(_mod_ovn8)
+OVERNIGHT8_PAGES = _mod_ovn8.OVERNIGHT8_PAGES
+
+_spec_ovn9 = importlib.util.spec_from_file_location("pages_overnight9", os.path.join(_dir, "pages_overnight9.py"))
+_mod_ovn9 = importlib.util.module_from_spec(_spec_ovn9)
+_spec_ovn9.loader.exec_module(_mod_ovn9)
+OVERNIGHT9_PAGES = _mod_ovn9.OVERNIGHT9_PAGES
+
+_spec_ovn10 = importlib.util.spec_from_file_location("pages_overnight10", os.path.join(_dir, "pages_overnight10.py"))
+_mod_ovn10 = importlib.util.module_from_spec(_spec_ovn10)
+_spec_ovn10.loader.exec_module(_mod_ovn10)
+OVERNIGHT10_PAGES = _mod_ovn10.OVERNIGHT10_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -1166,7 +1201,7 @@ dict(
         ("Which sim racing cockpits come without a seat?", "Frames such as the GT Omega PRIME Lite and wheel stands like the Grefinity stand are sold without a seat, so you either use your own chair or add a separate bucket seat."),
         ("Can a foldable cockpit store away after racing?", "Yes. Both the Playseat Challenge ActiFit and Next Level Racing GTLite Pro are designed to fold between sessions."),
     ],
-    title="Sim racing cockpits, rigs, seats and monitor stands on Amazon UK",
+    title="Sim racing cockpits, rigs and seats on Amazon UK",
     short="Cockpits and rigs",
     crumbs=RACE,
     type="article",
@@ -1234,6 +1269,13 @@ dict(
     *OVERNIGHT_PAGES,
     *OVERNIGHT2_PAGES,
     *OVERNIGHT3_PAGES,
+    *OVERNIGHT4_PAGES,
+    *OVERNIGHT5_PAGES,
+    *OVERNIGHT6_PAGES,
+    *OVERNIGHT7_PAGES,
+    *OVERNIGHT8_PAGES,
+    *OVERNIGHT9_PAGES,
+    *OVERNIGHT10_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1328,7 +1370,12 @@ dict(
     short="Not found",
     disclosure=False,
     description="This page could not be found on [[SITE_NAME]]. Browse home golf bays, brand comparisons or sim racing.",
-    body='''<p>That page couldn't be found. Try the [[link:/|home page]], [[link:/compare/|compare brands]], [[link:/golf/|home golf]] or [[link:/racing/|sim racing]].</p>'''),
+    related=[
+        ("/golf/", "Home golf", "Room sizes, launch monitors, nets and planning tools for a UK golf bay."),
+        ("/racing/", "Sim racing", "Wheels, pedals, cockpits and floor checks for a UK sim racing rig."),
+        ("/flight/", "Flight sim", "Desk space, official control sizes and simulator requirements."),
+    ],
+    body='''<p>That page couldn't be found. Try the [[link:/|home page]], [[link:/compare/|compare brands]], [[link:/golf/|home golf]], [[link:/racing/|sim racing]], [[link:/flight/|flight sim]], [[link:/tools/|planning tools]] or [[link:/search/|search]].</p>'''),
 ]
 
 
@@ -1348,6 +1395,13 @@ _mod_r16.apply_round16_links(PAGES)
 _mod_d23.apply_dec23_links(PAGES)
 _mod_d28.apply_dec28(PAGES)
 _mod_ovn3.apply_overnight3(PAGES)
+_mod_ovn4.apply_overnight4(PAGES)
+_mod_ovn5.apply_overnight5(PAGES)
+_mod_ovn6.apply_overnight6(PAGES)
+_mod_ovn7.apply_overnight7(PAGES)
+_mod_ovn8.apply_overnight8(PAGES)
+_mod_ovn9.apply_overnight9(PAGES)
+_mod_ovn10.apply_overnight10(PAGES)
 
 _TOOL_PATHS = {
     "/tools/",
@@ -1364,6 +1418,9 @@ _TOOL_PATHS = {
     "/racing/seating-and-pedal-planner/",
     "/golf/golf-simulator-acoustics/",
     "/flight/room-fit-checker/",
+    "/flight/beginner-setup-checklist/",
+    "/racing/beginner-setup-checklist/",
+    "/tools/setup-plan/",
 }
 for _pg in PAGES:
     if _pg["path"] in _TOOL_PATHS:

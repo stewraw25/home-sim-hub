@@ -369,10 +369,10 @@ PUTTING_DRILLS = _page(
     "/golf/putting-practice-drills/",
     "What putting practice can you do on a home putting mat without coaching claims?",
     "You can use the markings the maker already printed. The official SKLZ Accelerator Pro page lists alignment guides at 3, 5 and 7 ft, which you can treat as distance markers. On a longer listed mat, such as the Me and My Golf 11 ft mat or the Wellputt 4 m mat, you can roll putts from the far end toward the hole or a marked point. A straight roll along a printed line, and a narrow gap made with two tees or coins, are common home layouts. This is not coaching, not a lesson plan, and not a claim that practice on a mat will change your score. We have not tested these layouts.",
-    "Putting practice drills for a UK home mat (no coaching claims)",
+    "Putting practice drills for a UK home mat",
     "Putting practice drills",
     GOLF,
-    "Generic home putting-mat practice ideas that use official SKLZ 3, 5 and 7 ft marks and listed 11 ft or 4 m lengths. Not coaching, not a handicap claim, and not a test.",
+    "Home putting-mat practice ideas using official SKLZ 3, 5 and 7 ft marks and listed 11 ft or 4 m lengths. Not coaching, a handicap claim, or a test.",
     [
         ("Are these official SKLZ drills?", "No. The official SKLZ page lists alignment guides at 3, 5 and 7 ft and a ball return. The practice ideas on this page use those printed marks as they are; they are not an official lesson plan, and they are not coaching from us."),
         ("Will these drills improve your putting?", "We do not say that. We have not tested the mats or these layouts, and we do not predict scores or handicap change."),
@@ -413,7 +413,7 @@ CHANGELOG = _page(
     "What we updated on this site",
     "Updates",
     [("About", "/about/")],
-    "A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what was added in each build.",
+    "A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what each build added.",
     [
         ("Is the date on this page the same as every product price?", "No. The site-wide hardware check is 24 Nov 2026. Some cards and tables were checked again later, including 30 Nov 2026. Each product card and each priced table caption shows the date that applies to those figures."),
         ("Does an update mean you re-tested the product?", "No. We do not test products hands-on. An update may add a guide, correct a cited official figure, or refresh a snapshot after a public Amazon UK page was fetched."),

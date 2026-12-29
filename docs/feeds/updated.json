@@ -7,6 +7,69 @@
   "language": "en-GB",
   "items": [
     {
+      "id": "2026-12-29-setup-plan-and-first-visit",
+      "url": "https://homesimpro.co.uk/tools/setup-plan/",
+      "title": "29 Dec 2026 saved set-up plan and first-visit layout",
+      "content_text": "A saved set-up plan lets a visitor enter a golf, racing or flight room, compare it with official figures already on the site, and save or print that plan in the browser. Phone navigation now opens from a Menu button, diagram labels no longer overlap, and the missing-page cards name the golf, racing and flight hubs. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T04:40:00+00:00"
+    },
+    {
+      "id": "2026-12-29-seo-titles-and-answers",
+      "url": "https://homesimpro.co.uk/sitemap/",
+      "title": "29 Dec 2026 titles, descriptions and quick answers",
+      "content_text": "Page titles are now kept to 60 characters, and meta descriptions to 160 characters, without changing the URLs. The garage fit checker and the dated UK hardware page now open with a short answer drawn from figures already on those pages. Sitemap dates still match the last-updated date shown on each page. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T04:10:00+00:00"
+    },
+    {
+      "id": "2026-12-29-performance-and-calculator-checks",
+      "url": "https://homesimpro.co.uk/tools/",
+      "title": "29 Dec 2026 calculator checks and lighter pages",
+      "content_text": "Planning calculators now refuse blank, zero, negative and out-of-range measurements instead of treating them as a room size. Results keep metres and feet together. The garage fit checker no longer uses an unsourced 3 m width or 3.5 m depth cut-off. Search says when nothing matches, and the results area keeps a minimum height so the page moves less while the index loads. Pages with no interactive tool no longer download the calculator script. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T03:40:00+00:00"
+    },
+    {
+      "id": "2026-12-29-shed-racing-and-winter-storage",
+      "url": "https://homesimpro.co.uk/racing/sim-racing-in-a-shed-or-garden-room/",
+      "title": "29 Dec 2026 shed racing guide and winter golf storage",
+      "content_text": "A racing guide for a UK shed or garden room and a golf guide for storing kit between winter sessions were added. Shared-room pages and golf damp, cold and garden-room pages already existed. The new pages use official Logitech temperature notes, official footprints, SkyTrak and SimSpace care notes, and Electrical Safety First advice re-read on 29 Dec 2026. They do not invent a shed size, a humidity figure, an insulation thickness, a price or a review. Unsupported Honeycomb plate qualifiers and Logitech pedal claims were corrected to the official pages re-read that day. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T03:20:00+00:00"
+    },
+    {
+      "id": "2026-12-29-flight-beginners-and-desk",
+      "url": "https://homesimpro.co.uk/flight/flight-simulator-for-beginners/",
+      "title": "29 Dec 2026 flight beginner guide and desk versus cockpit",
+      "content_text": "A flight simulator beginner guide and a desk-versus-cockpit page were added. Golf and racing already had beginner guides, and racing already had a desk-versus-cockpit page. The new pages use official sizes and simulator requirements re-read on 29 Dec 2026. They do not invent a desk size, a price or a review. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T02:20:00+00:00"
+    },
+    {
+      "id": "2026-12-29-flight-glossary",
+      "url": "https://homesimpro.co.uk/flight/glossary/",
+      "title": "29 Dec 2026 flight simulator glossary",
+      "content_text": "A flight simulator glossary was added after a quality review of the new checklist and FAQ pages. Golf and racing already had glossaries. The new page defines yoke, sidestick, HOTAS, twist rudder and official simulator names from maker pages re-read on 29 Dec 2026. It does not invent a size, a price or a review. The glossary hub now links to the flight glossary. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T02:10:00+00:00"
+    },
+    {
+      "id": "2026-12-29-flight-faq",
+      "url": "https://homesimpro.co.uk/flight/faq/",
+      "title": "29 Dec 2026 flight simulator FAQ",
+      "content_text": "A flight simulator FAQ was added. Golf and racing already had FAQ pages. The new page answers desk-space, control, rudder-pedal and official simulator-requirement questions using figures already cited on this site. It does not invent a minimum desk size, a price or a review. The FAQ hub now links to the flight FAQ. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T01:20:00+00:00"
+    },
+    {
+      "id": "2026-12-29-racing-beginner-checklist",
+      "url": "https://homesimpro.co.uk/racing/beginner-setup-checklist/",
+      "title": "29 Dec 2026 racing beginner set-up checklist",
+      "content_text": "A sim racing beginner set-up checklist was added. It follows the existing racing planning order: confirm the platform, choose a wheel and pedals, choose a mount, then measure the floor. It uses official Playseat and Next Level Racing footprints and the listed Grefinity stand size already cited on this site. It does not invent a price, a doorway width or a seating angle. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T00:50:00+00:00"
+    },
+    {
+      "id": "2026-12-29-flight-beginner-checklist",
+      "url": "https://homesimpro.co.uk/flight/beginner-setup-checklist/",
+      "title": "29 Dec 2026 flight beginner set-up checklist",
+      "content_text": "A flight beginner set-up checklist was added. It follows the existing flight reading order: measure the desk or floor, choose controls, then check official simulator requirements. It uses official sizes already cited on this site and does not invent a desk size, a price or a review. The homepage title, description and footer tagline now name home flight simulators as well as golf and sim racing. Contact still links to the existing Jobber request form.",
+      "date_published": "2026-12-29T00:30:00+00:00"
+    },
+    {
       "id": "2026-12-28-overnight-flight-fit",
       "url": "https://homesimpro.co.uk/flight/room-fit-checker/",
       "title": "28 Dec 2026 flight sim room fit checker",

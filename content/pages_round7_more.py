@@ -51,7 +51,7 @@ HOW_LM = dict(
     short="How launch monitors work",
     crumbs=GOLF,
     type="article",
-    description="How radar and photometric (camera) golf launch monitors work, described from official Garmin, SkyTrak, Rapsodo and Square Golf pages. No accuracy tests or invented stats.",
+    description="How radar and camera golf launch monitors work, from official Garmin, SkyTrak, Rapsodo and Square Golf pages. No accuracy tests or invented stats.",
     faq=[
         ("Where does a radar unit sit?", "Behind the tee, aimed down the target line. Official Garmin Approach R10 placement is 6 to 8 ft (1.8 to 2.4 m) behind the tee, with at least 8 ft (2.4 m) from tee to net indoors."),
         ("Where does a camera unit sit?", "Beside the ball. Official SkyTrak ST MAX wording is that it sits beside the ball, with a hitting zone around a red laser dot. Square Golf's official UK Home page places the 15 x 15 cm hitting-area centre 42 cm in front and 23 cm to the right of the monitor."),
@@ -240,7 +240,7 @@ WINTER = dict(
     short="Winter practice at home",
     crumbs=GOLF,
     type="article",
-    description="UK winter golf practice at home: indoor nets, official keep-dry notes, dated putting mats and the January planning path. No invented weather or performance claims.",
+    description="UK winter golf practice at home: indoor nets, official keep-dry notes, dated putting mats and the January planning path. No invented weather claims.",
     faq=[
         ("Can you use every launch monitor in a cold garden?", "No. Some units are listed for indoor use only, including official Square Golf HOME guidance already cited on the garden-room page. Official SkyTrak ST MAX care notes also say not to let the unit get wet and not to expose it to extreme temperatures."),
         ("What dated practice kit have you listed?", "Garden nets and hitting mats at 24 Nov 2026 prices, and three putting mats fetched on 30 Nov 2026. Those snapshots are on the garden-net, hitting-mat and putting-green-size pages."),
