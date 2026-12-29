@@ -2,9 +2,9 @@
   "base": "",
   "pages": [
     {
-      "title": "Home Sim Pro: UK Home Golf Bays, Brand Hub & Sim Racing",
+      "title": "Home Sim Pro: UK golf bays, sim racing and flight sims",
       "url": "/",
-      "description": "UK guides to home golf simulators and sim racing rigs: compare 8 launch monitor brands, check room sizes from makers' manuals, and compare Amazon UK gear.",
+      "description": "UK guides to home golf simulators, sim racing rigs and flight sims, with official room sizes, dated prices and planning tools.",
       "excerpt": "Compare brands before you buy New: Use our to compare radar vs camera launch monitors, subscription policies, room depth needs, and UK price bands across Garmin, Rapsodo, SkyTrak\u2026",
       "short": "Home"
     },
@@ -326,8 +326,8 @@
     {
       "title": "Frequently asked questions",
       "url": "/faq/",
-      "description": "UK home golf simulator and sim racing FAQs from Home Sim Pro, covering planning, rooms, launch monitors, wheels, platforms and safety, with links to the full guides.",
-      "excerpt": "Short answers to the questions people ask when planning a UK home golf bay or a sim racing rig. Each FAQ page expands the answers and points to the full guide, with official\u2026",
+      "description": "UK home golf, sim racing and flight simulator FAQs from Home Sim Pro, with links to the full guides and official sources named there.",
+      "excerpt": "Short answers to the questions people ask when planning a UK home golf bay, a sim racing rig or a home flight simulator. Each FAQ page expands the answers and points to the full\u2026",
       "short": "FAQ"
     },
     {
@@ -473,7 +473,7 @@
     {
       "title": "Search Home Sim Pro",
       "url": "/search/",
-      "description": "Search the UK home golf and sim racing guides on this site. Results are filtered in your browser from a small built-in index.",
+      "description": "Search the UK home golf, sim racing and flight simulator guides on this site. Results are filtered in your browser from a small built-in index.",
       "excerpt": "Type a word or phrase such as ceiling height, putting mat or direct drive. Matches come from page titles and short descriptions in a JSON index written at build time. Search guides\u2026",
       "short": "Search"
     },
@@ -914,7 +914,7 @@
     {
       "title": "Home flight simulators (UK)",
       "url": "/flight/",
-      "description": "UK home flight sim guides: official control sizes, a desk and cockpit fit checker, and MSFS 2024 requirements.",
+      "description": "UK home flight sim guides: official control sizes, a desk fit checker, a beginner checklist and MSFS 2024 requirements.",
       "excerpt": "This is a first set of UK home flight simulator guides. Every size, system requirement and store price names the official page we read, and the date we read it. We have not flown\u2026",
       "short": "Flight sim"
     },
@@ -1264,7 +1264,7 @@
     {
       "title": "Interactive planning tools (UK)",
       "url": "/tools/",
-      "description": "UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, viewing distance and seating.",
+      "description": "UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, checklists and seating.",
       "excerpt": "These tools help you plan a UK home golf bay, sim racing rig or flight-sim desk from official figures. They run in your browser. They are planning checks, not measurements of your\u2026",
       "short": "Planning tools"
     },
@@ -1337,6 +1337,13 @@
       "description": "Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.",
       "excerpt": "Golf and sim racing already have room-fit checkers. This one is for a flight-sim desk or the official Next Level Racing flight cockpit. Enter the space you measured. The checker\u2026",
       "short": "Flight room fit checker"
+    },
+    {
+      "title": "Beginner flight simulator set-up checklist (UK)",
+      "url": "/flight/beginner-setup-checklist/",
+      "description": "A UK beginner checklist for a home flight simulator: measure the desk or floor, choose controls, then check official simulator requirements.",
+      "excerpt": "Use this as a first flight-sim tick list. Print it, or tick the boxes in this browser. The order matches the flight start-here page: measure the desk or the floor, then choose\u2026",
+      "short": "Flight beginner checklist"
     },
     {
       "title": "About Home Sim Pro",

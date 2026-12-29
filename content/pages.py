@@ -151,6 +151,11 @@ _mod_ovn3 = importlib.util.module_from_spec(_spec_ovn3)
 _spec_ovn3.loader.exec_module(_mod_ovn3)
 OVERNIGHT3_PAGES = _mod_ovn3.OVERNIGHT3_PAGES
 
+_spec_ovn4 = importlib.util.spec_from_file_location("pages_overnight4", os.path.join(_dir, "pages_overnight4.py"))
+_mod_ovn4 = importlib.util.module_from_spec(_spec_ovn4)
+_spec_ovn4.loader.exec_module(_mod_ovn4)
+OVERNIGHT4_PAGES = _mod_ovn4.OVERNIGHT4_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -1234,6 +1239,7 @@ dict(
     *OVERNIGHT_PAGES,
     *OVERNIGHT2_PAGES,
     *OVERNIGHT3_PAGES,
+    *OVERNIGHT4_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1348,6 +1354,7 @@ _mod_r16.apply_round16_links(PAGES)
 _mod_d23.apply_dec23_links(PAGES)
 _mod_d28.apply_dec28(PAGES)
 _mod_ovn3.apply_overnight3(PAGES)
+_mod_ovn4.apply_overnight4(PAGES)
 
 _TOOL_PATHS = {
     "/tools/",
@@ -1364,6 +1371,7 @@ _TOOL_PATHS = {
     "/racing/seating-and-pedal-planner/",
     "/golf/golf-simulator-acoustics/",
     "/flight/room-fit-checker/",
+    "/flight/beginner-setup-checklist/",
 }
 for _pg in PAGES:
     if _pg["path"] in _TOOL_PATHS:

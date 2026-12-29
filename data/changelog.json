@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-flight-beginner-checklist",
+      "url": "/flight/beginner-setup-checklist/",
+      "title": "29 Dec 2026 flight beginner set-up checklist",
+      "date_published": "2026-12-29T00:30:00+00:00",
+      "content_text": "A flight beginner set-up checklist was added. It follows the existing flight reading order: measure the desk or floor, choose controls, then check official simulator requirements. It uses official sizes already cited on this site and does not invent a desk size, a price or a review. The homepage title, description and footer tagline now name home flight simulators as well as golf and sim racing. Contact still links to the existing Jobber request form."
+    },
+    {
       "id": "2026-12-28-overnight-flight-fit",
       "url": "/flight/room-fit-checker/",
       "title": "28 Dec 2026 flight sim room fit checker",

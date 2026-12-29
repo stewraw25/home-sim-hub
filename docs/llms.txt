@@ -1,10 +1,10 @@
 # Home Sim Pro
-> UK guides to home golf bays, launch monitor brands and sim racing rigs. Last updated 2026-12-28.
+> UK guides to home golf bays, sim racing rigs and home flight simulators. Last updated 2026-12-29.
 
 Home Sim Pro publishes factual UK buying and room-sizing guides for home golf simulator bays, sim racing rigs and home flight simulators. Every measurement and specification is cited from manufacturers' manuals, official product pages, and Amazon UK listings. The site-wide price check was 24 Nov 2026; later snapshots are dated on the product card. We do not test products hands-on and do not publish star ratings or review scores.
 
 ## Home and comparison hubs
-- [Home Sim Pro: UK Home Golf Bays, Brand Hub & Sim Racing](https://homesimpro.co.uk/): UK guides to home golf simulators and sim racing rigs: compare 8 launch monitor brands, check room sizes from makers' manuals, and compare Amazon UK gear.
+- [Home Sim Pro: UK golf bays, sim racing and flight sims](https://homesimpro.co.uk/): UK guides to home golf simulators, sim racing rigs and flight sims, with official room sizes, dated prices and planning tools.
 - [Compare Golf Simulator & Launch Monitor Brands (UK)](https://homesimpro.co.uk/compare/): Compare 8 golf launch monitor brands (Garmin, Rapsodo, SkyTrak, Bushnell, Uneekor, FlightScope, Square, Shot Scope) plus UK nets, mats and projectors.
 - [Radar vs camera golf launch monitors compared (UK)](https://homesimpro.co.uk/compare/radar-vs-camera-launch-monitors/): Radar vs photometric camera golf launch monitors compared for UK rooms: Garmin, Rapsodo, FlightScope, Shot Scope, SkyTrak, Uneekor, Square Golf and Bushnell.
 - [Golf launch monitor subscriptions & software compared (UK)](https://homesimpro.co.uk/compare/launch-monitor-subscriptions/): Which golf launch monitor brands require an annual subscription in the UK: Shot Scope, Garmin, Rapsodo, SkyTrak, Uneekor, FlightScope and Bushnell/Foresight.
@@ -19,12 +19,12 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Golf simulator projectors UK: throw, lumens and dated prices](https://homesimpro.co.uk/compare/golf-simulator-projectors-uk/): Compare the three short-throw golf projectors listed on this site: official throw, cited lumens, lamp or laser, and dated Amazon UK prices.
 
 ## Interactive tools
-- [Search Home Sim Pro](https://homesimpro.co.uk/search/): Search the UK home golf and sim racing guides on this site. Results are filtered in your browser from a small built-in index.
+- [Search Home Sim Pro](https://homesimpro.co.uk/search/): Search the UK home golf, sim racing and flight simulator guides on this site. Results are filtered in your browser from a small built-in index.
 - [Home golf simulator budget builder (UK dated prices)](https://homesimpro.co.uk/golf/budget-builder/): Add up a launch monitor, net or screen, hitting mat, projector and official software prices already dated on this site. Snapshots, not live quotes.
 - [Golf bay calculator: room size, ceiling height and launch monitor type](https://homesimpro.co.uk/golf/golf-bay-calculator/): Room size and ceiling height calculator for a home golf bay. Enter metres or feet, check swing clearance, and see whether a radar or camera launch monitor suits.
 - [Budget build configurator: golf and sim racing tiers (UK)](https://homesimpro.co.uk/golf/budget-build-configurator/): Pick a budget band for a home golf simulator or sim racing rig and see a dated UK parts basket, from a £1,000 net to a studio bay, plus sim racing tiers.
 - [UK Garage & Room Size Fit Checker for Golf Simulators](https://homesimpro.co.uk/golf/garage-room-fit-checker/): Check if your UK garage or room fits a golf simulator. Enter dimensions and get a fit verdict with launch monitor advice.
-- [Interactive planning tools (UK)](https://homesimpro.co.uk/tools/): UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, viewing distance and seating.
+- [Interactive planning tools (UK)](https://homesimpro.co.uk/tools/): UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, checklists and seating.
 - [Screen size and projector throw calculator (UK)](https://homesimpro.co.uk/golf/screen-and-throw-calculator/): Check listed golf impact-screen sizes against your room, then work official short-throw distances for BenQ and Optoma projectors.
 - [First-year golf simulator cost planner (UK)](https://homesimpro.co.uk/golf/first-year-cost-planner/): Plan a first-year UK golf simulator cost from dated hardware snapshots and official software prices, without converting currencies.
 - [Beginner golf simulator set-up checklist (UK)](https://homesimpro.co.uk/golf/beginner-setup-checklist/): A UK beginner checklist for a home golf simulator: measure the room, pick a monitor type, stop the ball, then add a picture only if you want one.
@@ -34,6 +34,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Sim racing seating and pedal planner (UK)](https://homesimpro.co.uk/racing/seating-and-pedal-planner/): Plan a UK sim racing seat and pedal layout from official footprints and official Logitech and Fanatec pedal-force notes.
 - [Golf simulator acoustics and projector noise (UK)](https://homesimpro.co.uk/golf/golf-simulator-acoustics/): Official BenQ and Optoma projector noise figures for a UK golf bay, with no invented club, mat or legal noise rating.
 - [Flight sim room fit checker (UK)](https://homesimpro.co.uk/flight/room-fit-checker/): Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.
+- [Beginner flight simulator set-up checklist (UK)](https://homesimpro.co.uk/flight/beginner-setup-checklist/): A UK beginner checklist for a home flight simulator: measure the desk or floor, choose controls, then check official simulator requirements.
 
 ## Golf simulator guides
 - [Home golf simulators and practice set-ups (UK)](https://homesimpro.co.uk/golf/): Everything that goes into a home golf bay in the UK: launch monitors, nets and impact screens, hitting mats, enclosures, projectors and room sizes.
@@ -185,7 +186,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Sim racing noise and neighbours (UK)](https://homesimpro.co.uk/racing/sim-racing-noise-and-neighbours/): Courtesy notes for a UK sim racing rig in a flat, spare room or garage, without invented wheel or pedal decibel figures.
 
 ## Flight simulator guides
-- [Home flight simulators (UK)](https://homesimpro.co.uk/flight/): UK home flight sim guides: official control sizes, a desk and cockpit fit checker, and MSFS 2024 requirements.
+- [Home flight simulators (UK)](https://homesimpro.co.uk/flight/): UK home flight sim guides: official control sizes, a desk fit checker, a beginner checklist and MSFS 2024 requirements.
 - [Home flight simulator: start here (UK)](https://homesimpro.co.uk/flight/start-here/): A start-here order for every home flight simulator guide on this site, from desk or cockpit space to official MSFS 2024 and X-Plane 12 requirements.
 - [Home flight simulator room and desk setup (UK)](https://homesimpro.co.uk/flight/room-and-desk-setup/): Plan a flight sim desk with official Logitech, Honeycomb and Thrustmaster sizes, plus official software requirements.
 - [Flight sim yokes vs sticks vs HOTAS (UK)](https://homesimpro.co.uk/flight/yokes-vs-sticks-vs-hotas/): Yokes, sidesticks and HOTAS compared from official Logitech, Honeycomb, Thrustmaster and NLR pages. No ranking.
@@ -199,7 +200,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [DCS World official system requirements (UK home flight sim)](https://homesimpro.co.uk/flight/dcs-world-system-requirements/): Official DCS World 2.9 minimum, recommended and VR system requirements, quoted from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.
 
 ## Site information
-- [Frequently asked questions](https://homesimpro.co.uk/faq/): UK home golf simulator and sim racing FAQs from Home Sim Pro, covering planning, rooms, launch monitors, wheels, platforms and safety, with links to the full guides.
+- [Frequently asked questions](https://homesimpro.co.uk/faq/): UK home golf, sim racing and flight simulator FAQs from Home Sim Pro, with links to the full guides and official sources named there.
 - [Sitemap](https://homesimpro.co.uk/sitemap/): An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing and about, for this UK site.
 - [Glossary: golf launch monitors and sim racing (UK)](https://homesimpro.co.uk/glossary/): Official golf launch monitor and sim racing glossaries: smash factor, carry, spin axis, direct drive and load cell, from maker pages.
 - [What we updated on this site](https://homesimpro.co.uk/updated/): A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what was added in each build.
