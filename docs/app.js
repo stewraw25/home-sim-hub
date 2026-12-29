@@ -70,6 +70,71 @@ function fmtEntered(metres) {
   return fmtMeasure(metres, roomUnits() === "ft" ? "ft" : "m");
 }
 
+function numberFieldProblem(id, label) {
+  var el = document.getElementById(id);
+  if (!el) return "";
+  var raw = String(el.value == null ? "" : el.value).trim();
+  if (raw === "") return "Enter " + label + ". A blank field is not treated as zero.";
+  var n = Number(raw);
+  if (!isFinite(n)) return label + " must be a number.";
+  if (n <= 0) return label + " must be greater than zero.";
+  if (el.min !== "" && n < Number(el.min)) {
+    return label + " is below the range this checker accepts (" + el.min + ").";
+  }
+  if (el.max !== "" && n > Number(el.max)) {
+    return label + " is above the range this checker accepts (" + el.max + ").";
+  }
+  return "";
+}
+
+function imperialProblems(prefix, dims, labels) {
+  var problems = [];
+  dims.forEach(function (dim, i) {
+    var ft = document.getElementById(prefix + dim + "-ft");
+    var inch = document.getElementById(prefix + dim + "-in");
+    var ftRaw = ft ? String(ft.value || "").trim() : "";
+    var inRaw = inch ? String(inch.value || "").trim() : "";
+    if (ftRaw === "" && inRaw === "") {
+      problems.push("Enter " + labels[i] + ". A blank field is not treated as zero.");
+      return;
+    }
+    var ftN = ftRaw === "" ? 0 : Number(ftRaw);
+    var inN = inRaw === "" ? 0 : Number(inRaw);
+    if (!isFinite(ftN) || !isFinite(inN)) {
+      problems.push(labels[i] + " must be a number of feet and inches.");
+      return;
+    }
+    if (ftN < 0 || inN < 0) {
+      problems.push(labels[i] + " must be greater than zero.");
+      return;
+    }
+    if (inN > 11) problems.push(labels[i] + " inches must be from 0 to 11.");
+    if (ft && ft.max !== "" && ftN > Number(ft.max)) {
+      problems.push(labels[i] + " is above the range this checker accepts.");
+    }
+    if (ftN === 0 && inN === 0) problems.push(labels[i] + " must be greater than zero.");
+  });
+  return problems;
+}
+
+function metricProblems(ids, labels) {
+  var problems = [];
+  ids.forEach(function (id, i) {
+    var problem = numberFieldProblem(id, labels[i]);
+    if (problem) problems.push(problem);
+  });
+  return problems;
+}
+
+function showMeasureProblems(box, problems) {
+  if (!box || !problems.length) return false;
+  box.innerHTML =
+    '<div class="fit-card fit-no"><strong>Check the measurements</strong> ' +
+    problems.join(" ") +
+    " Results use the units selected above. No fit is calculated until each required measurement is a usable number.</div>";
+  return true;
+}
+
 function roomDimMetres(dim) {
   if (roomUnits() === "ft") return metresFromFtIn("rm-" + dim + "-ft", "rm-" + dim + "-in");
   return roomVal("rm-" + dim);
@@ -106,6 +171,16 @@ function applyRoomUnitPanels() {
 function updateRoomFit() {
   var box = document.getElementById("room-fit-results");
   if (!box) return;
+  var roomProblems = roomUnits() === "ft"
+    ? imperialProblems("rm-", ["h", "w", "d"], ["ceiling height", "room width", "room depth"])
+    : metricProblems(["rm-h", "rm-w", "rm-d"], ["Ceiling height in metres", "Room width in metres", "Room depth in metres"]);
+  if (showMeasureProblems(box, roomProblems)) {
+    var reco = document.getElementById("bay-reco");
+    if (reco) {
+      reco.innerHTML = '<p class="room-measure-note">The launch-monitor suggestion waits until each room measurement is a usable number.</p>';
+    }
+    return;
+  }
   var h = roomDimMetres("h");
   var w = roomDimMetres("w");
   var d = roomDimMetres("d");
@@ -430,6 +505,7 @@ function runSiteSearch() {
     list.innerHTML = "";
     return;
   }
+  status.textContent = "Searching…";
   var base = searchBase();
   fetch(base + "/search-index.json")
     .then(function (res) {
@@ -442,9 +518,11 @@ function runSiteSearch() {
         return pageMatches(p, q);
       });
       status.textContent =
-        hits.length === 1
-          ? "1 matching page."
-          : hits.length + " matching pages.";
+        hits.length === 0
+          ? "No matching pages. Try a shorter word, or browse the sitemap."
+          : hits.length === 1
+            ? "1 matching page."
+            : hits.length + " matching pages.";
       list.innerHTML = hits
         .map(function (p) {
           var href = (data.base || base) + p.url;
@@ -479,13 +557,14 @@ function throwDistances() {
   var out = document.getElementById("throw-out");
   var input = document.getElementById("throw-width");
   if (!out || !input) return;
-  var w = parseFloat(input.value);
-  if (!w || w < 1 || w > 5) {
-    out.innerHTML = "<p>Enter an image width between 1 and 5 metres.</p>";
+  var raw = String(input.value == null ? "" : input.value).trim();
+  var w = Number(raw);
+  if (raw === "" || !isFinite(w) || w < 1 || w > 5) {
+    out.innerHTML = "<p>Enter an image width from 1 to 5 metres. A blank, zero or out-of-range width is not used. Distances below are lens-to-image metres, with feet alongside.</p>";
     return;
   }
   function metres(n) {
-    return n.toFixed(2) + " m";
+    return n.toFixed(2) + " m (" + (n * M_TO_FT).toFixed(1) + " ft)";
   }
   // Official ratios already cited on the projector pages:
   // BenQ TH671ST / AH700ST 0.69–0.83; Optoma GT1080HDR 0.49:1.
@@ -768,6 +847,13 @@ if (document.getElementById("bay-budget")) renderBayBudget();
 function updateBayReco() {
   var out = document.getElementById("bay-reco");
   if (!out || !document.getElementById("room-checker")) return;
+  var roomProblems = roomUnits() === "ft"
+    ? imperialProblems("rm-", ["h", "w", "d"], ["ceiling height", "room width", "room depth"])
+    : metricProblems(["rm-h", "rm-w", "rm-d"], ["Ceiling height in metres", "Room width in metres", "Room depth in metres"]);
+  if (roomProblems.length) {
+    out.innerHTML = '<p class="room-measure-note">The launch-monitor suggestion waits until each room measurement is a usable number.</p>';
+    return;
+  }
   var h = roomDimMetres("h");
   var w = roomDimMetres("w");
   var d = roomDimMetres("d");
@@ -939,7 +1025,11 @@ function gfcFmtEntered(metres) {
 function updateGarageFit() {
   var box = document.getElementById("gfc-results");
   if (!box) return;
-  
+  var garageProblems = gfcUnits() === "ft"
+    ? imperialProblems("gfc-", ["h", "w", "d"], ["ceiling height", "room width", "room depth"])
+    : metricProblems(["gfc-h", "gfc-w", "gfc-d"], ["Ceiling height in metres", "Room width in metres", "Room depth in metres"]);
+  if (showMeasureProblems(box, garageProblems)) return;
+
   var h = gfcDimMetres("h");
   var w = gfcDimMetres("w");
   var d = gfcDimMetres("d");
@@ -957,7 +1047,7 @@ function updateGarageFit() {
   var ceilCls, ceilText;
   if (h >= 3.05) {
     ceilCls = "fit-ok";
-    ceilText = "Meets SkyTrak's 10 ft (3.05 m) figure for typically ample clearance. Good for full driver swings.";
+    ceilText = "Meets SkyTrak's 10 ft (3.05 m) figure for typically ample clearance. Confirm with a slow driver swing from the mat.";
   } else if (h >= 2.74) {
     ceilCls = "fit-warn";
     if (height === "under") {
@@ -967,7 +1057,7 @@ function updateGarageFit() {
     }
   } else {
     ceilCls = "fit-no";
-    ceilText = "Under 9 ft (2.74 m). A full driver swing is likely to hit the ceiling. Consider irons-only practice or a taller room.";
+    ceilText = "Under 9 ft (2.74 m). A full driver swing may hit the ceiling, a beam or a garage door track.";
   }
   cards.push('<div class="fit-card ' + ceilCls + '"><strong>Ceiling: ' + gfcFmtEntered(h) + '</strong> ' + ceilText + '</div>');
   
@@ -976,12 +1066,9 @@ function updateGarageFit() {
   if (w >= needW) {
     widthCls = "fit-ok";
     widthText = "Meets SkyTrak's suggested 12 ft (3.66 m)" + (hand === "both" ? " plus extra for left- and right-handed golfers" : "") + ". Room for enclosure and swing.";
-  } else if (w >= 3.0) {
-    widthCls = "fit-warn";
-    widthText = "Under 12 ft (3.66 m). May work with a narrower screen, but check swing clearance carefully.";
   } else {
-    widthCls = "fit-no";
-    widthText = "Under 3 m (10 ft). Very tight for safe swings. Consider whether a golf bay is practical here.";
+    widthCls = "fit-warn";
+    widthText = "Under SkyTrak's generally suggested 12 ft (3.66 m) width. That official page no longer states a 10 x 10 ft minimum. Check swing clearance and the listed screen width on their own.";
   }
   cards.push('<div class="fit-card ' + widthCls + '"><strong>Width: ' + gfcFmtEntered(w) + '</strong> ' + widthText + '</div>');
   
@@ -991,14 +1078,14 @@ function updateGarageFit() {
     monCls = "fit-ok";
     monTitle = "Either radar or camera suits this room";
     monText = "Depth of " + gfcFmtEntered(d) + " meets Rapsodo's 15 ft+ (4.57 m) indoor total. Both behind-the-ball radar (Garmin R10, Rapsodo) and beside-the-ball camera (SkyTrak, Garmin R50) can work.";
-  } else if (d >= 3.5 && w >= 3.0) {
+  } else if (d >= 4.2) {
     monCls = "fit-warn";
-    monTitle = "Camera (beside ball) recommended";
-    monText = "Depth of " + gfcFmtEntered(d) + " is tight for radar units. A camera launch monitor beside the ball (SkyTrak, Garmin R50, Square Golf) does not need room behind the golfer.";
+    monTitle = "Radar only at the shorter official layout";
+    monText = "Depth of " + gfcFmtEntered(d) + " meets the Garmin R10 layout of 1.8 m behind the tee plus at least 2.4 m of ball flight, but not Rapsodo's official total of a little more than 15 ft (about 4.57 m). A beside-the-ball camera unit does not need that space behind the golfer.";
   } else {
-    monCls = "fit-no";
-    monTitle = "Space is tight for a full simulator";
-    monText = "Consider a practice net for the garden, or measure a larger room. Indoor simulators typically need more space than this.";
+    monCls = "fit-warn";
+    monTitle = "Depth is under the official radar layouts";
+    monText = "Depth of " + gfcFmtEntered(d) + " is less than the official radar layouts already cited on this site (Garmin R10 about 4.2 m at its shortest, Rapsodo a little more than 15 ft, about 4.57 m). A beside-the-ball camera unit does not need room behind the golfer. Check each official figure on its own.";
   }
   cards.push('<div class="fit-card ' + monCls + '"><strong>' + monTitle + '</strong> ' + monText + '</div>');
   
@@ -1196,6 +1283,10 @@ function stcApplyPanels() {
 function updateScreenThrow() {
   var box = document.getElementById("stc-results");
   if (!box) return;
+  var stcProblems = stcUnits() === "ft"
+    ? imperialProblems("stc-", ["w", "h", "d"], ["room width", "ceiling height", "depth from the screen wall"])
+    : metricProblems(["stc-w", "stc-h", "stc-d"], ["Room width in metres", "Ceiling height in metres", "Depth from the screen wall in metres"]);
+  if (showMeasureProblems(box, stcProblems)) return;
   var w = stcDim("w");
   var h = stcDim("h");
   var d = stcDim("d");
@@ -1484,6 +1575,10 @@ function rfcApplyPanels() {
 function updateRaceFit() {
   var box = document.getElementById("rfc-results");
   if (!box) return;
+  var raceProblems = (typeof rfcUnits === "function" && rfcUnits() === "ft")
+    ? imperialProblems("rfc-", ["l", "w"], ["clear length", "clear width"])
+    : metricProblems(["rfc-l", "rfc-w"], ["Clear length in metres", "Clear width in metres"]);
+  if (showMeasureProblems(box, raceProblems)) return;
   var len = rfcDim("l");
   var wid = rfcDim("w");
   var rigs = [
@@ -1544,6 +1639,10 @@ function vdpApplyPanels() {
 function updateViewingDistance() {
   var box = document.getElementById("vdp-results");
   if (!box) return;
+  var vdpProblems = vdpUnits() === "ft"
+    ? imperialProblems("vdp-", ["d", "s"], ["clear depth", "planned standing distance"])
+    : metricProblems(["vdp-d", "vdp-s"], ["Clear depth in metres", "Planned standing distance in metres"]);
+  if (showMeasureProblems(box, vdpProblems)) return;
   var depth = vdpDim("d");
   var stand = vdpDim("s");
   var catcher = gfcChoice("vdp-catch", "simspace");
@@ -1808,6 +1907,36 @@ function ffcCard(ok, title, text, warn) {
 function updateFlightFit() {
   var box = document.getElementById("ffc-results");
   if (!box) return;
+  var flightProblems = [];
+  var flightFt = typeof ffcUnits === "function" && ffcUnits() === "ft";
+  if (ffcLayout() === "desk") {
+    flightProblems = flightFt
+      ? imperialProblems("ffc-", ["dw", "dd"], ["desk width", "desk depth"])
+      : metricProblems(["ffc-dw", "ffc-dd"], ["Desk width in metres", "Desk depth in metres"]);
+    var pedalsBox = document.getElementById("ffc-pedals");
+    if (pedalsBox && pedalsBox.checked) {
+      flightProblems = flightProblems.concat(metricProblems(["ffc-fw", "ffc-fd"], ["Clear floor width in metres", "Clear floor depth in metres"]));
+    }
+  } else {
+    flightProblems = flightFt
+      ? imperialProblems("ffc-", ["cl", "cw"], ["clear length", "clear width"])
+      : metricProblems(["ffc-cl", "ffc-cw"], ["Clear length in metres", "Clear width in metres"]);
+    var heightElCheck = document.getElementById("ffc-ch");
+    if (heightElCheck && String(heightElCheck.value || "").trim() !== "") {
+      var heightProblem = numberFieldProblem("ffc-ch", "Clear height in metres");
+      if (heightProblem) flightProblems.push(heightProblem);
+    }
+    var userElCheck = document.getElementById("ffc-uh");
+    if (userElCheck && String(userElCheck.value || "").trim() !== "") {
+      var userProblem = numberFieldProblem("ffc-uh", "User height in metres");
+      if (userProblem) flightProblems.push(userProblem);
+    }
+    var doorBox = document.getElementById("ffc-door");
+    if (doorBox && doorBox.checked) {
+      flightProblems = flightProblems.concat(metricProblems(["ffc-door-w", "ffc-door-h"], ["Doorway width in metres", "Doorway height in metres"]));
+    }
+  }
+  if (showMeasureProblems(box, flightProblems)) return;
   var cards = [];
   if (ffcLayout() === "desk") {
     var w = ffcDim("dw");

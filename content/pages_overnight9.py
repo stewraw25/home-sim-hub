@@ -282,6 +282,7 @@ def apply_overnight9(pages):
             "<li>Added beginner checklists for flight and racing, a flight FAQ, a flight glossary, a flight beginner guide and a flight desk-versus-cockpit page. Named flight in sitewide metadata.</li>\n"
             "<li>Added a racing guide for a UK shed or garden room, and a golf guide for storing kit between winter sessions. Shared-room pages and the golf damp, cold and garden-room guides already existed.</li>\n"
             "<li>Corrected Honeycomb size notes that said the official pages exclude the mounting plate or clamp, and Logitech G PRO notes that said official pages use the phrase pedals sold separately. The official pages re-read on 29 Dec 2026 do not print those claims. The UK PRO box list does not include pedals.</li>\n"
+            "<li>Planning calculators now refuse blank, zero, negative and out-of-range measurements. Search says when nothing matches. Pages with no interactive tool no longer download the calculator script.</li>\n"
             "</ul>\n"
             "<h2>28 Dec 2026</h2>",
             1,

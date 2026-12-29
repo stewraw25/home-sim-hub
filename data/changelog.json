@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-performance-and-calculator-checks",
+      "url": "/tools/",
+      "title": "29 Dec 2026 calculator checks and lighter pages",
+      "date_published": "2026-12-29T03:40:00+00:00",
+      "content_text": "Planning calculators now refuse blank, zero, negative and out-of-range measurements instead of treating them as a room size. Results keep metres and feet together. The garage fit checker no longer uses an unsourced 3 m width or 3.5 m depth cut-off. Search says when nothing matches, and the results area keeps a minimum height so the page moves less while the index loads. Pages with no interactive tool no longer download the calculator script. Contact still links to the existing Jobber request form."
+    },
+    {
       "id": "2026-12-29-shed-racing-and-winter-storage",
       "url": "/racing/sim-racing-in-a-shed-or-garden-room/",
       "title": "29 Dec 2026 shed racing guide and winter golf storage",

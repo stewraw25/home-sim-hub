@@ -1213,7 +1213,26 @@ def layout(pg, body):
         f'<span>{esc(P1)}</span>{WM_GAP}<span class="brand-accent">{esc(P2)}</span>'
         if P2 else f'<span>{esc(P1)}</span>'
     )
-    js_tag = f'<script src="{u("/app.js")}" defer></script>'
+    needs_js = path == "/search/" or any(
+        marker in body
+        for marker in (
+            'class="room-tool',
+            "data-filter",
+            "data-sort",
+            'id="search-results"',
+            'id="print-checklist"',
+            "throw-tool",
+            "data-bsc",
+            "data-fbc",
+            "data-rbc",
+            "data-spp",
+            'id="guide-quiz"',
+            'id="budget-calculator"',
+            'id="bay-budget"',
+            'id="build-config"',
+        )
+    )
+    js_tag = f'<script src="{u("/app.js")}" defer></script>' if needs_js else ""
 
     return f'''<!DOCTYPE html>
 <html lang="{esc(LOCALE)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
