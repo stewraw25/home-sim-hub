@@ -347,7 +347,7 @@
     {
       "title": "Sitemap",
       "url": "/sitemap/",
-      "description": "An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing and about, for this UK site.",
+      "description": "An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing, flight sim and about, for this UK site.",
       "excerpt": "",
       "short": "Sitemap"
     },
@@ -1365,6 +1365,20 @@
       "description": "Plain-English flight simulator terms: yoke, sidestick, HOTAS, twist rudder, rudder pedals and official simulator names, from maker pages.",
       "excerpt": "Flight listings use a short set of control and simulator words. The definitions below follow official maker and simulator pages re-read on 29 Dec 2026. They are not test results\u2026",
       "short": "Flight glossary"
+    },
+    {
+      "title": "Home flight simulator for beginners (UK)",
+      "url": "/flight/flight-simulator-for-beginners/",
+      "description": "A UK beginner path to a home flight simulator: measure the desk or floor, choose controls, then check official MSFS 2024, X-Plane 12 or DCS requirements.",
+      "excerpt": "A beginner does not need a dedicated cockpit to start. Measure the desk or the floor, choose one control layout, then check the official simulator requirements for the machine you\u2026",
+      "short": "Flight for beginners"
+    },
+    {
+      "title": "Flight sim desk setup vs cockpit (UK)",
+      "url": "/flight/desk-setup-vs-cockpit/",
+      "description": "Desk flight controls and a dedicated cockpit compared with official Logitech, Honeycomb and Next Level Racing NLR-S018 sizes. No invented desk minimum.",
+      "excerpt": "The choice is between controls on a desk you already have and a dedicated flight frame with its own seat. The figures below are official maker sizes, re-read on 29 Dec 2026. They\u2026",
+      "short": "Desk vs cockpit"
     },
     {
       "title": "About Home Sim Pro",

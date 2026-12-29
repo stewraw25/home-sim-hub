@@ -201,10 +201,12 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [DCS World official system requirements (UK home flight sim)](https://homesimpro.co.uk/flight/dcs-world-system-requirements/): Official DCS World 2.9 minimum, recommended and VR system requirements, quoted from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.
 - [Home flight simulator FAQ (UK)](https://homesimpro.co.uk/flight/faq/): Answers to common UK home flight simulator questions: desk space, yokes and sticks, rudder pedals, official simulator requirements and dated store prices.
 - [Home flight simulator glossary (UK)](https://homesimpro.co.uk/flight/glossary/): Plain-English flight simulator terms: yoke, sidestick, HOTAS, twist rudder, rudder pedals and official simulator names, from maker pages.
+- [Home flight simulator for beginners (UK)](https://homesimpro.co.uk/flight/flight-simulator-for-beginners/): A UK beginner path to a home flight simulator: measure the desk or floor, choose controls, then check official MSFS 2024, X-Plane 12 or DCS requirements.
+- [Flight sim desk setup vs cockpit (UK)](https://homesimpro.co.uk/flight/desk-setup-vs-cockpit/): Desk flight controls and a dedicated cockpit compared with official Logitech, Honeycomb and Next Level Racing NLR-S018 sizes. No invented desk minimum.
 
 ## Site information
 - [Frequently asked questions](https://homesimpro.co.uk/faq/): UK home golf, sim racing and flight simulator FAQs from Home Sim Pro, with links to the full guides and official sources named there.
-- [Sitemap](https://homesimpro.co.uk/sitemap/): An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing and about, for this UK site.
+- [Sitemap](https://homesimpro.co.uk/sitemap/): An HTML sitemap of every Home Sim Pro page, grouped into home golf, comparisons, sim racing, flight sim and about, for this UK site.
 - [Glossary: golf, sim racing and flight (UK)](https://homesimpro.co.uk/glossary/): Official golf, sim racing and flight glossaries: smash factor, load cell, yoke, sidestick and HOTAS, from maker pages.
 - [What we updated on this site](https://homesimpro.co.uk/updated/): A dated changelog for this UK home simulator site, including when Amazon UK prices and official software figures were last checked, and what was added in each build.
 - [How we research products on this site](https://homesimpro.co.uk/how-we-research/): How this UK home-simulator site researches official manuals, official store pages and dated Amazon UK listings. We do not test products, and we do not publish ratings.
