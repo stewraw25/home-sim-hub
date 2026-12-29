@@ -1489,6 +1489,7 @@ def main():
         "/golf/golf-simulator-acoustics/",
         "/flight/room-fit-checker/",
         "/flight/beginner-setup-checklist/",
+        "/racing/beginner-setup-checklist/",
     }
     llms_info = {"/faq/", "/sitemap/", "/glossary/", "/updated/", "/how-we-research/", "/editorial-policy/",
                  "/about/", "/affiliate-disclosure/", "/privacy/", "/contact/"}

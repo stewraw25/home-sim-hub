@@ -242,7 +242,7 @@
     {
       "title": "Sim racing at home: wheels, pedals, cockpits and stands (UK)",
       "url": "/racing/",
-      "description": "UK guides to a home sim racing set-up: wheel bases, pedals, cockpits and rigs, seats and monitor stands, with Amazon UK prices checked 24 Nov 2026.",
+      "description": "UK guides to a home sim racing set-up: wheel bases, pedals, cockpits, a beginner checklist and dated Amazon UK prices.",
       "excerpt": "A sim racing set-up needs a wheel and pedals, something solid to mount them on, and a screen in front of you. This section covers each part and how much room it takes. Explore sim\u2026",
       "short": "Sim racing"
     },
@@ -1344,6 +1344,13 @@
       "description": "A UK beginner checklist for a home flight simulator: measure the desk or floor, choose controls, then check official simulator requirements.",
       "excerpt": "Use this as a first flight-sim tick list. Print it, or tick the boxes in this browser. The order matches the flight start-here page: measure the desk or the floor, then choose\u2026",
       "short": "Flight beginner checklist"
+    },
+    {
+      "title": "Beginner sim racing set-up checklist (UK)",
+      "url": "/racing/beginner-setup-checklist/",
+      "description": "A UK beginner checklist for a home sim racing rig: confirm the platform, choose a wheel and mount, then measure the floor.",
+      "excerpt": "Use this as a first-rig tick list. Print it, or tick the boxes in this browser. The order matches the planning guide: platform, then wheel, then pedals, then mount, then the floor\u2026",
+      "short": "Racing beginner checklist"
     },
     {
       "title": "About Home Sim Pro",

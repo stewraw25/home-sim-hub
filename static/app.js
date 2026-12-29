@@ -1267,6 +1267,7 @@ document.addEventListener("change", function (e) {
   if (e.target.hasAttribute && e.target.hasAttribute("data-ycp-cat")) updateYearCost();
   if (e.target.hasAttribute && e.target.hasAttribute("data-bsc")) updateBeginnerChecklist();
   if (e.target.hasAttribute && e.target.hasAttribute("data-fbc")) updateFlightChecklist();
+  if (e.target.hasAttribute && e.target.hasAttribute("data-rbc")) updateRacingChecklist();
 });
 if (document.getElementById("screen-throw-calc")) {
   stcSyncFromMetres();
@@ -1409,6 +1410,41 @@ document.addEventListener("click", function (e) {
   }
 });
 if (document.getElementById("flight-beginner-checklist")) loadFlightChecklist();
+
+function racingChecklistKey() { return "hsp-racing-beginner-checklist"; }
+function updateRacingChecklist() {
+  var root = document.getElementById("racing-beginner-checklist");
+  if (!root) return;
+  var boxes = root.querySelectorAll("[data-rbc]");
+  var state = {};
+  var n = 0;
+  boxes.forEach(function (box) {
+    state[box.getAttribute("data-rbc")] = !!box.checked;
+    if (box.checked) n += 1;
+  });
+  try { localStorage.setItem(racingChecklistKey(), JSON.stringify(state)); } catch (err) {}
+  var prog = document.getElementById("rbc-progress");
+  if (prog) prog.textContent = n + " of " + boxes.length + " steps ticked on this device.";
+}
+function loadRacingChecklist() {
+  var root = document.getElementById("racing-beginner-checklist");
+  if (!root) return;
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(racingChecklistKey()) || "{}"); } catch (err) { state = {}; }
+  root.querySelectorAll("[data-rbc]").forEach(function (box) {
+    box.checked = !!state[box.getAttribute("data-rbc")];
+  });
+  updateRacingChecklist();
+}
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "print-racing-checklist") window.print();
+  if (e.target && e.target.id === "reset-racing-checklist") {
+    try { localStorage.removeItem(racingChecklistKey()); } catch (err) {}
+    document.querySelectorAll("[data-rbc]").forEach(function (box) { box.checked = false; });
+    updateRacingChecklist();
+  }
+});
+if (document.getElementById("racing-beginner-checklist")) loadRacingChecklist();
 
 function rfcUnits() {
   var el = document.querySelector('input[name="rfc-units"]:checked');

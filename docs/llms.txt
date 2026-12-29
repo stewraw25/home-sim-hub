@@ -35,6 +35,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Golf simulator acoustics and projector noise (UK)](https://homesimpro.co.uk/golf/golf-simulator-acoustics/): Official BenQ and Optoma projector noise figures for a UK golf bay, with no invented club, mat or legal noise rating.
 - [Flight sim room fit checker (UK)](https://homesimpro.co.uk/flight/room-fit-checker/): Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.
 - [Beginner flight simulator set-up checklist (UK)](https://homesimpro.co.uk/flight/beginner-setup-checklist/): A UK beginner checklist for a home flight simulator: measure the desk or floor, choose controls, then check official simulator requirements.
+- [Beginner sim racing set-up checklist (UK)](https://homesimpro.co.uk/racing/beginner-setup-checklist/): A UK beginner checklist for a home sim racing rig: confirm the platform, choose a wheel and mount, then measure the floor.
 
 ## Golf simulator guides
 - [Home golf simulators and practice set-ups (UK)](https://homesimpro.co.uk/golf/): Everything that goes into a home golf bay in the UK: launch monitors, nets and impact screens, hitting mats, enclosures, projectors and room sizes.
@@ -138,7 +139,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Garden room golf simulator planning UK](https://homesimpro.co.uk/golf/garden-room-golf-simulator-uk/): Plan a UK garden-room golf bay from official space figures, England outbuilding limits and registered-electrician notes. Not legal advice.
 
 ## Sim racing guides
-- [Sim racing at home: wheels, pedals, cockpits and stands (UK)](https://homesimpro.co.uk/racing/): UK guides to a home sim racing set-up: wheel bases, pedals, cockpits and rigs, seats and monitor stands, with Amazon UK prices checked 24 Nov 2026.
+- [Sim racing at home: wheels, pedals, cockpits and stands (UK)](https://homesimpro.co.uk/racing/): UK guides to a home sim racing set-up: wheel bases, pedals, cockpits, a beginner checklist and dated Amazon UK prices.
 - [Sim racing room and set-up guide: how much space you need](https://homesimpro.co.uk/racing/room-and-setup-guide/): How much floor space a sim racing set-up takes, from a wheel stand to a full cockpit, using Playseat, Next Level Racing and Amazon UK listing dimensions.
 - [Direct drive and geared sim racing wheels on Amazon UK](https://homesimpro.co.uk/racing/direct-drive-wheels/): Sim racing wheel bases and pedal sets on Amazon UK, from geared wheels to direct drive bases, with listing details and prices checked 24 Nov 2026.
 - [Sim racing cockpits, rigs, seats and monitor stands on Amazon UK](https://homesimpro.co.uk/racing/cockpits-and-rigs/): Sim racing cockpits, foldable seats, wheel stands, seats and monitor stands on Amazon UK, with makers' dimensions and prices checked 24 Nov 2026.
