@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-flight-faq",
+      "url": "/flight/faq/",
+      "title": "29 Dec 2026 flight simulator FAQ",
+      "date_published": "2026-12-29T01:20:00+00:00",
+      "content_text": "A flight simulator FAQ was added. Golf and racing already had FAQ pages. The new page answers desk-space, control, rudder-pedal and official simulator-requirement questions using figures already cited on this site. It does not invent a minimum desk size, a price or a review. The FAQ hub now links to the flight FAQ. Contact still links to the existing Jobber request form."
+    },
+    {
       "id": "2026-12-29-racing-beginner-checklist",
       "url": "/racing/beginner-setup-checklist/",
       "title": "29 Dec 2026 racing beginner set-up checklist",

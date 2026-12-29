@@ -199,6 +199,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Home flight sim budget tiers (official prices)](https://homesimpro.co.uk/flight/budget-tiers/): Dated official store prices only, in the currency published, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented hardware totals.
 - [Set up MSFS 2024 with VR (official notes)](https://homesimpro.co.uk/flight/msfs-2024-vr/): Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.
 - [DCS World official system requirements (UK home flight sim)](https://homesimpro.co.uk/flight/dcs-world-system-requirements/): Official DCS World 2.9 minimum, recommended and VR system requirements, quoted from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.
+- [Home flight simulator FAQ (UK)](https://homesimpro.co.uk/flight/faq/): Answers to common UK home flight simulator questions: desk space, yokes and sticks, rudder pedals, official simulator requirements and dated store prices.
 
 ## Site information
 - [Frequently asked questions](https://homesimpro.co.uk/faq/): UK home golf, sim racing and flight simulator FAQs from Home Sim Pro, with links to the full guides and official sources named there.
