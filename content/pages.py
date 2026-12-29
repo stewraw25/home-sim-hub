@@ -181,6 +181,11 @@ _mod_ovn9 = importlib.util.module_from_spec(_spec_ovn9)
 _spec_ovn9.loader.exec_module(_mod_ovn9)
 OVERNIGHT9_PAGES = _mod_ovn9.OVERNIGHT9_PAGES
 
+_spec_ovn10 = importlib.util.spec_from_file_location("pages_overnight10", os.path.join(_dir, "pages_overnight10.py"))
+_mod_ovn10 = importlib.util.module_from_spec(_spec_ovn10)
+_spec_ovn10.loader.exec_module(_mod_ovn10)
+OVERNIGHT10_PAGES = _mod_ovn10.OVERNIGHT10_PAGES
+
 
 GOLF = [("Home golf", "/golf/")]
 RACE = [("Sim racing", "/racing/")]
@@ -1270,6 +1275,7 @@ dict(
     *OVERNIGHT7_PAGES,
     *OVERNIGHT8_PAGES,
     *OVERNIGHT9_PAGES,
+    *OVERNIGHT10_PAGES,
 
 # ---------------- ABOUT ----------------
 dict(
@@ -1364,7 +1370,12 @@ dict(
     short="Not found",
     disclosure=False,
     description="This page could not be found on [[SITE_NAME]]. Browse home golf bays, brand comparisons or sim racing.",
-    body='''<p>That page couldn't be found. Try the [[link:/|home page]], [[link:/compare/|compare brands]], [[link:/golf/|home golf]] or [[link:/racing/|sim racing]].</p>'''),
+    related=[
+        ("/golf/", "Home golf", "Room sizes, launch monitors, nets and planning tools for a UK golf bay."),
+        ("/racing/", "Sim racing", "Wheels, pedals, cockpits and floor checks for a UK sim racing rig."),
+        ("/flight/", "Flight sim", "Desk space, official control sizes and simulator requirements."),
+    ],
+    body='''<p>That page couldn't be found. Try the [[link:/|home page]], [[link:/compare/|compare brands]], [[link:/golf/|home golf]], [[link:/racing/|sim racing]], [[link:/flight/|flight sim]], [[link:/tools/|planning tools]] or [[link:/search/|search]].</p>'''),
 ]
 
 
@@ -1390,6 +1401,7 @@ _mod_ovn6.apply_overnight6(PAGES)
 _mod_ovn7.apply_overnight7(PAGES)
 _mod_ovn8.apply_overnight8(PAGES)
 _mod_ovn9.apply_overnight9(PAGES)
+_mod_ovn10.apply_overnight10(PAGES)
 
 _TOOL_PATHS = {
     "/tools/",
@@ -1408,6 +1420,7 @@ _TOOL_PATHS = {
     "/flight/room-fit-checker/",
     "/flight/beginner-setup-checklist/",
     "/racing/beginner-setup-checklist/",
+    "/tools/setup-plan/",
 }
 for _pg in PAGES:
     if _pg["path"] in _TOOL_PATHS:

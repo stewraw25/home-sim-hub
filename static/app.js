@@ -2044,3 +2044,154 @@ if (document.getElementById("flight-fit-checker")) {
   ffcApplyPanels();
   updateFlightFit();
 }
+
+/* Saved set-up plan: official figures already used by the room checkers. Browser storage only. */
+function spKind() {
+  var el = document.querySelector('input[name="sp-kind"]:checked');
+  return el ? el.value : "golf";
+}
+function spFmt(metres) {
+  var ft = metres * 3.28084;
+  return metres.toFixed(2) + " m (" + ft.toFixed(1) + " ft)";
+}
+function spCard(cls, title, text) {
+  return '<div class="fit-card ' + cls + '"><strong>' + title + "</strong> " + text + "</div>";
+}
+function spFields() {
+  var kind = spKind();
+  if (kind === "golf") return [["sp-golf-h", "Ceiling height in metres"], ["sp-golf-w", "Room width in metres"], ["sp-golf-d", "Room depth in metres"]];
+  if (kind === "racing") return [["sp-race-l", "Clear length in metres"], ["sp-race-w", "Clear width in metres"]];
+  if (kind === "flight-desk") return [["sp-desk-w", "Desk width in metres"], ["sp-desk-d", "Desk depth in metres"]];
+  return [["sp-floor-l", "Clear length in metres"], ["sp-floor-w", "Clear width in metres"]];
+}
+function spShowKind() {
+  var kind = spKind();
+  document.querySelectorAll("[data-sp-kind]").forEach(function (panel) {
+    panel.hidden = panel.getAttribute("data-sp-kind") !== kind;
+  });
+}
+function spProblems() {
+  return metricProblems(spFields().map(function (row) { return row[0]; }), spFields().map(function (row) { return row[1]; }));
+}
+function spVal(id) {
+  return Number(document.getElementById(id).value);
+}
+function spCovers(a, b, x, y) {
+  return (a + 1e-9 >= x && b + 1e-9 >= y) || (a + 1e-9 >= y && b + 1e-9 >= x);
+}
+function updateSetupPlan() {
+  var box = document.getElementById("setup-plan-results");
+  if (!box) return false;
+  spShowKind();
+  var problems = spProblems();
+  if (showMeasureProblems(box, problems)) return false;
+  var kind = spKind();
+  var cards = [];
+  if (kind === "golf") {
+    var h = spVal("sp-golf-h");
+    var w = spVal("sp-golf-w");
+    var d = spVal("sp-golf-d");
+    cards.push(spCard(h >= 3.05 ? "fit-ok" : h >= 2.74 ? "fit-warn" : "fit-no", "Ceiling " + spFmt(h),
+      h >= 3.05 ? "Meets SkyTrak's 10 ft (3.05 m) ample clearance figure."
+        : h >= 2.74 ? "Meets the 9 ft (2.74 m) figure discussed by SkyTrak and Rapsodo. Taller golfers may need more."
+        : "Under 2.74 m (9 ft). A full driver swing may hit the ceiling, a beam or a garage door track."));
+    cards.push(spCard(w >= 3.66 ? "fit-ok" : "fit-warn", "Width " + spFmt(w),
+      w >= 3.66 ? "Meets SkyTrak's generally suggested 12 ft (3.66 m) width."
+        : "Under SkyTrak's generally suggested 12 ft (3.66 m) width."));
+    cards.push(spCard(d >= 4.57 ? "fit-ok" : "fit-no", "Depth " + spFmt(d),
+      d >= 5.18 ? "Meets SkyTrak's 17 ft (5.18 m) comfortable room depth, from SkyTrak's experience."
+        : d >= 4.57 ? "Meets or is close to Rapsodo's official little more than 15 ft (about 4.57 m) indoor total. A beside-the-ball camera unit does not need that space behind the golfer."
+        : "Under a little more than 15 ft (about 4.57 m). Tight for the official Rapsodo MLM2PRO indoor total. A beside-the-ball camera unit does not need that space behind the golfer."));
+  } else if (kind === "racing") {
+    var len = spVal("sp-race-l");
+    var wid = spVal("sp-race-w");
+    [
+      ["Grefinity wheel stand, listed 57.4 x 48 cm", 0.574, 0.48],
+      ["Playseat Challenge ActiFit, official 136 x 54 cm", 1.36, 0.54],
+      ["Next Level Racing F-GT, official GT 140 x 60 cm", 1.40, 0.60],
+      ["Next Level Racing F-GT, official Formula 170 x 60 cm", 1.70, 0.60]
+    ].forEach(function (rig) {
+      var fits = len + 1e-9 >= rig[1] && wid + 1e-9 >= rig[2];
+      cards.push(spCard(fits ? "fit-ok" : "fit-no", rig[0], fits
+        ? "Your clear floor covers this footprint. Space to get in and out is not in the official figure."
+        : "Your clear floor is under this footprint."));
+    });
+  } else if (kind === "flight-desk") {
+    var dw = spVal("sp-desk-w");
+    var dd = spVal("sp-desk-d");
+    var yoke = spCovers(dw, dd, 0.464, 0.31);
+    cards.push(spCard(yoke ? "fit-ok" : "fit-no", "Logitech Flight Yoke, official plan edges 46.4 cm and 31 cm", yoke
+      ? "Your desk covers both published plan edges, either way round. Official Logitech pages disagree on which edge is width."
+      : "Your desk is under the two published yoke plan edges, 46.4 cm and 31 cm."));
+    var alpha = spCovers(dw, dd, 0.41, 0.273);
+    cards.push(spCard(alpha ? "fit-ok" : "fit-no", "Honeycomb Alpha, official 410 mm by 273 mm", alpha
+      ? "Your desk covers the published Alpha size. Leave extra room for the mount."
+      : "Your desk is under the published Alpha size of 410 mm by 273 mm."));
+    cards.push('<p class="room-measure-note">Each control is checked on its own. No minimum desk size is published here.</p>');
+  } else {
+    var fl = spVal("sp-floor-l");
+    var fw = spVal("sp-floor-w");
+    var cockpit = spCovers(fl, fw, 1.53, 0.99);
+    cards.push(spCard(cockpit ? "fit-ok" : "fit-no", "Next Level Racing NLR-S018, official 153 x 99 cm", cockpit
+      ? "Your clear floor covers the official cockpit length and width, either way round. The official figure does not include a monitor stand."
+      : "Your clear floor is under the official NLR-S018 size of 153 cm by 99 cm."));
+  }
+  box.innerHTML = cards.join("");
+  return true;
+}
+function spStore() {
+  var data = { kind: spKind() };
+  spFields().forEach(function (row) {
+    var el = document.getElementById(row[0]);
+    data[row[0]] = el ? el.value : "";
+  });
+  return data;
+}
+function spRestore(data) {
+  if (!data || !data.kind) return;
+  var radio = document.querySelector('input[name="sp-kind"][value="' + data.kind + '"]');
+  if (radio) radio.checked = true;
+  Object.keys(data).forEach(function (key) {
+    var el = document.getElementById(key);
+    if (el) el.value = data[key];
+  });
+}
+if (document.getElementById("setup-plan")) {
+  var saved = null;
+  try { saved = JSON.parse(localStorage.getItem("homesimpro-setup-plan") || "null"); } catch (err) { saved = null; }
+  if (saved) spRestore(saved);
+  updateSetupPlan();
+  if (saved) {
+    var statusEl = document.getElementById("sp-status");
+    if (statusEl) statusEl.textContent = "Loaded the plan saved in this browser.";
+  }
+  document.getElementById("setup-plan").addEventListener("input", updateSetupPlan);
+  document.getElementById("setup-plan").addEventListener("change", updateSetupPlan);
+  document.getElementById("sp-save").addEventListener("click", function () {
+    var status = document.getElementById("sp-status");
+    if (!updateSetupPlan()) {
+      if (status) status.textContent = "The plan was not saved. Enter each required measurement first.";
+      return;
+    }
+    try {
+      localStorage.setItem("homesimpro-setup-plan", JSON.stringify(spStore()));
+      if (status) status.textContent = "Plan saved in this browser only.";
+    } catch (err) {
+      if (status) status.textContent = "This browser did not allow the plan to be saved.";
+    }
+  });
+  document.getElementById("sp-print").addEventListener("click", function () {
+    if (!updateSetupPlan()) return;
+    window.print();
+  });
+  document.getElementById("sp-clear").addEventListener("click", function () {
+    try { localStorage.removeItem("homesimpro-setup-plan"); } catch (err) {}
+    spFields().forEach(function (row) {
+      var el = document.getElementById(row[0]);
+      if (el) el.value = "";
+    });
+    updateSetupPlan();
+    var status = document.getElementById("sp-status");
+    if (status) status.textContent = "Saved plan cleared from this browser.";
+  });
+}

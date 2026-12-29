@@ -1265,7 +1265,7 @@
       "title": "Interactive planning tools (UK)",
       "url": "/tools/",
       "description": "UK planning tools for a home golf bay, sim racing rig or flight-sim desk: room fit, throw, checklists and seating.",
-      "excerpt": "These tools help you plan a UK home golf bay, sim racing rig or flight-sim desk from official figures. They run in your browser. They are planning checks, not measurements of your\u2026",
+      "excerpt": "Saved set-up plan Enter a golf, racing or flight room once, compare it with official figures, then save or print the plan in this browser. Open the set-up plan &rarr; These tools\u2026",
       "short": "Planning tools"
     },
     {
@@ -1393,6 +1393,13 @@
       "description": "Where to keep a launch monitor, screen and mat between winter sessions, using official SkyTrak care notes and Electrical Safety First dry-storage advice.",
       "excerpt": "Winter storage is a different job from laying out the bay. This page is about where the launch monitor, screen and mat go between sessions in a garage or shed. Layout, damp and\u2026",
       "short": "Winter kit storage"
+    },
+    {
+      "title": "Save a room set-up plan (UK)",
+      "url": "/tools/setup-plan/",
+      "description": "Enter a golf, racing or flight room once, compare it with official figures already on this site, then save or print the plan in your browser.",
+      "excerpt": "Use this page when you want one saved plan for a golf bay, a sim racing floor or a flight-sim desk. Enter the measurements you took. The plan compares them with official figures\u2026",
+      "short": "Set-up plan"
     },
     {
       "title": "About Home Sim Pro",

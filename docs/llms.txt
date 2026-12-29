@@ -36,6 +36,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Flight sim room fit checker (UK)](https://homesimpro.co.uk/flight/room-fit-checker/): Compare a measured UK flight-sim desk or floor with official Logitech, Honeycomb, Thrustmaster and NLR-S018 sizes.
 - [Beginner flight simulator set-up checklist (UK)](https://homesimpro.co.uk/flight/beginner-setup-checklist/): A UK beginner checklist for a home flight simulator: measure the desk or floor, choose controls, then check official simulator requirements.
 - [Beginner sim racing set-up checklist (UK)](https://homesimpro.co.uk/racing/beginner-setup-checklist/): A UK beginner checklist for a home sim racing rig: confirm the platform, choose a wheel and mount, then measure the floor.
+- [Save a room set-up plan (UK)](https://homesimpro.co.uk/tools/setup-plan/): Enter a golf, racing or flight room once, compare it with official figures already on this site, then save or print the plan in your browser.
 
 ## Golf simulator guides
 - [Home golf simulators and practice set-ups (UK)](https://homesimpro.co.uk/golf/): Everything that goes into a home golf bay in the UK: launch monitors, nets and impact screens, hitting mats, enclosures, projectors and room sizes.
