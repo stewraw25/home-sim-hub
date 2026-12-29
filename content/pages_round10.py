@@ -52,7 +52,7 @@ RACE_GIFTS = _page(
     "From Amazon UK listings already checked on this site, smaller hardware starts at a wheel stand at £49.99 and the Playseat Challenge ActiFit at £141.55 (official size 136 x 54 x 96 cm, 9 kg). A Logitech G923 kit was £199.99 on the 24 Nov 2026 check. Larger direct-drive options include the MOZA R5 bundle at its dated price and the Logitech G PRO Racing Wheel at £728.97, fetched 30 Nov 2026. These are snapshots, not live quotes, and they exclude games, a console or PC, and delivery. Confirm the current listing for your platform before you buy.",
     "Sim racing gift ideas for a UK home rig (Christmas 2026)",
     "Sim racing gifts", RACE,
-    "UK Christmas 2026 sim racing gift ideas using only Amazon UK wheels, cockpits and stands already checked on this site, with official footprints where we have them.",
+    "UK Christmas 2026 sim racing gift ideas using Amazon UK wheels, cockpits and stands already checked on this site, with official footprints where recorded.",
     [
         ("Should you buy a cockpit before you know the platform?", "No. Confirm the wheel supports the console or PC first. Official game and platform notes are on the games and platforms guide."),
         ("Have you recorded a Christmas delivery cut-off?", "No. Check the current Amazon listing for delivery dates."),
@@ -271,7 +271,7 @@ COCKPIT = _page(
     "Shifters, handbrakes and wheel quick-release systems have official compatibility notes already collected on this site, including official Fanatec wording that QR2 is not compatible with QR1 unless both sides match, and official Logitech RS QR notes. We have not recorded Amazon UK snapshots for shifters or handbrakes, so we do not invent those prices. Dated hardware we do list includes official Logitech G PRO pedals and Fanatec CSL Elite Pedals V2 force figures, plus official Playseat and Next Level Racing footprints. Choose add-ons after the wheel and platform are known.",
     "Sim racing cockpit accessories (UK official notes)",
     "Cockpit accessories", RACE,
-    "Official shifter, handbrake and quick-release notes for a UK sim racing cockpit, with dated pedal and frame prices where we have them. No invented accessory prices.",
+    "Official shifter, handbrake and quick-release notes for a UK sim racing cockpit, with dated pedal and frame prices where recorded. No invented prices.",
     [
         ("Do you list a priced shifter or handbrake?", "No. We have not recorded an Amazon UK snapshot for those add-ons, so we do not invent a price. Official compatibility notes are on the shifters and handbrakes guide."),
         ("Can a Fanatec QR2 wheel go on a QR1 base?", "Not without converting the matching side. Official Fanatec wording is that QR2 is not compatible with QR1, and both sides must be QR2 to use QR2. See the wheel quick-release guide."),

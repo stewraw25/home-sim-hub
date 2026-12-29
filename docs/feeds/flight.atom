@@ -27,7 +27,7 @@
 <id>https://homesimpro.co.uk/flight/budget-tiers/</id>
 <updated>2026-12-29T00:00:00+00:00</updated>
 <published>2026-11-24T00:00:00+00:00</published>
-<summary>Dated official store prices only, in the currency published, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented hardware totals.</summary>
+<summary>Dated official store prices, in the published currency, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented totals.</summary>
 </entry>
 <entry>
 <title>Home flight cockpit rig footprint (official sizes)</title>
@@ -43,7 +43,7 @@
 <id>https://homesimpro.co.uk/flight/dcs-world-system-requirements/</id>
 <updated>2026-12-29T00:00:00+00:00</updated>
 <published>2026-11-24T00:00:00+00:00</published>
-<summary>Official DCS World 2.9 minimum, recommended and VR system requirements, quoted from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.</summary>
+<summary>Official DCS World 2.9 minimum, recommended and VR requirements, from the official download page fetched on 30 Nov 2026. Not a benchmark or a review.</summary>
 </entry>
 <entry>
 <title>Flight sim desk setup vs cockpit (UK)</title>
@@ -83,7 +83,7 @@
 <id>https://homesimpro.co.uk/flight/monitors-vs-vr-vs-triple-screens/</id>
 <updated>2026-12-29T00:00:00+00:00</updated>
 <published>2026-11-24T00:00:00+00:00</published>
-<summary>Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing or headset list.</summary>
+<summary>Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing.</summary>
 </entry>
 <entry>
 <title>Set up MSFS 2024 with VR (official notes)</title>
@@ -91,7 +91,7 @@
 <id>https://homesimpro.co.uk/flight/msfs-2024-vr/</id>
 <updated>2026-12-29T00:00:00+00:00</updated>
 <published>2026-11-24T00:00:00+00:00</published>
-<summary>Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.</summary>
+<summary>Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The 2020 VR table is not used as 2024 requirements.</summary>
 </entry>
 <entry>
 <title>MSFS 2024 vs X-Plane 12 official requirements</title>

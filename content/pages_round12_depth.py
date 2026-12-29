@@ -26,7 +26,7 @@ DISPLAYS = _page(
     "Flight sim monitors, VR and triple screens (UK)",
     "Monitors vs VR vs triples",
     FLIGHT,
-    "Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing or headset list.",
+    "Official Microsoft Flight Simulator 2024 wording on PC multi-monitor setups and VR, plus the official PS VR2 update. No invented display spacing.",
     [
         ("Does official wording name a triple-screen spacing for flight?", "No. The official 4 December 2025 platform guide mentions multi-monitor setups on PC. It does not publish a spacing, bezel or angle figure, so we do not invent one."),
         ("Is VR official on Xbox Series X or S?", "The official platform guide and the official accessibility VR section describe the virtual reality option as a PC category, and official Sim Update 5 wording names PS VR2 for PS5 owners. We have not recorded official Xbox Series VR support, so we do not claim it."),
@@ -115,7 +115,7 @@ BUDGET = _page(
     "Home flight sim budget tiers (official prices)",
     "Budget tiers",
     FLIGHT,
-    "Dated official store prices only, in the currency published, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented hardware totals.",
+    "Dated official store prices, in the published currency, for a desk yoke start, Honeycomb controls and a sidestick-plus-quadrant layout. No invented totals.",
     [
         ("Why are some rows in sterling and some in US dollars?", "Because that is what the official store page published. We do not convert currencies, and we do not add a dollar figure and a sterling figure into one total."),
         ("Does this page include a computer or a monitor?", "No. Official simulator pages list computer requirements, but we have not recorded official computer or monitor shop prices here. The budget builder on this site also excludes a computer or tablet."),
@@ -169,7 +169,7 @@ MSFS_VR = _page(
     "Set up MSFS 2024 with VR (official notes)",
     "MSFS 2024 with VR",
     FLIGHT,
-    "Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The older 2020 VR hardware table is not used as 2024 requirements.",
+    "Official Microsoft Flight Simulator 2024 VR wording for PC and the official PS VR2 update on PS5. The 2020 VR table is not used as 2024 requirements.",
     [
         ("Is there an official Microsoft Flight Simulator 2024 VR hardware table?", "We have not found one on the official 2024 FAQ or the official platform guide. Official 2024 PC figures remain the published 2024 table. An older official VR article, dated 2020 and updated in 2023, does not name 2024 and is not used as 2024 requirements."),
         ("Does official wording cover PS VR2?", "Yes. Official Sim Update 5 wording, dated 30 April 2026, says PS VR2 arrived as a free update for all PS5 owners of Microsoft Flight Simulator 2024, and describes a VR-specific HUD toggle and closer VR tooltips."),
@@ -222,7 +222,7 @@ THREE = _page(
     "Golf, racing and flight sims in one UK room",
     "One room, three sims",
     COMPARE,
-    "Official golf placement, official racing and flight footprints, and official PC requirements for a shared room. No invented combined layout or combined computer spec.",
+    "Official golf placement, racing and flight footprints, and official PC requirements for a shared room. No invented combined layout or computer spec.",
     [
         ("Do you publish a single floor plan for all three hobbies?", "No. Official makers publish each product’s own size or placement. We list those figures side by side. A combined three-hobby layout would be an invention, so we do not draw one."),
         ("Can one computer officially run all three simulators?", "Only if it is a Windows 10 or 11 PC that separately meets official GSPro wording, official Microsoft Flight Simulator 2024 PC wording, and official X-Plane 12 wording. We do not invent a combined specification. Official GSPro wording is not available for macOS, and official Microsoft Flight Simulator 2024 PC wording is Windows 10 with DirectX 12."),

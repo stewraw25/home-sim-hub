@@ -26,6 +26,10 @@ EXPANSION_PAGES = [
         "title": "UK Garage & Room Size Fit Checker for Golf Simulators",
         "short": "Garage fit checker",
         "description": "Check if your UK garage or room fits a golf simulator. Enter dimensions and get a fit verdict with launch monitor advice.",
+        "direct_answer": (
+            "Can this checker tell me if a golf simulator fits my room?",
+            "Enter the ceiling, width and depth you measured. The checker compares those numbers with official figures already cited on this site: SkyTrak says a 10 ft (3.05 m) ceiling typically offers ample clearance and many golfers say 9 ft (2.74 m) is enough, SkyTrak generally suggests 12 ft (3.66 m) of width, and Rapsodo's MLM2PRO FAQ gives a little more than 15 ft (about 4.57 m) total indoor depth for that radar unit. This site does not publish a standard UK garage size.",
+        ),
         "crumbs": GOLF,
         "og": "golf",
         "faq": [
@@ -144,6 +148,10 @@ EXPANSION_PAGES = [
         "title": "UK golf simulator dated hardware costs",
         "short": "UK dated costs",
         "description": "Dated Amazon UK hardware prices for a home golf simulator, with links to the budget builder and first-year cost planner.",
+        "direct_answer": (
+            "What does this dated hardware page show?",
+            "It lists dated Amazon UK hardware prices already recorded on this site. Each figure is a snapshot, with the date on the product card, not a live quote. Add the lines on the budget builder, or use the first-year cost planner if you also want official software kept in the currency each maker published. A computer, tablet, delivery and electrical work are left out.",
+        ),
         "crumbs": GOLF,
         "og": "golf",
         "faq": [

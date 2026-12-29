@@ -1196,7 +1196,7 @@ dict(
         ("Which sim racing cockpits come without a seat?", "Frames such as the GT Omega PRIME Lite and wheel stands like the Grefinity stand are sold without a seat, so you either use your own chair or add a separate bucket seat."),
         ("Can a foldable cockpit store away after racing?", "Yes. Both the Playseat Challenge ActiFit and Next Level Racing GTLite Pro are designed to fold between sessions."),
     ],
-    title="Sim racing cockpits, rigs, seats and monitor stands on Amazon UK",
+    title="Sim racing cockpits, rigs and seats on Amazon UK",
     short="Cockpits and rigs",
     crumbs=RACE,
     type="article",

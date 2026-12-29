@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-seo-titles-and-answers",
+      "url": "/sitemap/",
+      "title": "29 Dec 2026 titles, descriptions and quick answers",
+      "date_published": "2026-12-29T04:10:00+00:00",
+      "content_text": "Page titles are now kept to 60 characters, and meta descriptions to 160 characters, without changing the URLs. The garage fit checker and the dated UK hardware page now open with a short answer drawn from figures already on those pages. Sitemap dates still match the last-updated date shown on each page. Contact still links to the existing Jobber request form."
+    },
+    {
       "id": "2026-12-29-performance-and-calculator-checks",
       "url": "/tools/",
       "title": "29 Dec 2026 calculator checks and lighter pages",

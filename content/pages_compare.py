@@ -546,7 +546,7 @@ NETS_MATS_COMPARE_PAGE = dict(
     short="Nets & mats brands",
     crumbs=COMP,
     type="article",
-    description="Compare UK golf practice net, enclosure, impact screen and hitting mat brands: SimSpace, Hillman PGM, FORZA, GoSports, Amazon Basics, GIRAFFYCO, COSTWAY and Spurk.",
+    description="Compare UK golf net, enclosure, impact screen and hitting mat brands: SimSpace, Hillman PGM, FORZA, GoSports, Amazon Basics, GIRAFFYCO, COSTWAY and Spurk.",
     faq=[
         ("What is the difference between a practice net and a simulator enclosure?", "A practice net such as FORZA or Amazon Basics catches the ball for driving-range style sessions. A simulator enclosure such as the SimSpace golf simulator enclosure includes side netting, frame padding and an impact screen built to take a projected image."),
         ("Which hitting mat size gives room to stand on the same surface?", "The GIRAFFYCO mat listed on Amazon UK measures 1.5 x 1.2 m so you can stand and hit on one mat, whereas compact strips like the Spurk Winter Strike Mat only sit under the ball."),

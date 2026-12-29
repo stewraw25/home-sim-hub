@@ -120,7 +120,7 @@ BEGINNER_GOLF_PAGE = dict(
     short="Golf for beginners",
     crumbs=GOLF,
     type="article",
-    description="A UK beginner's path to a home golf simulator: measure the room, start with a monitor, mat and net, then add a screen and projector only if you want a projected bay.",
+    description="A UK beginner's path to a home golf simulator: measure the room, start with a monitor, mat and net, and add a screen and projector only for a projected bay.",
     faq=[
         ("What is the difference between a launch monitor and a simulator?", "A launch monitor measures the shot. A simulator adds a screen, enclosure, projector and course software around one. You can start with the monitor, a mat and a net."),
         ("How much did a simple first set-up add up to on 24 Nov 2026?", "A garden net, strike mat and Shot Scope LM1 came to £245.54 on Amazon UK that day. That is a dated hardware snapshot, not a live quote, and it excludes software and delivery."),

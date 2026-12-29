@@ -1015,7 +1015,7 @@ def layout(pg, body):
     path = pg["path"]
     raw_title = sub_brand(pg["title"])
     title = raw_title if (path == "/" or NAME in raw_title) else f"{raw_title} | {NAME}"
-    if len(title) > 70:
+    if len(title) > 60:
         title = raw_title
     desc = sub_brand(pg["description"])
     h1_text = sub_brand(pg["h1"] if "h1" in pg else pg["title"])
