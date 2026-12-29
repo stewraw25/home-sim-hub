@@ -137,6 +137,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [UK golf simulator dated hardware costs](https://homesimpro.co.uk/golf/budget-builder-uk/): Dated Amazon UK hardware prices for a home golf simulator, with links to the budget builder and first-year cost planner.
 - [Garage golf simulator setups UK: measure the garage you have](https://homesimpro.co.uk/golf/garage-golf-simulator-setups-uk/): Plan a UK garage golf simulator from measured ceiling, width and depth, using official SkyTrak, Rapsodo and Garmin figures.
 - [Garden room golf simulator planning UK](https://homesimpro.co.uk/golf/garden-room-golf-simulator-uk/): Plan a UK garden-room golf bay from official space figures, England outbuilding limits and registered-electrician notes. Not legal advice.
+- [Storing golf simulator kit in winter (UK)](https://homesimpro.co.uk/golf/storing-golf-simulator-kit-in-winter/): Where to keep a launch monitor, screen and mat between winter sessions, using official SkyTrak care notes and Electrical Safety First dry-storage advice.
 
 ## Sim racing guides
 - [Sim racing at home: wheels, pedals, cockpits and stands (UK)](https://homesimpro.co.uk/racing/): UK guides to a home sim racing set-up: wheel bases, pedals, cockpits, a beginner checklist and dated Amazon UK prices.
@@ -185,6 +186,7 @@ Home Sim Pro publishes factual UK buying and room-sizing guides for home golf si
 - [Sim racing in a UK loft or attic (official sizes)](https://homesimpro.co.uk/racing/sim-racing-in-a-loft/): Official F-GT and Playseat Challenge sizes, official Logitech 10°C to 40°C range, and gaps where hatch figures are unpublished. Not a survey.
 - [VR motion sickness in sim racing: official advice (UK)](https://homesimpro.co.uk/racing/vr-motion-sickness-sim-racing/): VR motion sickness in sim racing and flight sims: what Sony's official PlayStation health warning and the NHS say about stopping, breaks and when to ask a doctor.
 - [Sim racing noise and neighbours (UK)](https://homesimpro.co.uk/racing/sim-racing-noise-and-neighbours/): Courtesy notes for a UK sim racing rig in a flat, spare room or garage, without invented wheel or pedal decibel figures.
+- [Sim racing in a UK shed or garden room](https://homesimpro.co.uk/racing/sim-racing-in-a-shed-or-garden-room/): UK shed and garden-room checks for a sim racing rig: official Logitech 10°C to 40°C range, official footprints, and Electrical Safety First outdoor-lead notes.
 
 ## Flight simulator guides
 - [Home flight simulators (UK)](https://homesimpro.co.uk/flight/): UK home flight sim guides: official control sizes, a desk fit checker, a beginner checklist and MSFS 2024 requirements.

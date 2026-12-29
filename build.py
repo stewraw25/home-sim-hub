@@ -340,8 +340,8 @@ SVGS = {
 <text x="500" y="170" font-family="system-ui,sans-serif" font-size="12" fill="#1e3a8a">153 x 99 x 122 cm, 49.5 kg</text>
 <text x="500" y="188" font-family="system-ui,sans-serif" font-size="11" fill="#334155">User height 120 to 210 cm</text>
 <text x="500" y="204" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Supported maximum 150 kg</text>
-<text x="24" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Sidestick alternative: official Thrustmaster TCA 195 x 195 x 225 mm. Honeycomb Alpha: 273 x 410 mm, not including clamp.</text>
-</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Official sizes shown: Logitech UK Flight Yoke 31 cm wide x 46.4 cm long and included throttle quadrant 17.5 x 17.5 cm; Honeycomb Charlie rudder pedals 498 x 457 mm; Honeycomb Alpha 273 x 410 mm not including the mounting plate or clamp; Thrustmaster TCA Sidestick 195 x 195 x 225 mm; Next Level Racing Flight Simulator (NLR-S018) 153 x 99 x 122 cm, 49.5 kg, supported user height 120 to 210 cm, supported maximum 150 kg. All official figures were read on 30 Nov 2026. The drawing is not a room plan and does not include a monitor stand.</figcaption></figure>''',
+<text x="24" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#334155">Sidestick alternative: official Thrustmaster TCA 195 x 195 x 225 mm. Honeycomb Alpha: 273 x 410 mm.</text>
+</svg><figcaption>Illustrative diagram drawn for this site, not to scale. Official sizes shown: Logitech UK Flight Yoke 31 cm wide x 46.4 cm long and included throttle quadrant 17.5 x 17.5 cm; Honeycomb Charlie rudder pedals 498 x 457 mm; Honeycomb Alpha 273 x 410 mm; Thrustmaster TCA Sidestick 195 x 195 x 225 mm; Next Level Racing Flight Simulator (NLR-S018) 153 x 99 x 122 cm, 49.5 kg, supported user height 120 to 210 cm, supported maximum 150 kg. All official figures were read on 30 Nov 2026. The drawing is not a room plan and does not include a monitor stand.</figcaption></figure>''',
 
 }
 
